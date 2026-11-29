@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "weekOf": "2026-11-23",
-  "updated": "2026-11-28T13:29:12.773Z",
+  "updated": "2026-11-29T13:42:39.162Z",
   "label": "Latest titles trending right now",
   "sourceNote": "Movie and TV positions refresh from MatchApp’s current TMDB daily trend metadata; verified official music-video releases from monitored top-artist channels refresh daily with release dates, YouTube view counts, direct links, keywords and structured metadata. Availability can vary by country.",
   "titles": [
@@ -29,7 +29,7 @@
       ],
       "runtimeMinutes": 120,
       "contentRating": "PG-13",
-      "voteAverage": 6.3,
+      "voteAverage": 6.4,
       "previewUrl": "https://www.youtube.com/watch?v=U6sbm1OaJb8",
       "availability": {
         "BR": {
@@ -100,115 +100,6 @@
       }
     },
     {
-      "title": "The Hunchback, Soul of Paris",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "FR",
-      "originName": "France",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1480665",
-      "poster": "https://image.tmdb.org/t/p/w780/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
-      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-      "genre": [
-        "Drama"
-      ],
-      "inLanguage": "fr",
-      "cast": [
-        "Vincent Cassel",
-        "Karim Leklou",
-        "Daphné Patakia",
-        "Benjamin Voisin"
-      ],
-      "runtimeMinutes": 106,
-      "contentRating": "R",
-      "voteAverage": 7.53,
-      "previewUrl": "https://www.youtube.com/watch?v=eBfPTW1YaAQ",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1480665-quasimodo-l-ame-de-paris/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1480665-quasimodo-l-ame-de-paris/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1480665-quasimodo-l-ame-de-paris/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1480665-quasimodo-l-ame-de-paris/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1480665"
-      },
-      "sourceRank": 2,
-      "keywords": [
-        "The Hunchback, Soul of Paris",
-        "The Hunchback, Soul of Paris 2026",
-        "where to watch The Hunchback, Soul of Paris",
-        "Drama movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Vincent Cassel",
-        "Karim Leklou"
-      ],
-      "longTailKeywords": [
-        "where to watch The Hunchback, Soul of Paris 2026",
-        "The Hunchback, Soul of Paris streaming in Brazil and United States",
-        "The Hunchback, Soul of Paris cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Hunchback, Soul of Paris (2026) | MatchApp Ai",
-        "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-        "keywords": [
-          "The Hunchback, Soul of Paris",
-          "The Hunchback, Soul of Paris 2026",
-          "where to watch The Hunchback, Soul of Paris",
-          "Drama movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Vincent Cassel",
-          "Karim Leklou",
-          "where to watch The Hunchback, Soul of Paris 2026",
-          "The Hunchback, Soul of Paris streaming in Brazil and United States",
-          "The Hunchback, Soul of Paris cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
-        ],
-        "canonicalQuery": "The Hunchback, Soul of Paris"
-      }
-    },
-    {
       "title": "Blade Runner 2099",
       "kind": "tv",
       "year": 2026,
@@ -237,7 +128,7 @@
       ],
       "runtimeMinutes": null,
       "contentRating": "TV-14",
-      "voteAverage": 5.4,
+      "voteAverage": 5.7,
       "previewUrl": "https://www.youtube.com/watch?v=1d4x_eSdqNc",
       "availability": {
         "BR": {
@@ -285,7 +176,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/tv/171802"
       },
-      "sourceRank": 3,
+      "sourceRank": 2,
       "keywords": [
         "Blade Runner 2099",
         "Blade Runner 2099 2026",
@@ -322,6 +213,96 @@
           "what Sci-Fi & Fantasy to watch this week"
         ],
         "canonicalQuery": "Blade Runner 2099"
+      }
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1003596",
+      "poster": "https://image.tmdb.org/t/p/w780/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
+      "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "genre": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal"
+      ],
+      "runtimeMinutes": 151,
+      "contentRating": "PG-13",
+      "voteAverage": 0,
+      "previewUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-16"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-16"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-18"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1003596"
+      },
+      "sourceRank": 3,
+      "keywords": [
+        "Avengers: Doomsday",
+        "Avengers: Doomsday 2026",
+        "where to watch Avengers: Doomsday",
+        "Science Fiction movie",
+        "Action movie",
+        "Adventure movie",
+        "Robert Downey Jr.",
+        "Chris Evans"
+      ],
+      "longTailKeywords": [
+        "where to watch Avengers: Doomsday 2026",
+        "Avengers: Doomsday streaming in Brazil and United States",
+        "Avengers: Doomsday cast synopsis trailer and where to watch",
+        "what Science Fiction to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Avengers: Doomsday (2026) | MatchApp Ai",
+        "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+        "keywords": [
+          "Avengers: Doomsday",
+          "Avengers: Doomsday 2026",
+          "where to watch Avengers: Doomsday",
+          "Science Fiction movie",
+          "Action movie",
+          "Adventure movie",
+          "Robert Downey Jr.",
+          "Chris Evans",
+          "where to watch Avengers: Doomsday 2026",
+          "Avengers: Doomsday streaming in Brazil and United States",
+          "Avengers: Doomsday cast synopsis trailer and where to watch",
+          "what Science Fiction to watch this week"
+        ],
+        "canonicalQuery": "Avengers: Doomsday"
       }
     },
     {
@@ -384,270 +365,134 @@
       "sourceRank": 1
     },
     {
-      "title": "Avengers: Doomsday",
+      "title": "Clayface",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
       "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "1003596",
-      "poster": "https://image.tmdb.org/t/p/w780/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
-      "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "tmdbId": "1400940",
+      "poster": "https://image.tmdb.org/t/p/w780/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "genre": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
+        "Horror",
+        "Thriller",
+        "Science Fiction"
       ],
       "inLanguage": "en",
       "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Pedro Pascal"
+        "Tom Rhys Harries",
+        "Naomi Ackie",
+        "Eddie Marsan",
+        "Max Minghella"
       ],
-      "runtimeMinutes": 165,
-      "contentRating": "PG-13",
-      "voteAverage": 0,
-      "previewUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+      "runtimeMinutes": 109,
+      "contentRating": "R",
+      "voteAverage": 7.4,
+      "previewUrl": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
       "availability": {
         "BR": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-12-16"
+          "cinema_release_date": "2026-10-22"
         },
         "GB": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-12-16"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-18"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1003596"
-      },
-      "sourceRank": 4,
-      "keywords": [
-        "Avengers: Doomsday",
-        "Avengers: Doomsday 2026",
-        "where to watch Avengers: Doomsday",
-        "Science Fiction movie",
-        "Action movie",
-        "Adventure movie",
-        "Robert Downey Jr.",
-        "Chris Evans"
-      ],
-      "longTailKeywords": [
-        "where to watch Avengers: Doomsday 2026",
-        "Avengers: Doomsday streaming in Brazil and United States",
-        "Avengers: Doomsday cast synopsis trailer and where to watch",
-        "what Science Fiction to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Avengers: Doomsday (2026) | MatchApp Ai",
-        "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-        "keywords": [
-          "Avengers: Doomsday",
-          "Avengers: Doomsday 2026",
-          "where to watch Avengers: Doomsday",
-          "Science Fiction movie",
-          "Action movie",
-          "Adventure movie",
-          "Robert Downey Jr.",
-          "Chris Evans",
-          "where to watch Avengers: Doomsday 2026",
-          "Avengers: Doomsday streaming in Brazil and United States",
-          "Avengers: Doomsday cast synopsis trailer and where to watch",
-          "what Science Fiction to watch this week"
-        ],
-        "canonicalQuery": "Avengers: Doomsday"
-      }
-    },
-    {
-      "title": "Dexter: Resurrection",
-      "kind": "tv",
-      "year": 2025,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Paramount Plus",
-      "platforms": [
-        "Paramount Plus",
-        "Claro tv+",
-        "Paramount+ Amazon Channel",
-        "Paramount Plus Apple TV channel",
-        "Paramount Plus Premium",
-        "fuboTV",
-        "Paramount+ Roku Premium Channel",
-        "Paramount Plus Basic with Ads",
-        "SkyShowtime",
-        "Sky Showtime Amazon Channel"
-      ],
-      "tmdbId": "259909",
-      "poster": "https://image.tmdb.org/t/p/w780/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "genre": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Michael C. Hall",
-        "Uma Thurman",
-        "Jack Alcott",
-        "Dan Stevens"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 8.53,
-      "previewUrl": "https://www.youtube.com/watch?v=84o1Q6fB20k",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Paramount Plus",
-            "Claro tv+",
-            "Paramount+ Amazon Channel",
-            "Paramount Plus Apple TV channel",
-            "Paramount Plus Premium"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [
-            "Apple TV Store",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Paramount Plus",
-            "Paramount+ Amazon Channel",
-            "Paramount Plus Apple TV channel",
-            "Paramount Plus Premium",
-            "Paramount Plus Basic with Ads"
-          ],
-          "cinema_release_date": null
+          "cinema_release_date": "2026-10-19"
         },
         "PT": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=PT",
+          "link": null,
           "rent": [],
-          "stream": [
-            "SkyShowtime",
-            "Sky Showtime Amazon Channel"
-          ],
-          "cinema_release_date": null
+          "stream": [],
+          "cinema_release_date": "2026-10-22"
         },
         "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=US",
+          "buy": [],
+          "link": null,
           "rent": [],
-          "stream": [
-            "fuboTV",
-            "Paramount Plus Premium",
-            "Paramount Plus Apple TV channel",
-            "Paramount+ Amazon Channel",
-            "Paramount+ Roku Premium Channel"
-          ],
-          "cinema_release_date": null
+          "stream": [],
+          "cinema_release_date": "2026-10-23"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/259909"
+        "source_page_url": "https://www.themoviedb.org/movie/1400940"
       },
-      "sourceRank": 5,
+      "sourceRank": 4,
       "keywords": [
-        "Dexter: Resurrection",
-        "Dexter: Resurrection 2025",
-        "where to watch Dexter: Resurrection",
-        "Crime series",
-        "Drama series",
-        "Mystery series",
-        "Paramount Plus trending series",
-        "Claro tv+ trending series",
-        "Michael C. Hall",
-        "Uma Thurman"
+        "Clayface",
+        "Clayface 2026",
+        "where to watch Clayface",
+        "Horror movie",
+        "Thriller movie",
+        "Science Fiction movie",
+        "Tom Rhys Harries",
+        "Naomi Ackie"
       ],
       "longTailKeywords": [
-        "where to watch Dexter: Resurrection 2025",
-        "Dexter: Resurrection streaming in Brazil and United States",
-        "Dexter: Resurrection cast synopsis trailer and where to watch",
-        "what Crime to watch this week"
+        "where to watch Clayface 2026",
+        "Clayface streaming in Brazil and United States",
+        "Clayface cast synopsis trailer and where to watch",
+        "what Horror to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Dexter: Resurrection (2025) | MatchApp Ai",
-        "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way dow",
+        "title": "Where to watch Clayface (2026) | MatchApp Ai",
+        "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfig",
         "keywords": [
-          "Dexter: Resurrection",
-          "Dexter: Resurrection 2025",
-          "where to watch Dexter: Resurrection",
-          "Crime series",
-          "Drama series",
-          "Mystery series",
-          "Paramount Plus trending series",
-          "Claro tv+ trending series",
-          "Michael C. Hall",
-          "Uma Thurman",
-          "where to watch Dexter: Resurrection 2025",
-          "Dexter: Resurrection streaming in Brazil and United States",
-          "Dexter: Resurrection cast synopsis trailer and where to watch",
-          "what Crime to watch this week"
+          "Clayface",
+          "Clayface 2026",
+          "where to watch Clayface",
+          "Horror movie",
+          "Thriller movie",
+          "Science Fiction movie",
+          "Tom Rhys Harries",
+          "Naomi Ackie",
+          "where to watch Clayface 2026",
+          "Clayface streaming in Brazil and United States",
+          "Clayface cast synopsis trailer and where to watch",
+          "what Horror to watch this week"
         ],
-        "canonicalQuery": "Dexter: Resurrection"
+        "canonicalQuery": "Clayface"
       }
     },
     {
-      "title": "The Mosquito Bowl",
+      "title": "The Hunchback, Soul of Paris",
       "kind": "movie",
       "year": 2026,
-      "origin": "US",
-      "originName": "United States",
+      "origin": "FR",
+      "originName": "France",
       "platform": "Netflix",
       "platforms": [
         "Netflix",
         "Netflix Standard with Ads"
       ],
-      "tmdbId": "1458300",
-      "poster": "https://image.tmdb.org/t/p/w780/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
-      "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+      "tmdbId": "1480665",
+      "poster": "https://image.tmdb.org/t/p/w780/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
       "genre": [
-        "War",
         "Drama"
       ],
-      "inLanguage": "en",
+      "inLanguage": "fr",
       "cast": [
-        "Nicholas Galitzine",
-        "Bill Skarsgård",
-        "Ray Nicholson",
-        "Tom Francis"
+        "Vincent Cassel",
+        "Karim Leklou",
+        "Daphné Patakia",
+        "Benjamin Voisin"
       ],
-      "runtimeMinutes": 129,
+      "runtimeMinutes": 106,
       "contentRating": "R",
-      "voteAverage": 7.59,
-      "previewUrl": "https://www.youtube.com/watch?v=F6YDzPfjH4I",
+      "voteAverage": 6.64,
+      "previewUrl": "https://www.youtube.com/watch?v=eBfPTW1YaAQ",
       "availability": {
         "BR": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1458300-the-mosquito-bowl/watch?locale=BR",
+          "link": "https://www.themoviedb.org/movie/1480665-quasimodo-l-ame-de-paris/watch?locale=BR",
           "rent": [],
           "stream": [
             "Netflix",
@@ -657,17 +502,17 @@
         },
         "GB": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1458300-the-mosquito-bowl/watch?locale=GB",
+          "link": "https://www.themoviedb.org/movie/1480665-quasimodo-l-ame-de-paris/watch?locale=GB",
           "rent": [],
           "stream": [
             "Netflix",
             "Netflix Standard with Ads"
           ],
-          "cinema_release_date": "2026-11-13"
+          "cinema_release_date": null
         },
         "PT": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1458300-the-mosquito-bowl/watch?locale=PT",
+          "link": "https://www.themoviedb.org/movie/1480665-quasimodo-l-ame-de-paris/watch?locale=PT",
           "rent": [],
           "stream": [
             "Netflix"
@@ -676,55 +521,163 @@
         },
         "US": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1458300-the-mosquito-bowl/watch?locale=US",
+          "link": "https://www.themoviedb.org/movie/1480665-quasimodo-l-ame-de-paris/watch?locale=US",
           "rent": [],
           "stream": [
             "Netflix",
             "Netflix Standard with Ads"
           ],
-          "cinema_release_date": "2026-10-30"
+          "cinema_release_date": null
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1458300"
+        "source_page_url": "https://www.themoviedb.org/movie/1480665"
       },
-      "sourceRank": 6,
+      "sourceRank": 5,
       "keywords": [
-        "The Mosquito Bowl",
-        "The Mosquito Bowl 2026",
-        "where to watch The Mosquito Bowl",
-        "War movie",
+        "The Hunchback, Soul of Paris",
+        "The Hunchback, Soul of Paris 2026",
+        "where to watch The Hunchback, Soul of Paris",
         "Drama movie",
         "Netflix trending movie",
         "Netflix Standard with Ads trending movie",
-        "Nicholas Galitzine",
-        "Bill Skarsgård"
+        "Vincent Cassel",
+        "Karim Leklou"
       ],
       "longTailKeywords": [
-        "where to watch The Mosquito Bowl 2026",
-        "The Mosquito Bowl streaming in Brazil and United States",
-        "The Mosquito Bowl cast synopsis trailer and where to watch",
-        "what War to watch this week"
+        "where to watch The Hunchback, Soul of Paris 2026",
+        "The Hunchback, Soul of Paris streaming in Brazil and United States",
+        "The Hunchback, Soul of Paris cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
       ],
       "seo": {
-        "title": "Where to watch The Mosquito Bowl (2026) | MatchApp Ai",
-        "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+        "title": "Where to watch The Hunchback, Soul of Paris (2026) | MatchApp Ai",
+        "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
         "keywords": [
-          "The Mosquito Bowl",
-          "The Mosquito Bowl 2026",
-          "where to watch The Mosquito Bowl",
-          "War movie",
+          "The Hunchback, Soul of Paris",
+          "The Hunchback, Soul of Paris 2026",
+          "where to watch The Hunchback, Soul of Paris",
           "Drama movie",
           "Netflix trending movie",
           "Netflix Standard with Ads trending movie",
-          "Nicholas Galitzine",
-          "Bill Skarsgård",
-          "where to watch The Mosquito Bowl 2026",
-          "The Mosquito Bowl streaming in Brazil and United States",
-          "The Mosquito Bowl cast synopsis trailer and where to watch",
-          "what War to watch this week"
+          "Vincent Cassel",
+          "Karim Leklou",
+          "where to watch The Hunchback, Soul of Paris 2026",
+          "The Hunchback, Soul of Paris streaming in Brazil and United States",
+          "The Hunchback, Soul of Paris cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
         ],
-        "canonicalQuery": "The Mosquito Bowl"
+        "canonicalQuery": "The Hunchback, Soul of Paris"
+      }
+    },
+    {
+      "title": "Way of the Warrior Kid",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Apple TV",
+      "platforms": [
+        "Apple TV",
+        "Apple TV Amazon Channel"
+      ],
+      "tmdbId": "1280115",
+      "poster": "https://image.tmdb.org/t/p/w780/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+      "description": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
+      "genre": [
+        "Drama"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Chris Pratt",
+        "Jude Hill",
+        "Linda Cardellini",
+        "Jocko Willink"
+      ],
+      "runtimeMinutes": 107,
+      "contentRating": "PG-13",
+      "voteAverage": 7.6,
+      "previewUrl": "https://www.youtube.com/watch?v=R1ECMLrwDYQ",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1280115-way-of-the-warrior-kid/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Apple TV",
+            "Apple TV Amazon Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1280115-way-of-the-warrior-kid/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Apple TV",
+            "Apple TV Amazon Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1280115-way-of-the-warrior-kid/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Apple TV",
+            "Apple TV Amazon Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1280115-way-of-the-warrior-kid/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Apple TV",
+            "Apple TV Amazon Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1280115"
+      },
+      "sourceRank": 6,
+      "keywords": [
+        "Way of the Warrior Kid",
+        "Way of the Warrior Kid 2026",
+        "where to watch Way of the Warrior Kid",
+        "Drama movie",
+        "Apple TV trending movie",
+        "Apple TV Amazon Channel trending movie",
+        "Chris Pratt",
+        "Jude Hill"
+      ],
+      "longTailKeywords": [
+        "where to watch Way of the Warrior Kid 2026",
+        "Way of the Warrior Kid streaming in Brazil and United States",
+        "Way of the Warrior Kid cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Way of the Warrior Kid (2026) | MatchApp Ai",
+        "description": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to",
+        "keywords": [
+          "Way of the Warrior Kid",
+          "Way of the Warrior Kid 2026",
+          "where to watch Way of the Warrior Kid",
+          "Drama movie",
+          "Apple TV trending movie",
+          "Apple TV Amazon Channel trending movie",
+          "Chris Pratt",
+          "Jude Hill",
+          "where to watch Way of the Warrior Kid 2026",
+          "Way of the Warrior Kid streaming in Brazil and United States",
+          "Way of the Warrior Kid cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
+        ],
+        "canonicalQuery": "Way of the Warrior Kid"
       }
     },
     {
@@ -785,491 +738,6 @@
       },
       "source": "verified-official-music-video",
       "sourceRank": 2
-    },
-    {
-      "title": "Fool Night",
-      "kind": "tv",
-      "year": 2026,
-      "origin": "JP",
-      "originName": "Japan",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "326247",
-      "poster": "https://image.tmdb.org/t/p/w780/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
-      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-      "genre": [
-        "Animation",
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Mystery"
-      ],
-      "inLanguage": "ja",
-      "cast": [
-        "Koki Uchiyama",
-        "Minako Kotobuki",
-        "Junya Enoki",
-        "Aya Endo"
-      ],
-      "runtimeMinutes": 25,
-      "contentRating": "TV-MA",
-      "voteAverage": 8.8,
-      "previewUrl": "https://www.youtube.com/watch?v=2Qg_AfPF2sM",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/326247"
-      },
-      "sourceRank": 7,
-      "keywords": [
-        "Fool Night",
-        "Fool Night 2026",
-        "where to watch Fool Night",
-        "Animation series",
-        "Drama series",
-        "Sci-Fi & Fantasy series",
-        "Netflix trending series",
-        "Netflix Standard with Ads trending series",
-        "Koki Uchiyama",
-        "Minako Kotobuki"
-      ],
-      "longTailKeywords": [
-        "where to watch Fool Night 2026",
-        "Fool Night streaming in Brazil and United States",
-        "Fool Night cast synopsis trailer and where to watch",
-        "what Animation to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Fool Night (2026) | MatchApp Ai",
-        "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-        "keywords": [
-          "Fool Night",
-          "Fool Night 2026",
-          "where to watch Fool Night",
-          "Animation series",
-          "Drama series",
-          "Sci-Fi & Fantasy series",
-          "Netflix trending series",
-          "Netflix Standard with Ads trending series",
-          "Koki Uchiyama",
-          "Minako Kotobuki",
-          "where to watch Fool Night 2026",
-          "Fool Night streaming in Brazil and United States",
-          "Fool Night cast synopsis trailer and where to watch",
-          "what Animation to watch this week"
-        ],
-        "canonicalQuery": "Fool Night"
-      }
-    },
-    {
-      "title": "Way of the Warrior Kid",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Apple TV",
-      "platforms": [
-        "Apple TV",
-        "Apple TV Amazon Channel"
-      ],
-      "tmdbId": "1280115",
-      "poster": "https://image.tmdb.org/t/p/w780/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-      "description": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
-      "genre": [
-        "Drama"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Chris Pratt",
-        "Jude Hill",
-        "Linda Cardellini",
-        "Jocko Willink"
-      ],
-      "runtimeMinutes": 107,
-      "contentRating": "PG-13",
-      "voteAverage": 7.4,
-      "previewUrl": "https://www.youtube.com/watch?v=R1ECMLrwDYQ",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1280115-way-of-the-warrior-kid/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Apple TV",
-            "Apple TV Amazon Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1280115-way-of-the-warrior-kid/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Apple TV",
-            "Apple TV Amazon Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1280115-way-of-the-warrior-kid/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Apple TV",
-            "Apple TV Amazon Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1280115-way-of-the-warrior-kid/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Apple TV",
-            "Apple TV Amazon Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1280115"
-      },
-      "sourceRank": 8,
-      "keywords": [
-        "Way of the Warrior Kid",
-        "Way of the Warrior Kid 2026",
-        "where to watch Way of the Warrior Kid",
-        "Drama movie",
-        "Apple TV trending movie",
-        "Apple TV Amazon Channel trending movie",
-        "Chris Pratt",
-        "Jude Hill"
-      ],
-      "longTailKeywords": [
-        "where to watch Way of the Warrior Kid 2026",
-        "Way of the Warrior Kid streaming in Brazil and United States",
-        "Way of the Warrior Kid cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Way of the Warrior Kid (2026) | MatchApp Ai",
-        "description": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to",
-        "keywords": [
-          "Way of the Warrior Kid",
-          "Way of the Warrior Kid 2026",
-          "where to watch Way of the Warrior Kid",
-          "Drama movie",
-          "Apple TV trending movie",
-          "Apple TV Amazon Channel trending movie",
-          "Chris Pratt",
-          "Jude Hill",
-          "where to watch Way of the Warrior Kid 2026",
-          "Way of the Warrior Kid streaming in Brazil and United States",
-          "Way of the Warrior Kid cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
-        ],
-        "canonicalQuery": "Way of the Warrior Kid"
-      }
-    },
-    {
-      "title": "The Child",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "ES",
-      "originName": "Spain",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix"
-      ],
-      "tmdbId": "1506401",
-      "poster": "https://image.tmdb.org/t/p/w780/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
-      "description": "The story of Mariaje and Nicasio, the mother and grandfather of one of the children who died in a gas explosion in a town in the Basque Country in October 1980. On a journey marked by unexpected emotions, Mariaje and Nicasio search for - and find - their own unique way to overcome their loss.",
-      "genre": [
-        "Drama"
-      ],
-      "inLanguage": "es",
-      "cast": [
-        "Belén Cuesta",
-        "Karra Elejalde",
-        "Pep Ambròs",
-        "Raquel Ferri"
-      ],
-      "runtimeMinutes": 106,
-      "contentRating": "14",
-      "voteAverage": 6,
-      "previewUrl": "https://www.youtube.com/watch?v=vsXs3Km6UDw",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1506401-el-nino/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1506401-el-nino/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1506401-el-nino/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1506401-el-nino/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1506401"
-      },
-      "sourceRank": 9,
-      "keywords": [
-        "The Child",
-        "The Child 2026",
-        "where to watch The Child",
-        "Drama movie",
-        "Netflix trending movie",
-        "Belén Cuesta",
-        "Karra Elejalde"
-      ],
-      "longTailKeywords": [
-        "where to watch The Child 2026",
-        "The Child streaming in Brazil and United States",
-        "The Child cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Child (2026) | MatchApp Ai",
-        "description": "The story of Mariaje and Nicasio, the mother and grandfather of one of the children who died in a gas explosion in a town in the Basque Country in October 198",
-        "keywords": [
-          "The Child",
-          "The Child 2026",
-          "where to watch The Child",
-          "Drama movie",
-          "Netflix trending movie",
-          "Belén Cuesta",
-          "Karra Elejalde",
-          "where to watch The Child 2026",
-          "The Child streaming in Brazil and United States",
-          "The Child cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
-        ],
-        "canonicalQuery": "The Child"
-      }
-    },
-    {
-      "title": "Bruno Mars — Dance With Me",
-      "kind": "music-video",
-      "year": 2026,
-      "origin": "",
-      "platform": "YouTube",
-      "tmdbId": null,
-      "poster": "/assets/music-videos/1l7wbZmdtys.jpg",
-      "url": "https://www.youtube.com/watch?v=1l7wbZmdtys",
-      "artist": "Bruno Mars",
-      "songTitle": "Dance With Me",
-      "publishedAt": "2026-10-01T16:00:04+00:00",
-      "viewCount": 23357291,
-      "viewCountCheckedAt": "2026-11-26",
-      "channel": "Bruno Mars",
-      "channelUrl": "https://www.youtube.com/@brunomars",
-      "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 23,357,291 verified views at the latest daily check.",
-      "genre": [
-        "Music video"
-      ],
-      "inLanguage": "en",
-      "keywords": [
-        "Bruno Mars",
-        "Dance With Me",
-        "official music video",
-        "latest official music videos",
-        "YouTube music video",
-        "2026 music releases",
-        "Bruno Mars new music video",
-        "Bruno Mars Dance With Me official music video",
-        "Bruno Mars music videos",
-        "2026 music video releases"
-      ],
-      "longTailKeywords": [
-        "Bruno Mars Dance With Me official music video YouTube",
-        "where to watch Bruno Mars Dance With Me music video",
-        "new Bruno Mars music video 2026",
-        "Bruno Mars Dance With Me release date",
-        "Bruno Mars Dance With Me YouTube views"
-      ],
-      "seo": {
-        "title": "Bruno Mars — Dance With Me official music video | MatchApp Ai",
-        "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 23,357,291 verified views at the latest daily check.",
-        "keywords": [
-          "Bruno Mars",
-          "Dance With Me",
-          "official music video",
-          "YouTube music video",
-          "2026 music releases",
-          "Bruno Mars Dance With Me official music video",
-          "Bruno Mars music videos",
-          "2026 music video releases",
-          "latest official music videos"
-        ],
-        "canonicalQuery": "Bruno Mars Dance With Me official music video"
-      },
-      "source": "verified-official-music-video",
-      "sourceRank": 3
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1300968",
-      "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "genre": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Joseph Zada",
-        "Ralph Fiennes",
-        "Jesse Plemons",
-        "Glenn Close"
-      ],
-      "runtimeMinutes": 159,
-      "contentRating": "PG-13",
-      "voteAverage": 7.73,
-      "previewUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-18"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-18"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-19"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-20"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1300968"
-      },
-      "sourceRank": 10,
-      "keywords": [
-        "The Hunger Games: Sunrise on the Reaping",
-        "The Hunger Games: Sunrise on the Reaping 2026",
-        "where to watch The Hunger Games: Sunrise on the Reaping",
-        "Science Fiction movie",
-        "Action movie",
-        "Adventure movie",
-        "Joseph Zada",
-        "Ralph Fiennes"
-      ],
-      "longTailKeywords": [
-        "where to watch The Hunger Games: Sunrise on the Reaping 2026",
-        "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
-        "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
-        "what Science Fiction to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Hunger Games: Sunrise on the Reaping (2026) | MatchApp Ai",
-        "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Ga",
-        "keywords": [
-          "The Hunger Games: Sunrise on the Reaping",
-          "The Hunger Games: Sunrise on the Reaping 2026",
-          "where to watch The Hunger Games: Sunrise on the Reaping",
-          "Science Fiction movie",
-          "Action movie",
-          "Adventure movie",
-          "Joseph Zada",
-          "Ralph Fiennes",
-          "where to watch The Hunger Games: Sunrise on the Reaping 2026",
-          "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
-          "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
-          "what Science Fiction to watch this week"
-        ],
-        "canonicalQuery": "The Hunger Games: Sunrise on the Reaping"
-      }
     },
     {
       "title": "The Odyssey",
@@ -1353,7 +821,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1368337"
       },
-      "sourceRank": 11,
+      "sourceRank": 7,
       "keywords": [
         "The Odyssey",
         "The Odyssey 2026",
@@ -1393,32 +861,331 @@
       }
     },
     {
-      "title": "Hexed",
+      "title": "The Hunger Games: Sunrise on the Reaping",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
       "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "1538497",
-      "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-      "description": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "tmdbId": "1300968",
+      "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "genre": [
-        "Animation",
-        "Fantasy",
-        "Family"
+        "Science Fiction",
+        "Action",
+        "Adventure"
       ],
       "inLanguage": "en",
       "cast": [
-        "Hailee Steinfeld",
-        "Rashida Jones",
-        "Jodie Foster",
-        "Walton Goggins"
+        "Joseph Zada",
+        "Mckenna Grace",
+        "Jesse Plemons",
+        "Ralph Fiennes"
       ],
-      "runtimeMinutes": 103,
-      "contentRating": "PG",
-      "voteAverage": 6,
-      "previewUrl": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
+      "runtimeMinutes": 159,
+      "contentRating": "PG-13",
+      "voteAverage": 7.7,
+      "previewUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-18"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-18"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-19"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-20"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1300968"
+      },
+      "sourceRank": 8,
+      "keywords": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Hunger Games: Sunrise on the Reaping 2026",
+        "where to watch The Hunger Games: Sunrise on the Reaping",
+        "Science Fiction movie",
+        "Action movie",
+        "Adventure movie",
+        "Joseph Zada",
+        "Mckenna Grace"
+      ],
+      "longTailKeywords": [
+        "where to watch The Hunger Games: Sunrise on the Reaping 2026",
+        "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
+        "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
+        "what Science Fiction to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Hunger Games: Sunrise on the Reaping (2026) | MatchApp Ai",
+        "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Ga",
+        "keywords": [
+          "The Hunger Games: Sunrise on the Reaping",
+          "The Hunger Games: Sunrise on the Reaping 2026",
+          "where to watch The Hunger Games: Sunrise on the Reaping",
+          "Science Fiction movie",
+          "Action movie",
+          "Adventure movie",
+          "Joseph Zada",
+          "Mckenna Grace",
+          "where to watch The Hunger Games: Sunrise on the Reaping 2026",
+          "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
+          "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
+          "what Science Fiction to watch this week"
+        ],
+        "canonicalQuery": "The Hunger Games: Sunrise on the Reaping"
+      }
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "HBO Max",
+      "platforms": [
+        "HBO Max",
+        "Claro tv+",
+        "HBO Max Amazon Channel",
+        "Netflix"
+      ],
+      "tmdbId": "969681",
+      "poster": "https://image.tmdb.org/t/p/w780/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "genre": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Tom Holland",
+        "Sadie Sink",
+        "Tramell Tillman",
+        "Zendaya"
+      ],
+      "runtimeMinutes": 145,
+      "contentRating": "PG-13",
+      "voteAverage": 8.45,
+      "previewUrl": "https://www.youtube.com/watch?v=P3uI5sLosKU",
+      "availability": {
+        "BR": {
+          "buy": [
+            "Apple TV Store",
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "HBO Max",
+            "Claro tv+",
+            "HBO Max Amazon Channel"
+          ],
+          "cinema_release_date": "2026-07-29"
+        },
+        "GB": {
+          "buy": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=GB",
+          "rent": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-07-29"
+        },
+        "PT": {
+          "buy": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=PT",
+          "rent": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video"
+          ],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home",
+            "FlixFling",
+            "Plex"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-07-31"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/969681"
+      },
+      "sourceRank": 9,
+      "keywords": [
+        "Spider-Man: Brand New Day",
+        "Spider-Man: Brand New Day 2026",
+        "where to watch Spider-Man: Brand New Day",
+        "Science Fiction movie",
+        "Action movie",
+        "Adventure movie",
+        "HBO Max trending movie",
+        "Claro tv+ trending movie",
+        "Tom Holland",
+        "Sadie Sink"
+      ],
+      "longTailKeywords": [
+        "where to watch Spider-Man: Brand New Day 2026",
+        "Spider-Man: Brand New Day streaming in Brazil and United States",
+        "Spider-Man: Brand New Day cast synopsis trailer and where to watch",
+        "what Science Fiction to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Spider-Man: Brand New Day (2026) | MatchApp Ai",
+        "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in ",
+        "keywords": [
+          "Spider-Man: Brand New Day",
+          "Spider-Man: Brand New Day 2026",
+          "where to watch Spider-Man: Brand New Day",
+          "Science Fiction movie",
+          "Action movie",
+          "Adventure movie",
+          "HBO Max trending movie",
+          "Claro tv+ trending movie",
+          "Tom Holland",
+          "Sadie Sink",
+          "where to watch Spider-Man: Brand New Day 2026",
+          "Spider-Man: Brand New Day streaming in Brazil and United States",
+          "Spider-Man: Brand New Day cast synopsis trailer and where to watch",
+          "what Science Fiction to watch this week"
+        ],
+        "canonicalQuery": "Spider-Man: Brand New Day"
+      }
+    },
+    {
+      "title": "Bruno Mars — Dance With Me",
+      "kind": "music-video",
+      "year": 2026,
+      "origin": "",
+      "platform": "YouTube",
+      "tmdbId": null,
+      "poster": "/assets/music-videos/1l7wbZmdtys.jpg",
+      "url": "https://www.youtube.com/watch?v=1l7wbZmdtys",
+      "artist": "Bruno Mars",
+      "songTitle": "Dance With Me",
+      "publishedAt": "2026-10-01T16:00:04+00:00",
+      "viewCount": 23357291,
+      "viewCountCheckedAt": "2026-11-26",
+      "channel": "Bruno Mars",
+      "channelUrl": "https://www.youtube.com/@brunomars",
+      "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 23,357,291 verified views at the latest daily check.",
+      "genre": [
+        "Music video"
+      ],
+      "inLanguage": "en",
+      "keywords": [
+        "Bruno Mars",
+        "Dance With Me",
+        "official music video",
+        "latest official music videos",
+        "YouTube music video",
+        "2026 music releases",
+        "Bruno Mars new music video",
+        "Bruno Mars Dance With Me official music video",
+        "Bruno Mars music videos",
+        "2026 music video releases"
+      ],
+      "longTailKeywords": [
+        "Bruno Mars Dance With Me official music video YouTube",
+        "where to watch Bruno Mars Dance With Me music video",
+        "new Bruno Mars music video 2026",
+        "Bruno Mars Dance With Me release date",
+        "Bruno Mars Dance With Me YouTube views"
+      ],
+      "seo": {
+        "title": "Bruno Mars — Dance With Me official music video | MatchApp Ai",
+        "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 23,357,291 verified views at the latest daily check.",
+        "keywords": [
+          "Bruno Mars",
+          "Dance With Me",
+          "official music video",
+          "YouTube music video",
+          "2026 music releases",
+          "Bruno Mars Dance With Me official music video",
+          "Bruno Mars music videos",
+          "2026 music video releases",
+          "latest official music videos"
+        ],
+        "canonicalQuery": "Bruno Mars Dance With Me official music video"
+      },
+      "source": "verified-official-music-video",
+      "sourceRank": 3
+    },
+    {
+      "title": "You Can See Everything",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1765072",
+      "poster": "https://image.tmdb.org/t/p/w780/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "genre": [
+        "Documentary"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Elizabeth Holmes",
+        "Nathan Fielder",
+        "Billy Evans",
+        "Amanda Seyfried"
+      ],
+      "runtimeMinutes": 175,
+      "contentRating": "R",
+      "voteAverage": 8.54,
+      "previewUrl": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
       "availability": {
         "BR": {
           "buy": [],
@@ -1432,61 +1199,293 @@
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-11-27"
+          "cinema_release_date": "2026-11-20"
         },
         "PT": {
           "buy": [],
-          "link": null,
-          "rent": [],
+          "link": "https://www.themoviedb.org/movie/1765072-you-can-see-everything/watch?locale=PT",
+          "rent": [
+            "Rakuten TV"
+          ],
           "stream": [],
-          "cinema_release_date": "2026-11-26"
+          "cinema_release_date": "2026-11-12"
         },
         "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/movie/1765072-you-can-see-everything/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home",
+            "Plex"
+          ],
           "stream": [],
-          "cinema_release_date": "2026-11-25"
+          "cinema_release_date": "2026-10-16"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1538497"
+        "source_page_url": "https://www.themoviedb.org/movie/1765072"
+      },
+      "sourceRank": 10,
+      "keywords": [
+        "You Can See Everything",
+        "You Can See Everything 2026",
+        "where to watch You Can See Everything",
+        "Documentary movie",
+        "Elizabeth Holmes",
+        "Nathan Fielder"
+      ],
+      "longTailKeywords": [
+        "where to watch You Can See Everything 2026",
+        "You Can See Everything streaming in Brazil and United States",
+        "You Can See Everything cast synopsis trailer and where to watch",
+        "what Documentary to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch You Can See Everything (2026) | MatchApp Ai",
+        "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What",
+        "keywords": [
+          "You Can See Everything",
+          "You Can See Everything 2026",
+          "where to watch You Can See Everything",
+          "Documentary movie",
+          "Elizabeth Holmes",
+          "Nathan Fielder",
+          "where to watch You Can See Everything 2026",
+          "You Can See Everything streaming in Brazil and United States",
+          "You Can See Everything cast synopsis trailer and where to watch",
+          "what Documentary to watch this week"
+        ],
+        "canonicalQuery": "You Can See Everything"
+      }
+    },
+    {
+      "title": "Drishyam: The Conclusion",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "IN",
+      "originName": "India",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "1269325",
+      "poster": "https://image.tmdb.org/t/p/w780/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "description": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+      "genre": [
+        "Thriller"
+      ],
+      "inLanguage": "hi",
+      "cast": [
+        "Ajay Devgn",
+        "Jaideep Ahlawat",
+        "Tabu",
+        "Shriya Saran"
+      ],
+      "runtimeMinutes": 148,
+      "contentRating": "NR",
+      "voteAverage": 7.9,
+      "previewUrl": "https://www.youtube.com/watch?v=MFQFxsDWbA8",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1269325-drsym-akhiri-hissa/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1269325-drsym-akhiri-hissa/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": "2026-10-02"
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1269325-drsym-akhiri-hissa/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1269325-drsym-akhiri-hissa/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": "2026-10-02"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1269325"
+      },
+      "sourceRank": 11,
+      "keywords": [
+        "Drishyam: The Conclusion",
+        "Drishyam: The Conclusion 2026",
+        "where to watch Drishyam: The Conclusion",
+        "Thriller movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Ajay Devgn",
+        "Jaideep Ahlawat"
+      ],
+      "longTailKeywords": [
+        "where to watch Drishyam: The Conclusion 2026",
+        "Drishyam: The Conclusion streaming in Brazil and United States",
+        "Drishyam: The Conclusion cast synopsis trailer and where to watch",
+        "what Thriller to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Drishyam: The Conclusion (2026) | MatchApp Ai",
+        "description": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he mu",
+        "keywords": [
+          "Drishyam: The Conclusion",
+          "Drishyam: The Conclusion 2026",
+          "where to watch Drishyam: The Conclusion",
+          "Thriller movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Ajay Devgn",
+          "Jaideep Ahlawat",
+          "where to watch Drishyam: The Conclusion 2026",
+          "Drishyam: The Conclusion streaming in Brazil and United States",
+          "Drishyam: The Conclusion cast synopsis trailer and where to watch",
+          "what Thriller to watch this week"
+        ],
+        "canonicalQuery": "Drishyam: The Conclusion"
+      }
+    },
+    {
+      "title": "The Lord of the Rings: The Rings of Power",
+      "kind": "tv",
+      "year": 2022,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Amazon Prime Video",
+      "platforms": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads",
+        "Amazon Prime Video Free with Ads",
+        "Amazon MX Player"
+      ],
+      "tmdbId": "84773",
+      "poster": "https://image.tmdb.org/t/p/w780/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "genre": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Charlie Vickers",
+        "Morfydd Clark",
+        "Robert Aramayo",
+        "Owain Arthur"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "TV-14",
+      "voteAverage": 7.2,
+      "previewUrl": "https://www.youtube.com/watch?v=x8UAUAuKNcU",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads",
+            "Amazon Prime Video Free with Ads",
+            "Amazon MX Player"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/84773"
       },
       "sourceRank": 12,
       "keywords": [
-        "Hexed",
-        "Hexed 2026",
-        "where to watch Hexed",
-        "Animation movie",
-        "Fantasy movie",
-        "Family movie",
-        "Hailee Steinfeld",
-        "Rashida Jones"
+        "The Lord of the Rings: The Rings of Power",
+        "The Lord of the Rings: The Rings of Power 2022",
+        "where to watch The Lord of the Rings: The Rings of Power",
+        "Action & Adventure series",
+        "Sci-Fi & Fantasy series",
+        "Amazon Prime Video trending series",
+        "Amazon Prime Video with Ads trending series",
+        "Charlie Vickers",
+        "Morfydd Clark"
       ],
       "longTailKeywords": [
-        "where to watch Hexed 2026",
-        "Hexed streaming in Brazil and United States",
-        "Hexed cast synopsis trailer and where to watch",
-        "what Animation to watch this week"
+        "where to watch The Lord of the Rings: The Rings of Power 2022",
+        "The Lord of the Rings: The Rings of Power streaming in Brazil and United States",
+        "The Lord of the Rings: The Rings of Power cast synopsis trailer and where to watch",
+        "what Action & Adventure to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Hexed (2026) | MatchApp Ai",
-        "description": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey",
+        "title": "Where to watch The Lord of the Rings: The Rings of Power (2022) | MatchApp Ai",
+        "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest de",
         "keywords": [
-          "Hexed",
-          "Hexed 2026",
-          "where to watch Hexed",
-          "Animation movie",
-          "Fantasy movie",
-          "Family movie",
-          "Hailee Steinfeld",
-          "Rashida Jones",
-          "where to watch Hexed 2026",
-          "Hexed streaming in Brazil and United States",
-          "Hexed cast synopsis trailer and where to watch",
-          "what Animation to watch this week"
+          "The Lord of the Rings: The Rings of Power",
+          "The Lord of the Rings: The Rings of Power 2022",
+          "where to watch The Lord of the Rings: The Rings of Power",
+          "Action & Adventure series",
+          "Sci-Fi & Fantasy series",
+          "Amazon Prime Video trending series",
+          "Amazon Prime Video with Ads trending series",
+          "Charlie Vickers",
+          "Morfydd Clark",
+          "where to watch The Lord of the Rings: The Rings of Power 2022",
+          "The Lord of the Rings: The Rings of Power streaming in Brazil and United States",
+          "The Lord of the Rings: The Rings of Power cast synopsis trailer and where to watch",
+          "what Action & Adventure to watch this week"
         ],
-        "canonicalQuery": "Hexed"
+        "canonicalQuery": "The Lord of the Rings: The Rings of Power"
       }
     },
     {
@@ -1551,454 +1550,446 @@
       "sourceRank": 4
     },
     {
-      "title": "Spider-Man: Brand New Day",
+      "title": "The Mosquito Bowl",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
-      "platform": "Claro tv+",
+      "platform": "Netflix",
       "platforms": [
-        "Claro tv+",
-        "Netflix"
+        "Netflix",
+        "Netflix Standard with Ads"
       ],
-      "tmdbId": "969681",
-      "poster": "https://image.tmdb.org/t/p/w780/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "tmdbId": "1458300",
+      "poster": "https://image.tmdb.org/t/p/w780/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
       "genre": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
+        "War",
+        "Drama"
       ],
       "inLanguage": "en",
       "cast": [
-        "Tom Holland",
-        "Sadie Sink",
-        "Tramell Tillman",
-        "Zendaya"
+        "Nicholas Galitzine",
+        "Bill Skarsgård",
+        "Ray Nicholson",
+        "Tom Francis"
       ],
-      "runtimeMinutes": 145,
-      "contentRating": "PG-13",
-      "voteAverage": 8.45,
-      "previewUrl": "https://www.youtube.com/watch?v=P3uI5sLosKU",
+      "runtimeMinutes": 129,
+      "contentRating": "R",
+      "voteAverage": 7.6,
+      "previewUrl": "https://www.youtube.com/watch?v=F6YDzPfjH4I",
       "availability": {
         "BR": {
-          "buy": [
-            "Apple TV Store",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=BR",
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1458300-the-mosquito-bowl/watch?locale=BR",
           "rent": [],
           "stream": [
-            "Claro tv+"
+            "Netflix",
+            "Netflix Standard with Ads"
           ],
-          "cinema_release_date": "2026-07-29"
+          "cinema_release_date": null
         },
         "GB": {
-          "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1458300-the-mosquito-bowl/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
           ],
-          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=GB",
-          "rent": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-07-29"
+          "cinema_release_date": "2026-11-13"
         },
         "PT": {
-          "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=PT",
-          "rent": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video"
-          ],
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1458300-the-mosquito-bowl/watch?locale=PT",
+          "rent": [],
           "stream": [
             "Netflix"
           ],
           "cinema_release_date": null
         },
         "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1458300-the-mosquito-bowl/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": "2026-10-30"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1458300"
+      },
+      "sourceRank": 13,
+      "keywords": [
+        "The Mosquito Bowl",
+        "The Mosquito Bowl 2026",
+        "where to watch The Mosquito Bowl",
+        "War movie",
+        "Drama movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Nicholas Galitzine",
+        "Bill Skarsgård"
+      ],
+      "longTailKeywords": [
+        "where to watch The Mosquito Bowl 2026",
+        "The Mosquito Bowl streaming in Brazil and United States",
+        "The Mosquito Bowl cast synopsis trailer and where to watch",
+        "what War to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Mosquito Bowl (2026) | MatchApp Ai",
+        "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+        "keywords": [
+          "The Mosquito Bowl",
+          "The Mosquito Bowl 2026",
+          "where to watch The Mosquito Bowl",
+          "War movie",
+          "Drama movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Nicholas Galitzine",
+          "Bill Skarsgård",
+          "where to watch The Mosquito Bowl 2026",
+          "The Mosquito Bowl streaming in Brazil and United States",
+          "The Mosquito Bowl cast synopsis trailer and where to watch",
+          "what War to watch this week"
+        ],
+        "canonicalQuery": "The Mosquito Bowl"
+      }
+    },
+    {
+      "title": "Resident Evil",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Claro tv+",
+      "platforms": [
+        "Claro tv+"
+      ],
+      "tmdbId": "1423191",
+      "poster": "https://image.tmdb.org/t/p/w780/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "genre": [
+        "Horror",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Austin Abrams",
+        "Paul Walter Hauser",
+        "Kali Reis",
+        "Zach Cherry"
+      ],
+      "runtimeMinutes": 94,
+      "contentRating": "R",
+      "voteAverage": 7.52,
+      "previewUrl": "https://www.youtube.com/watch?v=mNd1gb19A-c",
+      "availability": {
+        "BR": {
           "buy": [
+            "Apple TV Store",
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=BR",
+          "rent": [
+            "Apple TV Store",
+            "Amazon Video"
+          ],
+          "stream": [
+            "Claro tv+"
+          ],
+          "cinema_release_date": "2026-09-17"
+        },
+        "GB": {
+          "buy": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=GB",
+          "rent": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-09-18"
+        },
+        "PT": {
+          "buy": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=PT",
+          "rent": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-09-17"
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-09-18"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1423191"
+      },
+      "sourceRank": 14,
+      "keywords": [
+        "Resident Evil",
+        "Resident Evil 2026",
+        "where to watch Resident Evil",
+        "Horror movie",
+        "Science Fiction movie",
+        "Adventure movie",
+        "Claro tv+ trending movie",
+        "Austin Abrams",
+        "Paul Walter Hauser"
+      ],
+      "longTailKeywords": [
+        "where to watch Resident Evil 2026",
+        "Resident Evil streaming in Brazil and United States",
+        "Resident Evil cast synopsis trailer and where to watch",
+        "what Horror to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Resident Evil (2026) | MatchApp Ai",
+        "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+        "keywords": [
+          "Resident Evil",
+          "Resident Evil 2026",
+          "where to watch Resident Evil",
+          "Horror movie",
+          "Science Fiction movie",
+          "Adventure movie",
+          "Claro tv+ trending movie",
+          "Austin Abrams",
+          "Paul Walter Hauser",
+          "where to watch Resident Evil 2026",
+          "Resident Evil streaming in Brazil and United States",
+          "Resident Evil cast synopsis trailer and where to watch",
+          "what Horror to watch this week"
+        ],
+        "canonicalQuery": "Resident Evil"
+      }
+    },
+    {
+      "title": "The Child",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "ES",
+      "originName": "Spain",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix"
+      ],
+      "tmdbId": "1506401",
+      "poster": "https://image.tmdb.org/t/p/w780/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
+      "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
+      "genre": [
+        "Drama"
+      ],
+      "inLanguage": "es",
+      "cast": [
+        "Belén Cuesta",
+        "Karra Elejalde",
+        "Pep Ambròs",
+        "Raquel Ferri"
+      ],
+      "runtimeMinutes": 106,
+      "contentRating": "R",
+      "voteAverage": 7.5,
+      "previewUrl": "https://www.youtube.com/watch?v=vsXs3Km6UDw",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1506401-el-nino/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1506401-el-nino/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1506401-el-nino/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1506401-el-nino/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1506401"
+      },
+      "sourceRank": 15,
+      "keywords": [
+        "The Child",
+        "The Child 2026",
+        "where to watch The Child",
+        "Drama movie",
+        "Netflix trending movie",
+        "Belén Cuesta",
+        "Karra Elejalde"
+      ],
+      "longTailKeywords": [
+        "where to watch The Child 2026",
+        "The Child streaming in Brazil and United States",
+        "The Child cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Child (2026) | MatchApp Ai",
+        "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
+        "keywords": [
+          "The Child",
+          "The Child 2026",
+          "where to watch The Child",
+          "Drama movie",
+          "Netflix trending movie",
+          "Belén Cuesta",
+          "Karra Elejalde",
+          "where to watch The Child 2026",
+          "The Child streaming in Brazil and United States",
+          "The Child cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
+        ],
+        "canonicalQuery": "The Child"
+      }
+    },
+    {
+      "title": "Wicker",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "GB",
+      "originName": "United Kingdom",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1195803",
+      "poster": "https://image.tmdb.org/t/p/w780/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+      "description": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
+      "genre": [
+        "Romance",
+        "Fantasy",
+        "Comedy"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Olivia Colman",
+        "Alexander Skarsgård",
+        "Peter Dinklage",
+        "Elizabeth Debicki"
+      ],
+      "runtimeMinutes": 105,
+      "contentRating": "R",
+      "voteAverage": 7.62,
+      "previewUrl": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
+      "availability": {
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-30"
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/movie/1195803-wicker/watch?locale=US",
+          "rent": [
             "Amazon Video",
             "Apple TV Store",
             "Google Play Movies",
             "YouTube",
             "Fandango At Home"
           ],
-          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home",
-            "FlixFling",
-            "Plex"
-          ],
           "stream": [],
-          "cinema_release_date": "2026-07-31"
+          "cinema_release_date": "2026-10-23"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/969681"
-      },
-      "sourceRank": 13,
-      "keywords": [
-        "Spider-Man: Brand New Day",
-        "Spider-Man: Brand New Day 2026",
-        "where to watch Spider-Man: Brand New Day",
-        "Science Fiction movie",
-        "Action movie",
-        "Adventure movie",
-        "Claro tv+ trending movie",
-        "Netflix trending movie",
-        "Tom Holland",
-        "Sadie Sink"
-      ],
-      "longTailKeywords": [
-        "where to watch Spider-Man: Brand New Day 2026",
-        "Spider-Man: Brand New Day streaming in Brazil and United States",
-        "Spider-Man: Brand New Day cast synopsis trailer and where to watch",
-        "what Science Fiction to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Spider-Man: Brand New Day (2026) | MatchApp Ai",
-        "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in ",
-        "keywords": [
-          "Spider-Man: Brand New Day",
-          "Spider-Man: Brand New Day 2026",
-          "where to watch Spider-Man: Brand New Day",
-          "Science Fiction movie",
-          "Action movie",
-          "Adventure movie",
-          "Claro tv+ trending movie",
-          "Netflix trending movie",
-          "Tom Holland",
-          "Sadie Sink",
-          "where to watch Spider-Man: Brand New Day 2026",
-          "Spider-Man: Brand New Day streaming in Brazil and United States",
-          "Spider-Man: Brand New Day cast synopsis trailer and where to watch",
-          "what Science Fiction to watch this week"
-        ],
-        "canonicalQuery": "Spider-Man: Brand New Day"
-      }
-    },
-    {
-      "title": "The Lord of the Rings: The Rings of Power",
-      "kind": "tv",
-      "year": 2022,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Amazon Prime Video",
-      "platforms": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads",
-        "Amazon Prime Video Free with Ads",
-        "Amazon MX Player"
-      ],
-      "tmdbId": "84773",
-      "poster": "https://image.tmdb.org/t/p/w780/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "genre": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Charlie Vickers",
-        "Morfydd Clark",
-        "Robert Aramayo",
-        "Owain Arthur"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-14",
-      "voteAverage": 7.22,
-      "previewUrl": "https://www.youtube.com/watch?v=x8UAUAuKNcU",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads",
-            "Amazon Prime Video Free with Ads",
-            "Amazon MX Player"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/84773"
-      },
-      "sourceRank": 14,
-      "keywords": [
-        "The Lord of the Rings: The Rings of Power",
-        "The Lord of the Rings: The Rings of Power 2022",
-        "where to watch The Lord of the Rings: The Rings of Power",
-        "Action & Adventure series",
-        "Sci-Fi & Fantasy series",
-        "Amazon Prime Video trending series",
-        "Amazon Prime Video with Ads trending series",
-        "Charlie Vickers",
-        "Morfydd Clark"
-      ],
-      "longTailKeywords": [
-        "where to watch The Lord of the Rings: The Rings of Power 2022",
-        "The Lord of the Rings: The Rings of Power streaming in Brazil and United States",
-        "The Lord of the Rings: The Rings of Power cast synopsis trailer and where to watch",
-        "what Action & Adventure to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Lord of the Rings: The Rings of Power (2022) | MatchApp Ai",
-        "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest de",
-        "keywords": [
-          "The Lord of the Rings: The Rings of Power",
-          "The Lord of the Rings: The Rings of Power 2022",
-          "where to watch The Lord of the Rings: The Rings of Power",
-          "Action & Adventure series",
-          "Sci-Fi & Fantasy series",
-          "Amazon Prime Video trending series",
-          "Amazon Prime Video with Ads trending series",
-          "Charlie Vickers",
-          "Morfydd Clark",
-          "where to watch The Lord of the Rings: The Rings of Power 2022",
-          "The Lord of the Rings: The Rings of Power streaming in Brazil and United States",
-          "The Lord of the Rings: The Rings of Power cast synopsis trailer and where to watch",
-          "what Action & Adventure to watch this week"
-        ],
-        "canonicalQuery": "The Lord of the Rings: The Rings of Power"
-      }
-    },
-    {
-      "title": "Drishyam: The Conclusion",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "IN",
-      "originName": "India",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1269325",
-      "poster": "https://image.tmdb.org/t/p/w780/67FsF2kpgEZ1T5Qos4adgqm9dLf.jpg",
-      "description": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
-      "genre": [
-        "Thriller"
-      ],
-      "inLanguage": "hi",
-      "cast": [
-        "Ajay Devgn",
-        "Jaideep Ahlawat",
-        "Tabu",
-        "Shriya Saran"
-      ],
-      "runtimeMinutes": 148,
-      "contentRating": "NR",
-      "voteAverage": 7.92,
-      "previewUrl": "https://www.youtube.com/watch?v=MFQFxsDWbA8",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1269325-drsym-akhiri-hissa/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1269325-drsym-akhiri-hissa/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": "2026-10-02"
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1269325-drsym-akhiri-hissa/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": "2026-10-02"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1269325"
-      },
-      "sourceRank": 15,
-      "keywords": [
-        "Drishyam: The Conclusion",
-        "Drishyam: The Conclusion 2026",
-        "where to watch Drishyam: The Conclusion",
-        "Thriller movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Ajay Devgn",
-        "Jaideep Ahlawat"
-      ],
-      "longTailKeywords": [
-        "where to watch Drishyam: The Conclusion 2026",
-        "Drishyam: The Conclusion streaming in Brazil and United States",
-        "Drishyam: The Conclusion cast synopsis trailer and where to watch",
-        "what Thriller to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Drishyam: The Conclusion (2026) | MatchApp Ai",
-        "description": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he mu",
-        "keywords": [
-          "Drishyam: The Conclusion",
-          "Drishyam: The Conclusion 2026",
-          "where to watch Drishyam: The Conclusion",
-          "Thriller movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Ajay Devgn",
-          "Jaideep Ahlawat",
-          "where to watch Drishyam: The Conclusion 2026",
-          "Drishyam: The Conclusion streaming in Brazil and United States",
-          "Drishyam: The Conclusion cast synopsis trailer and where to watch",
-          "what Thriller to watch this week"
-        ],
-        "canonicalQuery": "Drishyam: The Conclusion"
-      }
-    },
-    {
-      "title": "Dune: Part Three",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1170608",
-      "poster": "https://image.tmdb.org/t/p/w780/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "genre": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Jason Momoa",
-        "Florence Pugh"
-      ],
-      "runtimeMinutes": 150,
-      "contentRating": "PG-13",
-      "voteAverage": 0,
-      "previewUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-15"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-18"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-17"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-18"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1170608"
+        "source_page_url": "https://www.themoviedb.org/movie/1195803"
       },
       "sourceRank": 16,
       "keywords": [
-        "Dune: Part Three",
-        "Dune: Part Three 2026",
-        "where to watch Dune: Part Three",
-        "Science Fiction movie",
-        "Adventure movie",
-        "Timothée Chalamet",
-        "Zendaya"
+        "Wicker",
+        "Wicker 2026",
+        "where to watch Wicker",
+        "Romance movie",
+        "Fantasy movie",
+        "Comedy movie",
+        "Olivia Colman",
+        "Alexander Skarsgård"
       ],
       "longTailKeywords": [
-        "where to watch Dune: Part Three 2026",
-        "Dune: Part Three streaming in Brazil and United States",
-        "Dune: Part Three cast synopsis trailer and where to watch",
-        "what Science Fiction to watch this week"
+        "where to watch Wicker 2026",
+        "Wicker streaming in Brazil and United States",
+        "Wicker cast synopsis trailer and where to watch",
+        "what Romance to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Dune: Part Three (2026) | MatchApp Ai",
-        "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies",
+        "title": "Where to watch Wicker (2026) | MatchApp Ai",
+        "description": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threaten",
         "keywords": [
-          "Dune: Part Three",
-          "Dune: Part Three 2026",
-          "where to watch Dune: Part Three",
-          "Science Fiction movie",
-          "Adventure movie",
-          "Timothée Chalamet",
-          "Zendaya",
-          "where to watch Dune: Part Three 2026",
-          "Dune: Part Three streaming in Brazil and United States",
-          "Dune: Part Three cast synopsis trailer and where to watch",
-          "what Science Fiction to watch this week"
+          "Wicker",
+          "Wicker 2026",
+          "where to watch Wicker",
+          "Romance movie",
+          "Fantasy movie",
+          "Comedy movie",
+          "Olivia Colman",
+          "Alexander Skarsgård",
+          "where to watch Wicker 2026",
+          "Wicker streaming in Brazil and United States",
+          "Wicker cast synopsis trailer and where to watch",
+          "what Romance to watch this week"
         ],
-        "canonicalQuery": "Dune: Part Three"
+        "canonicalQuery": "Wicker"
       }
     }
   ]

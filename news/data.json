@@ -1,213 +1,1974 @@
 {
-  "generated_at": "2026-11-28T13:29:44.558Z",
-  "feed_version": "6b6c2eb1",
+  "generated_at": "2026-11-29T13:43:13.177Z",
+  "feed_version": "3e1f7990",
   "sports_updated_at": "2026-11-26T14:16:15.556Z",
   "source_policy": "direct-trusted-publisher-rss+google-trends-keyword-signals",
   "seo_policy": "rebuilt per check; modification dates advance only with content + source citation + stable archive",
   "items": [
     {
-      "id": "7642d2da",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "id": "281ef724",
+      "title": "Show reafirma a vitalidade da canção brasileira alternativa com nomes como Ná Ozzetti, Jussara Silveira, Ceumar, José Miguel Wisnik e Renato Braz",
+      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/29/show-reafirma-a-vitalidade-da-cancao-brasileira-alternativa-com-nomes-como-na-ozzetti-jussara-silveira-ceumar-jose-miguel-wisnik-e-renato-braz.ghtml",
+      "source": "G1",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "BR",
+      "language": "pt",
+      "published_at": "2026-11-29T13:06:01.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "Music",
+      "category": "entertainment",
+      "person": "",
+      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
+      "image": "https://s2-g1.glbimg.com/GMC6zgoxKuN_9Rcx6fhNnZqgL_0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/o/BPn5SySWiGZ4jOhImZ6w/circus5.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/show-reafirma-a-vitalidade-da-cancao-brasileira-alternativa-com-nomes-como-na-oz-281ef7/",
+      "landing_url": "https://matchapp.tv/?news=281ef724#latest-news",
+      "seo": {
+        "primary_keyword": "show reafirma vitalidade cancao últimas notícias",
+        "short_tail": [
+          "show reafirma vitalidade cancao",
+          "show reafirma vitalidade cancao news",
+          "music",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje"
+        ],
+        "long_tail": [
+          "show reafirma vitalidade cancao latest news November 2026",
+          "show reafirma vitalidade cancao music update 2026",
+          "show reafirma vitalidade cancao news 2026-11-29",
+          "latest music news about show reafirma vitalidade cancao",
+          "show reafirma vitalidade cancao brasileira alternativa latest update",
+          "G1 show reafirma vitalidade cancao music",
+          "últimas notícias sobre show reafirma vitalidade cancao novembro 2026",
+          "show reafirma vitalidade cancao notícia de 2026-11-29",
+          "o que aconteceu com show reafirma vitalidade cancao"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "show",
+          "reafirma",
+          "vitalidade",
+          "cancao",
+          "brasileira",
+          "alternativa",
+          "nomes",
+          "como"
+        ],
+        "freshness_keywords": [
+          "November 2026",
+          "2026-11-29",
+          "novembro 2026",
+          "show reafirma vitalidade cancao 2026"
+        ],
+        "source_keywords": [
+          "G1 show reafirma vitalidade cancao",
+          "g1.globo.com show reafirma vitalidade cancao",
+          "G1 entertainment news"
+        ],
+        "meta_title": "Show reafirma a vitalidade da canção brasileira…",
+        "meta_description": "Notícia publicada por G1 em 2026-11-29. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
+        "keywords": [
+          "show reafirma vitalidade cancao últimas notícias",
+          "show reafirma vitalidade cancao",
+          "show reafirma vitalidade cancao news",
+          "music",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje",
+          "show reafirma vitalidade cancao latest news November 2026",
+          "show reafirma vitalidade cancao music update 2026",
+          "show reafirma vitalidade cancao news 2026-11-29",
+          "latest music news about show reafirma vitalidade cancao",
+          "show reafirma vitalidade cancao brasileira alternativa latest update",
+          "G1 show reafirma vitalidade cancao music",
+          "últimas notícias sobre show reafirma vitalidade cancao novembro 2026",
+          "show reafirma vitalidade cancao notícia de 2026-11-29",
+          "o que aconteceu com show reafirma vitalidade cancao",
+          "show",
+          "reafirma",
+          "vitalidade",
+          "cancao",
+          "brasileira",
+          "alternativa",
+          "nomes",
+          "como",
+          "November 2026",
+          "2026-11-29",
+          "novembro 2026",
+          "show reafirma vitalidade cancao 2026",
+          "G1 show reafirma vitalidade cancao",
+          "g1.globo.com show reafirma vitalidade cancao",
+          "G1 entertainment news"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "9fed1dea",
+      "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_domain": "bbc.co.uk",
       "source_home": "https://www.bbc.co.uk",
       "country": "GLOBAL",
       "language": "en",
-      "published_at": "2026-11-28T13:02:39.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
+      "published_at": "2026-11-29T12:51:56.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
       "event_type": "World",
       "category": "world",
       "person": "",
-      "description": "World news reported by BBC World on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/argentina-s-bid-to-stop-falklands-oil-drilling-rejected-7642d2/",
-      "landing_url": "https://matchapp.tv/?news=7642d2da#latest-news",
+      "description": "World news reported by BBC World on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+      "matchapp_url": "https://matchapp.tv/news/articles/israeli-leadership-rivals-seek-to-bridge-substantial-differences-in-talks-9fed1d/",
+      "landing_url": "https://matchapp.tv/?news=9fed1dea#latest-news",
       "seo": {
-        "primary_keyword": "world news 2026-11-28",
+        "primary_keyword": "world news 2026-11-29",
         "short_tail": [
           "world news",
           "global headlines",
-          "argentina",
-          "bid",
-          "stop",
-          "falklands",
-          "oil",
-          "drilling"
+          "israeli",
+          "leadership",
+          "rivals",
+          "seek",
+          "bridge",
+          "substantial"
         ],
         "long_tail": [
-          "Argentina's bid to stop Falklands oil drilling rejected 2026-11-28",
+          "Israeli leadership rivals seek to 'bridge substantial differences' in talks 2026-11-29",
           "world news November 2026"
         ],
         "trend_keywords": [],
         "entity_keywords": [
-          "argentina",
-          "bid",
-          "stop",
-          "falklands",
-          "oil",
-          "drilling"
+          "israeli",
+          "leadership",
+          "rivals",
+          "seek",
+          "bridge",
+          "substantial"
         ],
         "freshness_keywords": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "source_keywords": [
           "BBC World"
         ],
-        "meta_title": "Argentina's bid to stop Falklands oil drilling rejected |…",
-        "meta_description": "World report published by BBC World on 2026-11-28. Open the original report for full context.",
+        "meta_title": "Israeli leadership rivals seek to 'bridge substantial…",
+        "meta_description": "World report published by BBC World on 2026-11-29. Open the original report for full context.",
         "keywords": [
-          "world news 2026-11-28",
+          "world news 2026-11-29",
           "world news",
           "global headlines",
-          "argentina",
-          "bid",
-          "stop",
-          "falklands",
-          "oil",
-          "drilling",
-          "Argentina's bid to stop Falklands oil drilling rejected 2026-11-28",
+          "israeli",
+          "leadership",
+          "rivals",
+          "seek",
+          "bridge",
+          "substantial",
+          "Israeli leadership rivals seek to 'bridge substantial differences' in talks 2026-11-29",
           "world news November 2026",
-          "2026-11-28",
+          "2026-11-29",
           "BBC World"
         ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
       }
     },
     {
-      "id": "6811ba22",
-      "title": "Pensions and benefits services still down after 'cyber incident'",
-      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
+      "id": "a30b59d4",
+      "title": "Blue Planet III shows thriving bluefin tuna",
+      "url": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
       "source_domain": "bbc.co.uk",
       "source_home": "https://www.bbc.co.uk",
       "country": "GLOBAL",
       "language": "en",
-      "published_at": "2026-11-28T13:02:10.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
+      "published_at": "2026-11-29T12:31:23.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
       "event_type": "World",
       "category": "world",
-      "person": "",
-      "description": "World news reported by BBC Technology on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ac8/live/f4dc2df0-eafa-11f1-83de-2b6b9d423090.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/pensions-and-benefits-services-still-down-after-cyber-incident-6811ba/",
-      "landing_url": "https://matchapp.tv/?news=6811ba22#latest-news",
+      "person": "Blue Planet III",
+      "description": "World news reported by BBC Science on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f5c/live/12b218a0-eb62-11f1-810a-596661ce907b.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/blue-planet-iii-shows-thriving-bluefin-tuna-a30b59/",
+      "landing_url": "https://matchapp.tv/?news=a30b59d4#latest-news",
       "seo": {
-        "primary_keyword": "world news 2026-11-28",
+        "primary_keyword": "world news 2026-11-29",
         "short_tail": [
           "world news",
           "global headlines",
-          "pensions",
-          "benefits",
-          "services",
-          "still",
-          "down",
-          "after"
+          "blue",
+          "planet",
+          "iii",
+          "shows",
+          "thriving",
+          "bluefin"
         ],
         "long_tail": [
-          "Pensions and benefits services still down after 'cyber incident' 2026-11-28",
+          "Blue Planet III shows thriving bluefin tuna 2026-11-29",
           "world news November 2026"
         ],
         "trend_keywords": [],
         "entity_keywords": [
-          "pensions",
-          "benefits",
-          "services",
-          "still",
-          "down",
-          "after"
+          "blue",
+          "planet",
+          "iii",
+          "shows",
+          "thriving",
+          "bluefin"
         ],
         "freshness_keywords": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "source_keywords": [
-          "BBC Technology"
+          "BBC Science"
         ],
-        "meta_title": "Pensions and benefits services still down after 'cyber…",
-        "meta_description": "World report published by BBC Technology on 2026-11-28. Open the original report for full context.",
+        "meta_title": "Blue Planet III shows thriving bluefin tuna | World News |…",
+        "meta_description": "World report published by BBC Science on 2026-11-29. Open the original report for full context.",
         "keywords": [
-          "world news 2026-11-28",
+          "world news 2026-11-29",
           "world news",
           "global headlines",
-          "pensions",
-          "benefits",
-          "services",
-          "still",
-          "down",
-          "after",
-          "Pensions and benefits services still down after 'cyber incident' 2026-11-28",
+          "blue",
+          "planet",
+          "iii",
+          "shows",
+          "thriving",
+          "bluefin",
+          "Blue Planet III shows thriving bluefin tuna 2026-11-29",
           "world news November 2026",
-          "2026-11-28",
-          "BBC Technology"
+          "2026-11-29",
+          "BBC Science"
         ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
       }
     },
     {
-      "id": "7479e0f8",
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "id": "39072791",
+      "title": "Primeiro-ministro pede votação 'em massa' para conter o avanço da direita na Espanha",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/29/primeiro-ministro-pede-votacao-em-massa-para-conter-o-avanco-da-direita-na-espanha.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-11-29T12:15:34.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/_F8PoSisbeaXEgKBlyIbW6JorPI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/A/AQtgEyTEuRNn49BSXg9w/montagem-horizontal-1280x720px-10-.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/primeiro-ministro-pede-votacao-em-massa-para-conter-o-avanco-da-direita-na-espan-390727/",
+      "landing_url": "https://matchapp.tv/?news=39072791#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-11-29",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "primeiro",
+          "ministro",
+          "pede",
+          "votacao",
+          "massa",
+          "conter"
+        ],
+        "long_tail": [
+          "Primeiro-ministro pede votação 'em massa' para conter o avanço da direita na Espanha 2026-11-29",
+          "notícias mundiais novembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "primeiro",
+          "ministro",
+          "pede",
+          "votacao",
+          "massa",
+          "conter"
+        ],
+        "freshness_keywords": [
+          "2026-11-29"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Primeiro-ministro pede votação 'em massa' para conter o…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-29. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-11-29",
+          "notícias do mundo",
+          "notícias internacionais",
+          "primeiro",
+          "ministro",
+          "pede",
+          "votacao",
+          "massa",
+          "conter",
+          "Primeiro-ministro pede votação 'em massa' para conter o avanço da direita na Espanha 2026-11-29",
+          "notícias mundiais novembro 2026",
+          "2026-11-29",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "971bd90a",
+      "title": "The stone that helped Darwin study earthworms",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-11-29T11:31:19.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC Science on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9576/live/2ff2b470-e995-11f1-99a1-253766e7ad8b.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/the-stone-that-helped-darwin-study-earthworms-971bd9/",
+      "landing_url": "https://matchapp.tv/?news=971bd90a#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-11-29",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "stone",
+          "helped",
+          "darwin",
+          "study",
+          "earthworms"
+        ],
+        "long_tail": [
+          "The stone that helped Darwin study earthworms 2026-11-29",
+          "world news November 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "stone",
+          "helped",
+          "darwin",
+          "study",
+          "earthworms"
+        ],
+        "freshness_keywords": [
+          "2026-11-29"
+        ],
+        "source_keywords": [
+          "BBC Science"
+        ],
+        "meta_title": "The stone that helped Darwin study earthworms | World News…",
+        "meta_description": "World report published by BBC Science on 2026-11-29. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-11-29",
+          "world news",
+          "global headlines",
+          "stone",
+          "helped",
+          "darwin",
+          "study",
+          "earthworms",
+          "The stone that helped Darwin study earthworms 2026-11-29",
+          "world news November 2026",
+          "2026-11-29",
+          "BBC Science"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "38aea96b",
+      "title": "Why Spain's election is so important",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "source_domain": "bbc.co.uk",
       "source_home": "https://www.bbc.co.uk",
       "country": "GLOBAL",
       "language": "en",
-      "published_at": "2026-11-28T12:49:44.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
+      "published_at": "2026-11-29T08:41:47.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
       "event_type": "World",
       "category": "world",
-      "person": "",
-      "description": "World news reported by BBC World on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/afghanistan-explosion-kills-10-students-and-injures-more-than-100-official-says-7479e0/",
-      "landing_url": "https://matchapp.tv/?news=7479e0f8#latest-news",
+      "person": "Why Spain's",
+      "description": "World news reported by BBC World on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/why-spain-s-election-is-so-important-38aea9/",
+      "landing_url": "https://matchapp.tv/?news=38aea96b#latest-news",
       "seo": {
-        "primary_keyword": "world news 2026-11-28",
+        "primary_keyword": "world news 2026-11-29",
         "short_tail": [
           "world news",
           "global headlines",
-          "afghanistan",
-          "explosion",
-          "kills",
-          "students",
-          "injures",
-          "more"
+          "why",
+          "spain",
+          "election",
+          "important"
         ],
         "long_tail": [
-          "Afghanistan explosion kills 10 students and injures more than 100, official says 2026-11-28",
+          "Why Spain's election is so important 2026-11-29",
           "world news November 2026"
         ],
         "trend_keywords": [],
         "entity_keywords": [
-          "afghanistan",
-          "explosion",
-          "kills",
-          "students",
-          "injures",
-          "more"
+          "why",
+          "spain",
+          "election",
+          "important"
+        ],
+        "freshness_keywords": [
+          "2026-11-29"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "Why Spain's election is so important | World News |…",
+        "meta_description": "World report published by BBC World on 2026-11-29. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-11-29",
+          "world news",
+          "global headlines",
+          "why",
+          "spain",
+          "election",
+          "important",
+          "Why Spain's election is so important 2026-11-29",
+          "world news November 2026",
+          "2026-11-29",
+          "BBC World"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "74fa12b8",
+      "title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-11-29T08:04:28.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC World on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/spaniards-vote-in-general-election-with-pm-sanchez-in-tight-race-74fa12/",
+      "landing_url": "https://matchapp.tv/?news=74fa12b8#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-11-29",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "spaniards",
+          "vote",
+          "general",
+          "election",
+          "sanchez",
+          "tight"
+        ],
+        "long_tail": [
+          "Spaniards vote in general election with PM Sanchez in tight race 2026-11-29",
+          "world news November 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "spaniards",
+          "vote",
+          "general",
+          "election",
+          "sanchez",
+          "tight"
+        ],
+        "freshness_keywords": [
+          "2026-11-29"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "Spaniards vote in general election with PM Sanchez in…",
+        "meta_description": "World report published by BBC World on 2026-11-29. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-11-29",
+          "world news",
+          "global headlines",
+          "spaniards",
+          "vote",
+          "general",
+          "election",
+          "sanchez",
+          "tight",
+          "Spaniards vote in general election with PM Sanchez in tight race 2026-11-29",
+          "world news November 2026",
+          "2026-11-29",
+          "BBC World"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "bef38e29",
+      "title": "GTA 6 é sucesso entre adolescentes mesmo com classificação indicativa +18; especialista explica riscos e papel dos pais",
+      "url": "https://g1.globo.com/educacao/noticia/2026/11/29/gta-6-sucesso-entre-adolescentes-riscos-papel-dos-pais.ghtml",
+      "source": "G1",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "BR",
+      "language": "pt",
+      "published_at": "2026-11-29T06:02:41.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "Casting",
+      "category": "entertainment",
+      "person": "",
+      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
+      "image": "https://s2-g1.glbimg.com/JBeyCvUbkHot9QJQZok7eH-TZUo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/F/gPQePaRzy60911OPYaaw/fotos-g1-1920-x-1080-px-2-.png",
+      "matchapp_url": "https://matchapp.tv/news/articles/gta-6-e-sucesso-entre-adolescentes-mesmo-com-classificacao-indicativa-18-especia-bef38e/",
+      "landing_url": "https://matchapp.tv/?news=bef38e29#latest-news",
+      "seo": {
+        "primary_keyword": "gta sucesso entre adolescentes últimas notícias",
+        "short_tail": [
+          "gta sucesso entre adolescentes",
+          "gta sucesso entre adolescentes news",
+          "casting",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje"
+        ],
+        "long_tail": [
+          "gta sucesso entre adolescentes latest news November 2026",
+          "gta sucesso entre adolescentes casting update 2026",
+          "gta sucesso entre adolescentes news 2026-11-29",
+          "latest casting news about gta sucesso entre adolescentes",
+          "gta sucesso entre adolescentes mesmo classificacao latest update",
+          "G1 gta sucesso entre adolescentes casting",
+          "últimas notícias sobre gta sucesso entre adolescentes novembro 2026",
+          "gta sucesso entre adolescentes notícia de 2026-11-29",
+          "o que aconteceu com gta sucesso entre adolescentes"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "gta",
+          "sucesso",
+          "entre",
+          "adolescentes",
+          "mesmo",
+          "classificacao",
+          "indicativa",
+          "especialista"
+        ],
+        "freshness_keywords": [
+          "November 2026",
+          "2026-11-29",
+          "novembro 2026",
+          "gta sucesso entre adolescentes 2026"
+        ],
+        "source_keywords": [
+          "G1 gta sucesso entre adolescentes",
+          "g1.globo.com gta sucesso entre adolescentes",
+          "G1 entertainment news"
+        ],
+        "meta_title": "GTA 6 é sucesso entre adolescentes mesmo com classificação…",
+        "meta_description": "Notícia publicada por G1 em 2026-11-29. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
+        "keywords": [
+          "gta sucesso entre adolescentes últimas notícias",
+          "gta sucesso entre adolescentes",
+          "gta sucesso entre adolescentes news",
+          "casting",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje",
+          "gta sucesso entre adolescentes latest news November 2026",
+          "gta sucesso entre adolescentes casting update 2026",
+          "gta sucesso entre adolescentes news 2026-11-29",
+          "latest casting news about gta sucesso entre adolescentes",
+          "gta sucesso entre adolescentes mesmo classificacao latest update",
+          "G1 gta sucesso entre adolescentes casting",
+          "últimas notícias sobre gta sucesso entre adolescentes novembro 2026",
+          "gta sucesso entre adolescentes notícia de 2026-11-29",
+          "o que aconteceu com gta sucesso entre adolescentes",
+          "gta",
+          "sucesso",
+          "entre",
+          "adolescentes",
+          "mesmo",
+          "classificacao",
+          "indicativa",
+          "especialista",
+          "November 2026",
+          "2026-11-29",
+          "novembro 2026",
+          "gta sucesso entre adolescentes 2026",
+          "G1 gta sucesso entre adolescentes",
+          "g1.globo.com gta sucesso entre adolescentes",
+          "G1 entertainment news"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "7c955fbc",
+      "title": "Espanha: direita ganha força entre jovens nas eleições legislativas antecipadas",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-direita-ganha-forca-entre-jovens-nas-eleicoes-legislativas-antecipadas.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-11-29T05:10:34.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/ZEzgGHkEDcOssNxAWMdX9IUd4_Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/B/BtQjvXRDW30twnZcj8DA/ap26329789316031.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/espanha-direita-ganha-forca-entre-jovens-nas-eleicoes-legislativas-antecipadas-7c955f/",
+      "landing_url": "https://matchapp.tv/?news=7c955fbc#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-11-29",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "espanha",
+          "direita",
+          "ganha",
+          "forca",
+          "entre",
+          "jovens"
+        ],
+        "long_tail": [
+          "Espanha: direita ganha força entre jovens nas eleições legislativas antecipadas 2026-11-29",
+          "notícias mundiais novembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "espanha",
+          "direita",
+          "ganha",
+          "forca",
+          "entre",
+          "jovens"
+        ],
+        "freshness_keywords": [
+          "2026-11-29"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Espanha: direita ganha força entre jovens nas eleições…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-29. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-11-29",
+          "notícias do mundo",
+          "notícias internacionais",
+          "espanha",
+          "direita",
+          "ganha",
+          "forca",
+          "entre",
+          "jovens",
+          "Espanha: direita ganha força entre jovens nas eleições legislativas antecipadas 2026-11-29",
+          "notícias mundiais novembro 2026",
+          "2026-11-29",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "905f7344",
+      "title": "'Guerra híbrida': sabotagem russa na Europa aumentou 16% e se tornou mais complexa, diz instituto",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/29/guerra-hibrida-sabotagem-russa-europa-aumentou-16percent-diz-instituto.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-11-29T05:10:27.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/jRdz-9TAqaMM4bwNYqR99Fw5P_U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/y/4Eg0XORAaxtde8Njq8SQ/2026-08-06t121428z-1545967995-rc2csma2fx1q-rtrmadp-3-germany-security-airport.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/guerra-hibrida-sabotagem-russa-na-europa-aumentou-16-e-se-tornou-mais-complexa-d-905f73/",
+      "landing_url": "https://matchapp.tv/?news=905f7344#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-11-29",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "guerra",
+          "hibrida",
+          "sabotagem",
+          "russa",
+          "europa",
+          "aumentou"
+        ],
+        "long_tail": [
+          "'Guerra híbrida': sabotagem russa na Europa aumentou 16% e se tornou mais complexa, diz instituto 2026-11-29",
+          "notícias mundiais novembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "guerra",
+          "hibrida",
+          "sabotagem",
+          "russa",
+          "europa",
+          "aumentou"
+        ],
+        "freshness_keywords": [
+          "2026-11-29"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "'Guerra híbrida': sabotagem russa na Europa aumentou 16% e…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-29. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-11-29",
+          "notícias do mundo",
+          "notícias internacionais",
+          "guerra",
+          "hibrida",
+          "sabotagem",
+          "russa",
+          "europa",
+          "aumentou",
+          "'Guerra híbrida': sabotagem russa na Europa aumentou 16% e se tornou mais complexa, diz instituto 2026-11-29",
+          "notícias mundiais novembro 2026",
+          "2026-11-29",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "65e41f30",
+      "title": "Mike Love, cofundador dos Beach Boys e vocalista de 'California Girls', morre aos 85 anos",
+      "url": "https://g1.globo.com/pop-arte/noticia/2026/11/29/mike-love-cofundador-dos-beach-boys-e-vocalista-do-grupo-california-girls-morre-aos-85-anos.ghtml",
+      "source": "G1",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "BR",
+      "language": "pt",
+      "published_at": "2026-11-29T05:09:35.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "Obituary",
+      "category": "entertainment",
+      "person": "Mike Love",
+      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
+      "image": "https://s2-g1.glbimg.com/gOmFd7z3vwOJnalMSGjtMHIRz4Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/o/HbAFZ8SaWZFtNkIip7AQ/ap26333170477476.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/mike-love-cofundador-dos-beach-boys-e-vocalista-de-california-girls-morre-aos-85-65e41f/",
+      "landing_url": "https://matchapp.tv/?news=65e41f30#latest-news",
+      "seo": {
+        "primary_keyword": "Mike Love últimas notícias",
+        "short_tail": [
+          "Mike Love",
+          "Mike Love news",
+          "obituary",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje"
+        ],
+        "long_tail": [
+          "Mike Love latest news November 2026",
+          "Mike Love obituary update 2026",
+          "Mike Love news 2026-11-29",
+          "latest obituary news about Mike Love",
+          "mike love mike love cofundador beach latest update",
+          "G1 Mike Love obituary",
+          "últimas notícias sobre Mike Love novembro 2026",
+          "Mike Love notícia de 2026-11-29",
+          "o que aconteceu com Mike Love"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "Mike Love",
+          "mike",
+          "love",
+          "cofundador",
+          "beach",
+          "boys",
+          "vocalista"
+        ],
+        "freshness_keywords": [
+          "November 2026",
+          "2026-11-29",
+          "novembro 2026",
+          "Mike Love 2026"
+        ],
+        "source_keywords": [
+          "G1 Mike Love",
+          "g1.globo.com Mike Love",
+          "G1 entertainment news"
+        ],
+        "meta_title": "Mike Love, cofundador dos Beach Boys e vocalista de…",
+        "meta_description": "Mike Love: Notícia publicada por G1 em 2026-11-29. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
+        "keywords": [
+          "Mike Love últimas notícias",
+          "Mike Love",
+          "Mike Love news",
+          "obituary",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje",
+          "Mike Love latest news November 2026",
+          "Mike Love obituary update 2026",
+          "Mike Love news 2026-11-29",
+          "latest obituary news about Mike Love",
+          "mike love mike love cofundador beach latest update",
+          "G1 Mike Love obituary",
+          "últimas notícias sobre Mike Love novembro 2026",
+          "Mike Love notícia de 2026-11-29",
+          "o que aconteceu com Mike Love",
+          "mike",
+          "love",
+          "cofundador",
+          "beach",
+          "boys",
+          "vocalista",
+          "November 2026",
+          "2026-11-29",
+          "novembro 2026",
+          "Mike Love 2026",
+          "G1 Mike Love",
+          "g1.globo.com Mike Love",
+          "G1 entertainment news"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "f7f26299",
+      "title": "Taiwan abre caminho para retomada da energia nuclear após referendo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/29/taiwan-abre-caminho-para-retomada-da-energia-nuclear-apos-referendo.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-11-29T04:25:27.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/H0PrYQZL3XWWkl5VYL66wbGIdTI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/b/UxFSseTuqFrOSXg14vkA/ap26333131116557.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/taiwan-abre-caminho-para-retomada-da-energia-nuclear-apos-referendo-f7f262/",
+      "landing_url": "https://matchapp.tv/?news=f7f26299#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-11-29",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "taiwan",
+          "abre",
+          "caminho",
+          "retomada",
+          "energia",
+          "nuclear"
+        ],
+        "long_tail": [
+          "Taiwan abre caminho para retomada da energia nuclear após referendo 2026-11-29",
+          "notícias mundiais novembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "taiwan",
+          "abre",
+          "caminho",
+          "retomada",
+          "energia",
+          "nuclear"
+        ],
+        "freshness_keywords": [
+          "2026-11-29"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Taiwan abre caminho para retomada da energia nuclear após…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-29. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-11-29",
+          "notícias do mundo",
+          "notícias internacionais",
+          "taiwan",
+          "abre",
+          "caminho",
+          "retomada",
+          "energia",
+          "nuclear",
+          "Taiwan abre caminho para retomada da energia nuclear após referendo 2026-11-29",
+          "notícias mundiais novembro 2026",
+          "2026-11-29",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "55a75927",
+      "title": "Mike Love, Beach Boys Co-Founder, Dies at 85",
+      "url": "https://www.hollywoodreporter.com/music/music-news/mike-love-dead-beach-boys-co-founder-85-1236764493/",
+      "source": "The Hollywood Reporter",
+      "source_domain": "hollywoodreporter.com",
+      "source_home": "https://www.hollywoodreporter.com",
+      "country": "US",
+      "language": "en",
+      "published_at": "2026-11-29T04:12:22.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "Obituary",
+      "category": "entertainment",
+      "person": "Mike Love",
+      "description": "Mike Love: obituary headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Mike-Love-Getty-H-2026.jpg?w=1296&h=730&crop=1",
+      "matchapp_url": "https://matchapp.tv/news/articles/mike-love-beach-boys-co-founder-dies-at-85-55a759/",
+      "landing_url": "https://matchapp.tv/?news=55a75927#latest-news",
+      "seo": {
+        "primary_keyword": "Mike Love latest news",
+        "short_tail": [
+          "Mike Love",
+          "Mike Love news",
+          "obituary",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "Mike Love latest news November 2026",
+          "Mike Love obituary update 2026",
+          "Mike Love news 2026-11-29",
+          "latest obituary news about Mike Love",
+          "mike love mike love beach boys latest update",
+          "The Hollywood Reporter Mike Love obituary",
+          "latest news about Mike Love November 2026",
+          "Mike Love entertainment news 2026-11-29",
+          "what happened with Mike Love"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "Mike Love",
+          "mike",
+          "love",
+          "beach",
+          "boys",
+          "founder",
+          "dies"
+        ],
+        "freshness_keywords": [
+          "November 2026",
+          "2026-11-29",
+          "Mike Love 2026"
+        ],
+        "source_keywords": [
+          "The Hollywood Reporter Mike Love",
+          "hollywoodreporter.com Mike Love",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "meta_title": "Mike Love, Beach Boys Co-Founder, Dies at 85 |…",
+        "meta_description": "Mike Love: Obituary update reported by The Hollywood Reporter on 2026-11-29. See verified context, publication time and the original source via MatchApp Ai.",
+        "keywords": [
+          "Mike Love latest news",
+          "Mike Love",
+          "Mike Love news",
+          "obituary",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "Mike Love latest news November 2026",
+          "Mike Love obituary update 2026",
+          "Mike Love news 2026-11-29",
+          "latest obituary news about Mike Love",
+          "mike love mike love beach boys latest update",
+          "The Hollywood Reporter Mike Love obituary",
+          "latest news about Mike Love November 2026",
+          "Mike Love entertainment news 2026-11-29",
+          "what happened with Mike Love",
+          "mike",
+          "love",
+          "beach",
+          "boys",
+          "founder",
+          "dies",
+          "November 2026",
+          "2026-11-29",
+          "Mike Love 2026",
+          "The Hollywood Reporter Mike Love",
+          "hollywoodreporter.com Mike Love",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "763a8d3c",
+      "title": "Espanha vai às urnas com eleições acirradas, protestos e 'inspiração' no Brasil",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-vai-as-urnas-com-eleicoes-acirradas-protestos-e-inspiracao-no-brasil.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-11-29T03:00:01.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/_F8PoSisbeaXEgKBlyIbW6JorPI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/A/AQtgEyTEuRNn49BSXg9w/montagem-horizontal-1280x720px-10-.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/espanha-vai-as-urnas-com-eleicoes-acirradas-protestos-e-inspiracao-no-brasil-763a8d/",
+      "landing_url": "https://matchapp.tv/?news=763a8d3c#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-11-29",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "espanha",
+          "vai",
+          "urnas",
+          "eleicoes",
+          "acirradas",
+          "protestos"
+        ],
+        "long_tail": [
+          "Espanha vai às urnas com eleições acirradas, protestos e 'inspiração' no Brasil 2026-11-29",
+          "notícias mundiais novembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "espanha",
+          "vai",
+          "urnas",
+          "eleicoes",
+          "acirradas",
+          "protestos"
+        ],
+        "freshness_keywords": [
+          "2026-11-29"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Espanha vai às urnas com eleições acirradas, protestos e…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-29. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-11-29",
+          "notícias do mundo",
+          "notícias internacionais",
+          "espanha",
+          "vai",
+          "urnas",
+          "eleicoes",
+          "acirradas",
+          "protestos",
+          "Espanha vai às urnas com eleições acirradas, protestos e 'inspiração' no Brasil 2026-11-29",
+          "notícias mundiais novembro 2026",
+          "2026-11-29",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "9421d377",
+      "title": "Espanha: temor com imigração pode levar extrema direita ao governo pela 1ª vez desde a ditadura de Franco",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-temor-com-imigracao-pode-levar-extrema-direita-ao-governo-pela-1a-vez-desde-a-ditadura-de-franco.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-11-29T03:00:00.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/1YQj957gi90eJEzWjQ-gIgy1wZ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/Y/p/241g9rSz2uyG8TizvfBQ/000-1lo2if.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/espanha-temor-com-imigracao-pode-levar-extrema-direita-ao-governo-pela-1-vez-des-9421d3/",
+      "landing_url": "https://matchapp.tv/?news=9421d377#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-11-29",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "espanha",
+          "temor",
+          "imigracao",
+          "pode",
+          "levar",
+          "extrema"
+        ],
+        "long_tail": [
+          "Espanha: temor com imigração pode levar extrema direita ao governo pela 1ª vez desde a ditadura de Franco 2026-11-29",
+          "notícias mundiais novembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "espanha",
+          "temor",
+          "imigracao",
+          "pode",
+          "levar",
+          "extrema"
+        ],
+        "freshness_keywords": [
+          "2026-11-29"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Espanha: temor com imigração pode levar extrema direita ao…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-29. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-11-29",
+          "notícias do mundo",
+          "notícias internacionais",
+          "espanha",
+          "temor",
+          "imigracao",
+          "pode",
+          "levar",
+          "extrema",
+          "Espanha: temor com imigração pode levar extrema direita ao governo pela 1ª vez desde a ditadura de Franco 2026-11-29",
+          "notícias mundiais novembro 2026",
+          "2026-11-29",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "8707fbef",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-11-29T02:28:05.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC World on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/google-halts-illegal-construction-of-belgian-ai-data-centre-8707fb/",
+      "landing_url": "https://matchapp.tv/?news=8707fbef#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-11-29",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "google",
+          "halts",
+          "illegal",
+          "construction",
+          "belgian",
+          "data"
+        ],
+        "long_tail": [
+          "Google halts 'illegal construction' of Belgian AI data centre 2026-11-29",
+          "world news November 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "google",
+          "halts",
+          "illegal",
+          "construction",
+          "belgian",
+          "data"
+        ],
+        "freshness_keywords": [
+          "2026-11-29"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "Google halts 'illegal construction' of Belgian AI data…",
+        "meta_description": "World report published by BBC World on 2026-11-29. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-11-29",
+          "world news",
+          "global headlines",
+          "google",
+          "halts",
+          "illegal",
+          "construction",
+          "belgian",
+          "data",
+          "Google halts 'illegal construction' of Belgian AI data centre 2026-11-29",
+          "world news November 2026",
+          "2026-11-29",
+          "BBC World"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "67d2b7ab",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-11-29T02:17:31.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC World on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/taiwan-s-opposition-fends-off-beijing-critic-to-hold-taipei-mayoralty-67d2b7/",
+      "landing_url": "https://matchapp.tv/?news=67d2b7ab#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-11-29",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "taiwan",
+          "opposition",
+          "fends",
+          "off",
+          "beijing",
+          "critic"
+        ],
+        "long_tail": [
+          "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty 2026-11-29",
+          "world news November 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "taiwan",
+          "opposition",
+          "fends",
+          "off",
+          "beijing",
+          "critic"
+        ],
+        "freshness_keywords": [
+          "2026-11-29"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "Taiwan's opposition fends off Beijing critic to hold…",
+        "meta_description": "World report published by BBC World on 2026-11-29. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-11-29",
+          "world news",
+          "global headlines",
+          "taiwan",
+          "opposition",
+          "fends",
+          "off",
+          "beijing",
+          "critic",
+          "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty 2026-11-29",
+          "world news November 2026",
+          "2026-11-29",
+          "BBC World"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "7e859990",
+      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+      "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-11-29T00:58:01.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "Can Kenya's",
+      "description": "World news reported by BBC World on 2026-11-29. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1fa/live/175f2800-cd3c-11f1-935f-b9c228680c6f.png",
+      "matchapp_url": "https://matchapp.tv/news/articles/can-kenya-s-rising-political-star-turn-popularity-into-a-presidential-bid-7e8599/",
+      "landing_url": "https://matchapp.tv/?news=7e859990#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-11-29",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "can",
+          "kenya",
+          "rising",
+          "political",
+          "star",
+          "turn"
+        ],
+        "long_tail": [
+          "Can Kenya's rising political star turn popularity into a presidential bid? 2026-11-29",
+          "world news November 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "can",
+          "kenya",
+          "rising",
+          "political",
+          "star",
+          "turn"
+        ],
+        "freshness_keywords": [
+          "2026-11-29"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "Can Kenya's rising political star turn popularity into a…",
+        "meta_description": "World report published by BBC World on 2026-11-29. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-11-29",
+          "world news",
+          "global headlines",
+          "can",
+          "kenya",
+          "rising",
+          "political",
+          "star",
+          "turn",
+          "Can Kenya's rising political star turn popularity into a presidential bid? 2026-11-29",
+          "world news November 2026",
+          "2026-11-29",
+          "BBC World"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "9da0e65f",
+      "title": "Danny Trejo Says He Tried to Depart Daily Wire’s Pro-ICE Movie, But “They Said No, They’d Sue the Hell Out of Me”",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/danny-trejo-daily-wire-pro-ice-movie-sue-hell-out-of-me-1236764440/",
+      "source": "The Hollywood Reporter",
+      "source_domain": "hollywoodreporter.com",
+      "source_home": "https://www.hollywoodreporter.com",
+      "country": "US",
+      "language": "en",
+      "published_at": "2026-11-28T23:53:30.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "Danny Trejo Says He",
+      "description": "Danny Trejo Says He: entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/GettyImages-2231570902-e1795908806472.jpg?w=1440&h=810&crop=1",
+      "matchapp_url": "https://matchapp.tv/news/articles/danny-trejo-says-he-tried-to-depart-daily-wire-s-pro-ice-movie-but-they-said-no--9da0e6/",
+      "landing_url": "https://matchapp.tv/?news=9da0e65f#latest-news",
+      "seo": {
+        "primary_keyword": "Danny Trejo Says He latest news",
+        "short_tail": [
+          "Danny Trejo Says He",
+          "Danny Trejo Says He news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "Danny Trejo Says He latest news November 2026",
+          "Danny Trejo Says He entertainment update 2026",
+          "Danny Trejo Says He news 2026-11-28",
+          "latest entertainment news about Danny Trejo Says He",
+          "danny trejo says danny trejo says latest update",
+          "The Hollywood Reporter Danny Trejo Says He entertainment",
+          "latest news about Danny Trejo Says He November 2026",
+          "Danny Trejo Says He entertainment news 2026-11-28",
+          "what happened with Danny Trejo Says He"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "Danny Trejo Says He",
+          "danny",
+          "trejo",
+          "says",
+          "tried",
+          "depart"
+        ],
+        "freshness_keywords": [
+          "November 2026",
+          "2026-11-28",
+          "Danny Trejo Says He 2026"
+        ],
+        "source_keywords": [
+          "The Hollywood Reporter Danny Trejo Says He",
+          "hollywoodreporter.com Danny Trejo Says He",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "meta_title": "Danny Trejo Says He Tried to Depart Daily Wire’s Pro-ICE…",
+        "meta_description": "Danny Trejo Says He: Entertainment update reported by The Hollywood Reporter on 2026-11-28. See verified context, publication time and the original source…",
+        "keywords": [
+          "Danny Trejo Says He latest news",
+          "Danny Trejo Says He",
+          "Danny Trejo Says He news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "Danny Trejo Says He latest news November 2026",
+          "Danny Trejo Says He entertainment update 2026",
+          "Danny Trejo Says He news 2026-11-28",
+          "latest entertainment news about Danny Trejo Says He",
+          "danny trejo says danny trejo says latest update",
+          "The Hollywood Reporter Danny Trejo Says He entertainment",
+          "latest news about Danny Trejo Says He November 2026",
+          "Danny Trejo Says He entertainment news 2026-11-28",
+          "what happened with Danny Trejo Says He",
+          "danny",
+          "trejo",
+          "says",
+          "tried",
+          "depart",
+          "November 2026",
+          "2026-11-28",
+          "Danny Trejo Says He 2026",
+          "The Hollywood Reporter Danny Trejo Says He",
+          "hollywoodreporter.com Danny Trejo Says He",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "c7d0b1fc",
+      "title": "40 True-Crime Series to Binge Right Now",
+      "url": "https://www.hollywoodreporter.com/lists/best-true-crime-shows-stream/",
+      "source": "The Hollywood Reporter",
+      "source_domain": "hollywoodreporter.com",
+      "source_home": "https://www.hollywoodreporter.com",
+      "country": "US",
+      "language": "en",
+      "published_at": "2026-11-28T22:55:44.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "",
+      "description": "entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/09/The-Dropout-Monster-The-Lizzie-Borden-Story-and-Welcome-to-Chippendales-Split-Everett-H-2026.jpg?w=1296&h=730&crop=1",
+      "matchapp_url": "https://matchapp.tv/news/articles/40-true-crime-series-to-binge-right-now-c7d0b1/",
+      "landing_url": "https://matchapp.tv/?news=c7d0b1fc#latest-news",
+      "seo": {
+        "primary_keyword": "true crime series binge latest news",
+        "short_tail": [
+          "true crime series binge",
+          "true crime series binge news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "true crime series binge latest news November 2026",
+          "true crime series binge entertainment update 2026",
+          "true crime series binge news 2026-11-28",
+          "latest entertainment news about true crime series binge",
+          "true crime series binge right now latest update",
+          "The Hollywood Reporter true crime series binge entertainment",
+          "latest news about true crime series binge November 2026",
+          "true crime series binge entertainment news 2026-11-28",
+          "what happened with true crime series binge"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "true",
+          "crime",
+          "series",
+          "binge",
+          "right",
+          "now"
+        ],
+        "freshness_keywords": [
+          "November 2026",
+          "2026-11-28",
+          "true crime series binge 2026"
+        ],
+        "source_keywords": [
+          "The Hollywood Reporter true crime series binge",
+          "hollywoodreporter.com true crime series binge",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "meta_title": "40 True-Crime Series to Binge Right Now | Entertainment…",
+        "meta_description": "Entertainment update reported by The Hollywood Reporter on 2026-11-28. See verified context, publication time and the original source via MatchApp Ai.",
+        "keywords": [
+          "true crime series binge latest news",
+          "true crime series binge",
+          "true crime series binge news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "true crime series binge latest news November 2026",
+          "true crime series binge entertainment update 2026",
+          "true crime series binge news 2026-11-28",
+          "latest entertainment news about true crime series binge",
+          "true crime series binge right now latest update",
+          "The Hollywood Reporter true crime series binge entertainment",
+          "latest news about true crime series binge November 2026",
+          "true crime series binge entertainment news 2026-11-28",
+          "what happened with true crime series binge",
+          "true",
+          "crime",
+          "series",
+          "binge",
+          "right",
+          "now",
+          "November 2026",
+          "2026-11-28",
+          "true crime series binge 2026",
+          "The Hollywood Reporter true crime series binge",
+          "hollywoodreporter.com true crime series binge",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "151069f0",
+      "title": "Irã usou Starlink em ataques contra forças dos EUA e deixou Musk furioso, diz jornal",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-11-28T22:36:43.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/HMUry1r5yL6PId1nTbZbvhUPQSs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/2/HJLgcVR06aVeEkh9jBKw/2025-02-14t192736z-633766360-rc2jscampz0b-rtrmadp-3-usa-trump-judges-leases.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jor-151069/",
+      "landing_url": "https://matchapp.tv/?news=151069f0#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-11-28",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "ira",
+          "usou",
+          "starlink",
+          "ataques",
+          "contra",
+          "forcas"
+        ],
+        "long_tail": [
+          "Irã usou Starlink em ataques contra forças dos EUA e deixou Musk furioso, diz jornal 2026-11-28",
+          "notícias mundiais novembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "ira",
+          "usou",
+          "starlink",
+          "ataques",
+          "contra",
+          "forcas"
         ],
         "freshness_keywords": [
           "2026-11-28"
         ],
         "source_keywords": [
-          "BBC World"
+          "G1 Mundo"
         ],
-        "meta_title": "Afghanistan explosion kills 10 students and injures more…",
-        "meta_description": "World report published by BBC World on 2026-11-28. Open the original report for full context.",
+        "meta_title": "Irã usou Starlink em ataques contra forças dos EUA e…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-28. Abra a fonte original para o contexto completo.",
         "keywords": [
-          "world news 2026-11-28",
-          "world news",
-          "global headlines",
-          "afghanistan",
-          "explosion",
-          "kills",
-          "students",
-          "injures",
-          "more",
-          "Afghanistan explosion kills 10 students and injures more than 100, official says 2026-11-28",
-          "world news November 2026",
+          "notícias do mundo 2026-11-28",
+          "notícias do mundo",
+          "notícias internacionais",
+          "ira",
+          "usou",
+          "starlink",
+          "ataques",
+          "contra",
+          "forcas",
+          "Irã usou Starlink em ataques contra forças dos EUA e deixou Musk furioso, diz jornal 2026-11-28",
+          "notícias mundiais novembro 2026",
           "2026-11-28",
-          "BBC World"
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "a5c9a5ec",
+      "title": "O jihadismo global falhou ou está apenas mudando de forma?",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/o-jihadismo-global-falhou-ou-esta-apenas-mudando-de-forma.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-11-28T20:53:42.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/IvIgTEJKUN2pMgZCKbMc_nKfnlY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/M/I9VYbfTGeLPjEcIQ0BHQ/43ebb3c0-ea5b-11f1-a094-5fdc692f3e33.jpg.webp",
+      "matchapp_url": "https://matchapp.tv/news/articles/o-jihadismo-global-falhou-ou-esta-apenas-mudando-de-forma-a5c9a5/",
+      "landing_url": "https://matchapp.tv/?news=a5c9a5ec#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-11-28",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "jihadismo",
+          "global",
+          "falhou",
+          "esta",
+          "apenas",
+          "mudando"
+        ],
+        "long_tail": [
+          "O jihadismo global falhou ou está apenas mudando de forma? 2026-11-28",
+          "notícias mundiais novembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "jihadismo",
+          "global",
+          "falhou",
+          "esta",
+          "apenas",
+          "mudando"
+        ],
+        "freshness_keywords": [
+          "2026-11-28"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "O jihadismo global falhou ou está apenas mudando de forma?…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-28. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-11-28",
+          "notícias do mundo",
+          "notícias internacionais",
+          "jihadismo",
+          "global",
+          "falhou",
+          "esta",
+          "apenas",
+          "mudando",
+          "O jihadismo global falhou ou está apenas mudando de forma? 2026-11-28",
+          "notícias mundiais novembro 2026",
+          "2026-11-28",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "4bf61a03",
+      "title": "Gordon Ramsay-Backed HexClad Cookware Hosts Biggest Sale of the Year for Black Friday",
+      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/hexclad-black-friday-sale-2026-discount-gordon-ramsay-pans-1236764385/",
+      "source": "The Hollywood Reporter",
+      "source_domain": "hollywoodreporter.com",
+      "source_home": "https://www.hollywoodreporter.com",
+      "country": "US",
+      "language": "en",
+      "published_at": "2026-11-28T19:45:08.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "Gordon Ramsay-Backed HexClad Cookware",
+      "description": "Gordon Ramsay-Backed HexClad Cookware: entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Gordon-Ramsay-Backed-HexClad-Cookware-Hosts-Biggest-Sale-of-the-Year-for-Black-Friday-MAIN.jpg?w=1296&h=730&crop=1",
+      "matchapp_url": "https://matchapp.tv/news/articles/gordon-ramsay-backed-hexclad-cookware-hosts-biggest-sale-of-the-year-for-black-f-4bf61a/",
+      "landing_url": "https://matchapp.tv/?news=4bf61a03#latest-news",
+      "seo": {
+        "primary_keyword": "Gordon Ramsay-Backed HexClad Cookware latest news",
+        "short_tail": [
+          "Gordon Ramsay-Backed HexClad Cookware",
+          "Gordon Ramsay-Backed HexClad Cookware news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "Gordon Ramsay-Backed HexClad Cookware latest news November 2026",
+          "Gordon Ramsay-Backed HexClad Cookware entertainment update 2026",
+          "Gordon Ramsay-Backed HexClad Cookware news 2026-11-28",
+          "latest entertainment news about Gordon Ramsay-Backed HexClad Cookware",
+          "gordon ramsay backed hexclad cookware gordon latest update",
+          "The Hollywood Reporter Gordon Ramsay-Backed HexClad Cookware entertainment",
+          "latest news about Gordon Ramsay-Backed HexClad Cookware November 2026",
+          "Gordon Ramsay-Backed HexClad Cookware entertainment news 2026-11-28",
+          "what happened with Gordon Ramsay-Backed HexClad Cookware"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "Gordon Ramsay-Backed HexClad Cookware",
+          "gordon",
+          "ramsay",
+          "backed",
+          "hexclad",
+          "cookware"
+        ],
+        "freshness_keywords": [
+          "November 2026",
+          "2026-11-28",
+          "Gordon Ramsay-Backed HexClad Cookware 2026"
+        ],
+        "source_keywords": [
+          "The Hollywood Reporter Gordon Ramsay-Backed HexClad Cookware",
+          "hollywoodreporter.com Gordon Ramsay-Backed HexClad Cookware",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "meta_title": "Gordon Ramsay-Backed HexClad Cookware Hosts Biggest Sale…",
+        "meta_description": "Gordon Ramsay-Backed HexClad Cookware: Entertainment update reported by The Hollywood Reporter on 2026-11-28. See verified context, publication time and the…",
+        "keywords": [
+          "Gordon Ramsay-Backed HexClad Cookware latest news",
+          "Gordon Ramsay-Backed HexClad Cookware",
+          "Gordon Ramsay-Backed HexClad Cookware news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "Gordon Ramsay-Backed HexClad Cookware latest news November 2026",
+          "Gordon Ramsay-Backed HexClad Cookware entertainment update 2026",
+          "Gordon Ramsay-Backed HexClad Cookware news 2026-11-28",
+          "latest entertainment news about Gordon Ramsay-Backed HexClad Cookware",
+          "gordon ramsay backed hexclad cookware gordon latest update",
+          "The Hollywood Reporter Gordon Ramsay-Backed HexClad Cookware entertainment",
+          "latest news about Gordon Ramsay-Backed HexClad Cookware November 2026",
+          "Gordon Ramsay-Backed HexClad Cookware entertainment news 2026-11-28",
+          "what happened with Gordon Ramsay-Backed HexClad Cookware",
+          "gordon",
+          "ramsay",
+          "backed",
+          "hexclad",
+          "cookware",
+          "November 2026",
+          "2026-11-28",
+          "Gordon Ramsay-Backed HexClad Cookware 2026",
+          "The Hollywood Reporter Gordon Ramsay-Backed HexClad Cookware",
+          "hollywoodreporter.com Gordon Ramsay-Backed HexClad Cookware",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "f0745153",
+      "title": "Joanna se une à cantora de música cristã Karen Keldani em EP de Natal",
+      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/28/joanna-se-une-a-cantora-de-musica-crista-karen-keldani-em-ep-de-natal.ghtml",
+      "source": "G1",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "BR",
+      "language": "pt",
+      "published_at": "2026-11-28T19:37:44.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
+      "event_type": "Music",
+      "category": "entertainment",
+      "person": "",
+      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
+      "image": "https://s2-g1.glbimg.com/gTHWnFLiQxoPM0cDNw_Q9xarSU0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/S/BV57KvSm2gaJPrzE9vbg/joannakaren.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/joanna-se-une-a-cantora-de-musica-crista-karen-keldani-em-ep-de-natal-f07451/",
+      "landing_url": "https://matchapp.tv/?news=f0745153#latest-news",
+      "seo": {
+        "primary_keyword": "joanna une cantora musica últimas notícias",
+        "short_tail": [
+          "joanna une cantora musica",
+          "joanna une cantora musica news",
+          "music",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje"
+        ],
+        "long_tail": [
+          "joanna une cantora musica latest news November 2026",
+          "joanna une cantora musica music update 2026",
+          "joanna une cantora musica news 2026-11-28",
+          "latest music news about joanna une cantora musica",
+          "joanna une cantora musica crista karen latest update",
+          "G1 joanna une cantora musica music",
+          "últimas notícias sobre joanna une cantora musica novembro 2026",
+          "joanna une cantora musica notícia de 2026-11-28",
+          "o que aconteceu com joanna une cantora musica"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "joanna",
+          "une",
+          "cantora",
+          "musica",
+          "crista",
+          "karen",
+          "keldani",
+          "natal"
+        ],
+        "freshness_keywords": [
+          "November 2026",
+          "2026-11-28",
+          "novembro 2026",
+          "joanna une cantora musica 2026"
+        ],
+        "source_keywords": [
+          "G1 joanna une cantora musica",
+          "g1.globo.com joanna une cantora musica",
+          "G1 entertainment news"
+        ],
+        "meta_title": "Joanna se une à cantora de música cristã Karen Keldani em…",
+        "meta_description": "Notícia publicada por G1 em 2026-11-28. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
+        "keywords": [
+          "joanna une cantora musica últimas notícias",
+          "joanna une cantora musica",
+          "joanna une cantora musica news",
+          "music",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje",
+          "joanna une cantora musica latest news November 2026",
+          "joanna une cantora musica music update 2026",
+          "joanna une cantora musica news 2026-11-28",
+          "latest music news about joanna une cantora musica",
+          "joanna une cantora musica crista karen latest update",
+          "G1 joanna une cantora musica music",
+          "últimas notícias sobre joanna une cantora musica novembro 2026",
+          "joanna une cantora musica notícia de 2026-11-28",
+          "o que aconteceu com joanna une cantora musica",
+          "joanna",
+          "une",
+          "cantora",
+          "musica",
+          "crista",
+          "karen",
+          "keldani",
+          "natal",
+          "November 2026",
+          "2026-11-28",
+          "novembro 2026",
+          "joanna une cantora musica 2026",
+          "G1 joanna une cantora musica",
+          "g1.globo.com joanna une cantora musica",
+          "G1 entertainment news"
+        ],
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
+      }
+    },
+    {
+      "id": "99657a87",
+      "title": "Actor and comedian PJ Gallagher dies aged 51",
+      "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GB",
+      "language": "en",
+      "published_at": "2026-11-28T13:34:39.000Z",
+      "discovered_at": "2026-11-28T13:29:44.558Z",
+      "event_type": "Obituary",
+      "category": "entertainment",
+      "person": "",
+      "description": "obituary headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99b7/live/11b79e90-eb0b-11f1-a094-5fdc692f3e33.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/actor-and-comedian-pj-gallagher-dies-aged-51-99657a/",
+      "landing_url": "https://matchapp.tv/?news=99657a87#latest-news",
+      "seo": {
+        "primary_keyword": "actor comedian gallagher dies latest news",
+        "short_tail": [
+          "actor comedian gallagher dies",
+          "actor comedian gallagher dies news",
+          "obituary",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "actor comedian gallagher dies latest news November 2026",
+          "actor comedian gallagher dies obituary update 2026",
+          "actor comedian gallagher dies news 2026-11-28",
+          "latest obituary news about actor comedian gallagher dies",
+          "actor comedian gallagher dies aged latest update",
+          "BBC actor comedian gallagher dies obituary",
+          "latest news about actor comedian gallagher dies November 2026",
+          "actor comedian gallagher dies entertainment news 2026-11-28",
+          "what happened with actor comedian gallagher dies"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "actor",
+          "comedian",
+          "gallagher",
+          "dies",
+          "aged"
+        ],
+        "freshness_keywords": [
+          "November 2026",
+          "2026-11-28",
+          "actor comedian gallagher dies 2026"
+        ],
+        "source_keywords": [
+          "BBC actor comedian gallagher dies",
+          "bbc.co.uk actor comedian gallagher dies",
+          "BBC entertainment news"
+        ],
+        "meta_title": "Actor and comedian PJ Gallagher dies aged 51 |…",
+        "meta_description": "Obituary update reported by BBC on 2026-11-28. See verified context, publication time and the original source via MatchApp Ai.",
+        "keywords": [
+          "actor comedian gallagher dies latest news",
+          "actor comedian gallagher dies",
+          "actor comedian gallagher dies news",
+          "obituary",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "actor comedian gallagher dies latest news November 2026",
+          "actor comedian gallagher dies obituary update 2026",
+          "actor comedian gallagher dies news 2026-11-28",
+          "latest obituary news about actor comedian gallagher dies",
+          "actor comedian gallagher dies aged latest update",
+          "BBC actor comedian gallagher dies obituary",
+          "latest news about actor comedian gallagher dies November 2026",
+          "actor comedian gallagher dies entertainment news 2026-11-28",
+          "what happened with actor comedian gallagher dies",
+          "actor",
+          "comedian",
+          "gallagher",
+          "dies",
+          "aged",
+          "November 2026",
+          "2026-11-28",
+          "actor comedian gallagher dies 2026",
+          "BBC actor comedian gallagher dies",
+          "bbc.co.uk actor comedian gallagher dies",
+          "BBC entertainment news"
         ],
         "seo_generated_at": "2026-11-28T13:29:44.558Z"
       }
@@ -410,789 +2171,6 @@
       }
     },
     {
-      "id": "f0852772",
-      "title": "Tribunal internacional barra tentativa da Argentina de impedir exploração de petróleo nas Ilhas Malvinas",
-      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/argentina-perde-tentativa-de-barrar-exploracao-de-petroleo-nas-ilhas-malvinas.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-11-28T12:29:08.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/8fbnZiCP7MV4qG9CIdvYt2XIKlk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/K/ep15cEQwAwT46Qq2GGvQ/ap26332438429311.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/tribunal-internacional-barra-tentativa-da-argentina-de-impedir-exploracao-de-pet-f08527/",
-      "landing_url": "https://matchapp.tv/?news=f0852772#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-11-28",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "tribunal",
-          "internacional",
-          "barra",
-          "tentativa",
-          "argentina",
-          "impedir"
-        ],
-        "long_tail": [
-          "Tribunal internacional barra tentativa da Argentina de impedir exploração de petróleo nas Ilhas Malvinas 2026-11-28",
-          "notícias mundiais novembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "tribunal",
-          "internacional",
-          "barra",
-          "tentativa",
-          "argentina",
-          "impedir"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Tribunal internacional barra tentativa da Argentina de…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-28. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-11-28",
-          "notícias do mundo",
-          "notícias internacionais",
-          "tribunal",
-          "internacional",
-          "barra",
-          "tentativa",
-          "argentina",
-          "impedir",
-          "Tribunal internacional barra tentativa da Argentina de impedir exploração de petróleo nas Ilhas Malvinas 2026-11-28",
-          "notícias mundiais novembro 2026",
-          "2026-11-28",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "7bdbeeac",
-      "title": "Ao menos 14 pessoas são encontradas mortas em embarcação com imigrantes perto das Ilhas Canárias",
-      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/imigrantes-encontrados-mortos-em-embarcacao-ilhas-canarias.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-11-28T12:02:06.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/NEVMwDDI3mhcjstAxxySTgN4NwI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/n/yN1P6lSPuFHv4A4UVHMQ/2026-11-27t160354z-1744958265-rc2bwoalhk6x-rtrmadp-3-migration-spain-canary-islands.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/ao-menos-14-pessoas-sao-encontradas-mortas-em-embarcacao-com-imigrantes-perto-da-7bdbee/",
-      "landing_url": "https://matchapp.tv/?news=7bdbeeac#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-11-28",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "menos",
-          "pessoas",
-          "sao",
-          "encontradas",
-          "mortas",
-          "embarcacao"
-        ],
-        "long_tail": [
-          "Ao menos 14 pessoas são encontradas mortas em embarcação com imigrantes perto das Ilhas Canárias 2026-11-28",
-          "notícias mundiais novembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "menos",
-          "pessoas",
-          "sao",
-          "encontradas",
-          "mortas",
-          "embarcacao"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Ao menos 14 pessoas são encontradas mortas em embarcação…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-28. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-11-28",
-          "notícias do mundo",
-          "notícias internacionais",
-          "menos",
-          "pessoas",
-          "sao",
-          "encontradas",
-          "mortas",
-          "embarcacao",
-          "Ao menos 14 pessoas são encontradas mortas em embarcação com imigrantes perto das Ilhas Canárias 2026-11-28",
-          "notícias mundiais novembro 2026",
-          "2026-11-28",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "3953d8b9",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-11-28T11:35:34.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC World on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f0d/live/51e85220-eb10-11f1-874e-81d351dd336c.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/openai-counter-sues-apple-over-alleged-theft-of-trade-secrets-3953d8/",
-      "landing_url": "https://matchapp.tv/?news=3953d8b9#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-11-28",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "openai",
-          "counter",
-          "sues",
-          "apple",
-          "over",
-          "alleged"
-        ],
-        "long_tail": [
-          "OpenAI counter-sues Apple over alleged theft of trade secrets 2026-11-28",
-          "world news November 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "openai",
-          "counter",
-          "sues",
-          "apple",
-          "over",
-          "alleged"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "BBC World"
-        ],
-        "meta_title": "OpenAI counter-sues Apple over alleged theft of trade…",
-        "meta_description": "World report published by BBC World on 2026-11-28. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-11-28",
-          "world news",
-          "global headlines",
-          "openai",
-          "counter",
-          "sues",
-          "apple",
-          "over",
-          "alleged",
-          "OpenAI counter-sues Apple over alleged theft of trade secrets 2026-11-28",
-          "world news November 2026",
-          "2026-11-28",
-          "BBC World"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "67104831",
-      "title": "Parque infantil escondia bunker subterrâneo com mais de 2 mil pés de maconha na Espanha",
-      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/parque-infantil-escondia-bunker-maconha.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-11-28T11:07:07.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/m_DkKhoKpdE8Zec3YzXynTlhfLg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/t/fR1gTwT9uinrwP9AL3zQ/bunker.png",
-      "matchapp_url": "https://matchapp.tv/news/articles/parque-infantil-escondia-bunker-subterraneo-com-mais-de-2-mil-pes-de-maconha-na--671048/",
-      "landing_url": "https://matchapp.tv/?news=67104831#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-11-28",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "parque",
-          "infantil",
-          "escondia",
-          "bunker",
-          "subterraneo",
-          "mais"
-        ],
-        "long_tail": [
-          "Parque infantil escondia bunker subterrâneo com mais de 2 mil pés de maconha na Espanha 2026-11-28",
-          "notícias mundiais novembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "parque",
-          "infantil",
-          "escondia",
-          "bunker",
-          "subterraneo",
-          "mais"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Parque infantil escondia bunker subterrâneo com mais de 2…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-28. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-11-28",
-          "notícias do mundo",
-          "notícias internacionais",
-          "parque",
-          "infantil",
-          "escondia",
-          "bunker",
-          "subterraneo",
-          "mais",
-          "Parque infantil escondia bunker subterrâneo com mais de 2 mil pés de maconha na Espanha 2026-11-28",
-          "notícias mundiais novembro 2026",
-          "2026-11-28",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "f3d70f27",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-11-28T10:34:58.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC World on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/two-staff-killed-in-israeli-strike-on-gaza-medical-clinic-msf-says-f3d70f/",
-      "landing_url": "https://matchapp.tv/?news=f3d70f27#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-11-28",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "two",
-          "staff",
-          "killed",
-          "israeli",
-          "strike",
-          "gaza"
-        ],
-        "long_tail": [
-          "Two staff killed in Israeli strike on Gaza medical clinic, MSF says 2026-11-28",
-          "world news November 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "two",
-          "staff",
-          "killed",
-          "israeli",
-          "strike",
-          "gaza"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "BBC World"
-        ],
-        "meta_title": "Two staff killed in Israeli strike on Gaza medical clinic,…",
-        "meta_description": "World report published by BBC World on 2026-11-28. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-11-28",
-          "world news",
-          "global headlines",
-          "two",
-          "staff",
-          "killed",
-          "israeli",
-          "strike",
-          "gaza",
-          "Two staff killed in Israeli strike on Gaza medical clinic, MSF says 2026-11-28",
-          "world news November 2026",
-          "2026-11-28",
-          "BBC World"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "99657a87",
-      "title": "Actor and comedian PJ Gallagher dies aged 51",
-      "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GB",
-      "language": "en",
-      "published_at": "2026-11-28T10:17:01.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "Obituary",
-      "category": "entertainment",
-      "person": "",
-      "description": "obituary headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99b7/live/11b79e90-eb0b-11f1-a094-5fdc692f3e33.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/actor-and-comedian-pj-gallagher-dies-aged-51-99657a/",
-      "landing_url": "https://matchapp.tv/?news=99657a87#latest-news",
-      "seo": {
-        "primary_keyword": "actor comedian gallagher dies latest news",
-        "short_tail": [
-          "actor comedian gallagher dies",
-          "actor comedian gallagher dies news",
-          "obituary",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "actor comedian gallagher dies latest news November 2026",
-          "actor comedian gallagher dies obituary update 2026",
-          "actor comedian gallagher dies news 2026-11-28",
-          "latest obituary news about actor comedian gallagher dies",
-          "actor comedian gallagher dies aged latest update",
-          "BBC actor comedian gallagher dies obituary",
-          "latest news about actor comedian gallagher dies November 2026",
-          "actor comedian gallagher dies entertainment news 2026-11-28",
-          "what happened with actor comedian gallagher dies"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "actor",
-          "comedian",
-          "gallagher",
-          "dies",
-          "aged"
-        ],
-        "freshness_keywords": [
-          "November 2026",
-          "2026-11-28",
-          "actor comedian gallagher dies 2026"
-        ],
-        "source_keywords": [
-          "BBC actor comedian gallagher dies",
-          "bbc.co.uk actor comedian gallagher dies",
-          "BBC entertainment news"
-        ],
-        "meta_title": "Actor and comedian PJ Gallagher dies aged 51 |…",
-        "meta_description": "Obituary update reported by BBC on 2026-11-28. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "actor comedian gallagher dies latest news",
-          "actor comedian gallagher dies",
-          "actor comedian gallagher dies news",
-          "obituary",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "actor comedian gallagher dies latest news November 2026",
-          "actor comedian gallagher dies obituary update 2026",
-          "actor comedian gallagher dies news 2026-11-28",
-          "latest obituary news about actor comedian gallagher dies",
-          "actor comedian gallagher dies aged latest update",
-          "BBC actor comedian gallagher dies obituary",
-          "latest news about actor comedian gallagher dies November 2026",
-          "actor comedian gallagher dies entertainment news 2026-11-28",
-          "what happened with actor comedian gallagher dies",
-          "actor",
-          "comedian",
-          "gallagher",
-          "dies",
-          "aged",
-          "November 2026",
-          "2026-11-28",
-          "actor comedian gallagher dies 2026",
-          "BBC actor comedian gallagher dies",
-          "bbc.co.uk actor comedian gallagher dies",
-          "BBC entertainment news"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "12c394f7",
-      "title": "Protestos por moradia, desastres ferroviários e crise migratória: as crises na Espanha que podem impactar a eleição",
-      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/protestos-por-moradia-desastres-ferroviarios-e-crise-migratoria-as-crises-na-espanha-que-podem-impactar-a-eleicao.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-11-28T09:00:01.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/2ZXeGuIyRH4F8jcKVmjMl_XA-E4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/q/igiOesTwacSAxwgvGy7g/2026-10-03t105838z-2044990418-rc2mvnaxmenq-rtrmadp-3-spain-housing-protest.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/protestos-por-moradia-desastres-ferroviarios-e-crise-migratoria-as-crises-na-esp-12c394/",
-      "landing_url": "https://matchapp.tv/?news=12c394f7#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-11-28",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "protestos",
-          "moradia",
-          "desastres",
-          "ferroviarios",
-          "crise",
-          "migratoria"
-        ],
-        "long_tail": [
-          "Protestos por moradia, desastres ferroviários e crise migratória: as crises na Espanha que podem impactar a eleição 2026-11-28",
-          "notícias mundiais novembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "protestos",
-          "moradia",
-          "desastres",
-          "ferroviarios",
-          "crise",
-          "migratoria"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Protestos por moradia, desastres ferroviários e crise…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-28. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-11-28",
-          "notícias do mundo",
-          "notícias internacionais",
-          "protestos",
-          "moradia",
-          "desastres",
-          "ferroviarios",
-          "crise",
-          "migratoria",
-          "Protestos por moradia, desastres ferroviários e crise migratória: as crises na Espanha que podem impactar a eleição 2026-11-28",
-          "notícias mundiais novembro 2026",
-          "2026-11-28",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "d2faf28b",
-      "title": "A geração Z acordou? Por que os jovens estão deixando as telas para protestar nas ruas",
-      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/a-geracao-z-acordou-por-que-os-jovens-estao-deixando-as-telas-para-protestar-nas-ruas.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-11-28T08:00:00.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/ykEOvL2cLfrFjQZwiduk-gN5ihQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/3/fnnQw3SmuL1gDyukzfZA/2026-11-14t154842z-1728763676-rc2qnoanosf3-rtrmadp-3-france-protest.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/a-geracao-z-acordou-por-que-os-jovens-estao-deixando-as-telas-para-protestar-nas-d2faf2/",
-      "landing_url": "https://matchapp.tv/?news=d2faf28b#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-11-28",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "geracao",
-          "acordou",
-          "que",
-          "jovens",
-          "estao",
-          "deixando"
-        ],
-        "long_tail": [
-          "A geração Z acordou? Por que os jovens estão deixando as telas para protestar nas ruas 2026-11-28",
-          "notícias mundiais novembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "geracao",
-          "acordou",
-          "que",
-          "jovens",
-          "estao",
-          "deixando"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "A geração Z acordou? Por que os jovens estão deixando as…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-28. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-11-28",
-          "notícias do mundo",
-          "notícias internacionais",
-          "geracao",
-          "acordou",
-          "que",
-          "jovens",
-          "estao",
-          "deixando",
-          "A geração Z acordou? Por que os jovens estão deixando as telas para protestar nas ruas 2026-11-28",
-          "notícias mundiais novembro 2026",
-          "2026-11-28",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "72e3ec17",
-      "title": "First hippo born at safari park in more than 40 years",
-      "url": "https://www.bbc.co.uk/news/videos/cm0qjlv9lelzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-11-28T07:57:30.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC Science on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8a9/live/db5c25e0-eb01-11f1-99a1-253766e7ad8b.png",
-      "matchapp_url": "https://matchapp.tv/news/articles/first-hippo-born-at-safari-park-in-more-than-40-years-72e3ec/",
-      "landing_url": "https://matchapp.tv/?news=72e3ec17#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-11-28",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "first",
-          "hippo",
-          "born",
-          "safari",
-          "park",
-          "more"
-        ],
-        "long_tail": [
-          "First hippo born at safari park in more than 40 years 2026-11-28",
-          "world news November 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "first",
-          "hippo",
-          "born",
-          "safari",
-          "park",
-          "more"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "BBC Science"
-        ],
-        "meta_title": "First hippo born at safari park in more than 40 years |…",
-        "meta_description": "World report published by BBC Science on 2026-11-28. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-11-28",
-          "world news",
-          "global headlines",
-          "first",
-          "hippo",
-          "born",
-          "safari",
-          "park",
-          "more",
-          "First hippo born at safari park in more than 40 years 2026-11-28",
-          "world news November 2026",
-          "2026-11-28",
-          "BBC Science"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "89bab5d0",
-      "title": "Explosão em escola no Afeganistão deixa 7 estudantes mortos e 99 feridos",
-      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/explosao-escola-afeganistao.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-11-28T07:49:10.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/raprkTzLdIai8X_mon9GdeGiukA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/j/BygpPvT9CvBQ0LJmCEqw/ap26310487621671.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/explosao-em-escola-no-afeganistao-deixa-7-estudantes-mortos-e-99-feridos-89bab5/",
-      "landing_url": "https://matchapp.tv/?news=89bab5d0#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-11-28",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "explosao",
-          "escola",
-          "afeganistao",
-          "deixa",
-          "estudantes",
-          "mortos"
-        ],
-        "long_tail": [
-          "Explosão em escola no Afeganistão deixa 7 estudantes mortos e 99 feridos 2026-11-28",
-          "notícias mundiais novembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "explosao",
-          "escola",
-          "afeganistao",
-          "deixa",
-          "estudantes",
-          "mortos"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Explosão em escola no Afeganistão deixa 7 estudantes…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-28. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-11-28",
-          "notícias do mundo",
-          "notícias internacionais",
-          "explosao",
-          "escola",
-          "afeganistao",
-          "deixa",
-          "estudantes",
-          "mortos",
-          "Explosão em escola no Afeganistão deixa 7 estudantes mortos e 99 feridos 2026-11-28",
-          "notícias mundiais novembro 2026",
-          "2026-11-28",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "8d7a2ee4",
-      "title": "Tribute to farmer who 'saved rare cattle breed'",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l36eeky32o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-11-28T07:44:51.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC Science on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b8d7/live/71a6ca10-ea52-11f1-b220-b9f21129b546.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/tribute-to-farmer-who-saved-rare-cattle-breed-8d7a2e/",
-      "landing_url": "https://matchapp.tv/?news=8d7a2ee4#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-11-28",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "tribute",
-          "farmer",
-          "who",
-          "saved",
-          "rare",
-          "cattle"
-        ],
-        "long_tail": [
-          "Tribute to farmer who 'saved rare cattle breed' 2026-11-28",
-          "world news November 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "tribute",
-          "farmer",
-          "who",
-          "saved",
-          "rare",
-          "cattle"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "BBC Science"
-        ],
-        "meta_title": "Tribute to farmer who 'saved rare cattle breed' | World…",
-        "meta_description": "World report published by BBC Science on 2026-11-28. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-11-28",
-          "world news",
-          "global headlines",
-          "tribute",
-          "farmer",
-          "who",
-          "saved",
-          "rare",
-          "cattle",
-          "Tribute to farmer who 'saved rare cattle breed' 2026-11-28",
-          "world news November 2026",
-          "2026-11-28",
-          "BBC Science"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
       "id": "e9e947ee",
       "title": "Jake Bugg reflects on 'vulnerable' new album he almost didn't release",
       "url": "https://www.bbc.co.uk/news/articles/cqlymzvgvzyro?at_medium=RSS&at_campaign=rss",
@@ -1284,144 +2262,6 @@
           "BBC Jake Bugg",
           "bbc.co.uk Jake Bugg",
           "BBC entertainment news"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "da40a2a5",
-      "title": "Rússia afirma ter derrubado mais de 1,2 mil drones ucranianos em ataque",
-      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/russia-afirma-ter-derrubado-mais-de-12-mil-drones-ucranianos-em-ataque.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-11-28T07:32:13.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/bumEVIfU6UgumRtgUVEDpEZc9Kc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/P/MCS7qWT5CUxvbGc1wBZQ/2026-07-18t094243z-508980871-rc29gmasuksp-rtrmadp-3-ukraine-crisis-russia-attacks.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/russia-afirma-ter-derrubado-mais-de-1-2-mil-drones-ucranianos-em-ataque-da40a2/",
-      "landing_url": "https://matchapp.tv/?news=da40a2a5#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-11-28",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "russia",
-          "afirma",
-          "ter",
-          "derrubado",
-          "mais",
-          "mil"
-        ],
-        "long_tail": [
-          "Rússia afirma ter derrubado mais de 1,2 mil drones ucranianos em ataque 2026-11-28",
-          "notícias mundiais novembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "russia",
-          "afirma",
-          "ter",
-          "derrubado",
-          "mais",
-          "mil"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Rússia afirma ter derrubado mais de 1,2 mil drones…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-28. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-11-28",
-          "notícias do mundo",
-          "notícias internacionais",
-          "russia",
-          "afirma",
-          "ter",
-          "derrubado",
-          "mais",
-          "mil",
-          "Rússia afirma ter derrubado mais de 1,2 mil drones ucranianos em ataque 2026-11-28",
-          "notícias mundiais novembro 2026",
-          "2026-11-28",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "43587a9e",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-11-28T07:31:14.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC World on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/australian-wrestler-bronson-reed-dies-aged-38-wwe-says-43587a/",
-      "landing_url": "https://matchapp.tv/?news=43587a9e#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-11-28",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "australian",
-          "wrestler",
-          "bronson",
-          "reed",
-          "dies",
-          "aged"
-        ],
-        "long_tail": [
-          "Australian wrestler Bronson Reed dies aged 38, WWE says 2026-11-28",
-          "world news November 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "australian",
-          "wrestler",
-          "bronson",
-          "reed",
-          "dies",
-          "aged"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "BBC World"
-        ],
-        "meta_title": "Australian wrestler Bronson Reed dies aged 38, WWE says |…",
-        "meta_description": "World report published by BBC World on 2026-11-28. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-11-28",
-          "world news",
-          "global headlines",
-          "australian",
-          "wrestler",
-          "bronson",
-          "reed",
-          "dies",
-          "aged",
-          "Australian wrestler Bronson Reed dies aged 38, WWE says 2026-11-28",
-          "world news November 2026",
-          "2026-11-28",
-          "BBC World"
         ],
         "seo_generated_at": "2026-11-28T13:29:44.558Z"
       }
@@ -1629,75 +2469,6 @@
       }
     },
     {
-      "id": "86ae5b6d",
-      "title": "Taça com formato de seio de Maria Antonieta quebra recorde e é leiloada por R$ 18 milhões",
-      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/taca-com-formato-de-seio-de-maria-antonieta-quebra-recorde-e-e-leiloada-por-r-18-milhoes.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-11-28T07:00:01.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-11-28. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/ZKhDpHDHUCWZbbl1hIaBmyDbj_s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/z/72i85ESRufQwrb7zxVwQ/afp-20261123-d8d27ke-v1-midres-francehistoryartcultureauction.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/taca-com-formato-de-seio-de-maria-antonieta-quebra-recorde-e-e-leiloada-por-r-18-86ae5b/",
-      "landing_url": "https://matchapp.tv/?news=86ae5b6d#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-11-28",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "taca",
-          "formato",
-          "seio",
-          "maria",
-          "antonieta",
-          "quebra"
-        ],
-        "long_tail": [
-          "Taça com formato de seio de Maria Antonieta quebra recorde e é leiloada por R$ 18 milhões 2026-11-28",
-          "notícias mundiais novembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "taca",
-          "formato",
-          "seio",
-          "maria",
-          "antonieta",
-          "quebra"
-        ],
-        "freshness_keywords": [
-          "2026-11-28"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Taça com formato de seio de Maria Antonieta quebra recorde…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-11-28. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-11-28",
-          "notícias do mundo",
-          "notícias internacionais",
-          "taca",
-          "formato",
-          "seio",
-          "maria",
-          "antonieta",
-          "quebra",
-          "Taça com formato de seio de Maria Antonieta quebra recorde e é leiloada por R$ 18 milhões 2026-11-28",
-          "notícias mundiais novembro 2026",
-          "2026-11-28",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
       "id": "fff45407",
       "title": "Sandra Pêra grava em dezembro, no Rio, o show em que canta músicas de Gonzaguinha",
       "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/28/sandra-pera-grava-em-dezembro-no-rio-o-show-em-que-canta-musicas-de-gonzaguinha.ghtml",
@@ -1791,104 +2562,6 @@
           "G1 Sandra Pêra",
           "g1.globo.com Sandra Pêra",
           "G1 entertainment news"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "c84356fe",
-      "title": "How to Stream 2026 Soul Train Awards, Featuring Tributes to Dolly Parton and Freddie Jackson",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-soul-train-awards-2026-free-bet-cbs-live-stream-1236764242/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2026-11-27T22:33:24.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "Awards",
-      "category": "entertainment",
-      "person": "",
-      "description": "awards headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/soul-train-awards.jpg?crop=0px%2C205px%2C5000px%2C2798px&resize=1440%2C810",
-      "matchapp_url": "https://matchapp.tv/news/articles/how-to-stream-2026-soul-train-awards-featuring-tributes-to-dolly-parton-and-fred-c84356/",
-      "landing_url": "https://matchapp.tv/?news=c84356fe#latest-news",
-      "seo": {
-        "primary_keyword": "how stream 2026 soul latest news",
-        "short_tail": [
-          "how stream 2026 soul",
-          "how stream 2026 soul news",
-          "awards",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "how stream 2026 soul latest news November 2026",
-          "how stream 2026 soul awards update 2026",
-          "how stream 2026 soul news 2026-11-27",
-          "latest awards news about how stream 2026 soul",
-          "how stream 2026 soul train awards latest update",
-          "The Hollywood Reporter how stream 2026 soul awards",
-          "latest news about how stream 2026 soul November 2026",
-          "how stream 2026 soul entertainment news 2026-11-27",
-          "what happened with how stream 2026 soul"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "how",
-          "stream",
-          "2026",
-          "soul",
-          "train",
-          "awards",
-          "featuring",
-          "tributes"
-        ],
-        "freshness_keywords": [
-          "November 2026",
-          "2026-11-27",
-          "how stream 2026 soul 2026"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter how stream 2026 soul",
-          "hollywoodreporter.com how stream 2026 soul",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "How to Stream 2026 Soul Train Awards, Featuring Tributes…",
-        "meta_description": "Awards update reported by The Hollywood Reporter on 2026-11-27. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "how stream 2026 soul latest news",
-          "how stream 2026 soul",
-          "how stream 2026 soul news",
-          "awards",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "how stream 2026 soul latest news November 2026",
-          "how stream 2026 soul awards update 2026",
-          "how stream 2026 soul news 2026-11-27",
-          "latest awards news about how stream 2026 soul",
-          "how stream 2026 soul train awards latest update",
-          "The Hollywood Reporter how stream 2026 soul awards",
-          "latest news about how stream 2026 soul November 2026",
-          "how stream 2026 soul entertainment news 2026-11-27",
-          "what happened with how stream 2026 soul",
-          "how",
-          "stream",
-          "2026",
-          "soul",
-          "train",
-          "featuring",
-          "tributes",
-          "November 2026",
-          "2026-11-27",
-          "how stream 2026 soul 2026",
-          "The Hollywood Reporter how stream 2026 soul",
-          "hollywoodreporter.com how stream 2026 soul",
-          "The Hollywood Reporter entertainment news"
         ],
         "seo_generated_at": "2026-11-28T13:29:44.558Z"
       }
@@ -1992,28 +2665,28 @@
       }
     },
     {
-      "id": "d55b28c3",
-      "title": "Audible Names Its Top 10 Celebrity Memoirs of 2026 — Listen With 99-Cent Black Friday Deal",
-      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/best-celebrity-memoirs-2026-audible-black-friday-deal-promo-1236764202/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
+      "id": "6f5c8dc4",
+      "title": "Chicken Shop Date: The perfect end or a disappointing send-off?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz74123x2jvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GB",
       "language": "en",
-      "published_at": "2026-11-27T21:20:56.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
+      "published_at": "2026-11-27T18:02:25.000Z",
+      "discovered_at": "2026-11-29T13:43:13.177Z",
       "event_type": "Entertainment",
       "category": "entertainment",
-      "person": "Audible Names Its Top",
-      "description": "Audible Names Its Top: entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Audible-Names-Its-Top-10-Celebrity-Memoirs-of-2026-Listen-With-99-Cent-Black-Friday-Deal-MAINS.jpg?w=1296&h=730&crop=1",
-      "matchapp_url": "https://matchapp.tv/news/articles/audible-names-its-top-10-celebrity-memoirs-of-2026-listen-with-99-cent-black-fri-d55b28/",
-      "landing_url": "https://matchapp.tv/?news=d55b28c3#latest-news",
+      "person": "Chicken Shop Date",
+      "description": "Chicken Shop Date: entertainment headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f5c/live/bdb95030-a84e-11f1-80f8-c33181935c5a.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/chicken-shop-date-the-perfect-end-or-a-disappointing-send-off-6f5c8d/",
+      "landing_url": "https://matchapp.tv/?news=6f5c8dc4#latest-news",
       "seo": {
-        "primary_keyword": "Audible Names Its Top latest news",
+        "primary_keyword": "Chicken Shop Date latest news",
         "short_tail": [
-          "Audible Names Its Top",
-          "Audible Names Its Top news",
+          "Chicken Shop Date",
+          "Chicken Shop Date news",
           "entertainment",
           "latest entertainment news",
           "entertainment news",
@@ -2021,158 +2694,68 @@
           "entertainment updates"
         ],
         "long_tail": [
-          "Audible Names Its Top latest news November 2026",
-          "Audible Names Its Top entertainment update 2026",
-          "Audible Names Its Top news 2026-11-27",
-          "latest entertainment news about Audible Names Its Top",
-          "audible names its top audible names latest update",
-          "The Hollywood Reporter Audible Names Its Top entertainment",
-          "latest news about Audible Names Its Top November 2026",
-          "Audible Names Its Top entertainment news 2026-11-27",
-          "what happened with Audible Names Its Top"
+          "Chicken Shop Date latest news November 2026",
+          "Chicken Shop Date entertainment update 2026",
+          "Chicken Shop Date news 2026-11-27",
+          "latest entertainment news about Chicken Shop Date",
+          "chicken shop date chicken shop date latest update",
+          "BBC Chicken Shop Date entertainment",
+          "latest news about Chicken Shop Date November 2026",
+          "Chicken Shop Date entertainment news 2026-11-27",
+          "what happened with Chicken Shop Date"
         ],
         "trend_keywords": [],
         "entity_keywords": [
-          "Audible Names Its Top",
-          "audible",
-          "names",
-          "its",
-          "top"
+          "Chicken Shop Date",
+          "chicken",
+          "shop",
+          "date",
+          "perfect",
+          "end"
         ],
         "freshness_keywords": [
           "November 2026",
           "2026-11-27",
-          "Audible Names Its Top 2026"
+          "Chicken Shop Date 2026"
         ],
         "source_keywords": [
-          "The Hollywood Reporter Audible Names Its Top",
-          "hollywoodreporter.com Audible Names Its Top",
-          "The Hollywood Reporter entertainment news"
+          "BBC Chicken Shop Date",
+          "bbc.co.uk Chicken Shop Date",
+          "BBC entertainment news"
         ],
-        "meta_title": "Audible Names Its Top 10 Celebrity Memoirs of 2026 —…",
-        "meta_description": "Audible Names Its Top: Entertainment update reported by The Hollywood Reporter on 2026-11-27. See verified context, publication time and the original source…",
+        "meta_title": "Chicken Shop Date: The perfect end or a disappointing…",
+        "meta_description": "Chicken Shop Date: Entertainment update reported by BBC on 2026-11-27. See verified context, publication time and the original source via MatchApp Ai.",
         "keywords": [
-          "Audible Names Its Top latest news",
-          "Audible Names Its Top",
-          "Audible Names Its Top news",
+          "Chicken Shop Date latest news",
+          "Chicken Shop Date",
+          "Chicken Shop Date news",
           "entertainment",
           "latest entertainment news",
           "entertainment news",
           "celebrity news",
           "entertainment updates",
-          "Audible Names Its Top latest news November 2026",
-          "Audible Names Its Top entertainment update 2026",
-          "Audible Names Its Top news 2026-11-27",
-          "latest entertainment news about Audible Names Its Top",
-          "audible names its top audible names latest update",
-          "The Hollywood Reporter Audible Names Its Top entertainment",
-          "latest news about Audible Names Its Top November 2026",
-          "Audible Names Its Top entertainment news 2026-11-27",
-          "what happened with Audible Names Its Top",
-          "audible",
-          "names",
-          "its",
-          "top",
+          "Chicken Shop Date latest news November 2026",
+          "Chicken Shop Date entertainment update 2026",
+          "Chicken Shop Date news 2026-11-27",
+          "latest entertainment news about Chicken Shop Date",
+          "chicken shop date chicken shop date latest update",
+          "BBC Chicken Shop Date entertainment",
+          "latest news about Chicken Shop Date November 2026",
+          "Chicken Shop Date entertainment news 2026-11-27",
+          "what happened with Chicken Shop Date",
+          "chicken",
+          "shop",
+          "date",
+          "perfect",
+          "end",
           "November 2026",
           "2026-11-27",
-          "Audible Names Its Top 2026",
-          "The Hollywood Reporter Audible Names Its Top",
-          "hollywoodreporter.com Audible Names Its Top",
-          "The Hollywood Reporter entertainment news"
+          "Chicken Shop Date 2026",
+          "BBC Chicken Shop Date",
+          "bbc.co.uk Chicken Shop Date",
+          "BBC entertainment news"
         ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
-      }
-    },
-    {
-      "id": "0814feb3",
-      "title": "Ben Stiller Says Ariana Grande Exceeded His Expectations in ‘Focker-in-Law,’ Would Do a Fifth ‘Meet the Parents’ Film",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/ben-stiller-praises-ariana-grande-focker-in-law-fifth-film-1236763285/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2026-11-27T20:26:09.000Z",
-      "discovered_at": "2026-11-28T13:29:44.558Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "Ben Stiller Says Ariana",
-      "description": "Ben Stiller Says Ariana: entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/GettyImages-2305798027-H-2026.jpg?w=1296&h=730&crop=1",
-      "matchapp_url": "https://matchapp.tv/news/articles/ben-stiller-says-ariana-grande-exceeded-his-expectations-in-focker-in-law-would--0814fe/",
-      "landing_url": "https://matchapp.tv/?news=0814feb3#latest-news",
-      "seo": {
-        "primary_keyword": "Ben Stiller Says Ariana latest news",
-        "short_tail": [
-          "Ben Stiller Says Ariana",
-          "Ben Stiller Says Ariana news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "Ben Stiller Says Ariana latest news November 2026",
-          "Ben Stiller Says Ariana entertainment update 2026",
-          "Ben Stiller Says Ariana news 2026-11-27",
-          "latest entertainment news about Ben Stiller Says Ariana",
-          "ben stiller says ariana ben stiller latest update",
-          "The Hollywood Reporter Ben Stiller Says Ariana entertainment",
-          "latest news about Ben Stiller Says Ariana November 2026",
-          "Ben Stiller Says Ariana entertainment news 2026-11-27",
-          "what happened with Ben Stiller Says Ariana"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "Ben Stiller Says Ariana",
-          "ben",
-          "stiller",
-          "says",
-          "ariana"
-        ],
-        "freshness_keywords": [
-          "November 2026",
-          "2026-11-27",
-          "Ben Stiller Says Ariana 2026"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter Ben Stiller Says Ariana",
-          "hollywoodreporter.com Ben Stiller Says Ariana",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "Ben Stiller Says Ariana Grande Exceeded His Expectations…",
-        "meta_description": "Ben Stiller Says Ariana: Entertainment update reported by The Hollywood Reporter on 2026-11-27. See verified context, publication time and the original…",
-        "keywords": [
-          "Ben Stiller Says Ariana latest news",
-          "Ben Stiller Says Ariana",
-          "Ben Stiller Says Ariana news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "Ben Stiller Says Ariana latest news November 2026",
-          "Ben Stiller Says Ariana entertainment update 2026",
-          "Ben Stiller Says Ariana news 2026-11-27",
-          "latest entertainment news about Ben Stiller Says Ariana",
-          "ben stiller says ariana ben stiller latest update",
-          "The Hollywood Reporter Ben Stiller Says Ariana entertainment",
-          "latest news about Ben Stiller Says Ariana November 2026",
-          "Ben Stiller Says Ariana entertainment news 2026-11-27",
-          "what happened with Ben Stiller Says Ariana",
-          "ben",
-          "stiller",
-          "says",
-          "ariana",
-          "November 2026",
-          "2026-11-27",
-          "Ben Stiller Says Ariana 2026",
-          "The Hollywood Reporter Ben Stiller Says Ariana",
-          "hollywoodreporter.com Ben Stiller Says Ariana",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "seo_generated_at": "2026-11-28T13:29:44.558Z"
+        "seo_generated_at": "2026-11-29T13:43:13.177Z"
       }
     },
     {
@@ -2857,685 +3440,6 @@
           "G1 entertainment news"
         ],
         "seo_generated_at": "2026-11-27T14:12:31.908Z"
-      }
-    },
-    {
-      "id": "c601899b",
-      "title": "Justiça francesa confirma julgamento de Gérard Depardieu por estupro",
-      "url": "https://g1.globo.com/pop-arte/noticia/2026/11/26/justica-francesa-confirma-julgamento-de-gerard-depardieu-por-estupro.ghtml",
-      "source": "G1",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "BR",
-      "language": "pt",
-      "published_at": "2026-11-27T00:07:46.000Z",
-      "discovered_at": "2026-11-27T14:12:31.908Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "",
-      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
-      "image": "https://s2-g1.glbimg.com/gjfbr3JHGFJxGVEnmhcIs5IUydA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/I/m/W2En1iRsWZ4jWvIeTlrQ/gerard-depardieu.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/justica-francesa-confirma-julgamento-de-gerard-depardieu-por-estupro-c60189/",
-      "landing_url": "https://matchapp.tv/?news=c601899b#latest-news",
-      "seo": {
-        "primary_keyword": "justica francesa confirma julgamento últimas notícias",
-        "short_tail": [
-          "justica francesa confirma julgamento",
-          "justica francesa confirma julgamento news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje"
-        ],
-        "long_tail": [
-          "justica francesa confirma julgamento latest news November 2026",
-          "justica francesa confirma julgamento entertainment update 2026",
-          "justica francesa confirma julgamento news 2026-11-27",
-          "latest entertainment news about justica francesa confirma julgamento",
-          "justica francesa confirma julgamento gerard depardieu latest update",
-          "G1 justica francesa confirma julgamento entertainment",
-          "últimas notícias sobre justica francesa confirma julgamento novembro 2026",
-          "justica francesa confirma julgamento notícia de 2026-11-27",
-          "o que aconteceu com justica francesa confirma julgamento"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "justica",
-          "francesa",
-          "confirma",
-          "julgamento",
-          "gerard",
-          "depardieu",
-          "estupro"
-        ],
-        "freshness_keywords": [
-          "November 2026",
-          "2026-11-27",
-          "novembro 2026",
-          "justica francesa confirma julgamento 2026"
-        ],
-        "source_keywords": [
-          "G1 justica francesa confirma julgamento",
-          "g1.globo.com justica francesa confirma julgamento",
-          "G1 entertainment news"
-        ],
-        "meta_title": "Justiça francesa confirma julgamento de Gérard Depardieu…",
-        "meta_description": "Notícia publicada por G1 em 2026-11-27. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
-        "keywords": [
-          "justica francesa confirma julgamento últimas notícias",
-          "justica francesa confirma julgamento",
-          "justica francesa confirma julgamento news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje",
-          "justica francesa confirma julgamento latest news November 2026",
-          "justica francesa confirma julgamento entertainment update 2026",
-          "justica francesa confirma julgamento news 2026-11-27",
-          "latest entertainment news about justica francesa confirma julgamento",
-          "justica francesa confirma julgamento gerard depardieu latest update",
-          "G1 justica francesa confirma julgamento entertainment",
-          "últimas notícias sobre justica francesa confirma julgamento novembro 2026",
-          "justica francesa confirma julgamento notícia de 2026-11-27",
-          "o que aconteceu com justica francesa confirma julgamento",
-          "justica",
-          "francesa",
-          "confirma",
-          "julgamento",
-          "gerard",
-          "depardieu",
-          "estupro",
-          "November 2026",
-          "2026-11-27",
-          "novembro 2026",
-          "justica francesa confirma julgamento 2026",
-          "G1 justica francesa confirma julgamento",
-          "g1.globo.com justica francesa confirma julgamento",
-          "G1 entertainment news"
-        ],
-        "seo_generated_at": "2026-11-27T14:12:31.908Z"
-      }
-    },
-    {
-      "id": "83b88735",
-      "title": "Chico Buarque é cantado por Péricles, Gaby Amarantos, Don L, Zé Ibarra, Zé Manoel, Zeca Veloso, Catto, Jaloo e Flor em série que estreia em dezembro",
-      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/26/chico-buarque-e-cantado-por-pericles-gaby-amarantos-don-l-ze-ibarra-ze-manoel-zeca-veloso-catto-jaloo-e-flor-em-serie-que-estreia-em-dezembro.ghtml",
-      "source": "G1",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "BR",
-      "language": "pt",
-      "published_at": "2026-11-26T21:09:30.000Z",
-      "discovered_at": "2026-11-27T14:12:31.908Z",
-      "event_type": "Release",
-      "category": "entertainment",
-      "person": "Chico Buarque",
-      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
-      "image": "https://s2-g1.glbimg.com/G3M6aiT15KoOPaVbWpWBq_l9DTA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/L/c/kYn7iEQpKZI78AvDjBJw/chicofranciscoproner.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/chico-buarque-e-cantado-por-pericles-gaby-amarantos-don-l-ze-ibarra-ze-manoel-ze-83b887/",
-      "landing_url": "https://matchapp.tv/?news=83b88735#latest-news",
-      "seo": {
-        "primary_keyword": "Chico Buarque últimas notícias",
-        "short_tail": [
-          "Chico Buarque",
-          "Chico Buarque news",
-          "release",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje"
-        ],
-        "long_tail": [
-          "Chico Buarque latest news November 2026",
-          "Chico Buarque release update 2026",
-          "Chico Buarque news 2026-11-26",
-          "latest release news about Chico Buarque",
-          "chico buarque chico buarque cantado pericles latest update",
-          "G1 Chico Buarque release",
-          "últimas notícias sobre Chico Buarque novembro 2026",
-          "Chico Buarque notícia de 2026-11-26",
-          "o que aconteceu com Chico Buarque"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "Chico Buarque",
-          "chico",
-          "buarque",
-          "cantado",
-          "pericles",
-          "gaby",
-          "amarantos"
-        ],
-        "freshness_keywords": [
-          "November 2026",
-          "2026-11-26",
-          "novembro 2026",
-          "Chico Buarque 2026"
-        ],
-        "source_keywords": [
-          "G1 Chico Buarque",
-          "g1.globo.com Chico Buarque",
-          "G1 entertainment news"
-        ],
-        "meta_title": "Chico Buarque é cantado por Péricles, Gaby Amarantos, Don…",
-        "meta_description": "Chico Buarque: Notícia publicada por G1 em 2026-11-26. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
-        "keywords": [
-          "Chico Buarque últimas notícias",
-          "Chico Buarque",
-          "Chico Buarque news",
-          "release",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje",
-          "Chico Buarque latest news November 2026",
-          "Chico Buarque release update 2026",
-          "Chico Buarque news 2026-11-26",
-          "latest release news about Chico Buarque",
-          "chico buarque chico buarque cantado pericles latest update",
-          "G1 Chico Buarque release",
-          "últimas notícias sobre Chico Buarque novembro 2026",
-          "Chico Buarque notícia de 2026-11-26",
-          "o que aconteceu com Chico Buarque",
-          "chico",
-          "buarque",
-          "cantado",
-          "pericles",
-          "gaby",
-          "amarantos",
-          "November 2026",
-          "2026-11-26",
-          "novembro 2026",
-          "Chico Buarque 2026",
-          "G1 Chico Buarque",
-          "g1.globo.com Chico Buarque",
-          "G1 entertainment news"
-        ],
-        "seo_generated_at": "2026-11-27T14:12:31.908Z"
-      }
-    },
-    {
-      "id": "44e71f7f",
-      "title": "Gérard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GB",
-      "language": "en",
-      "published_at": "2026-11-26T14:44:26.000Z",
-      "discovered_at": "2026-11-27T14:12:31.908Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "Gérard Depardieu",
-      "description": "Gérard Depardieu: entertainment headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a8a/live/bc4d6fb0-ea2f-11f1-b33b-b39c81e690e4.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/gerard-depardieu-to-stand-trial-for-alleged-rape-of-actress-in-2018-court-rules-44e71f/",
-      "landing_url": "https://matchapp.tv/?news=44e71f7f#latest-news",
-      "seo": {
-        "primary_keyword": "Gérard Depardieu latest news",
-        "short_tail": [
-          "Gérard Depardieu",
-          "Gérard Depardieu news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "Gérard Depardieu latest news November 2026",
-          "Gérard Depardieu entertainment update 2026",
-          "Gérard Depardieu news 2026-11-26",
-          "latest entertainment news about Gérard Depardieu",
-          "gerard depardieu gerard depardieu stand trial latest update",
-          "BBC Gérard Depardieu entertainment",
-          "latest news about Gérard Depardieu November 2026",
-          "Gérard Depardieu entertainment news 2026-11-26",
-          "what happened with Gérard Depardieu"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "Gérard Depardieu",
-          "gerard",
-          "depardieu",
-          "stand",
-          "trial",
-          "alleged",
-          "rape"
-        ],
-        "freshness_keywords": [
-          "November 2026",
-          "2026-11-26",
-          "Gérard Depardieu 2026"
-        ],
-        "source_keywords": [
-          "BBC Gérard Depardieu",
-          "bbc.co.uk Gérard Depardieu",
-          "BBC entertainment news"
-        ],
-        "meta_title": "Gérard Depardieu to stand trial for alleged rape of…",
-        "meta_description": "Gérard Depardieu: Entertainment update reported by BBC on 2026-11-26. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "Gérard Depardieu latest news",
-          "Gérard Depardieu",
-          "Gérard Depardieu news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "Gérard Depardieu latest news November 2026",
-          "Gérard Depardieu entertainment update 2026",
-          "Gérard Depardieu news 2026-11-26",
-          "latest entertainment news about Gérard Depardieu",
-          "gerard depardieu gerard depardieu stand trial latest update",
-          "BBC Gérard Depardieu entertainment",
-          "latest news about Gérard Depardieu November 2026",
-          "Gérard Depardieu entertainment news 2026-11-26",
-          "what happened with Gérard Depardieu",
-          "gerard",
-          "depardieu",
-          "stand",
-          "trial",
-          "alleged",
-          "rape",
-          "November 2026",
-          "2026-11-26",
-          "Gérard Depardieu 2026",
-          "BBC Gérard Depardieu",
-          "bbc.co.uk Gérard Depardieu",
-          "BBC entertainment news"
-        ],
-        "seo_generated_at": "2026-11-27T14:12:31.908Z"
-      }
-    },
-    {
-      "id": "53bce4e2",
-      "title": "Dora Morelenbaum dilui a difusão do álbum solo 'Pique' em minimalista gravação de show captado em estúdio",
-      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/26/dora-morelenbaum-dilui-a-difusao-do-album-solo-pique-em-minimalista-gravacao-de-show-captado-em-estudio.ghtml",
-      "source": "G1",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "BR",
-      "language": "pt",
-      "published_at": "2026-11-26T14:14:04.000Z",
-      "discovered_at": "2026-11-27T14:12:31.908Z",
-      "event_type": "Music",
-      "category": "entertainment",
-      "person": "Dora Morelenbaum",
-      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
-      "image": "https://s2-g1.glbimg.com/aAmmSJJc5VdL9OzsBGuBCS_KIkY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/O/THoOWuRbOqQq515kf1sQ/dora-elisamaciel.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/dora-morelenbaum-dilui-a-difusao-do-album-solo-pique-em-minimalista-gravacao-de--53bce4/",
-      "landing_url": "https://matchapp.tv/?news=53bce4e2#latest-news",
-      "seo": {
-        "primary_keyword": "Dora Morelenbaum últimas notícias",
-        "short_tail": [
-          "Dora Morelenbaum",
-          "Dora Morelenbaum news",
-          "music",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje"
-        ],
-        "long_tail": [
-          "Dora Morelenbaum latest news November 2026",
-          "Dora Morelenbaum music update 2026",
-          "Dora Morelenbaum news 2026-11-26",
-          "latest music news about Dora Morelenbaum",
-          "dora morelenbaum dora morelenbaum dilui difusao latest update",
-          "G1 Dora Morelenbaum music",
-          "últimas notícias sobre Dora Morelenbaum novembro 2026",
-          "Dora Morelenbaum notícia de 2026-11-26",
-          "o que aconteceu com Dora Morelenbaum"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "Dora Morelenbaum",
-          "dora",
-          "morelenbaum",
-          "dilui",
-          "difusao",
-          "album",
-          "solo"
-        ],
-        "freshness_keywords": [
-          "November 2026",
-          "2026-11-26",
-          "novembro 2026",
-          "Dora Morelenbaum 2026"
-        ],
-        "source_keywords": [
-          "G1 Dora Morelenbaum",
-          "g1.globo.com Dora Morelenbaum",
-          "G1 entertainment news"
-        ],
-        "meta_title": "Dora Morelenbaum dilui a difusão do álbum solo 'Pique' em…",
-        "meta_description": "Dora Morelenbaum: Notícia publicada por G1 em 2026-11-26. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
-        "keywords": [
-          "Dora Morelenbaum últimas notícias",
-          "Dora Morelenbaum",
-          "Dora Morelenbaum news",
-          "music",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje",
-          "Dora Morelenbaum latest news November 2026",
-          "Dora Morelenbaum music update 2026",
-          "Dora Morelenbaum news 2026-11-26",
-          "latest music news about Dora Morelenbaum",
-          "dora morelenbaum dora morelenbaum dilui difusao latest update",
-          "G1 Dora Morelenbaum music",
-          "últimas notícias sobre Dora Morelenbaum novembro 2026",
-          "Dora Morelenbaum notícia de 2026-11-26",
-          "o que aconteceu com Dora Morelenbaum",
-          "dora",
-          "morelenbaum",
-          "dilui",
-          "difusao",
-          "album",
-          "solo",
-          "November 2026",
-          "2026-11-26",
-          "novembro 2026",
-          "Dora Morelenbaum 2026",
-          "G1 Dora Morelenbaum",
-          "g1.globo.com Dora Morelenbaum",
-          "G1 entertainment news"
-        ],
-        "seo_generated_at": "2026-11-27T14:12:31.908Z"
-      }
-    },
-    {
-      "id": "79a17237",
-      "title": "Tributes for Duran Duran guitarist Andy Taylor after his death aged 65",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vk6vr44po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GB",
-      "language": "en",
-      "published_at": "2026-11-26T12:33:23.000Z",
-      "discovered_at": "2026-11-26T08:04:29.345Z",
-      "event_type": "Obituary",
-      "category": "entertainment",
-      "person": "",
-      "description": "obituary headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5d/live/e49fa530-e996-11f1-b880-15b494ba858d.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/tributes-for-duran-duran-guitarist-andy-taylor-after-his-death-aged-65-79a172/",
-      "landing_url": "https://matchapp.tv/?news=79a17237#latest-news",
-      "seo": {
-        "primary_keyword": "tributes duran duran guitarist latest news",
-        "short_tail": [
-          "tributes duran duran guitarist",
-          "tributes duran duran guitarist news",
-          "obituary",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "tributes duran duran guitarist latest news November 2026",
-          "tributes duran duran guitarist obituary update 2026",
-          "tributes duran duran guitarist news 2026-11-26",
-          "latest obituary news about tributes duran duran guitarist",
-          "tributes duran duran guitarist andy taylor latest update",
-          "BBC tributes duran duran guitarist obituary",
-          "latest news about tributes duran duran guitarist November 2026",
-          "tributes duran duran guitarist entertainment news 2026-11-26",
-          "what happened with tributes duran duran guitarist"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "tributes",
-          "duran",
-          "guitarist",
-          "andy",
-          "taylor",
-          "after",
-          "his"
-        ],
-        "freshness_keywords": [
-          "November 2026",
-          "2026-11-26",
-          "tributes duran duran guitarist 2026"
-        ],
-        "source_keywords": [
-          "BBC tributes duran duran guitarist",
-          "bbc.co.uk tributes duran duran guitarist",
-          "BBC entertainment news"
-        ],
-        "meta_title": "Tributes for Duran Duran guitarist Andy Taylor after his…",
-        "meta_description": "Obituary update reported by BBC on 2026-11-26. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "tributes duran duran guitarist latest news",
-          "tributes duran duran guitarist",
-          "tributes duran duran guitarist news",
-          "obituary",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "tributes duran duran guitarist latest news November 2026",
-          "tributes duran duran guitarist obituary update 2026",
-          "tributes duran duran guitarist news 2026-11-26",
-          "latest obituary news about tributes duran duran guitarist",
-          "tributes duran duran guitarist andy taylor latest update",
-          "BBC tributes duran duran guitarist obituary",
-          "latest news about tributes duran duran guitarist November 2026",
-          "tributes duran duran guitarist entertainment news 2026-11-26",
-          "what happened with tributes duran duran guitarist",
-          "tributes",
-          "duran",
-          "guitarist",
-          "andy",
-          "taylor",
-          "after",
-          "his",
-          "November 2026",
-          "2026-11-26",
-          "tributes duran duran guitarist 2026",
-          "BBC tributes duran duran guitarist",
-          "bbc.co.uk tributes duran duran guitarist",
-          "BBC entertainment news"
-        ],
-        "seo_generated_at": "2026-11-26T14:16:41.121Z"
-      }
-    },
-    {
-      "id": "7eb32a96",
-      "title": "Documentário 'Alucinação Belchior' estreia nos cinemas nos 50 anos do clássico disco do cantor",
-      "url": "https://g1.globo.com/pop-arte/noticia/2026/11/26/documentario-alucinacao-belchior-estreia-nos-cinemas-nos-50-anos-do-classico-disco-do-cantor.ghtml",
-      "source": "G1",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "BR",
-      "language": "pt",
-      "published_at": "2026-11-26T07:00:01.000Z",
-      "discovered_at": "2026-11-26T08:04:29.345Z",
-      "event_type": "Release",
-      "category": "entertainment",
-      "person": "",
-      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
-      "image": "https://s2-g1.glbimg.com/wrlJmjZu5nhAtm_4_lWc8K75TxQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/r/gEuB51QVKAyNW6yRDk8A/fotos-g1-1920-x-1080-px-7-.png",
-      "matchapp_url": "https://matchapp.tv/news/articles/documentario-alucinacao-belchior-estreia-nos-cinemas-nos-50-anos-do-classico-dis-7eb32a/",
-      "landing_url": "https://matchapp.tv/?news=7eb32a96#latest-news",
-      "seo": {
-        "primary_keyword": "documentario alucinacao belchior estreia últimas notícias",
-        "short_tail": [
-          "documentario alucinacao belchior estreia",
-          "documentario alucinacao belchior estreia news",
-          "release",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje"
-        ],
-        "long_tail": [
-          "documentario alucinacao belchior estreia latest news November 2026",
-          "documentario alucinacao belchior estreia release update 2026",
-          "documentario alucinacao belchior estreia news 2026-11-26",
-          "latest release news about documentario alucinacao belchior estreia",
-          "documentario alucinacao belchior estreia cinemas anos latest update",
-          "G1 documentario alucinacao belchior estreia release",
-          "últimas notícias sobre documentario alucinacao belchior estreia novembro 2026",
-          "documentario alucinacao belchior estreia notícia de 2026-11-26",
-          "o que aconteceu com documentario alucinacao belchior estreia"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "documentario",
-          "alucinacao",
-          "belchior",
-          "estreia",
-          "cinemas",
-          "anos",
-          "classico",
-          "disco"
-        ],
-        "freshness_keywords": [
-          "November 2026",
-          "2026-11-26",
-          "novembro 2026",
-          "documentario alucinacao belchior estreia 2026"
-        ],
-        "source_keywords": [
-          "G1 documentario alucinacao belchior estreia",
-          "g1.globo.com documentario alucinacao belchior estreia",
-          "G1 entertainment news"
-        ],
-        "meta_title": "Documentário 'Alucinação Belchior' estreia nos cinemas nos…",
-        "meta_description": "Notícia publicada por G1 em 2026-11-26. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
-        "keywords": [
-          "documentario alucinacao belchior estreia últimas notícias",
-          "documentario alucinacao belchior estreia",
-          "documentario alucinacao belchior estreia news",
-          "release",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje",
-          "documentario alucinacao belchior estreia latest news November 2026",
-          "documentario alucinacao belchior estreia release update 2026",
-          "documentario alucinacao belchior estreia news 2026-11-26",
-          "latest release news about documentario alucinacao belchior estreia",
-          "documentario alucinacao belchior estreia cinemas anos latest update",
-          "G1 documentario alucinacao belchior estreia release",
-          "últimas notícias sobre documentario alucinacao belchior estreia novembro 2026",
-          "documentario alucinacao belchior estreia notícia de 2026-11-26",
-          "o que aconteceu com documentario alucinacao belchior estreia",
-          "documentario",
-          "alucinacao",
-          "belchior",
-          "estreia",
-          "cinemas",
-          "anos",
-          "classico",
-          "disco",
-          "November 2026",
-          "2026-11-26",
-          "novembro 2026",
-          "documentario alucinacao belchior estreia 2026",
-          "G1 documentario alucinacao belchior estreia",
-          "g1.globo.com documentario alucinacao belchior estreia",
-          "G1 entertainment news"
-        ],
-        "seo_generated_at": "2026-11-26T08:04:29.345Z"
-      }
-    },
-    {
-      "id": "e14eabc5",
-      "title": "De champion olympique à présidentiable : Les habits – pas très neufs – du candidat Teddy Riner",
-      "url": "https://theconversation.com/de-champion-olympique-a-presidentiable-les-habits-pas-tres-neufs-du-candidat-teddy-riner-297078",
-      "source": "The Conversation",
-      "source_domain": "theconversation.com",
-      "source_home": "https://theconversation.com",
-      "country": "GLOBAL",
-      "category": "sports",
-      "sport": "Sports",
-      "event_type": "Sports",
-      "published_at": "2026-11-24T15:10:36.000Z",
-      "timestamp_kind": "published",
-      "discovery_source": "Authorized publisher RSS/Atom",
-      "image": null,
-      "language": "en",
-      "discovered_at": "2026-11-24T15:11:11.435Z",
-      "person": "",
-      "description": "Sports coverage linked to the original publisher The Conversation. MatchApp records when it was indexed; open the source for full context.",
-      "matchapp_url": "https://matchapp.tv/news/articles/de-champion-olympique-a-presidentiable-les-habits-pas-tres-neufs-du-candidat-ted-e14eab/",
-      "landing_url": "https://matchapp.tv/?news=e14eabc5#latest-news",
-      "seo": {
-        "primary_keyword": "champion olympique presidentiable les habits sports news",
-        "short_tail": [
-          "Sports",
-          "sports news",
-          "latest sports news",
-          "today sports headlines",
-          "champion",
-          "olympique",
-          "presidentiable",
-          "les",
-          "habits",
-          "pas"
-        ],
-        "long_tail": [
-          "champion olympique presidentiable les habits sports news 2026",
-          "champion olympique presidentiable les habits latest update 2026-11-24",
-          "Sports latest news November 2026",
-          "The Conversation sports news indexed 2026-11-24",
-          "champion olympique presidentiable les habits The Conversation original report"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "champion",
-          "olympique",
-          "presidentiable",
-          "les",
-          "habits",
-          "pas",
-          "tres",
-          "neufs"
-        ],
-        "freshness_keywords": [
-          "2026-11-24",
-          "November 2026"
-        ],
-        "source_keywords": [
-          "The Conversation",
-          "Sports The Conversation",
-          "The Conversation sports headlines"
-        ],
-        "meta_title": "De champion olympique à présidentiable : Les habits – pas…",
-        "meta_description": "Sports reporting indexed 2026-11-24. Open the original publisher through MatchApp Latest News.",
-        "keywords": [
-          "champion olympique presidentiable les habits sports news",
-          "Sports",
-          "sports news",
-          "latest sports news",
-          "today sports headlines",
-          "champion",
-          "olympique",
-          "presidentiable",
-          "les",
-          "habits",
-          "pas",
-          "champion olympique presidentiable les habits sports news 2026",
-          "champion olympique presidentiable les habits latest update 2026-11-24",
-          "Sports latest news November 2026",
-          "The Conversation sports news indexed 2026-11-24",
-          "champion olympique presidentiable les habits The Conversation original report",
-          "The Conversation",
-          "Sports The Conversation",
-          "The Conversation sports headlines",
-          "2026-11-24",
-          "November 2026"
-        ],
-        "seo_generated_at": "2026-11-24T15:11:46.982Z"
       }
     }
   ]
