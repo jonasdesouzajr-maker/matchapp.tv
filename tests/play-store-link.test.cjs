@@ -65,7 +65,7 @@ test('Android opening shows one accessible Play bubble without stealing focus or
  assert.equal(ctx.w.document.activeElement,ctx.w.document.body);
  bubble(ctx).querySelector('button').click();assert.equal(bubble(ctx),null);
  await ctx.advance(299999);assert.equal(bubble(ctx),null);await ctx.advance(1);assert.ok(bubble(ctx));
- bubble(ctx).querySelector('button').click();await ctx.advance(1199999);assert.equal(bubble(ctx),null);await ctx.advance(1);assert.ok(bubble(ctx));
+ bubble(ctx).querySelector('button').click();await ctx.advance(299999);assert.equal(bubble(ctx),null);await ctx.advance(1);assert.ok(bubble(ctx));
  bubble(ctx).querySelector('button').click();await ctx.advance(9999999);assert.equal(bubble(ctx),null);ctx.dom.window.close();
 });
 test('new sessions restart the invitation while navigation retains dismissal and store clicks stop reminders',async()=>{

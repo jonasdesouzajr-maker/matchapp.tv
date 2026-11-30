@@ -1,6 +1,6 @@
-/* Smart Android Play Store prompt — 2026-11-23
+/* Persistent Android smartphone Play Store prompt — 2026-11-30
    Appears periodically or after engagement while browsing the web version.
-   Positions near the current viewport / recent interaction.
+   Fixed in the viewport; stays until dismissed, with shared five-minute reminders.
    Official logo + artwork, strong CTA, dismissible with X.
    Does not touch AdSense, matching logic, or protected systems. */
 (function () {
@@ -16,24 +16,26 @@
 
   const STORE = 'https://play.google.com/store/apps/details?id=com.jonas.papercup';
   const ICON = '/assets/brand/matchapp-ai-icon-192.png';
-  const KEY = 'ma-smart-play-v1';
-  const MAX_SHOWS = 4;
-  const COOLDOWNS = [0, 4 * 60 * 1000, 12 * 60 * 1000, 25 * 60 * 1000]; // ms after each dismiss
+  const KEY = 'matchapp_play_bubble_session_v1';
+  const MAX_SHOWS = 3;
+  const COOLDOWN = 5 * 60 * 1000;
 
-  let state = { shows: 0, next: 0 };
+  let state = { count: 0, next: 0, stopped: false };
   try {
     const saved = JSON.parse(sessionStorage.getItem(KEY) || '{}');
-    if (saved && Number.isFinite(saved.shows)) state.shows = Math.min(MAX_SHOWS, saved.shows);
+    if (Number.isInteger(saved.count) && saved.count >= 0) state.count = Math.min(MAX_SHOWS, saved.count);
     if (Number.isFinite(saved.next)) state.next = saved.next;
+    state.stopped = saved.stopped === true;
   } catch (_) {}
 
   function save() { try { sessionStorage.setItem(KEY, JSON.stringify(state)); } catch (_) {} }
   function now() { return Date.now(); }
-  function isAndroid() { return /Android/i.test(navigator.userAgent || ''); }
-  if (!isAndroid()) return; // Focus on Android web visitors
+  function isAndroid() { const ua=navigator.userAgent||''; return /Android/i.test(ua) && /\bMobile\b/i.test(ua) && !/\bTablet\b|;\s*wv\)|MatchApp|Papercup/i.test(ua); }
+  function installed(){return navigator.standalone===true || !!window.matchMedia?.('(display-mode: standalone)').matches || !!window.matchAppInstallState?.isInstalled?.();}
+  function exhausted(){return state.stopped || (state.count>=MAX_SHOWS && state.next>0);}
+  if (!isAndroid() || installed()) return; // Focus on Android web visitors
 
   let clicks = 0;
-  let lastClick = null;
   let timer = null;
   let shown = false;
 
@@ -54,36 +56,27 @@
   }
 
   function canShow() {
-    return state.shows < MAX_SHOWS && now() >= state.next && !shown &&
-      document.visibilityState === 'visible' && !hasVisibleDialog();
+    return !exhausted() && !installed() && now() >= state.next && !shown && !busy();
   }
 
-  function positionNear(el) {
-    // Prefer near recent click if in viewport, else bottom-right of current view
-    const vw = window.innerWidth, vh = window.innerHeight;
-    let bottom = 24, right = 16;
-    if (lastClick && lastClick.time > now() - 8000) {
-      const y = lastClick.y;
-      if (y > 120 && y < vh - 180) {
-        bottom = Math.max(16, vh - y - 40);
-      }
-    }
-    // Avoid header and any dock
-    const header = document.querySelector('.app-header, #ma-reference-header, header');
-    if (header) {
-      const hb = header.getBoundingClientRect().bottom;
-      if (hb > vh - bottom - 120) bottom = Math.max(16, vh - hb - 140);
-    }
-    return { bottom, right };
+  function busy() {
+    return document.visibilityState !== 'visible' || window.innerHeight < 420 ||
+      hasVisibleDialog() || !!document.activeElement?.matches('input,textarea,select,[contenteditable="true"]');
+  }
+  function place(bubble) {
+    const dockTop=Math.min(window.innerHeight,...Array.from(document.querySelectorAll('.ma-cinema-dock,.ma-reference-dock')).map(el=>el.getBoundingClientRect()).filter(r=>r.height>0&&r.top>=0).map(r=>r.top));
+    const headerBottom=Math.max(0,...Array.from(document.querySelectorAll('.app-header,#ma-reference-header')).map(el=>el.getBoundingClientRect()).filter(r=>r.height>0).map(r=>r.bottom));
+    bubble.style.bottom='max('+Math.max(12,window.innerHeight-dockTop+8)+'px, env(safe-area-inset-bottom, 0px))';
+    const rect=bubble.getBoundingClientRect();
+    bubble.style.visibility=busy()||rect.height>0&&rect.top<headerBottom+8?'hidden':'visible';
   }
 
   function show() {
     if (!canShow() || document.getElementById('ma-smart-play-prompt')) return;
     shown = true;
-    state.shows++;
+    if (state.count===0 || state.next>0) state.count++;
+    state.next=0;
     save();
-
-    const pos = positionNear();
     const bubble = document.createElement('aside');
     bubble.id = 'ma-smart-play-prompt';
     bubble.setAttribute('role', 'complementary');
@@ -97,11 +90,11 @@
         </div>
       </div>
       <div class="ma-spp-copy">
-        <strong>Maximize your MatchApp Ai</strong>
-        <span>Official Android app · Smoother matching · Richer Jonas voice · Offline posters · Full cinematic experience</span>
+        <strong>MatchApp Ai</strong>
+        <span>Get the official Android app</span>
       </div>
       <a class="ma-spp-cta" href="${STORE}" target="_blank" rel="noopener noreferrer">
-        Get it free on Google Play
+        Google Play
       </a>
     `;
 
@@ -110,20 +103,22 @@
       #ma-smart-play-prompt {
         position: fixed;
         z-index: 48;
-        bottom: ${pos.bottom}px;
-        right: ${pos.right}px;
-        width: min(340px, calc(100vw - 32px));
+        box-sizing: border-box;
+        bottom: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: min(420px, calc(100vw - 24px));
         background: linear-gradient(160deg, rgba(18,10,32,.96), rgba(42,18,62,.96));
         border: 1px solid rgba(229,193,88,.5);
-        border-radius: 22px;
-        padding: 18px 16px 16px;
+        border-radius: 14px;
+        padding: 8px 44px 8px 10px;
         color: #f9f3e6;
         font-family: Inter, system-ui, sans-serif;
         box-shadow: 0 16px 48px rgba(0,0,0,.5), 0 0 0 1px rgba(229,193,88,.2);
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
-        animation: ma-spp-pop .4s cubic-bezier(.2,.8,.2,1);
+        display: grid;
+        grid-template-columns: 44px minmax(0,1fr) auto;
+        align-items: center;
+        gap: 8px;
         backdrop-filter: blur(8px);
       }
       @keyframes ma-spp-pop {
@@ -131,37 +126,39 @@
         to { opacity: 1; transform: none; }
       }
       #ma-smart-play-prompt .ma-spp-close {
-        position: absolute; top: 10px; right: 12px;
+        position: absolute; top: 50%; transform:translateY(-50%); right: 0;
         background: transparent; border: 0; color: #f9f3e6;
-        font-size: 22px; line-height: 1; cursor: pointer; padding: 6px 8px; border-radius: 10px;
+        font-size: 22px; line-height: 1; cursor: pointer; min-width:44px; min-height:44px; padding: 0; border-radius: 10px;
       }
       #ma-smart-play-prompt .ma-spp-close:hover { background: rgba(255,255,255,.12); }
       #ma-smart-play-prompt .ma-spp-art {
         display: flex; align-items: center; gap: 12px;
       }
       #ma-smart-play-prompt .ma-spp-art img {
-        width: 56px; height: 56px; border-radius: 14px; object-fit: cover;
+        width: 40px; height: 40px; border-radius: 10px; object-fit: cover;
         box-shadow: 0 4px 12px rgba(0,0,0,.35);
       }
-      #ma-smart-play-prompt .ma-spp-playbadge { flex-shrink: 0; }
+      #ma-smart-play-prompt .ma-spp-playbadge { display:none; }
       #ma-smart-play-prompt .ma-spp-copy strong {
-        display: block; font-size: 17px; font-weight: 800; color: #e5c158; letter-spacing: .01em;
+        display: block; font-size: 14px; font-weight: 800; color: #e5c158; letter-spacing: .01em;
       }
       #ma-smart-play-prompt .ma-spp-copy span {
-        display: block; font-size: 13.5px; line-height: 1.4; opacity: .9; margin-top: 4px;
+        display: block; font-size: 11px; line-height: 1.3; opacity: .9; margin-top: 4px;
       }
       #ma-smart-play-prompt .ma-spp-cta {
-        display: block; text-align: center;
+        display: flex; align-items:center; justify-content:center; min-height:44px; text-align: center;
         background: linear-gradient(90deg, #1a73e8, #34a853);
-        color: #fff; font-weight: 800; font-size: 15.5px;
-        padding: 13px 16px; border-radius: 14px; text-decoration: none;
+        color: #fff; font-weight: 800; font-size: 12px;
+        padding: 6px 8px; border-radius: 9px; text-decoration: none;
         box-shadow: 0 6px 20px rgba(26,115,232,.45); letter-spacing: .02em;
       }
       #ma-smart-play-prompt .ma-spp-cta:hover { filter: brightness(1.1); }
       #ma-smart-play-prompt .ma-spp-cta:active { transform: scale(.98); }
-      @media (max-width: 520px) {
-        #ma-smart-play-prompt { left: 12px; right: 12px; width: auto; bottom: 20px; }
+      @media (max-width: 350px) {
+        #ma-smart-play-prompt { grid-template-columns: 36px minmax(0,1fr) auto; gap:5px; }
+        #ma-smart-play-prompt .ma-spp-art img { width:32px;height:32px; }
       }
+      #ma-smart-play-prompt :is(button,a):focus-visible { outline:2px solid #ffe9b6;outline-offset:2px; }
       @media (prefers-reduced-motion: reduce) {
         #ma-smart-play-prompt { animation: none; }
       }
@@ -169,29 +166,47 @@
     document.head.appendChild(style);
     document.body.appendChild(bubble);
 
-    bubble.querySelector('.ma-spp-close').addEventListener('click', () => {
+    place(bubble);
+    function close(stop=false) {
       bubble.remove();
-      shown = false;
-      state.next = now() + (COOLDOWNS[state.shows] || 30 * 60 * 1000);
+      style.remove();
+      shown=false;
+      state.stopped=stop || state.count>=MAX_SHOWS;
+      state.next=now()+COOLDOWN;
       save();
       schedule();
-    }, { once: true });
-
-    // Auto-schedule next if not closed
-    setTimeout(() => {
-      if (bubble.isConnected) {
-        bubble.remove();
-        shown = false;
-        state.next = now() + (COOLDOWNS[state.shows] || 30 * 60 * 1000);
-        save();
-        schedule();
-      }
-    }, 18000);
+    }
+    bubble.querySelector('.ma-spp-close').addEventListener('click',()=>close(),{once:true});
+    bubble.querySelector('.ma-spp-cta').addEventListener('click',()=>close(true),{once:true});
   }
+
+  function refresh() {
+    if (!window.document) return;
+    const bubble=document.getElementById('ma-smart-play-prompt');
+    if(!bubble)return;
+    if(installed()){bubble.remove();shown=false;state.stopped=true;save();clearTimeout(timer);return;}
+    place(bubble);
+  }
+  window.addEventListener('resize',refresh);
+  window.addEventListener('scroll',refresh,{passive:true});
+  document.addEventListener('focusin',refresh);
+  document.addEventListener('focusout',()=>setTimeout(refresh,0));
+  document.addEventListener('visibilitychange',refresh);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!busy())document.querySelector('#ma-smart-play-prompt .ma-spp-close')?.click();});
+  let dialogObserver=null;
+  function observeDialogs(){
+    if(dialogObserver || !window.document?.body)return;
+    dialogObserver=new MutationObserver(records=>{
+      if(!window.document)return;
+      if(records.some(r=>r.target.nodeType===1&&!r.target.closest('#ma-smart-play-prompt')&&(r.target.matches('dialog,[role="dialog"]')||r.type==='childList'&&[...r.addedNodes,...r.removedNodes].some(n=>n.nodeType===1&&(n.matches('dialog,[role="dialog"]')||n.querySelector('dialog,[role="dialog"]'))))))refresh();
+    });
+    dialogObserver.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['open','hidden','style','class','inert']});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',observeDialogs,{once:true});else observeDialogs();
 
   function schedule() {
     clearTimeout(timer);
-    if (state.shows >= MAX_SHOWS) return;
+    if (exhausted() || installed()) return;
     const delay = Math.max(8000, state.next - now());
     timer = setTimeout(() => { if (canShow()) show(); else schedule(); }, delay);
   }
@@ -200,7 +215,6 @@
   document.addEventListener('click', (e) => {
     if (e.target.closest('#ma-smart-play-prompt')) return;
     clicks++;
-    lastClick = { x: e.clientX, y: e.clientY, time: now() };
     if (clicks >= 7 && canShow()) {
       clicks = 0;
       setTimeout(show, 600);
@@ -214,5 +228,8 @@
     setTimeout(schedule, 2000);
   }
 
-  window.addEventListener('appinstalled', () => { state.shows = MAX_SHOWS; save(); clearTimeout(timer); });
+  function stop(){state.stopped=true;save();clearTimeout(timer);document.getElementById('ma-smart-play-prompt')?.remove();shown=false;}
+  window.addEventListener('pagehide',event=>{if(!event.persisted){dialogObserver?.disconnect();clearTimeout(timer);}});
+  window.addEventListener('appinstalled',stop);
+  window.addEventListener('matchapp:installstate',()=>{if(installed())stop();});
 })();

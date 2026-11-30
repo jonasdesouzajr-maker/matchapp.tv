@@ -1,6 +1,6 @@
 /* Adult browser install discovery. Apple/desktop remain notification-bell only.
    Android gets a dismissible Play bubble per tab session, then at most two
-   reminders, five and twenty minutes after dismissal. */
+   reminders, five minutes after each dismissal, shared across adult pages. */
 (function(){
   'use strict';
   if(window.__maBrowserInstallOffer)return;
@@ -172,18 +172,18 @@
     const close=bubble.querySelector('button'),restore=document.activeElement===close;
     bubble.remove();bubble=null;
     session.stopped=stop||session.count>=3;
-    session.next=Date.now()+(session.count===1?5:20)*60*1000;
+    session.next=Date.now()+5*60*1000;
     persist();
     if(restore)document.querySelector('.app-header a[href="/"]')?.focus({preventScroll:true});
     scheduleBubble();
   }
   function scheduleBubble(){
     clearTimeout(bubbleTimer);
-    if(session.stopped||session.count>=3||installed())return;
+    if(session.stopped||(session.count>=3&&session.next>0)||installed())return;
     bubbleTimer=setTimeout(showBubble,Math.max(0,session.next-Date.now()));
   }
   function showBubble(){
-    if(bubble||session.stopped||session.count>=3||!home()||installed())return;
+    if(bubble||session.stopped||(session.count>=3&&session.next>0)||!home()||installed())return;
     if(busy()){bubbleTimer=setTimeout(showBubble,15000);return;}
     const box=document.createElement('aside');box.id='ma-install-offer';box.setAttribute('role','region');
     box.style.maxHeight='calc(100dvh - 110px - env(safe-area-inset-bottom,0px))';
@@ -201,10 +201,10 @@
     if(!fitBubble(box)){box.remove();bubble=null;bubbleTimer=setTimeout(showBubble,15000);return;}
     box.style.removeProperty('visibility');
     if(!bubbleTargetsReachable(box)){box.remove();bubble=null;bubbleTimer=setTimeout(showBubble,15000);return;}
-    session.count++;session.next=0;persist();
+    if(session.count===0||session.next>0)session.count++;session.next=0;persist();
   }
   function startAndroidBubble(){
-    if(bubbleStarted)return;bubbleStarted=true;scheduleBubble();
+    if(!/\bMobile\b/i.test(navigator.userAgent||'')||/\bTablet\b/i.test(navigator.userAgent||'')||bubbleStarted)return;bubbleStarted=true;scheduleBubble();
     document.addEventListener('matchapp:langchange',bubbleCopy);
     document.addEventListener('focusin',()=>{if(bubble&&busy())dismissBubble();});
     document.addEventListener('keydown',event=>{if(event.key==='Escape'&&bubble&&!busy())dismissBubble();});
