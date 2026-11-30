@@ -96,31 +96,29 @@ test('Home yields to its existing localized Android Play offer instead of stacki
   other.dom.window.close();
 });
 
-test('Android engagement shows prompt, and dismissal respects cooldown and four-show cap', () => {
+test('Android engagement shows prompt, and dismissal respects five-minute cooldown and shared three-show cap', () => {
   const f = fixture();
   f.clickContent(7);
   f.advance(700);
   assert.ok(f.prompt());
   f.close();
-  f.advance(4 * 60 * 1000 - 1);
+  f.advance(5 * 60 * 1000 - 1);
   assert.equal(f.prompt(), null, 'do not reshow early');
   f.advance(1);
   assert.ok(f.prompt(), 'reshow after the first cooldown');
   f.close();
-  f.advance(12 * 60 * 1000);
+  f.advance(5 * 60 * 1000);
   assert.ok(f.prompt(), 'third show after second cooldown');
   f.close();
-  f.advance(25 * 60 * 1000);
-  assert.ok(f.prompt(), 'fourth show after third cooldown');
-  f.close();
   f.advance(60 * 60 * 1000);
-  assert.equal(f.prompt(), null, 'hard cap must prevent a fifth show');
-  assert.equal(JSON.parse(f.window.sessionStorage.getItem('ma-smart-play-v1')).shows, 4);
+  assert.equal(f.prompt(), null, 'hard cap must prevent a fourth show');
+  assert.equal(JSON.parse(f.window.sessionStorage.getItem('matchapp_play_bubble_session_v1')).count, 3);
   f.dom.window.close();
 });
 
 test('non-Android, native app shells and Kids pages never receive the Android promotion', () => {
   const cases = [
+    { userAgent: android.replace(' Mobile', '') },
     { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)' },
     { userAgent: android + ' MatchAppAiAndroid/79' },
     { userAgent: android + ' MatchAppTVAndroid/79' },
@@ -165,5 +163,24 @@ test('open modal suppresses promotion until dialog has closed', () => {
   f.advance(8100);
   assert.ok(f.prompt());
   f.close();
+  f.dom.window.close();
+});
+
+test('persistent phone prompt survives scrolling and time until explicit dismissal', () => {
+  const f=fixture();f.advance(11000);
+  const p=f.prompt();assert.ok(p);
+  f.window.dispatchEvent(new f.window.Event('scroll'));
+  f.advance(120000);
+  assert.equal(f.prompt(),p);
+  assert.equal(f.window.getComputedStyle(p).position,'fixed');
+  f.close();f.dom.window.close();
+});
+test('store click stops further reminders in the shared tab session',()=>{
+  const f=fixture();f.advance(11000);
+  const a=f.prompt().querySelector('a');
+  a.addEventListener('click',e=>e.preventDefault());
+  a.click();assert.equal(f.prompt(),null);
+  f.advance(60*60*1000);assert.equal(f.prompt(),null);
+  assert.equal(JSON.parse(f.window.sessionStorage.getItem('matchapp_play_bubble_session_v1')).stopped,true);
   f.dom.window.close();
 });
