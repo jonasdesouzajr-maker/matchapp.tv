@@ -181,6 +181,7 @@
   }
 
   function refresh() {
+    if (!window.document) return;
     const bubble=document.getElementById('ma-smart-play-prompt');
     if(!bubble)return;
     if(installed()){bubble.remove();shown=false;state.stopped=true;save();clearTimeout(timer);return;}
@@ -192,10 +193,14 @@
   document.addEventListener('focusout',()=>setTimeout(refresh,0));
   document.addEventListener('visibilitychange',refresh);
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!busy())document.querySelector('#ma-smart-play-prompt .ma-spp-close')?.click();});
+  let dialogObserver=null;
   function observeDialogs(){
-    new MutationObserver(records=>{
+    if(dialogObserver || !window.document?.body)return;
+    dialogObserver=new MutationObserver(records=>{
+      if(!window.document)return;
       if(records.some(r=>r.target.nodeType===1&&!r.target.closest('#ma-smart-play-prompt')&&(r.target.matches('dialog,[role="dialog"]')||r.type==='childList'&&[...r.addedNodes,...r.removedNodes].some(n=>n.nodeType===1&&(n.matches('dialog,[role="dialog"]')||n.querySelector('dialog,[role="dialog"]'))))))refresh();
-    }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['open','hidden','style','class','inert']});
+    });
+    dialogObserver.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['open','hidden','style','class','inert']});
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',observeDialogs,{once:true});else observeDialogs();
 
@@ -224,6 +229,7 @@
   }
 
   function stop(){state.stopped=true;save();clearTimeout(timer);document.getElementById('ma-smart-play-prompt')?.remove();shown=false;}
+  window.addEventListener('pagehide',event=>{if(!event.persisted){dialogObserver?.disconnect();clearTimeout(timer);}});
   window.addEventListener('appinstalled',stop);
   window.addEventListener('matchapp:installstate',()=>{if(installed())stop();});
 })();
