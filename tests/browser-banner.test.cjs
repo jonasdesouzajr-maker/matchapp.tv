@@ -29,7 +29,11 @@ for (const [width, expected] of [[319,null],[320,320],[390,320],[727,320],[728,7
     if(expected===null){assert.equal(frame,null);return;}
     assert.equal(frame.width,String(expected));
     assert.equal(host.querySelectorAll('iframe').length,1);
-    assert.match(frame.srcdoc,/bancadeltempoidea\.org\/22\//);
+    const expectedUrl = expected === 320
+      ? 'https://bancadeltempoidea.org/22/68e9ac19651daed7b897389328f76cef'
+      : 'https://bancadeltempoidea.org/22/7effbfde174b1397158b2c22b58ff883';
+    const scripts = JSDOM.fragment(frame.srcdoc).querySelectorAll('script[src]');
+    assert.deepEqual(Array.from(scripts, tag => tag.getAttribute('src')), [expectedUrl]);
     assert.doesNotMatch(frame.sandbox?.value || frame.getAttribute('sandbox'),/allow-same-origin|allow-top-navigation/);
     w.localStorage.setItem(consent,'deny');
     w.dispatchEvent(new w.Event('storage'));
