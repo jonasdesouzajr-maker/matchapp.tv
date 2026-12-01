@@ -49,13 +49,13 @@
     article.id=state==='today'?'international-day-card':'international-day-card-'+String(day.id||day.date).replace(/[^a-z0-9_-]+/gi,'-');
     article.setAttribute('data-international-day',esc(day.id||day.date||'1'));
     article.innerHTML=
-      '<a class="id-art" href="'+esc(href)+'" aria-label="'+esc(day.title+' — '+copy.about)+'">'+
+      '<a class="id-art" rel="nofollow" href="'+esc(href)+'" aria-label="'+esc(day.title+' — '+copy.about)+'">'+
       '<img src="'+esc(day.image)+'" alt="'+esc(day.imageAlt||day.title)+'" width="900" height="1200" loading="lazy" decoding="async"></a>'+
       '<span class="event-badge '+badgeClass+'">'+esc(label)+'</span>'+
-      '<h3><a href="'+esc(href)+'">'+esc(day.emoji?day.emoji+' ':'')+esc(day.title)+'</a></h3>'+
+      '<h3><a rel="nofollow" href="'+esc(href)+'">'+esc(day.emoji?day.emoji+' ':'')+esc(day.title)+'</a></h3>'+
       '<p><span class="id-kicker">'+esc(day.kicker||copy.day)+'</span>'+(day.place?'<br>'+esc(day.place):'')+'</p>'+
       '<p class="id-summary">'+esc(day.summary||'')+'</p>'+
-      '<a class="gold-btn id-cta" href="'+esc(href)+'">✨ '+esc(copy.ask)+'</a>'+
+      '<a class="gold-btn id-cta" rel="nofollow" href="'+esc(href)+'">✨ '+esc(copy.ask)+'</a>'+
       (day.officialUrl?'<a class="id-official" href="'+esc(day.officialUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(copy.official)+'</a>':'');
     var img=article.querySelector('img');if(img)img.addEventListener('error',function(){article.remove();},{once:true});
     return article;
@@ -69,9 +69,9 @@
       eventStatus:state==='ended'?'https://schema.org/EventCompleted':'https://schema.org/EventScheduled',
       eventAttendanceMode:'https://schema.org/OnlineEventAttendanceMode',description:day.summary||'',about:day.kicker||COPY[langKey()].day,
       isAccessibleForFree:true,image:new URL(day.image,location.origin).href,
-      location:{'@type':'VirtualLocation',url:new URL(askHref(day),location.origin).href},
+      location:{'@type':'VirtualLocation',url:new URL('/discover.html',location.origin).href},
       organizer:{'@type':'Organization',name:day.sourceName||'MatchApp Ai',url:day.officialUrl||'https://matchapp.tv/'},
-      url:day.officialUrl||new URL(askHref(day),location.origin).href,
+      url:day.officialUrl||new URL('/discover.html',location.origin).href,
       keywords:Array.isArray(day.keywords)?day.keywords.join(', '):undefined,inLanguage:langKey()
     });return node;
   }

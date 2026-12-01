@@ -46,14 +46,14 @@ function assertCard(w,record,lang,state){
  assert.equal(card.querySelector('.id-cta').textContent,'✨ '+copy[2]);assert.equal(card.querySelector('.id-official').textContent,copy[3]);
  assert.equal(card.querySelector('.id-art').getAttribute('aria-label'),localized.title+' — '+copy[4]);
  assert.equal(card.querySelector('img').alt,localized.imageAlt);assert.equal(card.querySelector('img').getAttribute('src'),record.image);
- for(const link of card.querySelectorAll('.id-art,h3 a,.id-cta')){const url=new URL(link.href);assert.equal(url.origin,'https://matchapp.tv');assert.equal(url.pathname,'/discover.html');assert.equal(url.searchParams.get('q'),localized.prompt);assert.equal(url.searchParams.get('focus'),'start');}
+ for(const link of card.querySelectorAll('.id-art,h3 a,.id-cta')){assert.ok(link.relList.contains('nofollow'));const url=new URL(link.href);assert.equal(url.origin,'https://matchapp.tv');assert.equal(url.pathname,'/discover.html');assert.equal(url.searchParams.get('q'),localized.prompt);assert.equal(url.searchParams.get('focus'),'start');}
  assert.equal(card.querySelector('.id-official').href,record.officialUrl);assert.equal(card.querySelector('.id-official').target,'_blank');assert.equal(card.querySelector('.id-official').rel,'noopener noreferrer');
  assert.equal(card.querySelector('day,details'),null,'authored text is escaped, never interpreted as markup');
  const schema=JSON.parse(w.document.getElementById('international-day-schema-'+record.id).textContent);
  assert.equal(schema.name,localized.title);assert.equal(schema.description,localized.summary);assert.equal(schema.about,localized.kicker);assert.equal(schema.inLanguage,lang);
  assert.equal(schema['@type'],'Event');assert.equal(schema.startDate,record.date);assert.equal(schema.endDate,record.date);assert.equal(schema.eventStatus,state==='ended'?'https://schema.org/EventCompleted':'https://schema.org/EventScheduled');
  assert.equal(schema.image,'https://matchapp.tv'+record.image);assert.equal(schema.url,record.officialUrl);assert.equal(schema.organizer.name,record.sourceName);assert.equal(schema.organizer.url,record.officialUrl);
- assert.equal(new URL(schema.location.url).searchParams.get('q'),localized.prompt);
+ assert.equal(schema.location.url,'https://matchapp.tv/discover.html');
  return card;
 }
 for(const [index,lang]of languages.entries())test('International Day uses the saved '+lang+' choice for content, controls, accessibility and dates',async()=>{
