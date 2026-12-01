@@ -1,0 +1,15 @@
+[data-browser-banner], #adsterra-preferences {
+  display: block; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box;
+  margin: 12px auto; text-align: center; color: inherit; font: inherit;
+}
+[data-browser-banner][hidden], #adsterra-preferences[hidden], [data-browser-banner] [hidden] { display: none !important; }
+[data-browser-banner]:empty { min-height: 1px; margin: 0 auto; }
+[data-browser-banner] iframe { display: block; margin: 4px auto; border: 0; max-width: 100%; }
+[data-browser-banner] small { display: block; opacity: .85; }
+[data-browser-banner] p, #adsterra-preferences p { margin: .35rem auto; font-size: .875rem; }
+[data-browser-banner] button, #adsterra-preferences button {
+  font: inherit; color: inherit; background: transparent; border: 1px solid currentColor;
+  padding: .35rem .7rem; margin: .25rem; border-radius: .3rem; cursor: pointer;
+}
+#adsterra-preferences button[aria-pressed="true"] { outline: 2px solid currentColor; }
+[data-browser-banner] a { margin-inline: .5rem; font-size: .8rem; color: inherit; }

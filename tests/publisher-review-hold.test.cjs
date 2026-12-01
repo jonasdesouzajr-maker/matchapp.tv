@@ -17,9 +17,9 @@ function heldPage(html) {
     assert.ok(!hold.hasAttribute('src') && !hold.hasAttribute('type'));
     const engine = scripts.find(script => script.src.startsWith('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?'));
     const manager = scripts.find(script => script.text.includes('googletagmanager.com/gtm.js'));
-    assert.ok(engine && manager);
+    assert.ok(manager);
+    assert.equal(engine, undefined);
     assert.ok(scripts.indexOf(hold) < scripts.indexOf(manager));
-    assert.ok(scripts.indexOf(hold) < scripts.indexOf(engine));
 
     const window = {};
     vm.runInNewContext(hold.text, {window});
@@ -39,7 +39,7 @@ test('published Home and events archive pause Google ad requests before tag exec
   assert.equal(heldPage(read('index.html')), heldPage(read('events-archive.html')));
 });
 
-test('event generator preserves the publisher hold only for pages that carry the ad engine', () => {
+test('event generator preserves the publisher hold on the archive without restoring the retired engine', () => {
   const source = read('tools/build-global-events.js');
   const definition = source.slice(source.indexOf('function consentDefaults()'), source.indexOf('function tracker()'));
   const defaults = vm.runInNewContext(definition + '\nconsentDefaults()');

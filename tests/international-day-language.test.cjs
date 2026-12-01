@@ -164,9 +164,9 @@ for(const regenerated of[false,true])test((regenerated?'regenerated':'published'
   assert.equal(w.getComputedStyle(todayCard.querySelector('.id-summary')).display,'none','daily copy retains the compact archive treatment');assert.equal(w.getComputedStyle(todayCard.querySelector('.id-cta')).display,'none','the artwork and title provide the Ask action');
   assert.equal(w.getComputedStyle(todayCard.querySelector('img')).objectFit,'contain');assert.equal(w.getComputedStyle(todayCard.querySelector('img')).width,'100%');assert.equal(w.getComputedStyle(todayCard.querySelector('img')).aspectRatio,'2/3');assert.notEqual(w.getComputedStyle(todayCard.querySelector('.id-official')).display,'none');
   assert.equal(w.getComputedStyle(sources[0].card.querySelector('p')).display,'none','neighboring source guides keep their compact presentation');
-  const ad=d.querySelector('.premium-ad-frame'),adMarkup=ad.outerHTML;
+  const ad=d.querySelector('[data-browser-banner]'),adMarkup=ad.outerHTML;
   w.eval(read('global-events.js'));w.eval(read('i18n.js'));w.setLanguage('fr');assertCard(w,current,'fr','today');assertCard(w,ended,'fr','ended');
   for(const before of sources){assert.ok(before.card.isConnected);assert.equal(before.card.hidden,false,before.slug+' stays in the archive');assert.equal(before.card.querySelector('img'),before.image);assert.equal(before.image.getAttribute('src'),before.src);assert.equal(before.card.querySelector('.event-poster-link'),before.link);assert.equal(before.link.getAttribute('href'),before.href);}
-  assert.equal(grid.firstElementChild,todayCard);assert.equal(grid.lastElementChild,endedCard);assert.equal(d.querySelector('.premium-ad-frame'),ad);assert.equal(ad.outerHTML,adMarkup);assert.equal(d.querySelectorAll('.international-day').length,2);assert.equal(f.requests.length,2);
+  assert.equal(grid.firstElementChild,todayCard);assert.equal(grid.lastElementChild,endedCard);assert.equal(d.querySelector('[data-browser-banner]'),ad);assert.equal(ad.outerHTML,adMarkup);assert.equal(d.querySelectorAll('.international-day').length,2);assert.equal(f.requests.length,2);
  }finally{f.close();}
 });
