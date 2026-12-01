@@ -42,12 +42,12 @@ test('retired ad network has no verification or loading code in published browse
     'No inactive provider integration may remain on main');
 });
 
-test('home keeps existing Google AdSense authorization and its own app service worker', () => {
+test('home keeps the retired Google hold and its own app service worker', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const sellers = fs.readFileSync(path.join(root, 'ads.txt'), 'utf8');
   const worker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.match(html, /ca-pub-9541435081010948/);
-  assert.match(sellers, /google\.com,\s*pub-9541435081010948,\s*DIRECT/);
+  assert.equal(sellers.trim(), 'OWNERDOMAIN=matchapp.tv');
   assert.match(worker, /MatchApp/);
   assert.match(html, /pauseAdRequests/);
 });

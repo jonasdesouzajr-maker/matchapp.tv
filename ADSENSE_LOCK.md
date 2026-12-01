@@ -1,3 +1,7 @@
+## Browser advertising amendment — 2026-12-01
+
+The owner replaced web AdSense with Adsterra. Only the approved matchapp.tv 320×50 and 728×90 banners are used, one in-flow unit per eligible general browser page with adult ads disabled and explicit consent. Keep Kids, Android shells and ad-free accounts excluded. The old Home layout anchors stay hidden for compatibility. Earlier Google engine, seller and Auto ads requirements are superseded for the web.
+
 # MatchApp AdSense Immutable Lock
 
 ## Owner-authorized zero-width initialization correction — 2026-10-01

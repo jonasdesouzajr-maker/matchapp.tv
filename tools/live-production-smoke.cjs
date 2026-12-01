@@ -305,7 +305,7 @@ async function aiQuestion(page,question,expected,label){
       await page.evaluate(()=>window.setLanguage('en'));
     }
     // Owner-authorized reordering: verify the ACTUAL page, not just HTML.
-    // The manual AdSense inventory and full-width creative are untouched.
+    // Retired Home anchors still participate in the original fold ordering.
     const sponsor=await page.evaluate(()=>{
       const card=document.querySelector('.tg-entry');
       const ad=document.querySelector('.ma-together-ad');
@@ -326,6 +326,14 @@ async function aiQuestion(page,question,expected,label){
     record('Match Together ad follows complete card '+device.name,
       sponsor.found&&sponsor.follows&&sponsor.sameLockedContainer&&sponsor.adjacent&&sponsor.header&&sponsor.onScreenOrder&&
       sponsor.responsive&&sponsor.format==='auto'&&sponsor.manualCount===5,JSON.stringify(sponsor));
+    const browserAds=await page.evaluate(()=>({
+      placements:document.querySelectorAll('[data-browser-banner]').length,
+      engines:document.querySelectorAll('script[src*="googlesyndication.com/pagead"],script[src^="/ads-init.js"]').length,
+      requestsBeforeConsent:document.querySelectorAll('[data-browser-banner] iframe').length,
+      visibleLegacy:[...document.querySelectorAll('.premium-ad-frame')].filter(el=>el.getClientRects().length>0).length
+    }));
+    record('Single browser placement waits for consent '+device.name,
+      browserAds.placements===1&&browserAds.engines===0&&browserAds.visibleLegacy===0&&browserAds.requestsBeforeConsent===0,JSON.stringify(browserAds));
     // Three bespoke, micro-sized intelligence effects, never a whole header
     // animation. Touch devices receive one-pass text glint with the same sparks.
     const aiEffects=await page.evaluate(()=>{

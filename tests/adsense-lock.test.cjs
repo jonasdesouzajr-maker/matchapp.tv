@@ -68,11 +68,14 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 `;
 
-test('AdSense publisher, engine and exact manual inventory are immutable',()=>{
+test('browser provider is exclusive and the five legacy layout anchors stay inert',()=>{
   const html=read('index.html');
-  const engine='<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+CLIENT+'" crossorigin="anonymous"></script>';
-  assert.equal((html.match(/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=/g)||[]).length,1);
-  assert.ok(html.includes(engine),'AdSense engine/client changed');
+  for (const file of ['index.html','events-archive.html','tools/build-global-events.js']) {
+    const source=read(file);
+    assert.doesNotMatch(source, /(?:src|href)="[^"]*(?:googlesyndication|ads-init\.js)/);
+    assert.equal((source.match(/<aside data-browser-banner hidden>/g)||[]).length,1);
+    assert.equal((source.match(/src="\/browser-banner\.js/g)||[]).length,1);
+  }
   const units=[...html.matchAll(/<ins class="adsbygoogle"[^>]*><\/ins>/g)].map(m=>m[0]);
   assert.deepEqual(units,EXPECTED_UNITS,'manual AdSense inventory/configuration drifted');
   assert.equal((html.match(new RegExp('data-ad-slot="'+SLOT+'"','g'))||[]).length,5);
@@ -128,10 +131,11 @@ test('Match Together desktop AdSense canvas dimensions are locked',()=>{
   assert.match(css,/MATCH TOGETHER DESKTOP ADSENSE CANVAS[\s\S]*@media\(min-width:1180px\)[\s\S]*\.ad-banner-container\.ma-together-ad\{[\s\S]*align-items:stretch!important;[\s\S]*width:100%!important;[\s\S]*min-height:148px!important;[\s\S]*margin:12px 0 18px!important;[\s\S]*padding:8px 10px 10px!important;[\s\S]*overflow:visible!important;[\s\S]*\.ad-banner-container\.ma-together-ad ins\.adsbygoogle\{[\s\S]*width:100%!important;[\s\S]*min-height:120px!important;[\s\S]*height:auto!important;[\s\S]*align-self:stretch!important;/);
 });
 
-test('repository instructions keep Auto ads on and forbid automated AdSense rewrites',()=>{
-  const agents=read('AGENTS.md');
-  assert.match(agents,/ABSOLUTE ADSENSE IMMUTABILITY LOCK — OWNER-ONLY/);
-  assert.match(agents,/Auto ads remain ON/);
-  assert.match(agents,/Do not weaken the guard/);
-  assert.match(agents,/Only the owner can unlock it/);
+test('website advertising requires the approved adult-filtered banner formats',()=>{
+  const code=read('browser-banner.js');
+  assert.match(code,/68e9ac19651daed7b897389328f76cef/);
+  assert.match(code,/7effbfde174b1397158b2c22b58ff883/);
+  assert.equal((code.match(/key: '[a-f0-9]{32}'/g)||[]).length,2);
+  assert.doesNotMatch(code,/allow-top-navigation|allow-same-origin|window\.open\(/);
+  assert.equal(read('ads.txt').trim(),'OWNERDOMAIN=matchapp.tv');
 });

@@ -31,7 +31,7 @@
     <script id="ma-review-ad-visibility-20261121">
     // Only the live document may manage the review-stage layout.
     document.documentElement.classList.add('ads-empty');
-    // Existing review-stage ad hosts remain in the markup for future approval.
+    // Legacy Home layout anchors remain inert after the browser provider change.
     // Inline important rules override legacy layout CSS without polling.
     (function () {
       function collapseReviewAds() {
@@ -104,7 +104,6 @@
     <link rel="dns-prefetch" href="https://api.tvmaze.com">
     <link rel="dns-prefetch" href="https://is1-ssl.mzstatic.com">
     <link rel="dns-prefetch" href="https://static.tvmaze.com">
-    <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
     <title>MatchApp Ai — What to Watch Tonight &amp; Where to Stream</title>
@@ -112,7 +111,6 @@
     <meta name="keywords" content="what to watch tonight, where to watch, where to stream, what to stream tonight, find what to watch now, AI entertainment discovery guide, latest streaming releases, movie recommendations, TV show recommendations, AI movie recommendations, movies by mood, TV shows by mood, Netflix recommendations, Netflix top 10, new on Netflix, streaming guide, Match Together, what to watch together, date night movies, anime recommendations, K-drama recommendations, where to watch anime, vertical micro-drama recommendations, AI magazine recommendations, cinema showtimes, streaming watchlist, listen to Spotify, listen to Apple Music, o que assistir hoje, onde assistir, filmes em alta Netflix Brasil, séries em alta Netflix Brasil, recomendações de filmes por humor, MatchApp Ai Android app, download MatchApp Ai Google Play, official MatchApp Android, movie matching app Android, AI entertainment app Google Play, best what to watch Android app, MatchApp Ai Play Store">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="MatchApp Ai">
-    <meta name="google-adsense-account" content="ca-pub-9541435081010948">
     <link rel="canonical" href="https://matchapp.tv/">
 <link rel="alternate" hreflang="en" href="https://matchapp.tv/">
 <link rel="alternate" hreflang="en-AU" href="https://matchapp.tv/au/">
@@ -203,8 +201,8 @@
     <script defer src="/ambient.js?v=188"></script>
 
     <!-- GOOGLE ANALYTICS (GTAG) -->
-<!-- GOOGLE ADSENSE SCRIPT ENGINE -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9541435081010948" crossorigin="anonymous"></script>
+<!-- Browser advertising -->
+    <link rel="stylesheet" href="/browser-banner.css?v=20261201">
 
 <!-- TYPEFACES
          Outfit for display, Inter for body. The reasoning, since it is not
@@ -3322,6 +3320,7 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
 </section>
 </div>
     </main>
+<aside data-browser-banner hidden></aside>
 <script>window.MatchCinemaShell?.prepareContent();</script>
 
     <!-- ============================================= -->
@@ -4176,7 +4175,7 @@ document.addEventListener('click',function(event){
     <script defer src="/jonas/floating-voice-20261010-v5.js?v=20261011-live2&amp;voicepair=20261014-1"></script>
 <script src="/passkeys.js?v=187&amp;dialogs=20261020-1&amp;errors=20261027-2&amp;locale71=1"></script>
 <script src="/app-updates.js?v=20260927-mobilefresh1&amp;installfix=20260930-1&amp;brand=20261001-canonicalai1&amp;androidqa=20261021-1&amp;locale71=1"></script>
-<script defer src="/ads-init.js?v=20261002-bodyunit1"></script>
+<script defer src="/browser-banner.js?v=20261201"></script>
 <script src="/global-events.js?v=20260924-event4"></script><script defer src="/international-day.js?v=20261021-day-i18n&amp;locale71=1"></script>
 <script src="/title-captions.js?v=20260921-ui2&amp;auth=20260926-emailsingle1&amp;posters=20261020-1&amp;accountphoto=20261020-1&amp;registry=20261026-1&amp;locale71=1"></script><script defer src="/gold-sheen.js?v=20260921-ui2"></script><script src="/daily-checkin.js?v=20260927-bubble1&amp;coach=20261024-1&amp;approvedlogo=20261014"></script>
 <script defer src="/onboarding-tour-locales-20261010.js?locale71=1"></script>

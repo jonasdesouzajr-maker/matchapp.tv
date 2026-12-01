@@ -7,17 +7,17 @@ const {JSDOM}=require('jsdom');
 const vm=require('node:vm');
 const root=path.join(__dirname,'..');
 
-test('both public privacy policies expose personalization opt-outs and the existing consent-withdrawal route without JavaScript',()=>{
- for(const [file,lang,previousVisits] of [
-  ['privacy.html','en',/previous visits to MatchApp and other websites/],
-  ['privacidade.html','pt-BR',/visitas anteriores ao MatchApp e a outros sites/]
+test('both public privacy policies link the banner provider and its consent controls without JavaScript',()=>{
+ for(const [file,lang] of [
+  ['privacy.html','en'],
+  ['privacidade.html','pt-BR']
  ]){
   const dom=new JSDOM(fs.readFileSync(path.join(root,file),'utf8'));
   try{
    const d=dom.window.document;
    assert.equal(d.documentElement.lang,lang);
-   assert.match(d.body.textContent,previousVisits);
-   for(const href of ['https://www.google.com/settings/ads','https://optout.aboutads.info/','/?privacy=choices']){
+   assert.match(d.body.textContent,/Adsterra/);
+   for(const href of ['https://adsterra.com/privacy-policy/','/cookies.html#adsterra-preferences','/?privacy=choices']){
     const link=d.querySelector(`a[href="${href}"]`);
     assert.ok(link,file+' lacks '+href);
     assert.ok(link.textContent.trim());
@@ -31,9 +31,9 @@ test('the cookie explanation offers third-party choices and keeps unavailable co
  const dom=new JSDOM(fs.readFileSync(path.join(root,'cookies.html'),'utf8'));
  try{
   const d=dom.window.document;
-  assert.ok(d.querySelector('a[href="https://optout.aboutads.info/"]'));
+  assert.ok(d.querySelector('a[href="https://adsterra.com/privacy-policy/"]'));
   assert.ok(d.querySelector('a[href="/?privacy=choices"]'));
-  assert.match(d.body.textContent,/does not cover every vendor/);
+  assert.ok(d.getElementById('adsterra-preferences'));
   assert.match(d.body.textContent,/no change was saved/);
   assert.equal(d.querySelectorAll('ins.adsbygoogle,script[src*="googlesyndication"]').length,0);
  }finally{dom.window.close()}
