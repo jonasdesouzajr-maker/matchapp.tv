@@ -79,4 +79,44 @@ html.ma-plain-browser :is(.ma-word-match,.ma-word-app,.ma-word-ai) {
   background: none !important;
 }
 html.ma-plain-browser .ma-word-ai { color: var(--cinema-gold,#ebc575) !important; }
+/* Align the app cards to the same edges and rhythm as the editorial grid. */
+html.ma-plain-browser #ma-explore-games {
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+}
+html.ma-plain-browser #ma-explore-games .explore-game-card {
+  display: grid !important;
+  grid-template-columns: 3rem minmax(0, 1fr) !important;
+  grid-template-rows: auto 1fr !important;
+  align-content: start !important;
+  align-items: start !important;
+  gap: 8px 12px !important;
+  min-width: 0 !important;
+  padding: 16px !important;
+}
+html.ma-plain-browser #ma-explore-games img {
+  grid-row: 1 / 3 !important;
+  width: 3rem !important;
+  height: 3rem !important;
+  border-radius: 8px !important;
+}
+html.ma-plain-browser #ma-explore-games :is(img, h3, p) { margin: 0 !important; }
+html.ma-plain-browser #ma-explore-games h3 {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 4px 8px !important;
+}
+html.ma-plain-browser #ma-explore-games .badge { margin: 0 !important; }
+html.ma-plain-browser .ref-explore-hero { justify-items: center !important; text-align: center !important; }
+html.ma-plain-browser .ref-explore-hero-copy { margin-inline: auto !important; }
+html.ma-plain-browser .ref-explore-hero :is(.hub-title,.hub-lede,.ref-explore-primary) { margin-inline: auto !important; }
+@media (max-width: 640px) {
+  html.ma-plain-browser #ma-explore-games { grid-template-columns: minmax(0,1fr) !important; }
+}
 }

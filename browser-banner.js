@@ -3,7 +3,7 @@
   'use strict';
   const host = document.querySelector('[data-browser-banner]');
   if (!host || window.top !== window || location.origin !== 'https://matchapp.tv' ||
-      !['/', '/index.html', '/events-archive.html'].includes(location.pathname)) return;
+      !['/', '/index.html', '/explore.html', '/events-archive.html'].includes(location.pathname)) return;
 
   const copy = {
     en: 'Advertise with MatchApp Ai', pt: 'Anuncie no MatchApp Ai',

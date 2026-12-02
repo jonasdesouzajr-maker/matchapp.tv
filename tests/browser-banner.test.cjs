@@ -60,3 +60,14 @@ for(const url of ['https://matchapp.tv/kids/','https://matchapp.tv/profile/profi
     approach();assert.equal(host.children.length,0);
   });
 }
+
+test('Home, Explore and Events ship a single working sponsorship link at their editorial breaks', t => {
+  for (const [file,pathname] of [['index.html','/'],['explore.html','/explore.html'],['events-archive.html','/events-archive.html']]) {
+    const dom = new JSDOM(fs.readFileSync(file,'utf8'));
+    assert.equal(dom.window.document.querySelectorAll('[data-browser-banner]').length,1,file);
+    assert.equal(dom.window.document.querySelectorAll('script[src^="/browser-banner.js"]').length,1,file);
+    dom.window.close();
+    const {host} = fixture(t,{url:'https://matchapp.tv'+pathname});
+    assert.equal(host.querySelector('a').href,'https://matchapp.tv/sponsor/');
+  }
+});
