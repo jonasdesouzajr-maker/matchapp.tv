@@ -119,4 +119,9 @@ html.ma-plain-browser .ref-explore-hero :is(.hub-title,.hub-lede,.ref-explore-pr
 @media (max-width: 640px) {
   html.ma-plain-browser #ma-explore-games { grid-template-columns: minmax(0,1fr) !important; }
 }
+html.ma-plain-browser body.page-home .container > [data-browser-banner] {
+  width: calc(100% - 24px) !important;
+  max-width: 56rem !important;
+  margin: 0 auto !important;
+}
 }
