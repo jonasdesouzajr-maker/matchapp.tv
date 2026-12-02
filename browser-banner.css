@@ -1,17 +1,46 @@
 [data-browser-banner] {
   box-sizing: border-box;
-  width: min(100%, 48rem);
-  margin: 1rem auto;
-  border-block: 1px solid var(--cinema-line, #66583e);
-  text-align: center;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  align-items: center;
+  width: min(100%, 56rem);
+  margin: 12px auto;
+  padding: 8px 16px;
+  gap: 2px 16px;
+  border: 1px solid #736447;
+  border-inline-start: 4px solid #e7c472;
+  border-radius: 10px;
+  background: #211e1a;
+  color: #faf6ed;
 }
 [data-browser-banner][hidden] { display: none !important; }
-[data-browser-banner] a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding-inline: 1rem;
-  color: var(--cinema-text, #f4f0e9);
-  text-decoration: underline;
-  text-underline-offset: .2em;
+[data-browser-banner] .browser-ad-label {
+  grid-column: 1 / -1;
+  color: #e2cfab;
+  font: 650 0.72rem/1.25 system-ui,sans-serif;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+[data-browser-banner] a { color: inherit; min-width: 0; }
+[data-browser-banner] .browser-ad-main {
+  display: flex; align-items: center; gap: 12px;
+  min-height: 48px; text-decoration: none;
+}
+[data-browser-banner] .browser-ad-main img {
+  width: 44px; height: 44px; border-radius: 8px; object-fit: contain;
+}
+[data-browser-banner] .browser-ad-main strong { font: 700 1rem/1.25 system-ui,sans-serif; }
+[data-browser-banner] .browser-ad-action {
+  margin-inline-start: auto; color: #f5d488;
+  font: 700 .88rem/1.3 system-ui,sans-serif; white-space: nowrap;
+}
+[data-browser-banner] .browser-ad-sponsor {
+  display: inline-flex; align-items: center; min-height: 44px;
+  padding-inline-start: 12px; border-inline-start: 1px solid #655d4b;
+  font: 500 .82rem/1.3 system-ui,sans-serif; text-underline-offset: .18em;
+}
+[data-browser-banner] .browser-ad-main:last-child { grid-column: 1 / -1; }
+@media(max-width: 600px) {
+  [data-browser-banner] { grid-template-columns: minmax(0,1fr); padding-inline: 12px; gap: 0; }
+  [data-browser-banner] .browser-ad-sponsor { justify-self: start; border: 0; padding: 0; }
 }

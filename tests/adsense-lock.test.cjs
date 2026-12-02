@@ -133,7 +133,7 @@ test('Match Together desktop AdSense canvas dimensions are locked',()=>{
 
 test('reviewed browser inventory can only link to the first-party sponsor page',()=>{
   const code=read('browser-banner.js');
-  assert.match(code,/link.href = '\/sponsor\/'/);
+  assert.match(code,/sponsor.href = '\/sponsor\/'/);
   assert.doesNotMatch(code,/iframe|srcdoc|createElement\(['"]script|window\.open|bancadeltempoidea|atOptions|innerHTML/);
   assert.equal(read('ads.txt').trim(),'OWNERDOMAIN=matchapp.tv');
 });

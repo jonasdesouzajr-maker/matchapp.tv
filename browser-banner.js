@@ -1,4 +1,4 @@
-/* Only publisher-authored text and a first-party destination can enter this slot. */
+/* All promotion copy, artwork and destinations are reviewed with the site release. */
 (() => {
   'use strict';
   const host = document.querySelector('[data-browser-banner]');
@@ -13,6 +13,11 @@
     ar: 'أعلن على MatchApp Ai', hi: 'MatchApp Ai पर विज्ञापन दें',
     id: 'Beriklan di MatchApp Ai', ja: 'MatchApp Ai に広告を掲載',
     ko: 'MatchApp Ai에 광고하기', zh: '在 MatchApp Ai 投放广告', 'zh-TW': '在 MatchApp Ai 刊登廣告'
+  };
+  const labels = {
+    en: 'Advertisement', pt: 'Publicidade', es: 'Publicidad', fr: 'Publicité',
+    de: 'Anzeige', it: 'Pubblicità', tr: 'Reklam', ru: 'Реклама', ar: 'إعلان',
+    hi: 'विज्ञापन', id: 'Iklan', ja: '広告', ko: '광고', zh: '广告', 'zh-TW': '廣告'
   };
   function eligible() {
     try {
@@ -38,14 +43,37 @@
     }
     const raw = String(window.MATCH_LANG || localStorage.getItem('match_lang') || document.documentElement.lang || 'en');
     const locale = /^zh-(tw|hant|hk)/i.test(raw) ? 'zh-TW' : raw.toLowerCase().split('-')[0];
-    let link = host.querySelector('a');
-    if (!link) {
-      link = document.createElement('a');
-      link.href = '/sponsor/';
-      host.replaceChildren(link);
+    const language = copy[locale] ? locale : 'en';
+    if (!host.firstElementChild || host.lang !== language) {
+      const house = location.pathname !== '/explore.html';
+      const label = document.createElement('small');
+      label.className = 'browser-ad-label';
+      label.textContent = labels[language];
+      const link = document.createElement('a');
+      link.className = 'browser-ad-main';
+      link.href = house ? 'https://play.google.com/store/apps/details?id=com.jonas.luminamatch' : '/sponsor/';
+      const icon = document.createElement('img');
+      icon.src = house ? '/assets/brand/memoruna-icon.webp' : '/assets/brand/matchapp-ai-mark.svg';
+      icon.width = 48;
+      icon.height = 48;
+      icon.alt = '';
+      const title = document.createElement('strong');
+      title.textContent = house ? 'MEMORUNA' : copy[language];
+      const action = document.createElement('span');
+      action.className = 'browser-ad-action';
+      action.textContent = house ? 'Google Play ↗' : '→';
+      link.append(icon, title, action);
+      host.replaceChildren(label, link);
+      if (house) {
+        const sponsor = document.createElement('a');
+        sponsor.className = 'browser-ad-sponsor';
+        sponsor.href = '/sponsor/';
+        sponsor.textContent = copy[language];
+        host.append(sponsor);
+      }
+      host.lang = language;
+      host.setAttribute('aria-label', label.textContent);
     }
-    link.lang = copy[locale] ? locale : 'en';
-    link.textContent = copy[locale] || copy.en;
     host.hidden = false;
   }
   for (const event of ['storage', 'pageshow']) window.addEventListener(event, refresh);

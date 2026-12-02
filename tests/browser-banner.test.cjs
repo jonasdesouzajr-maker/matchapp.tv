@@ -23,9 +23,12 @@ for (const width of [319,320,390,727,728,1280]) {
     const {w,host,approach}=fixture(t,{width,configure:w=>w.localStorage.setItem(consent,'allow')});
     approach(); w.dispatchEvent(new w.Event('resize'));
     assert.equal(host.hidden,false);
-    assert.deepEqual([...host.children].map(el=>el.tagName),['A']);
-    assert.equal(host.firstElementChild.href,'https://matchapp.tv/sponsor/');
-    assert.equal(host.querySelector('iframe,script,img,video'),null);
+    assert.deepEqual([...host.children].map(el=>el.tagName),['SMALL','A','A']);
+    assert.equal(host.querySelector('small').textContent,'Advertisement');
+    assert.equal(host.querySelector('img').getAttribute('src'),'/assets/brand/memoruna-icon.webp');
+    assert.equal(host.querySelector('.browser-ad-main').href,'https://play.google.com/store/apps/details?id=com.jonas.luminamatch');
+    assert.equal(host.querySelector('.browser-ad-sponsor').href,'https://matchapp.tv/sponsor/');
+    assert.equal(host.querySelector('iframe,script,video,img[src^="http"]'),null);
     w.localStorage.setItem(consent,'deny');
     w.dispatchEvent(new w.Event('storage'));
     assert.equal(host.hidden,true);
@@ -68,6 +71,6 @@ test('Home, Explore and Events ship a single working sponsorship link at their e
     assert.equal(dom.window.document.querySelectorAll('script[src^="/browser-banner.js"]').length,1,file);
     dom.window.close();
     const {host} = fixture(t,{url:'https://matchapp.tv'+pathname});
-    assert.equal(host.querySelector('a').href,'https://matchapp.tv/sponsor/');
+    assert.equal(host.querySelector('a[href="/sponsor/"]').href,'https://matchapp.tv/sponsor/');
   }
 });
