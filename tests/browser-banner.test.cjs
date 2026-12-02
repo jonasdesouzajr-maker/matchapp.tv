@@ -32,9 +32,12 @@ for (const [width, expected] of [[319,null],[320,320],[390,320],[727,320],[728,7
     const expectedUrl = expected === 320
       ? 'https://bancadeltempoidea.org/22/68e9ac19651daed7b897389328f76cef'
       : 'https://bancadeltempoidea.org/22/7effbfde174b1397158b2c22b58ff883';
-    const scripts = JSDOM.fragment(frame.srcdoc).querySelectorAll('script[src]');
+    const prefix = 'data:text/html;charset=utf-8,';
+    assert.ok(frame.src.startsWith(prefix));
+    assert.equal(frame.hasAttribute('srcdoc'),false);
+    const scripts = JSDOM.fragment(decodeURIComponent(frame.src.slice(prefix.length))).querySelectorAll('script[src]');
     assert.deepEqual(Array.from(scripts, tag => tag.getAttribute('src')), [expectedUrl]);
-    assert.doesNotMatch(frame.sandbox?.value || frame.getAttribute('sandbox'),/allow-same-origin|allow-top-navigation/);
+    assert.equal(frame.getAttribute('sandbox'),'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');
     w.localStorage.setItem(consent,'deny');
     w.dispatchEvent(new w.Event('storage'));
     assert.equal(host.querySelector('iframe'),null);

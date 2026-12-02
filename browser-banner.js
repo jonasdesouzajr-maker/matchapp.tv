@@ -134,14 +134,16 @@
     frame.width = unit.width;
     frame.height = unit.height;
     frame.referrerPolicy = 'strict-origin';
-    frame.setAttribute('sandbox', 'allow-scripts allow-popups allow-popups-to-escape-sandbox');
-    // The publisher snippet runs in an opaque frame with no access to MatchApp data.
+    frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');
+    // A data URL creates a unique opaque origin. The provider may write its own blank
+    // child frame while the browser blocks access to MatchApp DOM, cookies and storage.
     // Report a loaded creative or collapse the slot when the provider is blocked.
     const src = 'https://bancadeltempoidea.org/22/' + unit.key;
-    frame.srcdoc = '<!doctype html><meta name="referrer" content="strict-origin"><style>body{margin:0;overflow:hidden}</style><body>' +
+    const markup = '<!doctype html><meta name="referrer" content="strict-origin"><style>body{margin:0;overflow:hidden}</style><body>' +
       '<script>window.atOptions=' + JSON.stringify({...unit, format:'iframe', params:{}}) +
       ';(' + watchCreative.toString() + ')();<\/script>' +
       '<script data-cfasync="false" src="' + src + '"><\/script>';
+    frame.src = 'data:text/html;charset=utf-8,' + encodeURIComponent(markup);
     creative = frame;
     requested = true;
     panel.append(label, frame);

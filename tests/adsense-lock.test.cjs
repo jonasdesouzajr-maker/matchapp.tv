@@ -136,6 +136,7 @@ test('website advertising requires the approved adult-filtered banner formats',(
   assert.match(code,/68e9ac19651daed7b897389328f76cef/);
   assert.match(code,/7effbfde174b1397158b2c22b58ff883/);
   assert.equal((code.match(/key: '[a-f0-9]{32}'/g)||[]).length,2);
-  assert.doesNotMatch(code,/allow-top-navigation|allow-same-origin|window\.open\(/);
+  assert.match(code,/frame\.src = 'data:text\/html;charset=utf-8,' \+ encodeURIComponent\(markup\)/);
+  assert.doesNotMatch(code,/frame\.srcdoc\s*=|allow-top-navigation|window\.open\(/);
   assert.equal(read('ads.txt').trim(),'OWNERDOMAIN=matchapp.tv');
 });
