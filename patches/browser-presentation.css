@@ -124,4 +124,16 @@ html.ma-plain-browser body.page-home .container > [data-browser-banner] {
   max-width: 56rem !important;
   margin: 0 auto !important;
 }
+/* The keyboard lifts the fixed chat panel out of document flow. Keep its
+   parent above the following editorial content while the keyboard is open. */
+html.ma-plain-browser body.ai-chat-page main.wrap:has(.discover-head[data-keyboard="true"]) {
+  position: relative !important;
+  z-index: 50 !important;
+}
+html.ma-plain-browser body.ai-chat-page:has(.discover-head[data-keyboard="true"]) .ma-discover-editorial {
+  visibility: hidden !important;
+}
+html.ma-plain-browser body.ai-chat-page :is(.discover-head,.ma-discover-editorial,.editorial-columns article) {
+  background: var(--cinema-panel,#202127) !important;
+}
 }
