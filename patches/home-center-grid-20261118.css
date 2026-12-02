@@ -88,7 +88,7 @@
     width: max-content !important;
     gap: 6px !important;
   }
-  /* Home only. Explore still links to Lumina Match and Reels Forge. */
+  /* Home only. Explore links to MEMORUNA and Reels Forge. */
   html.ma-reference body.page-home #lm-launch-grid#lm-launch-grid.lm-launch-grid,
   html.ma-reference body.page-home #lm-launch-grid#lm-launch-grid #lm-launch#lm-launch.lm-launch {
     display: none !important;

@@ -184,3 +184,18 @@ test('store click stops further reminders in the shared tab session',()=>{
   assert.equal(JSON.parse(f.window.sessionStorage.getItem('matchapp_play_bubble_session_v1')).stopped,true);
   f.dom.window.close();
 });
+
+test('the smartphone invitation joins the fixed header and has a single loader per page', () => {
+  const f=fixture({url:'https://matchapp.tv/explore.html'});
+  const header=f.window.document.createElement('header');
+  header.id='ma-reference-header';
+  f.window.document.body.prepend(header);
+  f.advance(11000);
+  assert.equal(f.prompt().parentElement,header);
+  assert.match(f.prompt().textContent,/better in the app/);
+  f.close();
+  assert.equal(header.children.length,0);
+  const loader=fs.readFileSync(path.join(__dirname,'..','patches','jonas-adult-page.js'),'utf8');
+  assert.doesNotMatch(loader,/play-prompt-fix-20261118/);
+  f.dom.window.close();
+});

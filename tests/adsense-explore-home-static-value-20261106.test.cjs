@@ -13,7 +13,7 @@ test('Explore ships a static how-to guide for existing destinations', () => {
   const guide = dom.window.document.querySelector('.ma-explore-static-guide');
   assert.ok(guide);
   const hrefs = [...guide.querySelectorAll('a')].map(a => a.getAttribute('href'));
-  for (const needed of ['/', '/ebooks/#ebook-matcher-root', '/cooking/', '/news/', '/events-archive.html', '/music.html', '/discover.html', '/how-it-works.html', '/guides/choose-what-to-watch/', '/tech/', '/lumina-match/']) {
+  for (const needed of ['/', '/ebooks/#ebook-matcher-root', '/cooking/', '/news/', '/events-archive.html', '/music.html', '/discover.html', '/how-it-works.html', '/guides/choose-what-to-watch/', '/tech/', 'https://play.google.com/store/apps/details?id=com.jonas.luminamatch']) {
     assert.ok(hrefs.includes(needed), needed);
   }
   assert.ok(dom.window.document.getElementById('explore-topics'));

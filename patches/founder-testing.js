@@ -11,7 +11,7 @@
   const button = document.getElementById('tester-send');
   let language = 'en';
   const trustedOptIn = Object.freeze({
-    lumina: 'https://play.google.com/apps/testing/com.jonas.luminamatch',
+
     reelforge: 'https://play.google.com/apps/testing/com.reelforge.cinemaclash'
   });
 

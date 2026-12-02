@@ -214,7 +214,8 @@ async function aiQuestion(page,question,expected,label){
         primary.every(href=>destinations.primary.includes(href))&&secondary.every(href=>destinations.secondary.includes(href))&&
         destinations.secondary.some(href=>/^\/trending\/us\/2026-11-05\/(?:(?:pt-br|es|fr|de|it|tr|ru|ar|hi|id|ja|ko|zh|zh-tw)\/)?$/.test(href))&&
         destinations.secondary.some(href=>/^\/trending\/2026-11-12\/(?:(?:pt-br|es|fr|de|it|tr|ru|ar|hi|id|ja|ko|zh|zh-tw)\/)?$/.test(href))&&
-        ['lumina-match','tech','catalog-trails'].every(section=>destinations.secondary.some(href=>
+        destinations.secondary.includes('https://play.google.com/store/apps/details?id=com.jonas.luminamatch')&&
+        ['tech','catalog-trails'].every(section=>destinations.secondary.some(href=>
           new RegExp('^/'+section+'/(?:(?:pt-br|es|fr|de|it|tr|ru|ar|hi|id|ja|ko|zh)/)?$').test(href))),
         JSON.stringify({...destinations,path:new URL(page.url()).pathname}));
     }catch(error){
@@ -278,7 +279,8 @@ async function aiQuestion(page,question,expected,label){
         label:brand?.getAttribute('aria-label')||'',ai:ai?.textContent||'',
         tv:!!brand?.querySelector('.ma-tv'),detached:!!brand?.querySelector('.ma-ai-brand-button'),
         logo:(()=>{const icon=brand?.querySelector('.ma-brand-orb');if(!icon)return false;const source=new URL(icon.src,location.href);return source.origin===location.origin&&(source.pathname==='/assets/brand/matchapp-ai-mark.svg'||source.pathname==='/assets/brand/matchapp-icon-approved.png'||(source.pathname==='/assets/brand/matchapp-official-icon-512.webp'&&icon.getAttribute('data-matchapp-canonical-logo')==='1'));})(),
-        gradient:!!ai&&getComputedStyle(ai).backgroundImage.includes('linear-gradient'),
+        visibleInk:!!ai && getComputedStyle(ai).backgroundImage === 'none' &&
+          !['transparent','rgba(0, 0, 0, 0)'].includes(getComputedStyle(ai).webkitTextFillColor),
         weight:name?getComputedStyle(name.querySelector('.ma-wordmark')).fontWeight:'0',
         textInside:!!rect&&!!box&&rect.right<=box.right+3&&rect.left>=box.left-3,
         width:rect?.width||0
@@ -286,7 +288,7 @@ async function aiQuestion(page,question,expected,label){
     });
     record('original integrated MatchApp Ai brand '+device.name,
       identity.label==='MatchApp Ai'&&identity.ai==='Ai'&&!identity.tv&&!identity.detached&&
-      identity.logo&&identity.gradient&&identity.textInside&&Number(identity.weight)>=800,
+      identity.logo&&identity.visibleInk&&identity.textInside&&Number(identity.weight)>=800,
       JSON.stringify(identity));
     if(device.name==='desktop'){
       await page.evaluate(()=>{if(typeof window.setLanguage!=='function')throw Error('Language switch unavailable');window.setLanguage('pt-BR')});
@@ -332,21 +334,12 @@ async function aiQuestion(page,question,expected,label){
       requestsBeforeConsent:document.querySelectorAll('[data-browser-banner] iframe').length,
       visibleLegacy:[...document.querySelectorAll('.premium-ad-frame')].filter(el=>el.getClientRects().length>0).length
     }));
-    record('Single browser placement waits for consent '+device.name,
+    record('Single first-party browser placement '+device.name,
       browserAds.placements===1&&browserAds.engines===0&&browserAds.visibleLegacy===0&&browserAds.requestsBeforeConsent===0,JSON.stringify(browserAds));
-    // Three bespoke, micro-sized intelligence effects, never a whole header
-    // animation. Touch devices receive one-pass text glint with the same sparks.
-    const aiEffects=await page.evaluate(()=>{
-      const ai=document.querySelector('#mh-topbox [data-ma-brand-ai]');
-      if(!ai)return {};
-      return {text:getComputedStyle(ai).animationName,
-       mote:getComputedStyle(ai,'::before').animationName,
-       star:getComputedStyle(ai,'::after').animationName};
-    });
-    record('subtle native CSS Ai signature '+device.name,
-      /maAiIntelligenceGlint|maSignatureWordmarkGlint/.test(aiEffects.text||'')&&
-      /maAiSignalMote/.test(aiEffects.mote||'')&&
-      /maAiSignatureStar/.test(aiEffects.star||''),JSON.stringify(aiEffects));
+    const signature=await page.locator('#mh-topbox [data-ma-brand-ai]').first().evaluate(ai=>
+      [null,'::before','::after'].map(pseudo=>getComputedStyle(ai,pseudo).animationName));
+    record('Static browser signature '+device.name,
+      signature.every(name=>name==='none'),JSON.stringify(signature));
     if(device.name==='desktop'){
       const still=await browser.newContext({viewport:{width:1280,height:800},reducedMotion:'reduce'});
       try{

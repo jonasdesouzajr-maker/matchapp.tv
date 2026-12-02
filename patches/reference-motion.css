@@ -1,6 +1,6 @@
 /* MatchApp motion language: quiet arrival, glass depth and deliberate responses.
    The app's controls/state remain owned by their existing implementations. */
-@view-transition {navigation:auto;}
+
 @layer ma-reference {
  html.ma-reference {--cinema-ease:cubic-bezier(.22,.8,.22,1);--cinema-fast:160ms;--cinema-fold:320ms;}
  html.ma-reference :is(button,.gold-btn,.hub-action,.ma-cinema-hero-action,.ref-explore-primary,.ma-cinema-dock a,.crit-toggle,.ma-cinema-tools>summary,.ref-explore-tools>summary) {

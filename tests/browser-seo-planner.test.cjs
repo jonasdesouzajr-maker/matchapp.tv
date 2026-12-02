@@ -15,10 +15,10 @@ test('Home exposes existing planner and memory-game guides before scripts and lo
     const section = document.getElementById('home-discovery-tools');
     assert.ok(section && !section.hidden && !section.closest('[hidden],[aria-hidden="true"]'));
     const links = [...section.querySelectorAll('a[href]')];
-    assert.deepEqual(links.map(a => a.getAttribute('href')), ['/watch-night/', '/pt-br/noite-de-filme/', '/lumina-match/']);
+    assert.deepEqual(links.map(a => a.getAttribute('href')), ['/watch-night/', '/pt-br/noite-de-filme/', 'https://play.google.com/store/apps/details?id=com.jonas.luminamatch']);
     for (const link of links) {
       assert.ok(link.textContent.trim());
-      assert.ok(fs.existsSync(path.join(root, link.getAttribute('href'), 'index.html')));
+      if (link.getAttribute('href').startsWith('/')) assert.ok(fs.existsSync(path.join(root, link.getAttribute('href'), 'index.html')));
     }
     assert.equal(links[0].hreflang, 'en');
     assert.equal(links[1].hreflang, 'pt-BR');
@@ -28,11 +28,11 @@ test('Home exposes existing planner and memory-game guides before scripts and lo
       dom.window.setLanguage(language);
       assert.equal(document.documentElement.lang, language);
       const text = section.textContent.replace(/\s+/g, ' ').trim();
-      assert.ok(text.includes('Lumina Match'));
+      assert.ok(text.includes('MEMORUNA'));
       assert.ok(!authored.has(text), 'Each supported language has authored tool guidance');
       authored.set(text, language);
       assert.equal(section.querySelector('nav').getAttribute('aria-label'), section.querySelector('h3').textContent);
-      assert.deepEqual(links.map(a => a.getAttribute('href')), ['/watch-night/', '/pt-br/noite-de-filme/', '/lumina-match/']);
+      assert.deepEqual(links.map(a => a.getAttribute('href')), ['/watch-night/', '/pt-br/noite-de-filme/', 'https://play.google.com/store/apps/details?id=com.jonas.luminamatch']);
     }
   } finally { dom.window.close(); }
 });

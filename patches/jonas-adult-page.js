@@ -2,8 +2,32 @@
 if (window.top === window && !window.MatchAppFx &&
     !/MatchApp(?:TV|Ai(?:Kids)?)Android\/|\bwv\b/i.test(navigator.userAgent)) {
   document.documentElement.classList.add('ma-browser-gutters');
+  if (!/^\/(kids|oauth|private-voice|android-studio|lumina-match|lumina-pair|lumina-par)(\/|$)/.test(location.pathname)) {
+    document.documentElement.classList.add('ma-plain-browser');
+    if (!document.getElementById('ma-browser-presentation')) {
+      const sheet = document.createElement('link');
+      sheet.id = 'ma-browser-presentation';
+      sheet.rel = 'stylesheet';
+      sheet.href = '/patches/browser-presentation.css?v=20261202';
+      document.head.prepend(sheet);
+    }
+  }
 
 }
+// Both phone entry points use the same headline as they move between pages.
+window.MatchAppPlayHeadline = function(locale) {
+  const copy = {
+    en:'MatchApp is better in the app', pt:'O MatchApp é melhor no app',
+    es:'MatchApp es mejor en la app', fr:'MatchApp est encore mieux dans l’appli',
+    de:'MatchApp ist in der App besser', it:'MatchApp è meglio nell’app',
+    tr:'MatchApp uygulamada daha iyi', ru:'В приложении MatchApp удобнее',
+    ar:'تجربة MatchApp أفضل في التطبيق', hi:'ऐप में MatchApp और बेहतर है',
+    id:'MatchApp lebih seru di aplikasi', ja:'MatchApp はアプリでもっと快適',
+    ko:'앱에서 더 편리한 MatchApp', zh:'MatchApp 应用体验更佳', 'zh-TW':'MatchApp 應用程式體驗更佳'
+  };
+  const lang = String(locale || 'en').toLowerCase();
+  return copy[/^zh-(tw|hant|hk)/.test(lang) ? 'zh-TW' : lang.split('-')[0]] || copy.en;
+};
 /* One persistent adult companion; Home and native Android retain their existing owner. */
 (function(){
  'use strict';
@@ -61,7 +85,7 @@ if (window.top === window && !window.MatchAppFx &&
   load('ma-layout-force', '/patches/layout-force-20261117.css?v=1', true);
   load('ma-cwv', '/patches/cwv-optimize-20261117.js?v=1', false);
   load('ma-click', '/patches/click-response-20261117.js?v=1', false);
-  load('ma-bubble', '/patches/android-download-bubble-20261117.js?v=20261123-smart2&phone=20261130-sticky1', false);
+  load('ma-bubble', '/patches/android-download-bubble-20261117.js?v=20261123-smart2&phone=20261130-sticky1&header=20261202', false);
   if (/\/discover\.html$/i.test(location.pathname)) {
     load('ma-noindex', '/patches/discover-query-noindex-20261117.js?v=1', false);
   }
@@ -387,7 +411,7 @@ if (window.top === window && !window.MatchAppFx &&
     l.href='/patches/compact-fix-20261118.css?v=1';
     (document.head||document.documentElement).appendChild(l);
   }
-  if (!document.getElementById('ma-force-posters')) {
+  if (!document.documentElement.classList.contains('ma-plain-browser') && !document.getElementById('ma-force-posters')) {
     var s=document.createElement('script');
     s.id='ma-force-posters';
     s.src='/patches/real-posters-force-20261118.js?v=1';
@@ -396,7 +420,7 @@ if (window.top === window && !window.MatchAppFx &&
   }
 })();
 
-/* Corrected Play prompt. */
+/* Hide the retired Friday panel. The browser install offer owns the Play prompt. */
 (function(){
   if (/^\/(kids|private-voice|oauth)(\/|$)|^\/(callback|confirm)\.html$/.test(location.pathname)) return;
   if (!document.getElementById('ma-hide-friday')) {
@@ -406,13 +430,7 @@ if (window.top === window && !window.MatchAppFx &&
     l.href='/patches/hide-friday-20261118.css?v=1';
     (document.head||document.documentElement).appendChild(l);
   }
-  if (!document.getElementById('ma-play-fix')) {
-    var s=document.createElement('script');
-    s.id='ma-play-fix';
-    s.src='/patches/play-prompt-fix-20261118.js?v=1';
-    s.defer=true;
-    (document.head||document.documentElement).appendChild(s);
-  }
+
 })();
 
 /* Invisible grid. */

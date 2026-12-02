@@ -4,7 +4,7 @@ const translations = require('../data/founder-tester-invites.json');
 const catalog = require('../data/founder-copy.json');
 const {apps} = require('./founder-testing.cjs');
 const artwork = {
-  lumina: {icon: '/reelforge/email/lumina_icon.jpg', shot: '/lumina-match/lumina-gameplay-1200x630.jpg', synopsis: 'luminaIntro'},
+
   reelforge: {icon: '/reelforge/email/reelforge_icon.jpg', shot: '/reelforge/email/reelforge_shot1.jpg', synopsis: 'reelIntro'}
 };
 const escape = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

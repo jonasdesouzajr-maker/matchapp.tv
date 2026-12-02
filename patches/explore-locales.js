@@ -7,91 +7,91 @@ var musicAsk={"en":"Ask Jonas about music","pt-BR":"Pergunte ao Jonas sobre mús
 const discoveryMeta = {
   "en": [
     "What to Watch, Read, Play or Listen To",
-    "Find a movie for two, a K-drama, a book by mood or a podcast for the commute. Explore cooking videos, events, music charts and the Lumina Match memory game.",
+    "Find a movie for two, a K-drama, a book by mood or a podcast for the commute. Explore cooking videos, events, music charts and the MEMORUNA memory game.",
     "Official Music Videos, Spotify and the Billboard Hot 100",
     "Find music videos by artist and song, check the dated Billboard Hot 100 selection, and open the official video or the track on Spotify."
   ],
   "pt-BR": [
     "O que assistir, ler, jogar ou ouvir",
-    "Escolha um filme a dois, um dorama, um livro pelo seu humor ou um podcast para o trajeto. Explore receitas, eventos, música e o jogo da memória Lumina Match.",
+    "Escolha um filme a dois, um dorama, um livro pelo seu humor ou um podcast para o trajeto. Explore receitas, eventos, música e o jogo da memória MEMORUNA.",
     "Clipes oficiais, Spotify e Billboard Hot 100",
     "Encontre clipes por artista e música, consulte a seleção datada da Billboard Hot 100 e abra o vídeo oficial ou a faixa no Spotify."
   ],
   "es": [
     "Qué ver, leer, jugar o escuchar",
-    "Elige una película para dos, un drama coreano, un libro según tu ánimo o un pódcast para el viaje. Descubre recetas, eventos, música y el juego Lumina Match.",
+    "Elige una película para dos, un drama coreano, un libro según tu ánimo o un pódcast para el viaje. Descubre recetas, eventos, música y el juego MEMORUNA.",
     "Vídeos musicales oficiales, Spotify y Billboard Hot 100",
     "Busca vídeos por artista o canción, consulta la selección fechada del Billboard Hot 100 y abre el vídeo oficial o la pista en Spotify."
   ],
   "fr": [
     "Que regarder, lire ou écouter ? À quoi jouer ?",
-    "Choisissez un film à deux, un drama coréen, un livre selon votre humeur ou un podcast pour le trajet. Découvrez recettes, concerts et jeu de mémoire Lumina Match.",
+    "Choisissez un film à deux, un drama coréen, un livre selon votre humeur ou un podcast pour le trajet. Découvrez recettes, concerts et jeu de mémoire MEMORUNA.",
     "Clips officiels, Spotify et Billboard Hot 100",
     "Cherchez un clip par artiste ou chanson, consultez la sélection datée du Billboard Hot 100 et ouvrez le clip officiel ou le titre sur Spotify."
   ],
   "de": [
     "Filme, Bücher, Spiele und Podcasts entdecken",
-    "Finde einen Film für zwei, ein K-Drama, ein Buch nach Stimmung oder einen Podcast für unterwegs. Entdecke Kochvideos, Events, Musik und das Spiel Lumina Match.",
+    "Finde einen Film für zwei, ein K-Drama, ein Buch nach Stimmung oder einen Podcast für unterwegs. Entdecke Kochvideos, Events, Musik und das Spiel MEMORUNA.",
     "Offizielle Musikvideos, Spotify und Billboard Hot 100",
     "Suche nach Interpret oder Song, sieh dir die datierte Auswahl aus den Billboard Hot 100 an und öffne das offizielle Video oder den Song auf Spotify."
   ],
   "it": [
     "Cosa guardare, leggere, ascoltare o giocare",
-    "Scegli un film in due, un drama coreano, un libro per il tuo umore o un podcast per il viaggio. Scopri ricette, eventi, musica e il gioco di memoria Lumina Match.",
+    "Scegli un film in due, un drama coreano, un libro per il tuo umore o un podcast per il viaggio. Scopri ricette, eventi, musica e il gioco di memoria MEMORUNA.",
     "Video musicali ufficiali, Spotify e Billboard Hot 100",
     "Cerca un video per artista o canzone, consulta la selezione datata della Billboard Hot 100 e apri il video ufficiale o il brano su Spotify."
   ],
   "tr": [
     "Ne izlesem, okusam, dinlesem ya da oynasam?",
-    "Birlikte izlenecek film, Kore dizisi, ruh haline uygun kitap veya yol için podcast bul. Yemek videolarını, etkinlikleri, müziği ve Lumina Match oyununu keşfet.",
+    "Birlikte izlenecek film, Kore dizisi, ruh haline uygun kitap veya yol için podcast bul. Yemek videolarını, etkinlikleri, müziği ve MEMORUNA oyununu keşfet.",
     "Resmî müzik videoları, Spotify ve Billboard Hot 100",
     "Sanatçı veya şarkı adına göre klip ara, tarihli Billboard Hot 100 seçkisine göz at ve resmî videoyu ya da parçayı Spotify’da aç."
   ],
   "ru": [
     "Что посмотреть, почитать, послушать и во что поиграть",
-    "Выберите фильм на двоих, дораму, книгу под настроение или подкаст в дорогу. Здесь также есть рецепты, события, музыка и игра на память Lumina Match.",
+    "Выберите фильм на двоих, дораму, книгу под настроение или подкаст в дорогу. Здесь также есть рецепты, события, музыка и игра на память MEMORUNA.",
     "Официальные клипы, Spotify и Billboard Hot 100",
     "Найдите клип по исполнителю или песне, проверьте дату подборки Billboard Hot 100 и откройте официальный клип или трек в Spotify."
   ],
   "ar": [
     "ماذا أشاهد أو أقرأ أو أسمع أو ألعب؟",
-    "اختر فيلماً لشخصين أو دراما كورية أو كتاباً يناسب مزاجك أو بودكاست للطريق. اكتشف وصفات وأحداثاً وموسيقى ولعبة الذاكرة Lumina Match.",
+    "اختر فيلماً لشخصين أو دراما كورية أو كتاباً يناسب مزاجك أو بودكاست للطريق. اكتشف وصفات وأحداثاً وموسيقى ولعبة الذاكرة MEMORUNA.",
     "فيديوهات موسيقية رسمية وSpotify وBillboard Hot 100",
     "ابحث عن مقطع موسيقي باسم الفنان أو الأغنية، وتصفّح اختيارات Billboard Hot 100 المؤرخة، ثم افتح الفيديو الرسمي أو الأغنية على Spotify."
   ],
   "hi": [
     "क्या देखें, पढ़ें, सुनें या खेलें?",
-    "साथ देखने के लिए फ़िल्म, कोरियाई ड्रामा, मूड के अनुसार किताब या सफ़र के लिए पॉडकास्ट चुनें। रेसिपी, इवेंट, संगीत और मेमोरी गेम Lumina Match भी खोजें।",
+    "साथ देखने के लिए फ़िल्म, कोरियाई ड्रामा, मूड के अनुसार किताब या सफ़र के लिए पॉडकास्ट चुनें। रेसिपी, इवेंट, संगीत और मेमोरी गेम MEMORUNA भी खोजें।",
     "आधिकारिक म्यूज़िक वीडियो, Spotify और Billboard Hot 100",
     "कलाकार या गाने के नाम से वीडियो खोजें, तारीख़ के साथ Billboard Hot 100 के चुनिंदा गाने देखें और आधिकारिक वीडियो या Spotify पर ट्रैक खोलें।"
   ],
   "id": [
     "Mau nonton, baca, main, atau dengar apa?",
-    "Pilih film untuk berdua, drama Korea, buku sesuai suasana hati, atau podcast untuk perjalanan. Temukan resep, acara, musik, dan gim memori Lumina Match.",
+    "Pilih film untuk berdua, drama Korea, buku sesuai suasana hati, atau podcast untuk perjalanan. Temukan resep, acara, musik, dan gim memori MEMORUNA.",
     "Video musik resmi, Spotify, dan Billboard Hot 100",
     "Cari video menurut artis atau lagu, periksa pilihan Billboard Hot 100 beserta tanggalnya, lalu buka video resmi atau lagunya di Spotify."
   ],
   "ja": [
     "何を見る？ 何を読む？ 音楽・ポッドキャスト・ゲームも探せる",
-    "二人で見る映画や韓国ドラマ、気分に合う本、通勤中のポッドキャストを探せます。料理動画、イベント、音楽チャート、記憶ゲームの Lumina Match も紹介。",
+    "二人で見る映画や韓国ドラマ、気分に合う本、通勤中のポッドキャストを探せます。料理動画、イベント、音楽チャート、記憶ゲームの MEMORUNA も紹介。",
     "公式ミュージックビデオ・Spotify・Billboard Hot 100",
     "アーティストや曲名から動画を探し、日付付きの Billboard Hot 100 の選曲を確認。公式ミュージックビデオや Spotify の楽曲を開けます。"
   ],
   "ko": [
     "무엇을 보고 읽고 듣고 즐길까?",
-    "둘이 볼 영화, 한국 드라마, 기분에 맞는 책, 출퇴근길 팟캐스트를 찾아보세요. 요리 영상, 행사, 음악 차트, 기억력 게임 Lumina Match도 만날 수 있어요.",
+    "둘이 볼 영화, 한국 드라마, 기분에 맞는 책, 출퇴근길 팟캐스트를 찾아보세요. 요리 영상, 행사, 음악 차트, 기억력 게임 MEMORUNA도 만날 수 있어요.",
     "공식 뮤직비디오, Spotify, Billboard Hot 100",
     "가수나 곡명으로 영상을 찾고 날짜가 표시된 Billboard Hot 100 선곡을 확인하세요. 공식 뮤직비디오 또는 Spotify의 곡을 열 수 있어요."
   ],
   "zh": [
     "看什么、读什么、听什么、玩什么？",
-    "找一部两个人都想看的电影、一部韩剧、一本适合当下心情的书，或一档通勤播客。也可以探索烹饪视频、活动、音乐榜单和 Lumina Match 记忆游戏。",
+    "找一部两个人都想看的电影、一部韩剧、一本适合当下心情的书，或一档通勤播客。也可以探索烹饪视频、活动、音乐榜单和 MEMORUNA 记忆游戏。",
     "官方音乐视频、Spotify 与 Billboard Hot 100",
     "按歌手或歌名查找音乐视频，查看标有日期的 Billboard Hot 100 精选，打开官方音乐视频，或在 Spotify 收听歌曲。"
   ],
   "zh-TW": [
     "看什麼、讀什麼、聽什麼、玩什麼？",
-    "找一部兩個人都想看的電影、一部韓劇、一本適合當下心情的書，或一檔通勤Podcast。也可以探索烹飪影片、活動、音樂榜單和 Lumina Match 記憶遊戲。",
+    "找一部兩個人都想看的電影、一部韓劇、一本適合當下心情的書，或一檔通勤Podcast。也可以探索烹飪影片、活動、音樂榜單和 MEMORUNA 記憶遊戲。",
     "官方音樂影片、Spotify 與 Billboard Hot 100",
     "按歌手或歌名查詢音樂影片，檢視標有日期的 Billboard Hot 100 精選，開啟官方音樂影片，或在 Spotify 收聽歌曲。"
   ]

@@ -419,6 +419,8 @@ function mountHome(){
    const heading=qs('.ma-cinema-section-heading',container);
    if(heading)trending.before(heading);
    after(trending,concierge);
+   const houseAd = qs('[data-browser-banner]', container);
+   if (houseAd) hero.after(houseAd);
  }
  // Presentation-only journey: titles → primary action → dynamic News → feature banners.
  // Existing IDs, handlers, matching state and feature logic are preserved.

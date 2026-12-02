@@ -68,18 +68,6 @@ test('ordinary signup retains its success text and 700 ms profile redirect witho
   }
 });
 
-test('marked Lumina signup with an immediate session closes auth without redirecting or claiming a game save', async t => {
-  const f = fixture(t, {marker:'lumina'}); await f.run();
-  assertSignupRequest(f);
-  assert.equal(f.closed(), 1);
-  assert.equal(f.document.getElementById('main-auth-modal').style.display, 'none');
-  assert.equal(f.window.location.href, 'https://matchapp.tv/');
-  assert.equal(f.timers.length, 0);
-  assert.doesNotMatch(f.message.innerText, /Opening your profile|saved|progress retained/i);
-  assert.equal(f.document.getElementById('lm-dialog').hasAttribute('data-lumina-registration'), true,
-    'The existing game owns its lifecycle and marker');
-});
-
 test('signup without a session keeps email verification guidance and never performs a Lumina handoff', async t => {
   for (const marker of [undefined,'lumina']) {
     const f = fixture(t, {marker,result:{data:{user:{id:'fixture-unverified-player'},session:null},error:null}});

@@ -185,5 +185,5 @@
  }
  if(document.readyState==='complete')loadShareGuard();
  else window.addEventListener('load',loadShareGuard,{once:true});
- scheduleBoot();
+ if(nativeSurface())scheduleBoot();
 })();

@@ -21,6 +21,7 @@
 <link rel="preload" as="image" href="/assets/cinema/home-city-1300.webp" fetchpriority="high" data-cinema-preload="home-hero-compact" media="(max-width: 900px), (max-resolution: 1dppx)">
 <link rel="preconnect" href="https://image.tmdb.org" crossorigin>
 <script src="/android-early-ui-20261011.js?v=20261011-live2"></script>
+<script>if (/^[a-zA-Z0-9_-]{8,64}$/.test(new URLSearchParams(location.search).get("lumina") || "")) location.replace("https://play.google.com/store/apps/details?id=com.jonas.luminamatch");</script>
 <script src="/pro-plan.js?v=20261017-3&amp;billingcopy=20261018-1&amp;cinemasound=20261020-1&amp;locale71=1"></script>
 <script defer src="/growth-core.js?v=20261017-1&amp;locale71=1"></script>
 <script src="/one-match-continuation.js?v=20261029-play-pill-2&amp;locale71=1"></script>
@@ -202,7 +203,7 @@
 
     <!-- GOOGLE ANALYTICS (GTAG) -->
 <!-- Browser advertising -->
-    <link rel="stylesheet" href="/browser-banner.css?v=20261201">
+    <link rel="stylesheet" href="/browser-banner.css?v=20261202-reviewed">
 
 <!-- TYPEFACES
          Outfit for display, Inter for body. The reasoning, since it is not
@@ -1787,7 +1788,7 @@ html body.page-home #mh-topbox .mh-deck>.sound-toggle-btn,html body.page-home #m
 <script defer src="/patches/jonas-premium-enhancer.js?v=20261118-grid1&amp;corner=20261020-1&amp;stellar=20261020-1&amp;headerface=20261020-1"></script>
 <script defer src="/patches/jonas-swipe-velocity.js?v=swipe1"></script>
 <script defer src="/patches/jonas-intro-audio.js?v=intro1&amp;androidqa=20261021-1"></script>
-<script defer src="/patches/jonas-adult-page.js?v=20261118-grid5&amp;resize=20261022-1&amp;corner=20261020-1&amp;stellar=20261020-1&amp;headerface=20261020-1&amp;ui=20261024-1&amp;repair=20261023-1&amp;masthead=20261025-1&amp;refined=20261025-4&amp;perf=20261031-2&amp;account=20261101-2&amp;subtle=20261101-4&amp;play=20261123-smart2&amp;phone=20261130-sticky1"></script>
+<script defer src="/patches/jonas-adult-page.js?v=20261118-grid5&amp;resize=20261022-1&amp;corner=20261020-1&amp;stellar=20261020-1&amp;headerface=20261020-1&amp;ui=20261024-1&amp;repair=20261023-1&amp;masthead=20261025-1&amp;refined=20261025-4&amp;perf=20261031-2&amp;account=20261101-2&amp;subtle=20261101-4&amp;play=20261123-smart2&amp;phone=20261130-sticky1&amp;header=20261202"></script>
 <script defer src="/patches/immersive-feedback-20261014.js?v=immersive1&amp;dock=20261020-1&amp;cinemasound=20261020-1&amp;assetrev=b063a22f1273"></script>
 <link rel="stylesheet" href="/patches/support-donations.css?v=20261015-paypal2&amp;compact=20261020-1">
 <link rel="stylesheet" href="/patches/partnership-pages.css?v=20261016-1">
@@ -1813,10 +1814,7 @@ html body.page-home #mh-topbox .mh-deck>.sound-toggle-btn,html body.page-home #m
 <script data-cinema-prepaint src="/patches/reference-system.js?v=20261020-review1&amp;dialogs=20261020-1&amp;pills=20261020-1&amp;headernav=20261020-1&amp;polish=20261020-ui1&amp;launcher=20261020-1&amp;androidqa=20261021-1&amp;headercls=20261022-prepaint3&amp;masthead=20261025-1&amp;perf=20261027-1&amp;uiperf=20261029-1&amp;scroll=20261104-1&amp;locale71=1"></script>
 <link rel="stylesheet" href="/navigation-escape-20261026.css?v=20261026-1">
 <script defer src="/navigation-escape-20261026.js?v=20261026-1&amp;locale71=1"></script>
-<link rel="stylesheet" href="/lumina-match/lumina.css?v=20261028-1">
 <link rel="stylesheet" href="/ui-premium-polish-20261031.css?v=6">
-<script defer src="/lumina-match/launcher.js?v=20261030-2"></script>
-<script defer src="/lumina-match/guide.js?v=20261029-seo1"></script>
 <script defer src="/channels/labels.js?v=2&amp;assetrev=183e587d4ea9"></script>
 <script defer src="/channels/discovery.js?v=3&amp;assetrev=e06e462e4371"></script>
 <script defer src="/trending/us/labels.js?v=20261105-1"></script>
@@ -2469,6 +2467,7 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
                 <header class="home-hero" aria-label="MatchApp">
                     <h1 class="home-h1" data-i18n="home.h1">What Should I Watch Tonight?</h1>
                 </header>
+                <aside data-browser-banner hidden></aside>
 
 
                 <section id="ma-home-static-intro" class="premium-card" aria-labelledby="ma-home-static-title" style="text-align:left;padding:22px 20px;margin:0 0 18px 0;line-height:1.65;">
@@ -3303,6 +3302,7 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
                     </div>
                 </section>
 
+
 <!-- Explore more hub CTA — cleaner home, other topics live on dedicated pages -->
 <section class="premium-card" style="text-align:center; padding: 28px 24px; margin: 24px auto; max-width: 720px;">
   <h2 data-explore-more-label style="margin:0 0 12px; color:#E6C36A; font-family: 'Playfair Display', Georgia, serif; font-size: 28px;">Explore more</h2>
@@ -3320,7 +3320,6 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
 </section>
 </div>
     </main>
-<aside data-browser-banner hidden></aside>
 <script>window.MatchCinemaShell?.prepareContent();</script>
 
     <!-- ============================================= -->
@@ -3483,11 +3482,11 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
 
             <section id="home-discovery-tools" aria-labelledby="home-discovery-tools-heading">
                 <h3 id="home-discovery-tools-heading" class="seo-footer-sub" data-i18n="home.toolsTitle">Plan your evening</h3>
-                <p data-i18n="home.toolsNote">Check when a movie ends or how many episodes fit before bedtime. For a short play break, learn how to match pairs in Lumina Match.</p>
+                <p data-i18n="home.toolsNote">Check when a movie ends or how many episodes fit before bedtime.</p>
                 <nav class="streaming-links" data-i18n-aria="home.toolsTitle" aria-label="Plan your evening">
                     <a href="/watch-night/" hreflang="en" data-i18n="home.plannerEnglish">Movie end time calculator (English)</a>
                     <a href="/pt-br/noite-de-filme/" hreflang="pt-BR" data-i18n="home.plannerPortuguese">Movie night planner (Português do Brasil)</a>
-                    <a href="/lumina-match/" data-i18n="home.memoryGame">Lumina Match: memory card game guide</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.jonas.luminamatch" data-i18n="home.memoryGame">MEMORUNA · Google Play</a>
                 </nav>
             </section>
 
@@ -3729,7 +3728,7 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
             </p>
         </div>
     <p style="text-align:center"><a class="mp-footer-pill secondary" href="/updates.html">What’s new · Kids Mode &amp; device sign-in</a></p>
-<nav class="mp-footer-actions" aria-label="MatchApp Ai"><a class="mp-footer-pill secondary" href="/lumina-match/" data-lumina-guide-link translate="no">Lumina Match</a><a class="mp-footer-pill" href="/sponsor/" data-mp-footer="0"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2 2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L12 16.2l-5.5 2.9 1.1-6.2L3.1 8.5l6.2-.9Z"/><path d="M4 22h16"/></svg><span>Become a sponsor</span></a><a class="mp-footer-pill secondary" href="/founder/" data-founder-link>Meet the founder</a><a class="mp-footer-pill secondary" href="/founder/#help" data-improve-link>Help us improve</a><a class="mp-footer-pill secondary" href="/streaming/" data-mp-footer="1"><span>Streaming around the world</span></a></nav>
+<nav class="mp-footer-actions" aria-label="MatchApp Ai"><a class="mp-footer-pill secondary" href="https://play.google.com/store/apps/details?id=com.jonas.luminamatch" data-memoruna-store translate="no">MEMORUNA</a><a class="mp-footer-pill" href="/sponsor/" data-mp-footer="0"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2 2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L12 16.2l-5.5 2.9 1.1-6.2L3.1 8.5l6.2-.9Z"/><path d="M4 22h16"/></svg><span>Become a sponsor</span></a><a class="mp-footer-pill secondary" href="/founder/" data-founder-link>Meet the founder</a><a class="mp-footer-pill secondary" href="/founder/#help" data-improve-link>Help us improve</a><a class="mp-footer-pill secondary" href="/streaming/" data-mp-footer="1"><span>Streaming around the world</span></a></nav>
 <div class="ma-final-legal"><strong class="ma-rights-copy">© 2026 MatchApp Ai · All rights reserved.</strong><nav aria-label="Legal rights"><a href="/copyright.html" class="ma-legal-rights-link">Legal rights</a><a href="/terms.html" class="ma-terms">Terms</a><a href="/privacy.html" class="ma-privacy">Privacy</a></nav><span class="ma-footer-protection" translate="no"><svg width="15" height="17" viewBox="0 0 12 14" aria-hidden="true" fill="none" stroke="currentColor"><path d="M6 1 11 3v4c0 3-5 6-5 6S1 10 1 7V3z"/><path d="m3.5 7 1.5 1.5 3.5-3.5"/></svg> Cloudflare · HTTPS</span></div>
 </footer>
 
@@ -4070,7 +4069,7 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
     <script src="/contacts.js?v=187"></script>
     <script src="/share.js?v=20261017-c2bf5b02b6a2&amp;locale71=1"></script>
     <script defer src="/home-approved.js?v=20261001-adulttopboxdark1&amp;installfix=20260930-1" data-home-approved="1"></script>
-    <script defer src="/browser-install-offer.js?v=20261028-playbubble2&amp;scroll=20261104-1&amp;locale71=1&amp;phone=20261130-sticky1" data-browser-install-offer="1"></script>
+    <script defer src="/browser-install-offer.js?v=20261028-playbubble2&amp;scroll=20261104-1&amp;locale71=1&amp;phone=20261130-sticky1&amp;header=20261202" data-browser-install-offer="1"></script>
     <script defer src="/desktop-install.js?v=20260923-live1&amp;installfix=20260930-1" data-desktop-install="1"></script>
     <script defer src="/share-guard.js?v=20260923-live1"></script>
     <script defer src="/match-fun-share.js?v=20261017-4d495e39&amp;locale71=1"></script>
@@ -4175,7 +4174,7 @@ document.addEventListener('click',function(event){
     <script defer src="/jonas/floating-voice-20261010-v5.js?v=20261011-live2&amp;voicepair=20261014-1"></script>
 <script src="/passkeys.js?v=187&amp;dialogs=20261020-1&amp;errors=20261027-2&amp;locale71=1"></script>
 <script src="/app-updates.js?v=20260927-mobilefresh1&amp;installfix=20260930-1&amp;brand=20261001-canonicalai1&amp;androidqa=20261021-1&amp;locale71=1"></script>
-<script defer src="/browser-banner.js?v=20261201"></script>
+<script defer src="/browser-banner.js?v=20261202-reviewed"></script>
 <script src="/global-events.js?v=20260924-event4"></script><script defer src="/international-day.js?v=20261201-day-crawl1&amp;locale71=1"></script>
 <script src="/title-captions.js?v=20260921-ui2&amp;auth=20260926-emailsingle1&amp;posters=20261020-1&amp;accountphoto=20261020-1&amp;registry=20261026-1&amp;locale71=1"></script><script defer src="/gold-sheen.js?v=20260921-ui2"></script><script src="/daily-checkin.js?v=20260927-bubble1&amp;coach=20261024-1&amp;approvedlogo=20261014"></script>
 <script defer src="/onboarding-tour-locales-20261010.js?locale71=1"></script>

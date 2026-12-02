@@ -137,7 +137,7 @@
     const raw=String(window.MATCH_LANG||document.documentElement.lang||'en').toLowerCase();
     const lang=raw.startsWith('pt')?'pt-BR':(globalThis.MatchAppHanLocale?.normalize(raw) || raw.split('-')[0]),c=desktopPlayCopy();
     bubble.lang=lang;bubble.dir=lang==='ar'?'rtl':'ltr';
-    bubble.querySelector('strong').textContent=c.title;
+    bubble.querySelector('strong').textContent=window.MatchAppPlayHeadline?.(lang) || c.title;
     bubble.querySelector('p').textContent=c.body;
     bubble.querySelector('button').setAttribute('aria-label',CLOSE[lang]||CLOSE.en);
     bubble.querySelector('a').setAttribute('aria-label',c.title);
@@ -146,6 +146,14 @@
   function fitBubble(box){
     // Measure the actual chrome, including translated/user-scaled headers.
     // Keep both actions visible; a short invitation may omit its helper copy.
+    const masthead=document.getElementById('ma-reference-header');
+    if (masthead) {
+      if (box.parentElement !== masthead) masthead.append(box);
+      box.querySelector('p').hidden=true;
+      const dock=document.querySelector('.ma-cinema-dock,.ma-reference-dock');
+      const dockTop=dock?.getBoundingClientRect().top;
+      return masthead.getBoundingClientRect().bottom + 44 < (dockTop > 0 ? dockTop : innerHeight);
+    }
     if(!box.getBoundingClientRect().height)return true;
     const headerBottom=Math.max(0,...[...document.querySelectorAll('.app-header,#ma-reference-header')]
       .map(node=>node.getBoundingClientRect()).filter(r=>r.height>0).map(r=>r.bottom));
@@ -195,9 +203,9 @@
     const close=document.createElement('button');close.type='button';close.className='ma-offer-close';close.textContent='×';close.style.minWidth=close.style.minHeight='44px';
     close.addEventListener('click',()=>dismissBubble());
     const actions=document.createElement('div');actions.className='ma-offer-actions';actions.style.gridTemplateColumns='1fr';
-    const link=document.createElement('a');link.className='ma-offer-play';link.href=PLAY;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Google Play ↗';
+    const link=document.createElement('a');link.className='ma-offer-play';link.href=PLAY;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Google Play';
     link.addEventListener('click',()=>dismissBubble(true));actions.append(link);box.append(head,close,actions);
-    bubble=box;bubbleCopy();box.style.visibility='hidden';document.body.append(box);
+    bubble=box;bubbleCopy();box.style.visibility='hidden';(document.getElementById('ma-reference-header') || document.body).append(box);
     if(!fitBubble(box)){box.remove();bubble=null;bubbleTimer=setTimeout(showBubble,15000);return;}
     box.style.removeProperty('visibility');
     if(!bubbleTargetsReachable(box)){box.remove();bubble=null;bubbleTimer=setTimeout(showBubble,15000);return;}

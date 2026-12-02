@@ -2,7 +2,7 @@
 
 const copy = require('../data/founder-testing.json');
 const apps = {
-  lumina: { name: 'Lumina Match', package: 'com.jonas.luminamatch' },
+
   reelforge: { name: 'ReelForge: Cinema Clash', package: 'com.reelforge.cinemaclash' }
 };
 // Publish a group only after verifying membership is self-service and limited
