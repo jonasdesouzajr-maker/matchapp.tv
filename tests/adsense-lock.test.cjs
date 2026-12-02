@@ -131,9 +131,12 @@ test('Match Together desktop AdSense canvas dimensions are locked',()=>{
   assert.match(css,/MATCH TOGETHER DESKTOP ADSENSE CANVAS[\s\S]*@media\(min-width:1180px\)[\s\S]*\.ad-banner-container\.ma-together-ad\{[\s\S]*align-items:stretch!important;[\s\S]*width:100%!important;[\s\S]*min-height:148px!important;[\s\S]*margin:12px 0 18px!important;[\s\S]*padding:8px 10px 10px!important;[\s\S]*overflow:visible!important;[\s\S]*\.ad-banner-container\.ma-together-ad ins\.adsbygoogle\{[\s\S]*width:100%!important;[\s\S]*min-height:120px!important;[\s\S]*height:auto!important;[\s\S]*align-self:stretch!important;/);
 });
 
-test('reviewed browser inventory can only link to the first-party sponsor page',()=>{
+test('website advertising requires the approved adult-filtered banner formats',()=>{
   const code=read('browser-banner.js');
-  assert.match(code,/sponsor.href = '\/sponsor\/'/);
-  assert.doesNotMatch(code,/iframe|srcdoc|createElement\(['"]script|window\.open|bancadeltempoidea|atOptions|innerHTML/);
+  assert.match(code,/68e9ac19651daed7b897389328f76cef/);
+  assert.match(code,/7effbfde174b1397158b2c22b58ff883/);
+  assert.equal((code.match(/key: '[a-f0-9]{32}'/g)||[]).length,2);
+  assert.match(code,/frame\.src = 'data:text\/html;charset=utf-8,' \+ encodeURIComponent\(markup\)/);
+  assert.doesNotMatch(code,/frame\.srcdoc\s*=|allow-top-navigation|window\.open\(/);
   assert.equal(read('ads.txt').trim(),'OWNERDOMAIN=matchapp.tv');
 });

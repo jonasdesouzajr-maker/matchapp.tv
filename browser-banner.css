@@ -1,46 +1,36 @@
-[data-browser-banner] {
+[data-browser-banner], #adsterra-preferences {
   box-sizing: border-box;
-  display: grid;
-  grid-template-columns: minmax(0,1fr) auto;
-  align-items: center;
   width: min(100%, 56rem);
+  min-width: 0;
   margin: 12px auto;
-  padding: 8px 16px;
-  gap: 2px 16px;
-  border: 1px solid #736447;
-  border-inline-start: 4px solid #e7c472;
-  border-radius: 10px;
-  background: #211e1a;
+  padding: 6px 0;
+  text-align: center;
   color: #faf6ed;
+  background: #211e1a;
+  border-block: 1px solid #736447;
 }
-[data-browser-banner][hidden] { display: none !important; }
-[data-browser-banner] .browser-ad-label {
-  grid-column: 1 / -1;
-  color: #e2cfab;
-  font: 650 0.72rem/1.25 system-ui,sans-serif;
-  letter-spacing: .06em;
-  text-transform: uppercase;
+[data-browser-banner][hidden], #adsterra-preferences[hidden] { display: none !important; }
+[data-browser-banner][data-stage="banner"]:empty { min-height: 1px; padding: 0; border: 0; }
+[data-browser-banner] iframe { display: block; margin: 4px auto; padding: 0; border: 0; }
+[data-browser-banner] small {
+  display: block; color: #e2cfab; font: 650 .75rem/1.3 system-ui,sans-serif;
+  text-transform: uppercase; letter-spacing: .06em;
 }
-[data-browser-banner] a { color: inherit; min-width: 0; }
-[data-browser-banner] .browser-ad-main {
-  display: flex; align-items: center; gap: 12px;
-  min-height: 48px; text-decoration: none;
+[data-browser-banner] p, #adsterra-preferences p { font-size: .9rem; margin: 4px 12px; }
+[data-browser-banner] button, #adsterra-preferences button {
+  font: inherit; color: inherit; background: transparent; border: 1px solid #8b7f69;
+  border-radius: 4px; min-height: 44px; margin: 3px; padding: 4px 14px; cursor: pointer;
 }
-[data-browser-banner] .browser-ad-main img {
-  width: 44px; height: 44px; border-radius: 8px; object-fit: contain;
+#adsterra-preferences button[aria-pressed="true"] { outline: 2px solid #eed59d; }
+[data-browser-banner] a { display: inline-block; padding: 10px; color: #f4d796; font-size: .9rem; }
+@layer ma-browser-presentation {
+/* A 320px phone can accommodate the mobile unit edge to edge. */
+@media (min-width: 320px) and (max-width: 374px) {
+  html.ma-plain-browser body.page-home .container > [data-browser-banner][data-stage="banner"],
+  html.ma-plain-browser [data-browser-banner][data-stage="banner"] {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin-inline: calc(50% - 50vw) !important;
+  }
 }
-[data-browser-banner] .browser-ad-main strong { font: 700 1rem/1.25 system-ui,sans-serif; }
-[data-browser-banner] .browser-ad-action {
-  margin-inline-start: auto; color: #f5d488;
-  font: 700 .88rem/1.3 system-ui,sans-serif; white-space: nowrap;
-}
-[data-browser-banner] .browser-ad-sponsor {
-  display: inline-flex; align-items: center; min-height: 44px;
-  padding-inline-start: 12px; border-inline-start: 1px solid #655d4b;
-  font: 500 .82rem/1.3 system-ui,sans-serif; text-underline-offset: .18em;
-}
-[data-browser-banner] .browser-ad-main:last-child { grid-column: 1 / -1; }
-@media(max-width: 600px) {
-  [data-browser-banner] { grid-template-columns: minmax(0,1fr); padding-inline: 12px; gap: 0; }
-  [data-browser-banner] .browser-ad-sponsor { justify-self: start; border: 0; padding: 0; }
 }

@@ -1,6 +1,6 @@
 ## Browser advertising amendment — 2026-12-02
 
-Only individually reviewed, first-party static placements may render on the general browser Home and Events archive. The current placement links to MatchApp’s sponsorship page. Rotating Adsterra tags are paused even with prior consent. Preserve Kids, native, ad-free and privacy exclusions and the hidden legacy anchors.
+The owner authorizes paid Adsterra banner rotation on general web Home, Explore and the Events archive with adult ads disabled on both publisher units. Use the fitting 320×50 or 728×90 unit after opt-in and preserve Kids, native, ad-free and privacy exclusions. Keep the five legacy AdSense anchors inert.
 
 # MatchApp AdSense Immutable Lock
 

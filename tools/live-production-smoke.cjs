@@ -334,7 +334,7 @@ async function aiQuestion(page,question,expected,label){
       requestsBeforeConsent:document.querySelectorAll('[data-browser-banner] iframe').length,
       visibleLegacy:[...document.querySelectorAll('.premium-ad-frame')].filter(el=>el.getClientRects().length>0).length
     }));
-    record('Single first-party browser placement '+device.name,
+    record('Single browser banner placement before consent '+device.name,
       browserAds.placements===1&&browserAds.engines===0&&browserAds.visibleLegacy===0&&browserAds.requestsBeforeConsent===0,JSON.stringify(browserAds));
     const signature=await page.locator('#mh-topbox [data-ma-brand-ai]').first().evaluate(ai=>
       [null,'::before','::after'].map(pseudo=>getComputedStyle(ai,pseudo).animationName));

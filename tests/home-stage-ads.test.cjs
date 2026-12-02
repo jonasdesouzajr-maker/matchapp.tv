@@ -77,7 +77,7 @@ test('homepage keeps the locked desktop rails and responsive mobile slots',()=>{
   const guard=html.slice(html.indexOf('<style id="mobile-ad-blank-guard">'),html.indexOf('</style>',html.indexOf('<style id="mobile-ad-blank-guard">')));
   assert.doesNotMatch(guard,/min-height:250px/);
   assert.match(guard,/ma-inline-ad ins\.adsbygoogle[\s\S]*width:100%/);
-  assert.ok(html.includes('/browser-banner.js?v=20261202-reviewed'));
+  assert.ok(html.includes('/browser-banner.js?v=20261202-paid1'));
   assert.doesNotMatch(html, /src="\/ads-init\.js/);
   const init=read('ads-init.js');
   assert.match(init,/\.push\(\{element:slot\}\)/);
