@@ -1,0 +1,74 @@
+@layer ma-browser-presentation {
+/* Keep content images, state colors, focus indicators and layout transforms. */
+html.ma-plain-browser, html.ma-plain-browser *,
+html.ma-plain-browser::before, html.ma-plain-browser::after,
+html.ma-plain-browser *::before, html.ma-plain-browser *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+html.ma-plain-browser::view-transition-old(root),
+html.ma-plain-browser::view-transition-new(root) { animation: none !important; }
+html.ma-plain-browser body {
+  background: var(--cinema-bg, #111116) !important;
+}
+html.ma-plain-browser :is(#ambient-bg, .poster-wall, .poster-wall-grid, .floating-logo, .particles) { display: none !important; }
+html.ma-plain-browser :is(body, .home-hero, .ref-explore-hero, main, .hub-shell)::before,
+html.ma-plain-browser :is(body, .home-hero, .ref-explore-hero, main, .hub-shell)::after {
+  background: none !important;
+}
+html.ma-plain-browser :is(#ma-reference-header, .app-header, .home-hero, .ref-explore-hero,
+  .premium-card, .ma-cinema-dock, .ma-reference-dock, .ma-cinema-tools-content, .ref-explore-tools-panel) {
+  background: var(--cinema-panel, #202127) !important;
+}
+html.ma-plain-browser :is(.gold-btn, .ma-cinema-hero-action, .ref-explore-primary) {
+  background: var(--cinema-gold, #ebc575) !important;
+  color: var(--cinema-ink, #251b0d) !important;
+}
+/* The fixed masthead already measures its children and reserves their height. */
+html.ma-plain-browser #ma-reference-header > :is(#ma-install-offer,#ma-smart-play-prompt) {
+  display: grid !important;
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+  grid-template-columns: minmax(0,1fr) auto 44px !important;
+  align-items: center !important;
+  gap: 6px !important;
+  width: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 2px 0 !important;
+  border: 0 !important;
+  border-top: 1px solid #bf9b50 !important;
+  border-radius: 0 !important;
+  background: #201d19 !important;
+  color: #fff !important;
+}
+html.ma-plain-browser #ma-reference-header > :is(#ma-install-offer,#ma-smart-play-prompt)[hidden],
+html.ma-plain-browser #ma-reference-header :is(.ma-spp-art,.ma-offer-description,.ma-spp-copy span) { display: none !important; }
+html.ma-plain-browser #ma-reference-header :is(.ma-spp-copy,.ma-offer-head) { grid-area:1 / 1; padding:0 3px !important; min-width:0; }
+html.ma-plain-browser #ma-reference-header :is(.ma-spp-copy strong,.ma-offer-title) { color:#fff !important; margin:0; font:700 .875rem/1.2 system-ui !important; }
+html.ma-plain-browser #ma-reference-header :is(.ma-offer-actions,.ma-spp-cta) { grid-area:1 / 2; margin:0 !important; }
+html.ma-plain-browser #ma-reference-header :is(.ma-offer-play,.ma-spp-cta) {
+  display:inline-flex !important; align-items:center; justify-content:center; box-sizing:border-box;
+  min-height:44px; padding:.4rem .65rem !important; border:0 !important; border-radius:4px !important;
+  color:#261b09 !important; background:#efc974 !important; text-decoration:none; font:700 .82rem/1.15 system-ui !important;
+}
+html.ma-plain-browser #ma-reference-header :is(.ma-spp-close,.ma-offer-close) {
+  grid-area:1 / 3; position:static !important; transform:none !important;
+  width:44px; height:44px; border:0 !important; color:white !important; background:transparent !important;
+}
+
+html.ma-plain-browser :is(.ma-word-match,.ma-word-app,.ma-word-ai) {
+  color: var(--cinema-text,#f4f0e9) !important;
+  -webkit-text-fill-color: currentColor !important;
+  background: none !important;
+}
+html.ma-plain-browser .ma-word-ai { color: var(--cinema-gold,#ebc575) !important; }
+}

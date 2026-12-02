@@ -64,11 +64,18 @@
       hasVisibleDialog() || !!document.activeElement?.matches('input,textarea,select,[contenteditable="true"]');
   }
   function place(bubble) {
+    const masthead=document.getElementById('ma-reference-header');
+    if (masthead) {
+      if (bubble.parentElement !== masthead) masthead.append(bubble);
+      bubble.hidden=busy();
+      return;
+    }
     const dockTop=Math.min(window.innerHeight,...Array.from(document.querySelectorAll('.ma-cinema-dock,.ma-reference-dock')).map(el=>el.getBoundingClientRect()).filter(r=>r.height>0&&r.top>=0).map(r=>r.top));
     const headerBottom=Math.max(0,...Array.from(document.querySelectorAll('.app-header,#ma-reference-header')).map(el=>el.getBoundingClientRect()).filter(r=>r.height>0).map(r=>r.bottom));
-    bubble.style.bottom='max('+Math.max(12,window.innerHeight-dockTop+8)+'px, env(safe-area-inset-bottom, 0px))';
+    bubble.style.top='max('+headerBottom+'px, env(safe-area-inset-top, 0px))';
+    bubble.style.bottom='auto';
     const rect=bubble.getBoundingClientRect();
-    bubble.style.visibility=busy()||rect.height>0&&rect.top<headerBottom+8?'hidden':'visible';
+    bubble.style.visibility=busy()||rect.height>0&&rect.bottom>dockTop?'hidden':'visible';
   }
 
   function show() {
@@ -164,10 +171,23 @@
       }
     `;
     document.head.appendChild(style);
-    document.body.appendChild(bubble);
+    function translate() {
+      const locale=window.MATCH_LANG || document.documentElement.lang || 'en';
+      const text=window.MatchAppPlayHeadline?.(locale) || 'MatchApp is better in the app';
+      bubble.querySelector('strong').textContent=text;
+      bubble.querySelector('.ma-spp-copy span').hidden=true;
+      bubble.querySelector('.ma-spp-close').setAttribute('aria-label',({
+        pt:'Fechar',es:'Cerrar',fr:'Fermer',de:'Schließen',it:'Chiudi',tr:'Kapat',ru:'Закрыть',
+        ar:'إغلاق',hi:'बंद करें',id:'Tutup',ja:'閉じる',ko:'닫기',zh:'关闭'
+      })[locale.toLowerCase().split('-')[0]] || 'Close');
+    }
+    translate();
+    document.addEventListener('matchapp:langchange',translate);
+    (document.getElementById('ma-reference-header') || document.body).appendChild(bubble);
 
     place(bubble);
     function close(stop=false) {
+      document.removeEventListener('matchapp:langchange',translate);
       bubble.remove();
       style.remove();
       shown=false;

@@ -332,21 +332,12 @@ async function aiQuestion(page,question,expected,label){
       requestsBeforeConsent:document.querySelectorAll('[data-browser-banner] iframe').length,
       visibleLegacy:[...document.querySelectorAll('.premium-ad-frame')].filter(el=>el.getClientRects().length>0).length
     }));
-    record('Single browser placement waits for consent '+device.name,
+    record('Single first-party browser placement '+device.name,
       browserAds.placements===1&&browserAds.engines===0&&browserAds.visibleLegacy===0&&browserAds.requestsBeforeConsent===0,JSON.stringify(browserAds));
-    // Three bespoke, micro-sized intelligence effects, never a whole header
-    // animation. Touch devices receive one-pass text glint with the same sparks.
-    const aiEffects=await page.evaluate(()=>{
-      const ai=document.querySelector('#mh-topbox [data-ma-brand-ai]');
-      if(!ai)return {};
-      return {text:getComputedStyle(ai).animationName,
-       mote:getComputedStyle(ai,'::before').animationName,
-       star:getComputedStyle(ai,'::after').animationName};
-    });
-    record('subtle native CSS Ai signature '+device.name,
-      /maAiIntelligenceGlint|maSignatureWordmarkGlint/.test(aiEffects.text||'')&&
-      /maAiSignalMote/.test(aiEffects.mote||'')&&
-      /maAiSignatureStar/.test(aiEffects.star||''),JSON.stringify(aiEffects));
+    const signature=await page.locator('#mh-topbox [data-ma-brand-ai]').first().evaluate(ai=>
+      [null,'::before','::after'].map(pseudo=>getComputedStyle(ai,pseudo).animationName));
+    record('Static browser signature '+device.name,
+      signature.every(name=>name==='none'),JSON.stringify(signature));
     if(device.name==='desktop'){
       const still=await browser.newContext({viewport:{width:1280,height:800},reducedMotion:'reduce'});
       try{

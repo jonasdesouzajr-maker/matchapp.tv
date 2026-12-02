@@ -5,7 +5,7 @@
 (function(){
   'use strict';
   const canvas=document.getElementById('ambient-bg');
-  if(!canvas||!canvas.getContext)return;
+  if(!canvas||!canvas.getContext||!(/MatchApp(?:TV|Ai(?:Kids)?)Android|; wv\)/i.test(navigator.userAgent)||window.MatchAppNativeStartup||window.MATCHAPP_ANDROID))return;
   const ctx=canvas.getContext('2d',{alpha:true});
   if(!ctx)return;
 

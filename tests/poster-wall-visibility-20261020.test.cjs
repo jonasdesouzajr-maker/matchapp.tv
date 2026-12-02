@@ -17,46 +17,23 @@ async function scene({htmlClass='',htmlId='',bodyClass='',pathname='/',duringFet
  for(let i=0;i<30;i++)await Promise.resolve();
  return {w,doc:w.document,requests,imageSources,close:()=>w.close()};
 }
-test('owner-restored (2026-10-23) reference Home and secondary walls build the poster collage and still load the share guard',async()=>{
- for(const bodyClass of ['page-home','ebook-page','page-settings']){
-  const s=await scene({htmlClass:'ma-reference',bodyClass});
-  assert.deepEqual(s.requests,[],'browser decoration makes no third-party catalogue fetch');
-  assert.ok(s.doc.querySelector('.poster-wall img'),'restored wall must render posters');
-  assert.equal(s.doc.querySelectorAll('script[data-share-guard]').length,1,'independent share protection must remain');
+test('browser Home, inner pages and Kids never request decorative posters',async()=>{
+ for(const opts of [{bodyClass:'page-home'},{bodyClass:'ebook-page'},{bodyClass:'page-settings'},{pathname:'/kids/'},{bodyClass:'kids-body'}]){
+  const s=await scene(opts);
+  assert.deepEqual(s.requests,[]);assert.deepEqual(s.imageSources,[]);
+  assert.equal(s.doc.querySelector('.poster-wall'),null);
+  assert.equal(s.doc.querySelectorAll('script[data-share-guard]').length,1);
   s.close();
  }
 });
-test('browser wall fills in finite chunks with owned low-priority artwork',async()=>{
- const s=await scene({bodyClass:'page-home'});
- assert.deepEqual(s.requests,[],'browser decoration makes no third-party catalogue fetch');
- const images=[...s.doc.querySelectorAll('.poster-wall img')];
- assert.ok(images.length>10&&images.length<=320,'the legacy wall keeps its bounded multi-chunk fill');
- assert.equal(s.imageSources.length,images.length);
- for(const img of images){assert.match(img.src,/^https:\/\/matchapp\.tv\/covers\/[a-z0-9-]+\.svg$/);assert.equal(img.srcset,'');assert.equal(img.loading,'eager');assert.equal(img.fetchPriority,'low');}
- assert.equal(s.doc.querySelector('.poster-wall').getAttribute('aria-hidden'),'true');
- s.close();
-});
-test('secondary legacy opt-out remains visible and Kids remains isolated by path and body',async()=>{
- const legacy=await scene({htmlClass:'ma-reference',htmlId:'ma-reference-legacy',bodyClass:'ebook-page'});
- assert.ok(legacy.doc.querySelector('.poster-wall img'));legacy.close();
- for(const options of [{pathname:'/kids/'},{bodyClass:'kids-body'},{htmlClass:'ma-reference',bodyClass:'kids-body'}]){
-  const s=await scene(options);assert.deepEqual(s.requests,[]);assert.deepEqual(s.imageSources,[]);assert.equal(s.doc.querySelector('.poster-wall'),null);s.close();
- }
-});
-test('the browser wall remains available without fetching external catalogues',async()=>{
- const s=await scene({bodyClass:'page-home',duringFetch:w=>w.document.documentElement.classList.add('ma-reference')});
- assert.equal(s.requests.length,0);assert.ok(s.imageSources.length>0);assert.ok(s.doc.querySelector('.poster-wall img'));s.close();
-});
-
-
 test('a delayed external resource cannot keep the adult wall waiting for window.load',async()=>{
- const s=await scene({readyState:'interactive'});
+ const s=await scene({readyState:'interactive',native:true});
  assert.ok(s.doc.querySelector('.poster-wall img'));
  s.w.dispatchEvent(new s.w.Event('load'));for(let i=0;i<40;i++)await Promise.resolve();
- assert.equal(s.doc.querySelectorAll('.poster-wall').length,1);assert.equal(s.requests.length,0);s.close();
+ assert.equal(s.doc.querySelectorAll('.poster-wall').length,1);assert.equal(s.requests.length,3);s.close();
 });
 test('rotation fills additional rows without replacing decoded posters or exceeding the tile budget',async()=>{
- const s=await scene();const first=s.doc.querySelector('.poster-wall img'),before=s.imageSources.length;
+ const s=await scene({native:true});const first=s.doc.querySelector('.poster-wall img'),before=s.imageSources.length;
  Object.defineProperty(s.w,'innerHeight',{configurable:true,value:2600});s.w.dispatchEvent(new s.w.Event('resize'));
  for(let i=0;i<80;i++)await Promise.resolve();
  assert.ok(s.imageSources.length>before);assert.ok(s.imageSources.length<=320);assert.equal(s.doc.querySelector('.poster-wall img'),first);
