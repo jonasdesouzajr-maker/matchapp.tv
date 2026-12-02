@@ -29,6 +29,14 @@ html.ma-plain-browser :is(.gold-btn, .ma-cinema-hero-action, .ref-explore-primar
   background: var(--cinema-gold, #ebc575) !important;
   color: var(--cinema-ink, #251b0d) !important;
 }
+html.ma-plain-browser :is(.ref-editorial-banner, .ref-topic, .explore-game-card, .ref-secondary-topic) {
+  background: var(--cinema-panel, #202127) !important;
+}
+html.ma-plain-browser :is(.ref-editorial-banner,.ref-topic,.explore-game-card)::before {
+  background: none !important;
+}
+html.ma-plain-browser .ref-primary-topics .ref-topic { min-height: 6rem !important; }
+html.ma-plain-browser .ref-editorial-banner { min-height: 4.5rem !important; }
 /* The fixed masthead already measures its children and reserves their height. */
 html.ma-plain-browser #ma-reference-header > :is(#ma-install-offer,#ma-smart-play-prompt) {
   display: grid !important;
