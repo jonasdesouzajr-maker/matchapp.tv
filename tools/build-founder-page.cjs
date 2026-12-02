@@ -10,17 +10,17 @@ const pillType={h2:"title",h3:"title",p:"copy",li:"copy",figcaption:"caption"};
 const text=(tag,key,cls='')=>`<${tag}${cls?` class="${cls}"`:''} data-ma-text-pill="${pillType[tag]}" data-founder="${key}">${esc(t[key])}</${tag}>`;
 const projects = [
   {id:'matchapp', name:'MatchApp Ai', intro:'matchappIntro', url:'/', action:'openApp', icon:'/assets/brand/matchapp-ai-icon-192.png', shot:'/assets/founder/matchapp-matcher.jpg', width:1120, height:630},
-  {id:'lumina', name:'Lumina Match', intro:'luminaIntro', url:'/lumina-match/', action:'playBrowser', icon:'/reelforge/email/lumina_icon.jpg', shot:'/lumina-match/lumina-gameplay-1200x630.jpg', width:1200, height:630},
+  {id:'lumina', name:'MEMORUNA', intro:'luminaIntro', url:'https://play.google.com/store/apps/details?id=com.jonas.luminamatch', action:'googlePlay', icon:'/assets/brand/memoruna-icon.webp', shot:'/lumina-pair/lumina-social-en.jpg', width:1200, height:630},
   {id:'reelforge', name:'ReelForge: Cinema Clash', intro:'reelIntro', url:'/reelforge/email/reelforge_feature.jpg', icon:'/reelforge/email/reelforge_icon.jpg', shot:'/reelforge/email/reelforge_shot1.jpg', width:540, height:304}
 ];
 function projectCard(project) {
   const {id, name, intro, url, action, icon, shot, width, height} = project;
   return `<section class="mf-project mf-card" id="${id}" aria-labelledby="${id}-title">
     <h3 id="${id}-title"><a class="mf-pill mf-project-name" href="${url}"><img alt="" width="36" height="36" loading="lazy" src="${icon}"><span translate="no" dir="auto">${name}</span></a></h3>
-    <a class="mf-shot" href="${shot}" aria-labelledby="${id}-view ${id}-title"><img src="${shot}" alt="" width="${width}" height="${height}" decoding="async" loading="lazy"><span class="mf-shot-caption" data-ma-pill-exclude id="${id}-view" data-founder="showShot">${esc(t.showShot)}</span></a>
+    <a class="mf-shot" href="${id === 'lumina' ? url : shot}" aria-labelledby="${id}-view ${id}-title"><img src="${shot}" alt="" width="${width}" height="${height}" decoding="async" loading="lazy"><span class="mf-shot-caption" data-ma-pill-exclude id="${id}-view" data-founder="${id === 'lumina' ? 'googlePlay' : 'showShot'}">${esc(id === 'lumina' ? t.googlePlay : t.showShot)}</span></a>
     ${text('p',intro,'mf-project-intro')}
     <div class="mf-project-actions">${action ? `<a class="mf-pill" href="${url}" data-founder="${action}">${esc(t[action])}</a>` : ''}
-    ${id === 'matchapp' ? '' : `<a class="mf-pill" href="#closed-testing" data-test-app="${id}" data-founder="joinTesting">${esc(t.joinTesting)}</a>`}</div>
+    ${id !== 'reelforge' ? '' : `<a class="mf-pill" href="#closed-testing" data-test-app="${id}" data-founder="joinTesting">${esc(t.joinTesting)}</a>`}</div>
   </section>`;
 }
 const url='https://matchapp.tv/founder/',portrait='https://matchapp.tv/assets/founder/jonas-junior-office-960.webp';

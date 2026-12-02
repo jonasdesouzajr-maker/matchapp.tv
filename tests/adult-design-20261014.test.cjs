@@ -22,9 +22,9 @@ test('Explore keeps every original destination in its cinematic categories, seco
  const primary=[...doc.querySelectorAll('.ref-primary-topics > a')].map(n=>n.getAttribute('href'));
  const secondary=[...doc.querySelectorAll('.ref-secondary-topics > a')].map(n=>n.getAttribute('href'));
  assert.deepEqual(primary,['/ebooks/#ebook-matcher-root','/cooking/','/news/','/events-archive.html','/music.html#swifties-spotify','/discover.html']);
- assert.deepEqual(secondary,['/lumina-match/','/tech/','/trending/2026-11-12/','/trending/us/2026-11-05/','/catalog-trails/','/music.html','/together.html','/friends.html','/awareness/breast-cancer-awareness-month-2026/','/guides/worldwide-entertainment-discovery/','/how-it-works.html']);
+ assert.deepEqual(secondary,['https://play.google.com/store/apps/details?id=com.jonas.luminamatch','/tech/','/trending/2026-11-12/','/trending/us/2026-11-05/','/catalog-trails/','/music.html','/together.html','/friends.html','/awareness/breast-cancer-awareness-month-2026/','/guides/worldwide-entertainment-discovery/','/how-it-works.html']);
  assert.equal(doc.querySelectorAll('.ref-secondary-topics [data-us-trends-entry]').length,1,'one browser U.S. guide joins the preserved destinations');
- assert.equal(doc.querySelectorAll('.ref-secondary-topics [data-lumina-guide-link]').length,1,'one crawlable game guide joins the preserved destinations');
+ assert.equal(doc.querySelectorAll('.ref-secondary-topics [data-memoruna-store]').length,1,'one crawlable game guide joins the preserved destinations');
  const original=['/cooking/','/music.html','/news/','/ebooks/#ebook-matcher-root','/events-archive.html','/together.html','/awareness/breast-cancer-awareness-month-2026/','/guides/worldwide-entertainment-discovery/','/friends.html'];
  for(const href of original)assert.ok([...primary,...secondary].includes(href),'original destination missing: '+href);
  assert.deepEqual([...doc.querySelectorAll('.ref-editorial-banners > a')].map(n=>n.getAttribute('href')),['/featured/american-horror-story-13/','/featured/this-week/']);
@@ -41,6 +41,7 @@ test('Explore keeps every original destination in its cinematic categories, seco
  assert.ok(controls.querySelector('#lang-switcher-host'),'original language host remains in controls');
  for(const href of [...primary,...secondary]){
   const url=new URL(href,'https://matchapp.tv');
+  if (url.origin !== 'https://matchapp.tv') { assert.equal(url.href, 'https://play.google.com/store/apps/details?id=com.jonas.luminamatch'); continue; }
   assert.ok(fs.existsSync(path.join(root,url.pathname,url.pathname.endsWith('/')?'index.html':'')),'destination file missing: '+href);
  }
  d.window.close();

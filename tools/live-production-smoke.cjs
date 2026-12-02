@@ -214,7 +214,8 @@ async function aiQuestion(page,question,expected,label){
         primary.every(href=>destinations.primary.includes(href))&&secondary.every(href=>destinations.secondary.includes(href))&&
         destinations.secondary.some(href=>/^\/trending\/us\/2026-11-05\/(?:(?:pt-br|es|fr|de|it|tr|ru|ar|hi|id|ja|ko|zh|zh-tw)\/)?$/.test(href))&&
         destinations.secondary.some(href=>/^\/trending\/2026-11-12\/(?:(?:pt-br|es|fr|de|it|tr|ru|ar|hi|id|ja|ko|zh|zh-tw)\/)?$/.test(href))&&
-        ['lumina-match','tech','catalog-trails'].every(section=>destinations.secondary.some(href=>
+        destinations.secondary.includes('https://play.google.com/store/apps/details?id=com.jonas.luminamatch')&&
+        ['tech','catalog-trails'].every(section=>destinations.secondary.some(href=>
           new RegExp('^/'+section+'/(?:(?:pt-br|es|fr|de|it|tr|ru|ar|hi|id|ja|ko|zh)/)?$').test(href))),
         JSON.stringify({...destinations,path:new URL(page.url()).pathname}));
     }catch(error){

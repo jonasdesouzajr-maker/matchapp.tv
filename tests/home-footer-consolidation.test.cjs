@@ -16,7 +16,7 @@ function intact(f,canonical){
  assert.deepEqual([...d.querySelectorAll('#ma-donate-support button,#ma-donate-support input')],before.supportControls);assert.deepEqual([...d.querySelectorAll('[data-ad-slot]')],before.ads);assert.equal(before.support.closest('details'),null);assert.equal(before.support.previousElementSibling,before.guide);
  for(const url of before.urls)assert([...d.querySelectorAll('footer.seo-footer a[href]')].some(a=>a.href===url),'unique original destination '+url);
  assert.equal(d.querySelector('.ma-final-legal'),null);assert.equal(d.querySelector('.ma-legal-copy'),null);assert.equal((before.footer.textContent.match(/©/g)||[]).length,1);assert.equal(d.querySelectorAll('.mp-footer-actions>a').length,6);assert.equal(d.querySelectorAll('a[href="/updates.html"]').length,1);
- assert.equal(d.querySelectorAll('.mp-footer-actions>a[data-lumina-guide-link][href="/lumina-match/"]').length,1,'the new game guide remains a unique crawlable destination');
+ assert.equal(d.querySelectorAll('.mp-footer-actions>a[data-memoruna-store][href="https://play.google.com/store/apps/details?id=com.jonas.luminamatch"]').length,1,'the new game guide remains a unique crawlable destination');
  assert.equal(d.getElementById('ma-privacy-choices'),canonical.privacy);assert.equal(d.getElementById('ma-privacy-status'),canonical.status);for(const node of canonical.links)assert(canonical.bar.contains(node));assert.deepEqual([...canonical.bar.querySelectorAll('.ma-home-legal-links a')].map(a=>a.pathname),['/','/about.html','/cookies.html','/terms.html','/privacy.html','/copyright.html','/contact.html']);
 }
 test('saved PT wins before hydration; late legal boot consolidates duplicates while preserving original controls and every unique URL',async t=>{

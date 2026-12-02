@@ -52,7 +52,7 @@ test('embedded roster text cannot become a navigable group URL', () => {
   const select = d.querySelector('select');
   select.value = 'lumina';
   select.dispatchEvent(new w.Event('change'));
-  assert.equal(d.querySelector('#tester-optin').href, 'https://play.google.com/apps/testing/com.jonas.luminamatch');
+  assert.equal(d.querySelector('#tester-optin').hasAttribute('href'), false);
   dom.window.close();
 });
 test('all application languages and invitation formats have app-scoped Google links and assets', () => {
@@ -67,8 +67,7 @@ test('all application languages and invitation formats have app-scoped Google li
       const parsed = new JSDOM(email.html);
       assert.equal(parsed.window.document.querySelectorAll('img').length, 2);
       assert.ok(email.text.includes('14'));
-      const other = Object.entries(apps).find(([key]) => key !== id)[1];
-      assert.ok(!email.html.includes(other.package));
+      assert.ok(!email.html.includes('com.jonas.luminamatch'));
       parsed.window.close();
     }
   }
