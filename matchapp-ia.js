@@ -412,6 +412,7 @@ function mountHome(){
    tab('ask');
    setTimeout(()=>openAskFromBrand(),220);
  }
+ const matchAd=qs('[data-browser-banner="match"]',container);
  const loading=qs('#loading-box'),result=qs('#result-box'),trending=qs('#trending-rail'),week=qs('#premiere-disclosure'),swift=qs('#swifties-spotify'),events=qs('#global-events'),how=qs('#how-it-works'),aiExplainer=qs('#ai-concierge-section');
  if(trending){
    after(hero,trending);
@@ -424,7 +425,7 @@ function mountHome(){
  }
  // Presentation-only journey: titles → primary action → dynamic News → feature banners.
  // Existing IDs, handlers, matching state and feature logic are preserved.
- let anchor=concierge;[qs('#ebook-matcher-root'),qs('#cooking-home'),loading,result,week,swift,events,how,aiExplainer].forEach(n=>{if(n){after(anchor,n);anchor=n}});
+ let anchor=concierge;[qs('#ebook-matcher-root'),qs('#cooking-home'),loading,result,matchAd,week,swift,events,how,aiExplainer].forEach(n=>{if(n){after(anchor,n);anchor=n}});
  // Independent, always-visible AI entry; retain the existing composer and listeners.
  const aiEntry=el('section','ma-ai-entry');aiEntry.id='ma-ai-entry';aiEntry.setAttribute('aria-label',t.ask);
  concierge.before(aiEntry);aiEntry.appendChild(pa);pa.hidden=false;

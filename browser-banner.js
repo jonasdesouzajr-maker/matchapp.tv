@@ -1,21 +1,22 @@
-/* One in-flow Adsterra banner per eligible general browser page. */
+/* In-flow Adsterra units and first-party sponsorship. */
 (() => {
   'use strict';
-  const host = document.querySelector('[data-browser-banner]');
+  const hosts = [...document.querySelectorAll('[data-browser-banner]')];
   const preferences = document.getElementById('adsterra-preferences');
   const path = location.pathname;
   if (location.origin !== 'https://matchapp.tv' || window.top !== window ||
-      !(host && ['/', '/index.html', '/explore.html', '/events-archive.html'].includes(path) ||
+      !(hosts.length && ['/', '/index.html', '/explore.html', '/events-archive.html', '/discover.html'].includes(path) ||
         preferences && path === '/cookies.html')) return;
 
-  const panel = preferences || host;
-  if (panel.dataset.initialized) return;
-  panel.dataset.initialized = '1';
+  const first = preferences || hosts[0];
+  if (first.dataset.initialized) return;
+  first.dataset.initialized = '1';
   const key = 'ma_adsterra_consent_v1';
   const units = [
     {width: 728, height: 90, key: '7effbfde174b1397158b2c22b58ff883'},
     {width: 320, height: 50, key: '68e9ac19651daed7b897389328f76cef'}
   ];
+  const matchUnit = {width: 300, height: 250, key: 'e095338695cef83d4822abc2a5d21a90'};
   const messages = {
     en: ['Allow Adsterra to use cookies and device information to show and measure a banner?', 'Allow', 'Decline', 'Advertisement', 'Ad preferences'],
     pt: ['Permitir que a Adsterra use cookies e dados do dispositivo para exibir e medir um anúncio?', 'Permitir', 'Recusar', 'Publicidade', 'Preferências de anúncios'],
@@ -42,161 +43,335 @@
     id: 'Beriklan di MatchApp Ai', ja: 'MatchApp Ai に広告を掲載',
     ko: 'MatchApp Ai에 광고하기', zh: '在 MatchApp Ai 投放广告', 'zh-TW': '在 MatchApp Ai 刊登廣告'
   };
-  let near = false;
-  let requested = false;
-  let creative = null;
-  let state = '';
-  let expiry;
-  let lang = '';
-  let copy = messages.en;
+  const retryLabels = {
+    en:'Retry ad', pt:'Tentar anúncio novamente', es:'Reintentar anuncio', fr:'Réessayer la publicité',
+    de:'Anzeige erneut laden', it:'Riprova annuncio', tr:'Reklamı yeniden dene', ru:'Повторить загрузку рекламы',
+    ar:'إعادة محاولة الإعلان', hi:'विज्ञापन फिर आज़माएँ', id:'Coba iklan lagi', ja:'広告を再試行',
+    ko:'광고 다시 시도', zh:'重试广告', 'zh-TW':'重試廣告'
+  };
+  const supportMessages = {
+    en:'Ads support free MatchApp. If you use an ad blocker, allow this site before retrying.',
+    pt:'Os anúncios sustentam o MatchApp gratuito. Se usar um bloqueador, permita este site antes de tentar novamente.',
+    es:'Los anuncios financian MatchApp gratis. Si usas un bloqueador, permite este sitio antes de reintentar.',
+    fr:'La publicité finance MatchApp gratuit. Si vous utilisez un bloqueur, autorisez ce site avant de réessayer.',
+    de:'Werbung finanziert das kostenlose MatchApp. Erlaube diese Website in deinem Werbeblocker, bevor du es erneut versuchst.',
+    it:'La pubblicità sostiene MatchApp gratuito. Se usi un blocco pubblicità, consenti questo sito prima di riprovare.',
+    tr:'Reklamlar ücretsiz MatchApp’i destekler. Reklam engelleyici kullanıyorsanız yeniden denemeden önce bu siteye izin verin.',
+    ru:'Реклама поддерживает бесплатный MatchApp. Если вы используете блокировщик, разрешите рекламу на этом сайте перед повторной попыткой.',
+    ar:'تدعم الإعلانات MatchApp المجاني. إذا كنت تستخدم مانع إعلانات، فاسمح بهذا الموقع قبل إعادة المحاولة.',
+    hi:'विज्ञापन मुफ़्त MatchApp का समर्थन करते हैं। विज्ञापन अवरोधक का उपयोग करते हैं तो फिर प्रयास करने से पहले इस साइट को अनुमति दें।',
+    id:'Iklan mendukung MatchApp gratis. Jika memakai pemblokir iklan, izinkan situs ini sebelum mencoba lagi.',
+    ja:'広告が無料のMatchAppを支えています。広告ブロッカーを使用している場合は、このサイトを許可してから再試行してください。',
+    ko:'광고는 무료 MatchApp을 지원합니다. 광고 차단기를 사용한다면 이 사이트를 허용한 후 다시 시도하세요.',
+    zh:'广告支持免费的 MatchApp。如果使用广告拦截器，请先允许此网站再重试。',
+    'zh-TW':'廣告支持免費的 MatchApp。如果使用廣告攔截器，請先允許此網站再重試。'
+  };
+  const claimedUnits = new Map();
+  const restrictedMessages = {
+    en:'Your privacy settings currently prevent Adsterra advertising. First-party sponsorship may still appear.',
+    pt:'Suas configurações de privacidade impedem anúncios da Adsterra no momento. Mensagens próprias de patrocínio ainda podem aparecer.',
+    es:'Tu configuración de privacidad impide actualmente los anuncios de Adsterra. Aún pueden aparecer mensajes propios de patrocinio.',
+    fr:'Vos paramètres de confidentialité empêchent actuellement la publicité Adsterra. Des messages de parrainage internes peuvent rester visibles.',
+    de:'Deine Datenschutzeinstellungen verhindern derzeit Adsterra-Werbung. Eigene Sponsoring-Hinweise können weiterhin erscheinen.',
+    it:'Le impostazioni sulla privacy impediscono attualmente gli annunci Adsterra. Possono comunque apparire messaggi di sponsorizzazione interni.',
+    tr:'Gizlilik ayarlarınız şu anda Adsterra reklamlarını engelliyor. Kendi sponsorluk mesajlarımız görünmeye devam edebilir.',
+    ru:'Текущие настройки конфиденциальности запрещают рекламу Adsterra. Собственные спонсорские сообщения могут по-прежнему отображаться.',
+    ar:'تمنع إعدادات الخصوصية الحالية إعلانات Adsterra. قد تستمر رسائل الرعاية الخاصة بالموقع في الظهور.',
+    hi:'आपकी गोपनीयता सेटिंग अभी Adsterra विज्ञापनों को रोकती हैं। साइट के अपने प्रायोजन संदेश फिर भी दिख सकते हैं।',
+    id:'Pengaturan privasi Anda saat ini mencegah iklan Adsterra. Pesan sponsor milik situs masih dapat muncul.',
+    ja:'現在のプライバシー設定によりAdsterra広告は無効になっています。サイト独自のスポンサー案内は表示される場合があります。',
+    ko:'현재 개인정보 설정으로 Adsterra 광고가 차단됩니다. 사이트 자체 후원 안내는 계속 표시될 수 있습니다.',
+    zh:'当前隐私设置阻止 Adsterra 广告。网站自身的赞助信息仍可能显示。',
+    'zh-TW':'目前隱私設定阻止 Adsterra 廣告。網站本身的贊助資訊仍可能顯示。'
+  };
+  function stored(name) {
+    try { return localStorage.getItem(name); } catch { return null; }
+  }
   function eligible() {
-    try {
-      return !navigator.globalPrivacyControl && !navigator.standalone &&
-        !window.matchMedia?.('(display-mode: standalone)').matches &&
-        !/MatchApp(?:TV|Ai(?:Kids)?)Android|; wv\)/i.test(navigator.userAgent) &&
-        !window.MatchAppNativeAuth && !window.MATCHAPP_IS_AD_FREE &&
-        !document.documentElement.matches('.kids-mode,.matchapp-android,.matchapp-ai-android') &&
-        localStorage.getItem('match_cookie_choice') !== 'essential' &&
-        localStorage.getItem('match_kids_mode') !== 'true' &&
-        localStorage.getItem('match_ad_free') !== 'true' &&
-        !JSON.parse(localStorage.getItem('match_profile') || 'null')?.is_ad_free &&
-        !window.MatchAppTokens?.isPro?.() && !window.MatchAppTokens?.isAdFree?.() &&
-        !window.MatchAppPro?.isEntitled?.();
-    } catch { return false; }
+    let profile = null;
+    try { profile = JSON.parse(stored('match_profile') || 'null'); } catch { /* A damaged cache is not an entitlement. */ }
+    return !navigator.standalone &&
+      !window.matchMedia?.('(display-mode: standalone)').matches &&
+      !/MatchApp(?:TV|Ai(?:Kids)?)Android|; wv\)/i.test(navigator.userAgent) &&
+      !window.MatchAppNativeAuth && !window.MATCHAPP_IS_AD_FREE &&
+      !document.documentElement.matches('.kids-mode,.matchapp-android,.matchapp-ai-android') &&
+      stored('match_kids_mode') !== 'true' && stored('match_ad_free') !== 'true' &&
+      profile?.is_ad_free !== true && !window.MatchAppTokens?.isPro?.() &&
+      !window.MatchAppTokens?.isAdFree?.() && !window.MatchAppPro?.isEntitled?.();
   }
-  function hide() {
-    clearTimeout(expiry);
-    if (creative) creative.remove();
-    creative = null;
-    panel.hidden = true;
-    panel.replaceChildren();
-    state = '';
-    delete panel.dataset.stage;
+  function paidConsent() {
+    return !navigator.globalPrivacyControl && stored('match_cookie_choice') !== 'essential' && stored(key) === 'allow';
   }
-  function choices(choice) {
-    const p = document.createElement('p');
-    p.textContent = copy[0];
-    panel.append(p);
-    for (const [value, label] of [['allow', copy[1]], ['deny', copy[2]]]) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.textContent = label;
-      button.setAttribute('aria-pressed', String(choice === value));
-      button.addEventListener('click', () => {
-        try { localStorage.setItem(key, value); } catch { hide(); return; }
-        refresh();
-      });
-      panel.append(button);
+  const slots = (preferences ? [preferences] : hosts).map(setup);
+  function refreshAll() { slots.forEach(refresh => refresh()); }
+
+  function setup(panel, index) {
+    const secondary = panel.dataset.browserBanner === 'match';
+    const footer = panel.dataset.browserBanner === 'footer';
+    const fittingUnits = secondary ? [matchUnit] : footer ? [units[1]] : units;
+    let near = false;
+    let creative = null;
+    let state = '';
+    let expiry;
+    let lang = '';
+    let copy = messages.en;
+    let attempts = 0;
+    let selectedUnit = null;
+    let renderState = '';
+    function hide() {
+      clearTimeout(expiry);
+      creative?.remove();
+      creative = null;
+      panel.hidden = true;
+      panel.replaceChildren();
+      state = '';
+      delete panel.dataset.stage;
+      delete panel.dataset.providerState;
     }
-    const link = document.createElement('a');
-    link.href = '/cookies.html#adsterra-preferences';
-    link.textContent = copy[4];
-    if (!preferences) panel.append(link);
-  }
-  function sponsorLink() {
-    const link = document.createElement('a');
-    link.href = '/sponsor/';
-    link.textContent = sponsors[lang] || sponsors.en;
-    return link;
-  }
-  function showFallback() {
-    hide();
-    state = 'fallback';
-    panel.dataset.stage = 'fallback';
-    panel.replaceChildren(sponsorLink());
-    panel.hidden = false;
-  }
-  // Runs inside the isolated publisher frame. Some banners populate an initially blank iframe.
-  function watchCreative() {
-    function check() {
-      const visible = Array.from(document.querySelectorAll('iframe, a[href] img, video')).some(el => {
-        const box = el.getBoundingClientRect();
-        if (box.width < 32 || box.height < 20) return false;
-        if (el.tagName === 'IMG') return el.complete && el.naturalWidth > 30;
-        if (el.tagName === 'VIDEO') return el.readyState >= 2;
-        if (el.srcdoc || /^https?:/i.test(el.src)) return true;
-        try {
-          return Boolean(el.contentDocument?.querySelector('img, svg, canvas, video, iframe, a[href]'));
-        } catch { return false; }
-      });
-      if (visible) parent.postMessage('ma-banner-loaded', 'https://matchapp.tv');
+    function choices(choice) {
+      const p = document.createElement('p');
+      p.textContent = copy[0];
+      panel.append(p);
+      for (const [value, label] of [['allow', copy[1]], ['deny', copy[2]]]) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = label;
+        button.setAttribute('aria-pressed', String(choice === value));
+        button.addEventListener('click', () => {
+          try { localStorage.setItem(key, value); } catch { showHouse('storage-unavailable'); return; }
+          refreshAll();
+        });
+        panel.append(button);
+      }
+      if (!preferences) {
+        const link = document.createElement('a');
+        link.href = '/cookies.html#adsterra-preferences';
+        link.textContent = copy[4];
+        panel.append(link);
+      }
     }
-    document.addEventListener('load', check, true);
-    // In-place writes into a blank provider iframe can finish without an outer load event.
-    setTimeout(check, 3000);
-    setTimeout(check, 11000);
-  }
-  function showBanner(unit) {
-    const label = document.createElement('small');
-    label.textContent = copy[3];
-    const frame = document.createElement('iframe');
-    frame.title = copy[3];
-    frame.width = unit.width;
-    frame.height = unit.height;
-    frame.referrerPolicy = 'strict-origin';
-    frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');
-    // A data URL creates a unique opaque origin. The provider may write its own blank
-    // child frame while the browser blocks access to MatchApp DOM, cookies and storage.
-    // Report a loaded creative or collapse the slot when the provider is blocked.
-    const src = 'https://bancadeltempoidea.org/22/' + unit.key;
-    const markup = '<!doctype html><meta name="referrer" content="strict-origin"><style>body{margin:0;overflow:hidden}</style><body>' +
-      '<script>window.atOptions=' + JSON.stringify({...unit, format:'iframe', params:{}}) +
-      ';(' + watchCreative.toString() + ')();<\/script>' +
-      '<script data-cfasync="false" src="' + src + '"><\/script>';
-    frame.src = 'data:text/html;charset=utf-8,' + encodeURIComponent(markup);
-    creative = frame;
-    requested = true;
-    panel.append(label, frame);
-    expiry = setTimeout(showFallback, 15000);
-  }
-  function refresh() {
-    if (!eligible()) { hide(); return; }
-    const choice = localStorage.getItem(key);
-    const locale = window.MATCH_LANG || localStorage.getItem('match_lang') || document.documentElement.lang || 'en';
-    const language = /^zh-(tw|hant|hk)/i.test(locale) ? 'zh-TW' : locale.toLowerCase().split('-')[0];
-    copy = messages[language] || messages.en;
-    if (host && choice === 'allow' && state === 'fallback' && requested) {
-      lang = language;
-      panel.firstElementChild.textContent = sponsors[lang] || sponsors.en;
-      return;
+    function houseAd() {
+      const box = document.createElement('div');
+      box.className = 'banner-house';
+      const label = document.createElement('small');
+      label.textContent = copy[3];
+      const link = document.createElement('a');
+      link.href = '/sponsor/';
+      const logo = document.createElement('img');
+      logo.src = '/assets/brand/matchapp-icon-approved.png';
+      logo.alt = '';
+      logo.width = 44;
+      logo.height = 44;
+      const text = document.createElement('span');
+      text.textContent = sponsors[lang] || sponsors.en;
+      link.append(logo, text);
+      box.append(label, link);
+      return box;
     }
-    if (host && choice === 'deny') { hide(); return; }
-    const next = preferences || choice !== 'allow' ? 'choice:' + choice : 'banner';
-    if (next !== state || (lang !== language && next !== 'banner')) {
+    function availableUnit() {
+      const width = Math.floor(panel.getBoundingClientRect().width);
+      return fittingUnits.find(item => item.width <= width &&
+        (!claimedUnits.has(item.key) || claimedUnits.get(item.key) === index));
+    }
+    function showHouse(reason = 'house') {
       hide();
-      state = next;
+      state = 'house:' + reason;
+      panel.dataset.stage = 'fallback';
+      panel.dataset.providerState = reason;
+      panel.append(houseAd());
+      panel.hidden = false;
+      if (!['unfilled','request-failed','frame-error','too-narrow'].includes(reason) || !paidConsent()) return;
+      const note = document.createElement('p');
+      note.className = 'banner-support-note';
+      note.textContent = supportMessages[lang] || supportMessages.en;
+      panel.append(note);
+      // A visitor may explicitly retry once; no timed refresh or repeated impressions.
+      if (attempts < 2 && availableUnit()) {
+        const retry = document.createElement('button');
+        retry.type = 'button';
+        retry.dataset.bannerRetry = '1';
+        retry.textContent = retryLabels[lang] || retryLabels.en;
+        retry.addEventListener('click', () => {
+          if (!eligible() || !paidConsent() || !near || attempts >= 2 || document.visibilityState === 'hidden') return;
+          const nextUnit = availableUnit();
+          if (!nextUnit) return;
+          hide();
+          state = 'banner';
+          panel.dataset.stage = 'banner';
+          panel.hidden = false;
+          showBanner(nextUnit);
+        });
+        panel.append(retry);
+      }
+    }
+    // Observe the provider without changing its script or treating an iframe as an impression.
+    function watchCreative() {
+      let last = '';
+      const watched = new WeakSet();
+      const loadedFrames = new WeakSet();
+      function report(value) {
+        if (last === value) return;
+        last = value;
+        parent.postMessage({type:'ma-banner-status', state:value}, 'https://matchapp.tv');
+      }
+      function inspect(root) {
+        let frameReady = false;
+        for (const el of root.querySelectorAll('img, video, canvas, iframe')) {
+          const box = el.getBoundingClientRect();
+          if (box.width < 32 || box.height < 20) continue;
+          if (el.tagName === 'IMG' && el.complete && el.naturalWidth > 30) return 'creative-visible';
+          if (el.tagName === 'VIDEO' && el.readyState >= 2) return 'creative-visible';
+          if (el.tagName === 'CANVAS' && el.width > 30 && el.height > 20) return 'creative-visible';
+          if (el.tagName !== 'IFRAME') continue;
+          if (!watched.has(el)) {
+            watched.add(el);
+            el.addEventListener('load', () => { loadedFrames.add(el); check(); });
+          }
+          try {
+            const nested = el.contentDocument;
+            if (nested?.body) {
+              if (!watched.has(nested)) {
+                watched.add(nested);
+                new MutationObserver(check).observe(nested.body, {childList:true, subtree:true});
+                nested.addEventListener('load', check, true);
+              }
+              if (inspect(nested) === 'creative-visible') return 'creative-visible';
+            }
+          } catch { /* Cross-origin creative content cannot be inspected. */ }
+          if (loadedFrames.has(el) && /^https?:/i.test(el.src)) frameReady = true;
+        }
+        return frameReady ? 'frame-loaded-unverified' : '';
+      }
+      function check() {
+        const result = inspect(document);
+        if (result) report(result);
+      }
+      document.addEventListener('load', check, true);
+      document.addEventListener('DOMContentLoaded', () => {
+        new MutationObserver(check).observe(document.body, {childList:true, subtree:true});
+        check();
+      }, {once:true});
+      for (const delay of [1000, 3000, 11000, 25000, 44000]) setTimeout(check, delay);
+    }
+    function showBanner(unit) {
+      const label = document.createElement('small');
+      label.textContent = copy[3];
+      const frame = document.createElement('iframe');
+      frame.title = copy[3];
+      frame.width = unit.width;
+      frame.height = unit.height;
+      frame.referrerPolicy = 'strict-origin';
+      frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');
+      // Preserve isolation from MatchApp account storage and DOM. A vendor-supported
+      // alternative must be verified before changing this origin boundary.
+      const src = 'https://bancadeltempoidea.org/22/' + unit.key;
+      const notify = value => "parent.postMessage({type:'ma-banner-status',state:'" + value + "'},'https://matchapp.tv')";
+      const markup = '<!doctype html><meta name="referrer" content="strict-origin"><style>body{margin:0;overflow:hidden}</style><body>' +
+        '<script>window.atOptions=' + JSON.stringify({...unit, format:'iframe', params:{}}) +
+        ';(' + watchCreative.toString() + ')();<\/script>' +
+        '<script data-cfasync="false" type="text/javascript" src="' + src + '" onload="' + notify('script-loaded') +
+        '" onerror="' + notify('request-failed') + '"><\/script></body>';
+      frame.src = 'data:text/html;charset=utf-8,' + encodeURIComponent(markup);
+      creative = frame;
+      attempts += 1;
+      selectedUnit = unit;
+      renderState = 'requested';
+      claimedUnits.set(unit.key, index);
+      panel.dataset.providerState = renderState;
+      const pendingHouse = houseAd();
+      pendingHouse.classList.add('banner-awaiting');
+      panel.append(label, frame, pendingHouse);
+      // Slow responses retain their full opportunity to render; a confirmed outer
+      // frame is retained but remains explicitly unverified, never counted as revenue.
+      expiry = setTimeout(() => showHouse('unfilled'), 45000);
+    }
+    function refresh() {
+      if (!eligible()) { hide(); return; }
+      const restricted = navigator.globalPrivacyControl || stored('match_cookie_choice') === 'essential';
+      const choice = restricted ? 'deny' : stored(key);
+      const locale = window.MATCH_LANG || stored('match_lang') || document.documentElement.lang || 'en';
+      const language = /^zh-(tw|hant|hk)/i.test(locale) ? 'zh-TW' : locale.toLowerCase().split('-')[0];
+      const changedLanguage = language !== lang;
       lang = language;
-      panel.dataset.stage = next === 'banner' ? 'banner' : 'consent';
-      if (next !== 'banner') choices(choice);
+      copy = messages[language] || messages.en;
+      if (preferences && restricted) {
+        hide();
+        state = 'privacy-restricted';
+        panel.dataset.stage = 'privacy';
+        const explanation = document.createElement('p');
+        explanation.textContent = restrictedMessages[lang] || restrictedMessages.en;
+        panel.append(explanation);
+        panel.hidden = false;
+        return;
+      }
+      if (!preferences && (choice === 'deny' || (secondary || footer) && choice !== 'allow')) {
+        if (state !== 'house:privacy' || changedLanguage) showHouse('privacy');
+        return;
+      }
+      if (!preferences && choice === 'allow' && attempts > 0 &&
+          ['house:unfilled','house:request-failed','house:frame-error','house:too-narrow'].includes(state)) {
+        const canRetry = attempts < 2 && Boolean(availableUnit());
+        if (changedLanguage || Boolean(panel.querySelector('[data-banner-retry]')) !== canRetry) showHouse(state.slice(6));
+        return;
+      }
+      const next = preferences || choice !== 'allow' ? 'choice:' + choice : 'banner';
+      if (next !== state || (changedLanguage && next !== 'banner')) {
+        hide();
+        state = next;
+        panel.dataset.stage = next === 'banner' ? 'banner' : 'consent';
+        if (next !== 'banner') {
+          choices(choice);
+          if (!preferences) panel.append(houseAd());
+        }
+      }
+      panel.hidden = false;
+      if (next !== 'banner') return;
+      const width = Math.floor(panel.getBoundingClientRect().width);
+      if (!width) return;
+      if (creative) {
+        creative.title = copy[3];
+        panel.querySelector('small').textContent = copy[3];
+        const pendingText = panel.querySelector('.banner-awaiting span');
+        if (pendingText) pendingText.textContent = sponsors[lang] || sponsors.en;
+        if (width < Number(creative.width)) showHouse('too-narrow');
+        return;
+      }
+      if (!near || document.visibilityState === 'hidden') return;
+      // The desktop footer uses the distinct mobile code. On a narrow page that
+      // code belongs to the primary banner; duplicate tags do not add paid inventory.
+      if (footer && (hosts[0]?.getBoundingClientRect().width || width) < 728) { showHouse('distinct-unit-unavailable'); return; }
+      const unit = availableUnit();
+      if (unit && attempts === 0) showBanner(unit);
+      else showHouse(attempts > 0 ? 'unfilled' : 'distinct-unit-unavailable');
     }
-    if (creative) {
-      creative.title = copy[3];
-      panel.querySelector('small').textContent = copy[3];
-    }
-    if (next === 'banner' && requested && !creative) { showFallback(); return; }
-    panel.hidden = false;
-    if (next !== 'banner') return;
-    const width = Math.floor(panel.getBoundingClientRect().width);
-    if (!width) return;
-    if (creative) {
-      if (width < Number(creative.width)) showFallback();
-      return;
-    }
-    if (!near || document.visibilityState === 'hidden') return;
-    const unit = units.find(item => item.width <= width);
-    if (unit) showBanner(unit);
-    else showFallback();
+    window.addEventListener('message', event => {
+      if (!creative || event.source !== creative.contentWindow || event.origin !== 'null' ||
+          !event.data || event.data.type !== 'ma-banner-status') return;
+      const status = event.data.state;
+      if (status === 'request-failed') { showHouse(status); return; }
+      if (!['script-loaded','frame-loaded-unverified','creative-visible'].includes(status)) return;
+      const rank = {'requested':0,'script-loaded':1,'frame-loaded-unverified':2,'creative-visible':3};
+      if (rank[status] < rank[renderState]) return;
+      renderState = status;
+      panel.dataset.providerState = status;
+      if (status !== 'script-loaded') {
+        clearTimeout(expiry);
+        // A cross-origin load can be a blank/error page; keep the independent
+        // house creative visible until renderable content is actually detected.
+        if (status === 'creative-visible') panel.querySelector('.banner-awaiting')?.remove();
+      }
+    });
+    if (!preferences && 'IntersectionObserver' in window) {
+      new IntersectionObserver(entries => {near = entries.some(entry => entry.isIntersecting); refresh();},
+        {rootMargin:'200px 0px'}).observe(panel);
+    } else near = true;
+    if (!preferences && 'ResizeObserver' in window) new ResizeObserver(refresh).observe(panel);
+    return refresh;
   }
-  window.addEventListener('message', event => {
-    if (creative && event.source === creative.contentWindow && event.origin === 'null' && event.data === 'ma-banner-loaded') clearTimeout(expiry);
-  });
-  if (host && 'IntersectionObserver' in window) {
-    new IntersectionObserver(entries => {near = entries.some(entry => entry.isIntersecting); refresh();}).observe(host);
-  } else near = true;
-  if (host && 'ResizeObserver' in window) new ResizeObserver(refresh).observe(host);
-  window.addEventListener('storage', refresh);
-  window.addEventListener('pageshow', refresh);
-  window.addEventListener('resize', refresh);
-  for (const event of ['visibilitychange','matchapp:profilehydrated','matchapp:prostatus','matchapp:tokenpolicy','matchapp:langchange','matchapp:languagechange']) document.addEventListener(event, refresh);
-  refresh();
+
+  window.addEventListener('storage', refreshAll);
+  window.addEventListener('pageshow', refreshAll);
+  window.addEventListener('resize', refreshAll);
+  for (const event of ['visibilitychange','matchapp:profilehydrated','matchapp:prostatus','matchapp:tokenpolicy','matchapp:langchange','matchapp:languagechange']) document.addEventListener(event, refreshAll);
+  refreshAll();
 })();
