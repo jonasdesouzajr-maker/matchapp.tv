@@ -77,7 +77,7 @@ test('homepage keeps the locked desktop rails and responsive mobile slots',()=>{
   const guard=html.slice(html.indexOf('<style id="mobile-ad-blank-guard">'),html.indexOf('</style>',html.indexOf('<style id="mobile-ad-blank-guard">')));
   assert.doesNotMatch(guard,/min-height:250px/);
   assert.match(guard,/ma-inline-ad ins\.adsbygoogle[\s\S]*width:100%/);
-  assert.ok(html.includes('/browser-banner.js?v=20261202-paid1'));
+  assert.ok(html.includes('/browser-banner.js?v=20261203-delivery1'));
   assert.doesNotMatch(html, /src="\/ads-init\.js/);
   const init=read('ads-init.js');
   assert.match(init,/\.push\(\{element:slot\}\)/);
@@ -115,4 +115,66 @@ test('live sponsor verification follows the real locked container and ignores le
  assert.ok(smoke.includes('sponsor.manualCount===5'));
  assert.ok(smoke.includes('totalCount:document.querySelectorAll('),'Auto-ad count is reported, not mistakenly treated as inventory drift');
  assert.ok(!smoke.includes('sponsor.count===5'));
+});
+
+test('browser Home ads stay outside the matcher and retain a separate lower-page placement',t=>{
+ const {JSDOM}=require('jsdom');
+ const dom=new JSDOM(read('index.html'));
+ t.after(()=>dom.window.close());
+ const doc=dom.window.document;
+ const slots=[...doc.querySelectorAll('[data-browser-banner]')];
+ assert.deepEqual(slots.map(slot=>slot.dataset.browserBanner),['','match','footer']);
+ assert.equal(slots[0].previousElementSibling?.className,'home-hero');
+ assert.equal(slots[1].previousElementSibling?.id,'result-box');
+ assert.equal(slots[2].nextElementSibling,doc.querySelector('footer.seo-footer'));
+ for(const slot of slots){
+  assert.ok(slot.hidden,'the loader must evaluate consent, entitlements and device before showing a slot');
+  assert.equal(slot.closest('#questionnaire-box,#result-box,#search-box,.tg-entry'),null,'ads must not cover or replace matching controls or results');
+ }
+});
+
+test('Explore and Events put ads at content breaks without replacing editorial cards',t=>{
+ const {JSDOM}=require('jsdom');
+ for(const file of ['explore.html','events-archive.html']){
+  const dom=new JSDOM(read(file));
+  t.after(()=>dom.window.close());
+  const doc=dom.window.document;
+  assert.deepEqual([...doc.querySelectorAll('[data-browser-banner]')].map(slot=>slot.dataset.browserBanner),['','match','footer']);
+  const rectangle=doc.querySelector('[data-browser-banner="match"]');
+  const footer=doc.querySelector('[data-browser-banner="footer"]');
+  assert.equal(rectangle.closest('article,a'),null,'an advertisement is independent of an editorial card or its link');
+  assert.equal(footer.parentElement,doc.querySelector('main'));
+  assert.equal(footer.nextElementSibling,null,'the lower slot remains the last content element before the legal footer');
+  if(file==='explore.html'){
+   assert.equal(rectangle.previousElementSibling?.id,'explore-topics');
+   assert.ok(rectangle.nextElementSibling?.matches('.ref-explore-more'));
+  }else{
+   const grid=doc.querySelector('.event-archive-grid');
+   assert.equal(rectangle.parentElement,grid);
+   assert.equal(rectangle.style.gridColumn,'1/-1','the rectangular ad must span the event grid instead of squeezing an event card');
+   const cards=[...grid.querySelectorAll(':scope > article[data-event-slug]')];
+   assert.ok(cards.length>4);
+   assert.equal(cards[3].nextElementSibling,rectangle);
+   assert.equal(rectangle.nextElementSibling,cards[4]);
+   assert.equal(footer.previousElementSibling,grid);
+  }
+ }
+});
+
+test('Discover ad slots stay outside the private conversation and input controls',t=>{
+ const {JSDOM}=require('jsdom');
+ const dom=new JSDOM(read('discover.html'));
+ t.after(()=>dom.window.close());
+ const doc=dom.window.document;
+ const slots=[...doc.querySelectorAll('[data-browser-banner]')];
+ assert.deepEqual(slots.map(slot=>slot.dataset.browserBanner),['','match']);
+ assert.equal(slots[0].parentElement,doc.querySelector('main.wrap'));
+ assert.equal(slots[0].nextElementSibling,doc.querySelector('.discover-head'));
+ assert.equal(slots[1].parentElement,doc.querySelector('main.wrap'));
+ assert.equal(slots[1].previousElementSibling?.id,'discover-empty');
+ for(const slot of slots) assert.equal(slot.closest('#chat-log,.discover-head,.composer,#discover-loading'),null);
+ assert.equal(doc.querySelectorAll('#chat-log').length,1);
+ assert.equal(doc.querySelectorAll('#discover-new-input').length,1);
+ assert.equal(doc.querySelectorAll('script[src^="/browser-banner.js"]').length,1);
+ assert.equal(doc.querySelectorAll('link[href^="/browser-banner.css"]').length,1);
 });

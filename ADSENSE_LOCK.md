@@ -1,3 +1,9 @@
+## Browser advertising repair — 2026-12-03
+
+The owner requested reliable, visible Adsterra advertising in multiple general-browser placements, preserving completed work. Home, Explore and Events now have distinct primary, rectangle and lower inventory; Search has primary and rectangle inventory. Use each approved provider key at most once per page (728×90 or 320×50 primary, 300×250 rectangle, unused 320×50 on wide pages only). Preserve the five inert AdSense anchors, adult-content exclusions, Kids/native/ad-free exclusions and genuine privacy choices. A privacy choice or failed request does not grant an ad-free entitlement: first-party sponsorship remains visible on eligible free surfaces. Never describe it as an Adsterra impression or earnings.
+
+Keep third-party scripts isolated from MatchApp account storage. Do not replace the isolated frame with same-origin srcdoc or a top-level provider loader merely to make a test pass. Provider script load, a cross-origin frame load, renderable content and recorded paid impressions are distinct evidence. No automatic ad refresh; only a bounded explicit retry after a failed/unfilled request. Publisher dashboard and connected-Edge paid-delivery verification remain necessary before claiming paid monetization is working.
+
 ## Browser advertising amendment — 2026-12-02
 
 The owner authorizes paid Adsterra banner rotation on general web Home, Explore and the Events archive with adult ads disabled on both publisher units. Use the fitting 320×50 or 728×90 unit after opt-in and preserve Kids, native, ad-free and privacy exclusions. Keep the five legacy AdSense anchors inert.

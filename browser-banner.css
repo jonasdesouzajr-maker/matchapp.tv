@@ -11,6 +11,18 @@
 }
 [data-browser-banner][hidden], #adsterra-preferences[hidden] { display: none !important; }
 [data-browser-banner][data-stage="banner"]:empty { min-height: 1px; padding: 0; border: 0; }
+[data-browser-banner][data-stage="banner"] { position: relative; }
+[data-browser-banner] .banner-house { padding: 6px 12px; }
+[data-browser-banner] .banner-house a {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  max-width: 100%; min-height: 64px; text-decoration: none;
+}
+[data-browser-banner] .banner-house img {
+  width: 44px; height: 44px; flex: 0 0 44px;
+  object-fit: contain; border-radius: 50%;
+}
+[data-browser-banner] .banner-house span { font-size: 1rem; font-weight: 650; }
+[data-browser-banner] .banner-support-note { max-width: 42rem; margin: 8px auto; padding-inline: 12px; }
 [data-browser-banner] iframe { display: block; margin: 4px auto; padding: 0; border: 0; }
 [data-browser-banner] small {
   display: block; color: #e2cfab; font: 650 .75rem/1.3 system-ui,sans-serif;
@@ -18,14 +30,16 @@
 }
 [data-browser-banner] p, #adsterra-preferences p { font-size: .9rem; margin: 4px 12px; }
 [data-browser-banner] button, #adsterra-preferences button {
-  font: inherit; color: inherit; background: transparent; border: 1px solid #8b7f69;
-  border-radius: 4px; min-height: 44px; margin: 3px; padding: 4px 14px; cursor: pointer;
+  font: inherit; color: #f8edd2; background: #332144; border: 1px solid #b79b60;
+  border-radius: 10px; min-height: 44px; margin: 3px; padding: 4px 14px; cursor: pointer;
 }
+[data-browser-banner] button:focus-visible, [data-browser-banner] a:focus-visible,
+#adsterra-preferences button:focus-visible { outline: 2px solid #eed59d; outline-offset: 3px; }
 #adsterra-preferences button[aria-pressed="true"] { outline: 2px solid #eed59d; }
 [data-browser-banner] a { display: inline-block; padding: 10px; color: #f4d796; font-size: .9rem; }
 @layer ma-browser-presentation {
 /* A 320px phone can accommodate the mobile unit edge to edge. */
-@media (min-width: 320px) and (max-width: 374px) {
+@media (min-width: 320px) and (max-width: 430px) {
   html.ma-plain-browser body.page-home .container > [data-browser-banner][data-stage="banner"],
   html.ma-plain-browser [data-browser-banner][data-stage="banner"] {
     width: 100vw !important;
