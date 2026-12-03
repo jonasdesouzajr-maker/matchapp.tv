@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-26T14:16:15.556Z",
+  "updated_at": "2026-12-03T04:10:27.619Z",
   "source_policy": "Authorized publisher RSS/Atom; directly linked canonical URLs, no article-body/image republication and no betting guides",
   "items": [
     {
-      "id": "e14eabc5",
-      "title": "De champion olympique à présidentiable : Les habits – pas très neufs – du candidat Teddy Riner",
-      "url": "https://theconversation.com/de-champion-olympique-a-presidentiable-les-habits-pas-tres-neufs-du-candidat-teddy-riner-297078",
+      "id": "9983848d",
+      "title": "Does the climate crisis threaten cricket’s future? It might depend on what level you play at",
+      "url": "https://theconversation.com/does-the-climate-crisis-threaten-crickets-future-it-might-depend-on-what-level-you-play-at-291768",
       "source": "The Conversation",
       "source_domain": "theconversation.com",
       "source_home": "https://theconversation.com",
@@ -13,7 +13,7 @@
       "category": "sports",
       "sport": "Sports",
       "event_type": "Sports",
-      "published_at": "2026-11-24T15:10:36.000Z",
+      "published_at": "2026-12-02T18:53:46.000Z",
       "timestamp_kind": "published",
       "discovery_source": "Authorized publisher RSS/Atom",
       "image": null
