@@ -85,6 +85,17 @@ window.gtag('consent','default',{
 <link rel="stylesheet" href="/patches/reference-system.css?v=20261020-review1&amp;premium=20261020-2&amp;pills=20261020-1&amp;headernav=20261020-1&amp;polish=20261020-ui1&amp;footer=20261020-1&amp;androidqa=20261021-1&amp;masthead=20261025-1">
 <link rel="stylesheet" href="/patches/reference-pages.css?v=20261020-review1&amp;premium=20261020-2&amp;androidqa=20261021-1">
 <script defer src="/patches/reference-system.js?v=20261020-review1&amp;dialogs=20261020-1&amp;pills=20261020-1&amp;headernav=20261020-1&amp;polish=20261020-ui1&amp;launcher=20261020-1&amp;androidqa=20261021-1&amp;masthead=20261025-1&amp;perf=20261027-1"></script>
+<script data-ma-consent-defaults="20261101-1">
+(function(w){
+  var q=w.dataLayer=w.dataLayer||[];
+  var g=w.gtag=w.gtag||function(){q.push(arguments);};
+  if(!q.some(function(x){return x&&x[0]==='consent'&&x[1]==='default';})){
+    g('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:2000,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+  }
+  try{if(w.localStorage.getItem('match_cookie_choice')==='essential')g('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});}catch(_){}
+})(window);
+</script>
+<script defer src="/patches/google-ads-visit.js" data-load-google-tag></script>
 </head>
 <body>
 <div id="wd-article">
