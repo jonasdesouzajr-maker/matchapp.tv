@@ -90,7 +90,10 @@ async function setup(page){
      await touch.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
      const scaleAfter=await page.evaluate(()=>visualViewport.scale);
      pass(device.name+' Home pinch does not zoom',Math.abs(scaleAfter-scaleBefore)<0.01,JSON.stringify({before:scaleBefore,after:scaleAfter}));
-     const hero=page.locator('.home-hero').first();
+     // Browser Home moves the original H1 into the first-screen matcher;
+     // native Home keeps it in its hero. Exercise the visible heading in both.
+     const hero=page.locator('.home-h1').first();
+     await hero.waitFor({state:'visible',timeout:12000});
      await hero.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
      const heroBefore=await page.evaluate(()=>scrollY);
      await swipe(0,-120,hero);
