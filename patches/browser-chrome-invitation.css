@@ -1,0 +1,119 @@
+@layer ma-browser-presentation {
+html.ma-plain-browser body.page-home #ma-browser-chrome-invitation {
+  display: block !important;
+  position: static !important;
+  width: calc(100% - 24px) !important;
+  max-width: 56rem !important;
+  box-sizing: border-box !important;
+  margin: 10px auto 12px !important;
+  padding: 10px 12px !important;
+  border: 1px solid #345981 !important;
+  border-radius: 6px !important;
+  background: #12263e !important;
+  color: #f5f8ff !important;
+  box-shadow: none !important;
+  animation: none !important;
+  transition: none !important;
+}
+html.ma-plain-browser #ma-browser-chrome-invitation[hidden],
+html.ma-plain-browser #ma-browser-chrome-invitation [hidden] { display: none !important; }
+html.ma-plain-browser #ma-browser-chrome-invitation .ma-chrome-row {
+  display: grid !important;
+  grid-template-columns: minmax(0,1fr) 44px !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+html.ma-plain-browser #ma-browser-chrome-invitation .ma-chrome-copy { min-width: 0 !important; }
+html.ma-plain-browser #ma-browser-chrome-invitation h2 {
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #f5f8ff !important;
+  font: 750 .85rem/1.3 system-ui,sans-serif !important;
+  letter-spacing: .03em !important;
+  overflow-wrap: anywhere;
+  background: none !important;
+}
+html.ma-plain-browser #ma-browser-chrome-invitation p {
+  margin: 4px 0 0 !important;
+  padding: 0 !important;
+  color: #d3e0f2 !important;
+  font: 400 .78rem/1.4 system-ui,sans-serif !important;
+  background: none !important;
+}
+html.ma-plain-browser #ma-browser-chrome-invitation :is(.ma-chrome-action,.ma-chrome-copy-link) {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  min-height: 44px !important;
+  min-width: 44px !important;
+  margin: 0 !important;
+  padding: 8px 12px !important;
+  border: 1px solid #7ca9ed !important;
+  border-radius: 4px !important;
+  background: #2556a6 !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  font: 650 .8rem/1.25 system-ui,sans-serif !important;
+  cursor: pointer;
+  box-shadow: none !important;
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+}
+html.ma-plain-browser #ma-browser-chrome-invitation .ma-chrome-action { width: 44px !important; padding: 0 !important; }
+html.ma-plain-browser #ma-browser-chrome-invitation .ma-chrome-arrow { font: 500 1.45rem/1 system-ui,sans-serif !important; }
+html.ma-plain-browser #ma-browser-chrome-invitation .ma-chrome-help {
+  margin-top: 8px !important;
+  border-top: 1px solid #345981 !important;
+  padding-top: 4px !important;
+  color: inherit !important;
+  background: none !important;
+}
+html.ma-plain-browser #ma-browser-chrome-invitation summary {
+  min-height: 44px !important;
+  box-sizing: border-box !important;
+  padding: 12px 0 !important;
+  color: #f5f8ff !important;
+  font: 650 .8rem/1.4 system-ui,sans-serif !important;
+  cursor: pointer;
+}
+html.ma-plain-browser #ma-browser-chrome-invitation .ma-chrome-link-label {
+  display: block !important;
+  margin: 10px 0 4px !important;
+  color: #f5f8ff !important;
+  font: 600 .78rem/1.4 system-ui,sans-serif !important;
+}
+html.ma-plain-browser #ma-browser-chrome-invitation .ma-chrome-link-tools {
+  display: grid !important;
+  grid-template-columns: minmax(0,1fr) auto !important;
+  gap: 8px !important;
+}
+html.ma-plain-browser #ma-browser-chrome-invitation .ma-chrome-link-value {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 44px !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 8px !important;
+  border: 1px solid #7895b9 !important;
+  border-radius: 4px !important;
+  background: #fff !important;
+  color: #142640 !important;
+  font: 400 16px/1.35 system-ui,sans-serif !important;
+}
+html.ma-plain-browser #ma-browser-chrome-invitation .ma-chrome-status:empty { display: none !important; }
+html.ma-plain-browser #ma-browser-chrome-invitation :is(a,button,input,summary):focus-visible {
+  outline: 3px solid #b5dcff !important;
+  outline-offset: 3px !important;
+}
+html.ma-plain-browser #ma-browser-chrome-invitation[dir="rtl"] h2 { letter-spacing: 0 !important; }
+@media (max-width: 480px) {
+  html.ma-plain-browser #ma-browser-chrome-invitation .ma-chrome-link-tools { grid-template-columns: minmax(0,1fr) !important; }
+}
+@media (forced-colors: active) {
+  html.ma-plain-browser #ma-browser-chrome-invitation { border-color: CanvasText !important; }
+  html.ma-plain-browser #ma-browser-chrome-invitation :is(a,button,input,summary):focus-visible { outline-color: Highlight !important; }
+}
+}

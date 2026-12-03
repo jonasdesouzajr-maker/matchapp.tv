@@ -1,0 +1,208 @@
+/* Static, browser-only support card. Keep styles inside this component. */
+html body .seo-footer #ma-vakinha-support {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(120px, 180px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 44px);
+  width: min(100%, 1100px);
+  margin: 32px auto 24px;
+  padding: clamp(20px, 4vw, 36px);
+  border: 1px solid #c9dfd1;
+  border-radius: 8px;
+  background: #f5faf7;
+  color: #15263b;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 1rem;
+  text-align: start;
+  box-shadow: none;
+}
+
+#ma-vakinha-support,
+#ma-vakinha-support * {
+  box-sizing: border-box;
+  animation: none !important;
+  transition: none !important;
+}
+
+#ma-vakinha-support .vakinha-support-brand {
+  min-width: 0;
+}
+
+#ma-vakinha-support .vakinha-support-logo {
+  display: block;
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  aspect-ratio: 123 / 32;
+  object-fit: contain;
+}
+
+#ma-vakinha-support .vakinha-support-content {
+  min-width: 0;
+}
+
+#ma-vakinha-support .vakinha-support-kicker {
+  display: block;
+  color: #27543d;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+html body #ma-vakinha-support h2 {
+  margin: 6px 0 12px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #15263b;
+  font-family: inherit;
+  font-size: clamp(1.4rem, 2.6vw, 1.85rem);
+  font-weight: 750;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-transform: none;
+  text-shadow: none;
+  box-shadow: none;
+}
+
+html body #ma-vakinha-support .vakinha-support-body {
+  max-width: 66ch;
+  margin: 0 0 20px;
+  color: #344655;
+  font-size: 1rem;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+html body #ma-vakinha-support .vakinha-support-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  max-width: 100%;
+  padding: 12px 22px;
+  border: 1px solid #17472f;
+  border-radius: 4px;
+  background: #17472f;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  text-transform: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  box-shadow: none;
+  transform: none;
+}
+
+html body #ma-vakinha-support .vakinha-support-link:hover {
+  background: #205e40;
+  border-color: #205e40;
+}
+
+#ma-vakinha-support .vakinha-support-link:focus-visible {
+  outline: 3px solid #2555d9;
+  outline-offset: 4px;
+}
+
+html body #ma-vakinha-support .vakinha-support-note {
+  margin: 12px 0 0;
+  color: #43554b;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+html:is(.kids-mode, .matchapp-android, .matchapp-ai-android) #ma-vakinha-support,
+html body #ma-vakinha-support[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 640px) {
+  html body .seo-footer #ma-vakinha-support {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    margin-block: 24px;
+  }
+
+  #ma-vakinha-support .vakinha-support-logo {
+    max-width: 140px;
+  }
+
+  html body #ma-vakinha-support .vakinha-support-link {
+    width: 100%;
+  }
+}
+
+/* The shared reference refinement assigns important light text to headings and
+   paragraphs. Keep this pale card's foregrounds in that same sublayer so its
+   contrast does not depend on when the shared theme stylesheet finishes. */
+@layer ma-reference.refinement {
+  html body .seo-footer #ma-vakinha-support {
+    background: #f5faf7 !important;
+    color: #15263b !important;
+  }
+
+  html body .seo-footer #ma-vakinha-support [data-vakinha-copy] {
+    -webkit-text-fill-color: currentColor !important;
+    text-shadow: none !important;
+  }
+
+  html body .seo-footer #ma-vakinha-support [data-vakinha-copy="kicker"] {
+    color: #27543d !important;
+  }
+
+  html body .seo-footer #ma-vakinha-support [data-vakinha-copy="title"] {
+    color: #15263b !important;
+  }
+
+  html body .seo-footer #ma-vakinha-support [data-vakinha-copy="body"] {
+    color: #344655 !important;
+  }
+
+  html body .seo-footer #ma-vakinha-support [data-vakinha-copy="note"] {
+    color: #43554b !important;
+  }
+
+  html body .seo-footer #ma-vakinha-support a.vakinha-support-link[data-vakinha-copy="cta"] {
+    background: #17472f !important;
+    border-color: #17472f !important;
+    color: #fff !important;
+  }
+
+  html body .seo-footer #ma-vakinha-support a.vakinha-support-link[data-vakinha-copy="cta"]:hover {
+    background: #205e40 !important;
+    border-color: #205e40 !important;
+  }
+
+  html body .seo-footer #ma-vakinha-support a.vakinha-support-link[data-vakinha-copy="cta"]:focus-visible {
+    outline: 3px solid #2555d9 !important;
+    outline-offset: 4px !important;
+    box-shadow: none !important;
+  }
+
+  @media (forced-colors: active) {
+    html body .seo-footer #ma-vakinha-support {
+      background: Canvas !important;
+      color: CanvasText !important;
+    }
+
+    html body .seo-footer #ma-vakinha-support [data-vakinha-copy] {
+      color: CanvasText !important;
+    }
+
+    html body .seo-footer #ma-vakinha-support a.vakinha-support-link[data-vakinha-copy="cta"],
+    html body .seo-footer #ma-vakinha-support a.vakinha-support-link[data-vakinha-copy="cta"]:hover {
+      background: Canvas !important;
+      border-color: LinkText !important;
+      color: LinkText !important;
+    }
+
+    html body .seo-footer #ma-vakinha-support a.vakinha-support-link[data-vakinha-copy="cta"]:focus-visible {
+      outline-color: Highlight !important;
+    }
+  }
+}

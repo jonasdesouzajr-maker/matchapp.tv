@@ -248,7 +248,7 @@
     if (rail && row && row.nextElementSibling !== rail) rail.before(row);
     var form = document.getElementById('questionnaire-box');
     if (form) {
-      var title = form.querySelector('h2'); if(title) { title.removeAttribute('data-i18n'); copy(title,'matchTitle'); }
+      var title = form.querySelector('h1,h2'); if(title) { title.removeAttribute('data-i18n'); copy(title,'matchTitle'); }
       form.querySelectorAll('select[id]').forEach(function (select) {
         var label = select.parentElement.querySelector('label'); if (label && !label.htmlFor) label.htmlFor = select.id;
       });

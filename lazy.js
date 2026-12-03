@@ -24,13 +24,14 @@ let foldState=loadFoldState(), syncing=false, observerQueued=false;
 function loadFoldState(){return {askai:true,premiere:true}}
 function saveFoldState(){try{localStorage.setItem(FOLD_KEY,JSON.stringify(foldState))}catch(_){}}
 function lazyOn(){return document.body.classList.contains('lazy-mode')}
+function browserHomeMatcher(section){return section.id==='ma-concierge'&&document.body.classList.contains('page-home')&&document.documentElement.classList.contains('ma-plain-browser')}
 function storedOpen(key){return foldState[key]===true}
 function remember(key,open){foldState[key]=!!open;saveFoldState()}
 function isOn(){try{return localStorage.getItem(STORE_KEY)==='1'}catch(_){return false}}
 function setOn(v){try{localStorage.setItem(STORE_KEY,v?'1':'0')}catch(_){}}
 function loggedIn(){return window.isUserLoggedIn===true}
 function tr(key,fallback){if(typeof window.t!=='function')return fallback;const v=window.t(key);return v&&v!==key?v:fallback}
-function labelFor(cfg,section){const h=section.querySelector?.('h2,h3,h4');const t=h?.textContent?.trim().replace(/\s+/g,' ');return t&&t.length<=72?t:cfg.label}
+function labelFor(cfg,section){const h=section.querySelector?.('h1,h2,h3,h4');const t=h?.textContent?.trim().replace(/\s+/g,' ');return t&&t.length<=72?t:cfg.label}
 function setGeneric(section,open){
  alignGenericHead(section);
  const head=section.previousElementSibling?.classList?.contains('lazy-head')?section.previousElementSibling:null;
@@ -169,7 +170,9 @@ function mountAll(){
 function syncAll(forceClosed=false){
  syncing=true;
  try{
-  GENERIC.forEach(cfg=>document.querySelectorAll(cfg.sel).forEach(el=>setGeneric(el,forceClosed?false:storedOpen(cfg.key))));
+  // The browser's primary action stays available while Lazy Mode folds the
+  // optional Home sections. The original native compact preview is unchanged.
+  GENERIC.forEach(cfg=>document.querySelectorAll(cfg.sel).forEach(el=>setGeneric(el,browserHomeMatcher(el)||(!forceClosed&&storedOpen(cfg.key)))));
   NATIVE.forEach(cfg=>document.querySelectorAll(cfg.sel).forEach(el=>setNative(el,forceClosed?false:storedOpen(cfg.key),forceClosed)));
   setSwift(forceClosed?false:storedOpen('swifties'));
  }finally{queueMicrotask(()=>{syncing=false})}

@@ -92,6 +92,13 @@ function langKey(){
  if(raw.startsWith('hi'))return'hi';if(raw.startsWith('id'))return'id';if(raw.startsWith('ja'))return'ja';if(raw.startsWith('ko'))return'ko';if (raw.startsWith('zh')) return globalThis.MatchAppHanLocale?.normalize(raw) || 'zh';return'en';
 }
 function c(){return COPY[langKey()]||COPY.en}
+// IA runs before jonas-adult-page.js classifies the page. Keep its exact
+// top-level browser eligibility so native Home retains its existing behavior.
+function isBrowserHome(){return isHome&&window.top===window&&!window.MatchAppFx&&!window.MatchAppNativeAuth&&!document.documentElement.matches('.matchapp-android, .matchapp-ai-android')&&!/MatchApp(?:TV|Ai(?:Kids)?)Android\b/i.test(navigator.userAgent||'')}
+function homeSubmitText(copy){
+ const label=isBrowserHome()&&typeof window.t==='function'?window.t('q.submit',langKey()):'';
+ return typeof label==='string'&&label.trim()&&label.trim()!=='q.submit'?label:copy.find;
+}
 function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n}
 function after(ref,node){if(ref&&ref.parentNode)ref.parentNode.insertBefore(node,ref.nextSibling)}
 function qs(s,r=document){return r.querySelector(s)}
@@ -379,7 +386,7 @@ function mountHome(){
  const fine=qs('.match-more-filters',form);if(fine&&!qs('.ma-fine-link',fine)){
    const a=el('a','ma-fine-link',window.t?.('filters.exclusions',langKey())||'Exclusions & “not like this” settings →');a.setAttribute('data-i18n','filters.exclusions');a.href='/profile/profile.html';fine.appendChild(a)
  }
- const submit=qs('button[data-i18n="q.submit"]',form);if(submit){submit.textContent=t.find;submit.classList.add('ma-primary')}
+ const submit=qs('button[data-i18n="q.submit"]',form);if(submit){submit.textContent=homeSubmitText(t);submit.classList.add('ma-primary')}
  if(!qs('.ma-together-link',pm)){const a=el('a','ma-together-link',t.together);a.href='/together.html';pm.appendChild(a)}
  const input=qs('#specific-search-input',search);if(input)input.placeholder=t.askph;
  const send=qs('button.gold-btn',search);if(send)send.textContent=t.send;
@@ -449,6 +456,23 @@ function mountHome(){
  if(trending){
    const h=qs('h4',trending);if(h)h.textContent=t.latest;
    const seen=new Set();qsa('.marquee-item',trending).forEach(card=>{if(card.dataset.loopCopy==='1'||card.getAttribute('aria-hidden')==='true')return;const name=(qs('img',card)?.alt||'').trim().toLowerCase();if(name&&seen.has(name))card.remove();else if(name)seen.add(name)});
+ }
+ // Put the original matcher first in both visual and keyboard order without
+ // changing native Home, reading-root adjacency or browser ad inventory order.
+ if(isBrowserHome()){
+   container.prepend(concierge);
+   const ebook=qs('#ebook-matcher-root');if(ebook)after(concierge,ebook);
+   if(fine&&submit)fine.before(submit);
+   // Keep the page's original H1 as the one visible matcher heading. The
+   // existing hero/actions stay in place for navigation and ad adjacency.
+   if(homeTitle){
+     const duplicate=qs(':scope > h2',form);
+     homeTitle.removeAttribute('data-i18n');
+     homeTitle.dataset.cinemaCopy='matchTitle';
+     if(duplicate){homeTitle.textContent=duplicate.textContent;duplicate.replaceWith(homeTitle);}
+     else form.prepend(homeTitle);
+     window.MatchCinemaShell?.paint?.();
+   }
  }
  document.addEventListener('matchapp:criteriachange',()=>renderQuick(form));
  document.body.classList.add('ma-ia-ready');
@@ -953,7 +977,7 @@ function applyLanguage(){
    const aiHeading=qs('#search-box h2');if(aiHeading)aiHeading.textContent=t.ask;
    qs('#ma-ai-entry')?.setAttribute('aria-label',t.ask);
    const tabs=qsa('.ma-tab');if(tabs[0])tabs[0].textContent=t.match;if(tabs[1])tabs[1].textContent=t.ask;
-   const submit=qs('#questionnaire-box button[data-i18n="q.submit"]');if(submit)submit.textContent=t.find;
+   const submit=qs('#questionnaire-box button[data-i18n="q.submit"]');if(submit)submit.textContent=homeSubmitText(t);
    const send=qs('#search-box .gold-btn');if(send)send.textContent=t.send;
    const input=qs('#specific-search-input');if(input)input.placeholder=t.askph;
    const together=qs('.ma-together-link');if(together)together.textContent=t.together;
