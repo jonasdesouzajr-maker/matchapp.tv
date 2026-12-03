@@ -7,7 +7,8 @@
     if (container) {
       container.style.setProperty('display', 'flex', 'important');
       container.style.setProperty('flex-direction', 'column', 'important');
-      container.style.setProperty('gap', '32px', 'important');
+      var browserHome = document.documentElement.classList.contains('ma-plain-browser') && document.body.classList.contains('page-home');
+      container.style.setProperty('gap', browserHome ? 'clamp(12px, 1.5vw, 16px)' : '32px', 'important');
     }
     document.body.style.setProperty('padding-bottom', '180px', 'important');
     var halloween = document.getElementById('ma-halloween-promo');

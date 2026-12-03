@@ -1,6 +1,6 @@
-/* Adult browser install discovery. Apple/desktop remain notification-bell only.
-   Android gets a dismissible Play bubble per tab session, then at most two
-   reminders, five minutes after each dismissal, shared across adult pages. */
+/* Adult browser install discovery. Home's shared masthead owns one static
+   Android download header. Without that masthead, Apple/desktop remain
+   notification-bell only and Android retains its bounded legacy invitation. */
 (function(){
   'use strict';
   if(window.__maBrowserInstallOffer)return;
@@ -10,11 +10,12 @@
   const MAX_VISITS=2;
   const PLAY='https://play.google.com/store/apps/details?id=com.jonas.papercup';
   const DELAY=1100;
-  let queued=false,completed=false;
+  let queued=false,completed=false,homePlay=null,homePlayClaimed=false,homeInstallConfirmed=false;
 
   function nativeShell(){
     return /MatchAppTVAndroid|MatchAppAiAndroid|MatchAppAiKidsAndroid/i.test(navigator.userAgent||'') ||
-      document.documentElement.classList.contains('matchapp-android');
+      document.documentElement.matches('.matchapp-android, .matchapp-ai-android') ||
+      Boolean(window.MatchAppNativeAuth || window.MatchAppFx);
   }
   function standalone(){
     return navigator.standalone===true ||
@@ -112,11 +113,73 @@
     "在 Android 手机或平板电脑上使用 MatchApp Ai。打开 Google Play 官方页面下载应用。"
   ], "zh-TW": ["從 Google Play 下載 MatchApp Ai","在 Android 手機或平板電腦上使用 MatchApp Ai。開啟 Google Play 官方頁面下載應用。"]
 };
-  function desktopPlayCopy(){
+  function playLocale(){
     const raw=String(window.MATCH_LANG||document.documentElement.lang||navigator.language||'en').toLowerCase().replace(/_/g,'-');
-    const lang=raw.startsWith('pt')?'pt-BR':(globalThis.MatchAppHanLocale?.normalize(raw) || raw.split('-')[0]);
-    const text=DESKTOP_PLAY_COPY[lang]||DESKTOP_PLAY_COPY.en;
-    return {title:text[0],body:text[1]};
+    const lang=raw.startsWith('pt')?'pt-BR':(globalThis.MatchAppHanLocale?.normalize(raw) ||
+      (/^zh-(?:hant|tw|hk|mo)(?:-|$)/.test(raw)?'zh-TW':raw.split('-')[0]));
+    return DESKTOP_PLAY_COPY[lang]?lang:'en';
+  }
+  function desktopPlayCopy(){
+    const lang=playLocale(),text=DESKTOP_PLAY_COPY[lang];
+    return {lang,title:text[0],body:text[1]};
+  }
+  const HOME_PLAY_TITLE={
+    en:'Get the Android app','pt-BR':'Baixe o app Android',es:'Descarga la app Android',fr:'Téléchargez l’app Android',
+    de:'Android-App herunterladen',it:'Scarica l’app Android',tr:'Android uygulamasını indir',ru:'Скачать приложение Android',
+    ar:'نزّل تطبيق Android',hi:'Android ऐप डाउनलोड करें',id:'Unduh aplikasi Android',
+    ja:'Androidアプリをダウンロード',ko:'Android 앱 다운로드',zh:'下载 Android 应用','zh-TW':'下載 Android 應用'
+  };
+  function homePlayCopy(){
+    if(!homePlay)return;
+    const c=desktopPlayCopy();
+    homePlay.lang=c.lang;homePlay.dir=c.lang==='ar'?'rtl':'ltr';
+    homePlay.setAttribute('aria-label',c.title);
+    homePlay.querySelector('strong').textContent=HOME_PLAY_TITLE[c.lang];
+    homePlay.querySelector('.ma-home-play-description').textContent='MatchApp Ai · Android';
+    const link=homePlay.querySelector('a');link.setAttribute('aria-label',c.title);
+    link.querySelector('img').alt=c.title;
+    window.MatchAppReferenceHeader?.measure?.();
+  }
+  function removeHomePlayHeader(){
+    if(!homePlay)return;
+    homePlay.remove();homePlay=null;
+    window.MatchAppReferenceHeader?.measure?.();
+  }
+  function mountHomePlayHeader(masthead){
+    if(homeInstallConfirmed||installed()||!home()||!masthead.isConnected)return;
+    if(homePlay?.isConnected){homePlayCopy();return;}
+    const box=document.createElement('aside');box.id='ma-home-play-header';
+    box.setAttribute('role','region');box.setAttribute('data-ma-pill-exclude','');
+    const icon=document.createElement('img');icon.className='ma-home-play-icon ma-brand-orb';
+    icon.src='/assets/brand/matchapp-icon-approved.png';icon.alt='';icon.width=44;icon.height=44;icon.decoding='async';
+    const copy=document.createElement('div');copy.className='ma-home-play-copy';
+    const title=document.createElement('strong');title.id='ma-home-play-title';
+    const description=document.createElement('span');description.className='ma-home-play-description';
+    copy.append(title,description);
+    const link=document.createElement('a');link.className='ma-home-play-link';
+    link.href=PLAY;link.target='_blank';link.rel='noopener noreferrer';
+    const badge=document.createElement('img');badge.className='ma-home-play-badge';
+    badge.src='/assets/brand/google-play-badge-en.png';badge.width=129;badge.height=50;badge.decoding='async';
+    link.append(badge);box.append(icon,copy,link);homePlay=box;
+    homePlayCopy();masthead.prepend(box);
+    window.MatchAppReferenceHeader?.measure?.();
+  }
+  function startHomePlayHeader(){
+    const masthead=document.getElementById('ma-reference-header');
+    if(!home()||!masthead||installed())return false;
+    // Claim Home before asynchronous installation detection. Other promotion
+    // owners yield to this script, so no floating prompt or reminder is queued.
+    homePlayClaimed=true;completed=true;clearTimeout(bubbleTimer);
+    document.getElementById('ma-smart-play-prompt')?.remove();
+    document.addEventListener('matchapp:langchange',homePlayCopy);
+    window.addEventListener('storage',event=>{if(event.key==='match_lang')homePlayCopy();});
+    if(typeof navigator.getInstalledRelatedApps==='function'){
+      void relatedInstalled().then(found=>{
+        if(found){homeInstallConfirmed=true;removeHomePlayHeader();return;}
+        mountHomePlayHeader(masthead);
+      });
+    }else mountHomePlayHeader(masthead);
+    return true;
   }
   const CLOSE={en:'Close', 'pt-BR':'Fechar',es:'Cerrar',fr:'Fermer',de:'Schließen',it:'Chiudi',tr:'Kapat',ru:'Закрыть',ar:'إغلاق',hi:'बंद करें',id:'Tutup',ja:'閉じる',ko:'닫기',zh:'关闭', "zh-TW": "關閉"};
   const SESSION='matchapp_play_bubble_session_v1';
@@ -187,11 +250,11 @@
   }
   function scheduleBubble(){
     clearTimeout(bubbleTimer);
-    if(session.stopped||(session.count>=3&&session.next>0)||installed())return;
+    if(homePlayClaimed||session.stopped||(session.count>=3&&session.next>0)||installed())return;
     bubbleTimer=setTimeout(showBubble,Math.max(0,session.next-Date.now()));
   }
   function showBubble(){
-    if(bubble||session.stopped||(session.count>=3&&session.next>0)||!home()||installed())return;
+    if(homePlayClaimed||bubble||session.stopped||(session.count>=3&&session.next>0)||!home()||installed())return;
     if(busy()){bubbleTimer=setTimeout(showBubble,15000);return;}
     const box=document.createElement('aside');box.id='ma-install-offer';box.setAttribute('role','region');
     box.style.maxHeight='calc(100dvh - 110px - env(safe-area-inset-bottom,0px))';
@@ -325,10 +388,11 @@
     document.getElementById('ma-install-chip')?.remove();
     document.getElementById('chrome-install-card')?.remove();
     if(queued||completed||!home()||installed())return;
+    if(startHomePlayHeader())return;
     queued=true;
     setTimeout(()=>{queued=false;void notify();},DELAY);
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
-  window.addEventListener('appinstalled',()=>{completed=true;session.stopped=true;clearTimeout(bubbleTimer);dismissBubble(true);persist();});
-  window.addEventListener('matchapp:installstate',()=>{if(installed()){completed=true;clearTimeout(bubbleTimer);dismissBubble(true);}});
+  window.addEventListener('appinstalled',()=>{homeInstallConfirmed=true;removeHomePlayHeader();completed=true;session.stopped=true;clearTimeout(bubbleTimer);dismissBubble(true);persist();});
+  window.addEventListener('matchapp:installstate',()=>{if(installed()){homeInstallConfirmed=true;removeHomePlayHeader();completed=true;clearTimeout(bubbleTimer);dismissBubble(true);}});
 })();

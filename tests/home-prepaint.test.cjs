@@ -23,7 +23,8 @@ const HOME = `
   <aside class="sidebar-ad-left"><ins class="adsbygoogle" style="display:block;min-height:600px" data-ad-slot="left-fixture"></ins></aside>
   <aside class="sidebar-ad-right"><ins class="adsbygoogle" style="display:block;min-height:600px" data-ad-slot="right-fixture"></ins></aside>
   <section class="container">
-    <header class="home-hero"><h1 class="home-h1">What should you watch?</h1></header>
+    <header class="home-hero"><h1 class="home-h1" data-i18n="home.h1">What should you watch?</h1></header>
+    <aside data-browser-banner hidden></aside>
     <div id="trending-rail"><div class="marquee-item"><img alt="Original work" data-title="Original work" src="/original-poster.jpg"></div></div>
     <article id="questionnaire-box">
       <h2 data-i18n="q.heading">Find a match</h2>
@@ -38,6 +39,7 @@ const HOME = `
     <article id="search-box"><h2>Ask</h2><input id="specific-search-input"><button class="gold-btn" type="button">Send</button></article>
     <article id="loading-box" hidden></article>
     <article id="result-box" hidden></article>
+    <aside data-browser-banner="match" hidden></aside>
     <section id="ebook-matcher-root" hidden></section>
     <section id="cooking-home" hidden></section>
     <section id="global-events" hidden></section>
@@ -48,14 +50,15 @@ const HOME = `
     <div class="ad-banner-container ma-together-ad"><ins class="adsbygoogle" style="display:block;min-height:120px" data-ad-slot="together-fixture"></ins></div>
     <div class="ad-banner-container"><ins class="adsbygoogle" style="display:block;min-height:120px" data-ad-slot="events-fixture"></ins></div>
   </section>
-</div></main>`;
+</div></main><aside data-browser-banner="footer" hidden></aside><footer class="seo-footer"></footer>`;
 
-function scene({ hash = '', phone = false } = {}) {
+function scene({ hash = '', phone = false, embedded = false } = {}) {
   const dom = new JSDOM('<!doctype html><html lang="en"><head><script data-cinema-motion></script><script data-cinema-density></script></head><body class="page-home"></body></html>', {
     url: 'https://matchapp.tv/' + hash,
     runScripts: 'outside-only',
     pretendToBeVisual: true
   });
+  if(embedded)dom.reconfigure({windowTop:{}});
   const w = dom.window, d = w.document;
   let ready = 'loading', nextFrame = 1;
   const frames = new Map(), observers = [], scrolls = [], storageWrites = [], errors = [];
@@ -186,28 +189,76 @@ test('parser-time preparation is synchronous and DCL keeps the same nodes, grid 
   } finally { f.close(); }
 });
 
-test('the real Home section initializer keeps an already prepared heading with its rail before DCL', () => {
-  const f = scene();
+for (const mode of [
+  { name: 'browser before its later classifier', browser: true, prepare() {} },
+  { name: 'classified browser', browser: true, prepare(w) { w.document.documentElement.classList.add('ma-plain-browser'); } },
+  { name: 'native bridge', browser: false, prepare(w) { w.MatchAppFx = {}; } },
+  { name: 'native auth bridge', browser: false, prepare(w) { w.MatchAppNativeAuth = {}; } },
+  { name: 'native presentation class', browser: false, prepare(w) { w.document.documentElement.classList.add('matchapp-android'); } },
+  { name: 'native Ai presentation class', browser: false, prepare(w) { w.document.documentElement.classList.add('matchapp-ai-android'); } },
+  { name: 'Android app', browser: false, prepare(w) { Object.defineProperty(w.navigator, 'userAgent', { value: 'MatchAppAiAndroid/1.0' }); } },
+  { name: 'Android TV app', browser: false, prepare(w) { Object.defineProperty(w.navigator, 'userAgent', { value: 'MatchAppTVAndroid/1.0' }); } },
+  { name: 'Android in-app browser', browser: true, prepare(w) { Object.defineProperty(w.navigator, 'userAgent', { value: 'Mozilla/5.0 (Linux; Android 14; wv) Chrome/130.0 Mobile Safari/537.36' }); } },
+  { name: 'Instagram in-app browser', browser: true, prepare(w) { Object.defineProperty(w.navigator, 'userAgent', { value: 'Mozilla/5.0 (Linux; Android 16; wv) Chrome/156 Mobile Safari/537.36 Instagram 400.0.0.0 Android' }); } },
+  { name: 'Kids native app', browser: false, prepare(w) { Object.defineProperty(w.navigator, 'userAgent', { value: 'MatchAppAiKidsAndroid/1.0' }); } },
+  { name: 'embedded document', browser: false, embedded: true, prepare() {} }
+]) test(`the real Home initializer preserves nodes and ad order for ${mode.name}`, () => {
+  const f = scene({embedded:mode.embedded});
   try {
+    mode.prepare(f.w);
     f.load(); f.appendHome(); f.w.MatchCinemaShell.prepareContent();
     const heading = f.d.querySelector('.ma-cinema-section-heading'), rail = f.d.getElementById('trending-rail');
     const hero = f.d.querySelector('.home-hero'), action = f.d.querySelector('.ma-cinema-hero-action');
     const form = f.d.getElementById('questionnaire-box'), button = f.d.getElementById('existing-match');
+    const homeHeading = hero.querySelector('.home-h1'), formHeading = form.querySelector(':scope > h2');
     const search = f.d.getElementById('search-box');
+    const ebook = f.d.getElementById('ebook-matcher-root'), filters = form.querySelector('.match-more-filters');
+    const fields = ['q-category', 'q-platform', 'q-mood', 'existing-input'].map(id => f.d.getElementById(id));
+    const banners = [...f.d.querySelectorAll('[data-browser-banner]')].map(node => [node, node.outerHTML]);
     const ads = [...f.d.querySelectorAll('.adsbygoogle')].map(node => [node, node.outerHTML]);
+    let matches = 0; button.addEventListener('click', () => matches++);
     assert.equal(ads.length, 5, 'exercise both desktop rails and all three in-flow slots');
     // Defer scripts execute after parsing with readyState=interactive, before
     // the shared shell's DOMContentLoaded listener. Run the actual owner.
     f.loadArchitecture();
     assert.ok(f.d.getElementById('ma-concierge'), 'the actual IA mount ran');
-    assert.equal(heading.previousElementSibling, hero);
+    assert.equal(heading.previousElementSibling, banners[0][0]);
     assert.equal(heading.nextElementSibling, rail, 'IA must move the existing heading and rail as one group');
     const assertActionOrder = () => {
       const ask = f.d.getElementById('ma-ai-entry'), concierge = f.d.getElementById('ma-concierge');
       assert.equal(rail.nextElementSibling, ask, 'Top Titles must lead directly to the existing Ask entry without an ad');
-      assert.equal(ask.nextElementSibling, concierge, 'the primary Match action must follow Ask without an ad');
+      if (mode.browser) {
+        assert.equal(f.d.querySelector('.container').firstElementChild, concierge, 'the original browser matcher is first in document and keyboard order');
+        assert.equal(ebook.nextElementSibling, hero, 'the hero and its primary ad follow the matcher');
+        assert.equal(button.nextElementSibling, filters, 'the original primary action precedes optional filters');
+        assert.equal(form.querySelector(':scope > h1'), homeHeading, 'move the existing page H1 into the matcher');
+        assert.equal(homeHeading.dataset.cinemaCopy, 'matchTitle');
+        assert.equal(homeHeading.hasAttribute('data-i18n'), false, 'the old hero locale owner cannot overwrite the matcher heading');
+        assert.equal(homeHeading.textContent, 'Find Your Perfect Match', 'paint the matcher heading synchronously');
+        assert.equal(formHeading.isConnected, false, 'remove only the duplicate form heading');
+        assert.equal(form.querySelector(':scope > h2'), null);
+        assert.equal(hero.querySelector('h1'), null);
+      } else {
+        assert.equal(f.d.querySelector('.container').firstElementChild, hero, 'native Home keeps its existing opening');
+        assert.equal(ask.nextElementSibling, concierge, 'native Match still follows Ask without an ad');
+        assert.equal(filters.nextElementSibling, button, 'native filter and submit order is unchanged');
+        assert.equal(hero.querySelector(':scope > h1'), homeHeading, 'native keeps the original hero H1');
+        assert.equal(form.querySelector(':scope > h2'), formHeading, 'native keeps the original form heading');
+      }
+      assert.equal(f.d.querySelectorAll('h1').length, 1, 'retain one real page H1');
+      assert.equal(hero.querySelector('.ma-cinema-hero-action'), action, 'retain the existing hero action and wrapper');
+      assert.equal(concierge.nextElementSibling, ebook, 'the existing reading root stays directly after concierge');
       assert.equal(ask.querySelector('#search-box'), search, 'retain the existing Ask composer');
       assert.equal(concierge.querySelector('#questionnaire-box'), form, 'retain the existing Match form');
+      assert.equal(filters.open, false, 'optional filters stay closed');
+      fields.forEach(field => assert.equal(f.d.getElementById(field.id), field, 'retain every existing field'));
+      assert.equal(f.d.getElementById('q-mood').value, 'curious');
+      assert.equal(f.d.getElementById('existing-input').value, 'Keep my text');
+      assert.equal(banners[0][0].previousElementSibling, hero);
+      assert.equal(banners[1][0].previousElementSibling, f.d.getElementById('result-box'));
+      assert.equal(banners[2][0].nextElementSibling, f.d.querySelector('footer.seo-footer'));
+      assert.deepEqual([...f.d.querySelectorAll('[data-browser-banner]')], banners.map(([node]) => node));
+      banners.forEach(([node, html]) => assert.equal(node.outerHTML, html, 'browser ad markup stays intact'));
     };
     assertActionOrder();
     assert.equal(f.d.getElementById('questionnaire-box'), form);
@@ -217,7 +268,75 @@ test('the real Home section initializer keeps an already prepared heading with i
     f.domContentLoaded(); f.flushFrames(); assertPrepared(f);
     assert.equal(f.d.querySelector('.ma-cinema-section-heading'), heading);
     assertActionOrder();
+    button.click(); assert.equal(matches, 1, 'the original submit listener remains attached');
   } finally { f.close(); }
+});
+
+test('browser H1 and primary action use their existing locale owners through all language changes', async () => {
+  const f = scene();
+  try {
+    f.load(); f.appendHome();
+    f.w.eval(fs.readFileSync(path.join(__dirname, '..', 'i18n.js'), 'utf8'));
+    const form = f.d.getElementById('questionnaire-box'), button = f.d.getElementById('existing-match');
+    const heading = f.d.querySelector('.home-h1');
+    const fields = [...form.querySelectorAll('select,input')];
+    let matches = 0; button.addEventListener('click', () => matches++);
+    f.loadArchitecture();
+    assert.equal(button.textContent, f.w.t('q.submit', 'en'), 'canonical copy is available before the browser classifier');
+    assert.equal(form.querySelector(':scope > h1'), heading);
+    assert.equal(heading.textContent, 'Find Your Perfect Match');
+    f.d.documentElement.classList.add('ma-plain-browser');
+    f.domContentLoaded(); f.flushFrames();
+    for (const locale of ['en', 'pt-BR', 'es', 'fr', 'de', 'it', 'tr', 'ru', 'ar', 'hi', 'id', 'ja', 'ko', 'zh', 'zh-TW']) {
+      f.w.setLanguage(locale);
+      await new Promise(resolve => f.w.setTimeout(resolve, 0));
+      assert.equal(button.textContent, f.w.t('q.submit', locale), locale + ' survives the IA language repaint');
+      assert.equal(form.querySelector(':scope > h1'), heading);
+      assert.equal(heading.textContent, f.w.MatchCinemaShell.labels[locale === 'pt-BR' ? 'pt' : locale][9], locale + ' uses the shared matchTitle copy');
+      assert.equal(f.d.querySelectorAll('h1').length, 1);
+      assert.equal(f.d.getElementById('existing-match'), button);
+      assert.deepEqual([...form.querySelectorAll('select,input')], fields);
+      assert.equal(button.nextElementSibling, form.querySelector('.match-more-filters'));
+    }
+    button.click(); assert.equal(matches, 1);
+  } finally { f.close(); }
+});
+
+test('saved languages paint the moved H1 correctly before DOMContentLoaded', () => {
+  for (const locale of ['en', 'pt-BR', 'es', 'fr', 'de', 'it', 'tr', 'ru', 'ar', 'hi', 'id', 'ja', 'ko', 'zh', 'zh-TW']) {
+    const f = scene();
+    try {
+      f.w.localStorage.setItem('match_lang', locale);
+      f.load(); f.appendHome();
+      f.w.eval(fs.readFileSync(path.join(__dirname, '..', 'i18n.js'), 'utf8'));
+      const heading = f.d.querySelector('.home-h1');
+      f.loadArchitecture();
+      assert.equal(f.d.querySelector('#questionnaire-box > h1'), heading);
+      assert.equal(heading.textContent, f.w.MatchCinemaShell.labels[locale === 'pt-BR' ? 'pt' : locale][9], locale + ' initial heading');
+      f.w.MatchCinemaShell.prepareContent();
+      assert.equal(heading.dataset.cinemaCopy, 'matchTitle', 'repeated preparation accepts the retained H1');
+      assert.equal(f.w.localStorage.getItem('match_lang'), locale, 'heading consolidation does not change the chosen language');
+    } finally { f.close(); }
+  }
+});
+
+test('native submit copy and browser fallback remain usable without a canonical translation', async () => {
+  for (const mode of ['native', 'missing', 'key', 'empty']) {
+    const f = scene();
+    try {
+      if (mode === 'native') f.w.MatchAppFx = {};
+      if (mode === 'key') f.w.t = () => 'q.submit';
+      if (mode === 'empty') f.w.t = () => '';
+      if (mode === 'native') f.w.t = () => 'Canonical browser label';
+      f.load(); f.appendHome(); f.loadArchitecture();
+      const button = f.d.getElementById('existing-match');
+      assert.equal(button.textContent, 'Find something to watch', mode + ' starts with existing fallback copy');
+      f.w.MATCH_LANG = 'pt-BR';
+      f.d.dispatchEvent(new f.w.CustomEvent('matchapp:langchange', { detail: { lang: 'pt-BR' } }));
+      await new Promise(resolve => f.w.setTimeout(resolve, 0));
+      assert.equal(button.textContent, 'Encontrar algo para assistir', mode + ' keeps localized fallback after repaint');
+    } finally { f.close(); }
+  }
 });
 
 test('repeated preparation repairs a displaced existing heading without recreating content or observers', () => {

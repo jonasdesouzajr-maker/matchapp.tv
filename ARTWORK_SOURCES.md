@@ -39,3 +39,17 @@ The owner authorized replacing unverified third-party material. Browser news now
 Browser decorative walls now use the eight existing original `covers/*.svg` designs documented above. Their dimensions, chunking, scroll behavior, Kids exclusion and share guard are preserved. Native wall source-art behavior is unchanged. This supersedes the earlier decorative-wall paragraph for web browsers only.
 
 This remediation is NOT a site-wide commercial-license grant: matching still uses TMDB-derived metadata and selected title artwork; its separate commercial licensing remains unresolved. Do not claim that removing decorative and news imagery clears TMDB API usage, all title art, or every third-party media permission. Keep the publisher review hold in place.
+
+
+## Vakinha campaign link — December 3, 2026
+
+- Asset: `assets/brand/vakinha-official.svg`.
+- Source: the inline Vakinha logo on the official campaign page, https://www.vakinha.com.br/vaquinha/pagar-servico-para-criar-aplicativos (campaign 6483115), retrieved December 3, 2026.
+- The original SVG paths, colors and proportions are preserved. The asset identifies the platform hosting the owner-provided support campaign; it does not imply a partnership or endorsement.
+- The browser Home support card links to the exact campaign URL supplied by the owner. It does not collect payments, alter account entitlements or replace the existing PayPal support flow.
+
+## Browser Home Google Play badge — December 3, 2026
+
+- Asset: `assets/brand/google-play-badge-en.png`, the unmodified 646 × 250 English badge from Google's official distribution URL: https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png .
+- Verified source and local asset SHA-256: `f72611e2df8e88204009fd896d05d5e8e83c77009c63943bbffa169559934849` (4,904 bytes).
+- The persistent browser Home invitation uses the existing approved MatchApp icon and links to the verified listing https://play.google.com/store/apps/details?id=com.jonas.papercup . Its accessible download label follows the selected language; the official badge artwork remains unchanged.

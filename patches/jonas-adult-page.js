@@ -1,6 +1,8 @@
-/* Set the page gutter only in the top-level browser. The shared stylesheet is already loaded. */
-if (window.top === window && !window.MatchAppFx &&
-    !/MatchApp(?:TV|Ai(?:Kids)?)Android\/|\bwv\b/i.test(navigator.userAgent)) {
+/* Generic in-app WebViews are browser surfaces; only explicit MatchApp markers
+   identify our native shell. Keep this presentation in top-level documents. */
+if (window.top === window && !window.MatchAppFx && !window.MatchAppNativeAuth &&
+    !document.documentElement.matches('.matchapp-android, .matchapp-ai-android') &&
+    !/MatchApp(?:TV|Ai(?:Kids)?)Android\b/i.test(navigator.userAgent || '')) {
   document.documentElement.classList.add('ma-browser-gutters');
   if (!/^\/(kids|oauth|private-voice|android-studio|lumina-match|lumina-pair|lumina-par)(\/|$)/.test(location.pathname)) {
     document.documentElement.classList.add('ma-plain-browser');
@@ -8,7 +10,7 @@ if (window.top === window && !window.MatchAppFx &&
       const sheet = document.createElement('link');
       sheet.id = 'ma-browser-presentation';
       sheet.rel = 'stylesheet';
-      sheet.href = '/patches/browser-presentation.css?v=20261202';
+      sheet.href = '/patches/browser-presentation.css?v=20261203-1';
       document.head.prepend(sheet);
     }
   }
@@ -142,7 +144,7 @@ window.MatchAppPlayHeadline = function(locale) {
   var s=document.createElement('script');
   s.id='ma-layout-js';
   s.defer=true;
-  s.src='/patches/layout-force-js-20261117.js?v=1';
+  s.src='/patches/layout-force-js-20261117.js?v=20261203-1';
   (document.head||document.documentElement).appendChild(s);
 })();
 
