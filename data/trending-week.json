@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "weekOf": "2026-11-30",
-  "updated": "2026-12-03T04:10:27.214Z",
+  "updated": "2026-12-04T05:30:14.416Z",
   "label": "Latest titles trending right now",
   "sourceNote": "Movie and TV positions refresh from MatchApp’s current TMDB daily trend metadata; verified official music-video releases from monitored top-artist channels refresh daily with release dates, YouTube view counts, direct links, keywords and structured metadata. Availability can vary by country.",
   "titles": [
@@ -11,11 +11,14 @@
       "year": 2026,
       "origin": "US",
       "originName": "United States",
-      "platform": "",
-      "platforms": [],
+      "platform": "Amazon Prime Video",
+      "platforms": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ],
       "tmdbId": "1137888",
       "poster": "https://image.tmdb.org/t/p/w780/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "description": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "genre": [
         "Family",
         "Comedy",
@@ -29,11 +32,50 @@
         "Awkwafina",
         "Michael Cyril Creighton"
       ],
-      "runtimeMinutes": 111,
+      "runtimeMinutes": 114,
       "contentRating": "PG",
-      "voteAverage": 6.24,
+      "voteAverage": 6.04,
       "previewUrl": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1137888"
@@ -46,6 +88,8 @@
         "Family movie",
         "Comedy movie",
         "Action movie",
+        "Amazon Prime Video trending movie",
+        "Amazon Prime Video with Ads trending movie",
         "Alan Ritchson",
         "Arnold Schwarzenegger"
       ],
@@ -57,7 +101,7 @@
       ],
       "seo": {
         "title": "Where to watch The Man with the Bag (2026) | MatchApp Ai",
-        "description": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group o",
+        "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa ",
         "keywords": [
           "The Man with the Bag",
           "The Man with the Bag 2026",
@@ -65,6 +109,8 @@
           "Family movie",
           "Comedy movie",
           "Action movie",
+          "Amazon Prime Video trending movie",
+          "Amazon Prime Video with Ads trending movie",
           "Alan Ritchson",
           "Arnold Schwarzenegger",
           "where to watch The Man with the Bag 2026",
@@ -84,7 +130,7 @@
       "platform": "Cinemas",
       "platforms": [],
       "tmdbId": "1003596",
-      "poster": "https://image.tmdb.org/t/p/w780/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "genre": [
         "Science Fiction",
@@ -98,7 +144,7 @@
         "Chris Hemsworth",
         "Pedro Pascal"
       ],
-      "runtimeMinutes": 151,
+      "runtimeMinutes": 152,
       "contentRating": "PG-13",
       "voteAverage": 0,
       "previewUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
@@ -166,72 +212,97 @@
       }
     },
     {
-      "title": "In a Holidaze",
+      "title": "Dune: Part Three",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
-      "platform": "",
+      "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "1588626",
-      "poster": "https://image.tmdb.org/t/p/w780/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
-      "description": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
+      "tmdbId": "1170608",
+      "poster": "https://image.tmdb.org/t/p/w780/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "genre": [
-        "Romance",
-        "Comedy",
-        "Fantasy"
+        "Science Fiction",
+        "Adventure"
       ],
       "inLanguage": "en",
       "cast": [
-        "Maddie Ziegler",
-        "Graham Phillips",
-        "Rob Lowe",
-        "Elias Kacavas"
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Florence Pugh"
       ],
-      "runtimeMinutes": 107,
+      "runtimeMinutes": 151,
       "contentRating": "PG-13",
-      "voteAverage": 7.1,
-      "previewUrl": "https://www.youtube.com/watch?v=5f1H5Rk9l4o",
+      "voteAverage": 0,
+      "previewUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-17"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-15"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-17"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-18"
+        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1588626"
+        "source_page_url": "https://www.themoviedb.org/movie/1170608"
       },
       "sourceRank": 3,
       "keywords": [
-        "In a Holidaze",
-        "In a Holidaze 2026",
-        "where to watch In a Holidaze",
-        "Romance movie",
-        "Comedy movie",
-        "Fantasy movie",
-        "Maddie Ziegler",
-        "Graham Phillips"
+        "Dune: Part Three",
+        "Dune: Part Three 2026",
+        "where to watch Dune: Part Three",
+        "Science Fiction movie",
+        "Adventure movie",
+        "Timothée Chalamet",
+        "Zendaya"
       ],
       "longTailKeywords": [
-        "where to watch In a Holidaze 2026",
-        "In a Holidaze streaming in Brazil and United States",
-        "In a Holidaze cast synopsis trailer and where to watch",
-        "what Romance to watch this week"
+        "where to watch Dune: Part Three 2026",
+        "Dune: Part Three streaming in Brazil and United States",
+        "Dune: Part Three cast synopsis trailer and where to watch",
+        "what Science Fiction to watch this week"
       ],
       "seo": {
-        "title": "Where to watch In a Holidaze (2026) | MatchApp Ai",
-        "description": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christ",
+        "title": "Where to watch Dune: Part Three (2026) | MatchApp Ai",
+        "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies",
         "keywords": [
-          "In a Holidaze",
-          "In a Holidaze 2026",
-          "where to watch In a Holidaze",
-          "Romance movie",
-          "Comedy movie",
-          "Fantasy movie",
-          "Maddie Ziegler",
-          "Graham Phillips",
-          "where to watch In a Holidaze 2026",
-          "In a Holidaze streaming in Brazil and United States",
-          "In a Holidaze cast synopsis trailer and where to watch",
-          "what Romance to watch this week"
+          "Dune: Part Three",
+          "Dune: Part Three 2026",
+          "where to watch Dune: Part Three",
+          "Science Fiction movie",
+          "Adventure movie",
+          "Timothée Chalamet",
+          "Zendaya",
+          "where to watch Dune: Part Three 2026",
+          "Dune: Part Three streaming in Brazil and United States",
+          "Dune: Part Three cast synopsis trailer and where to watch",
+          "what Science Fiction to watch this week"
         ],
-        "canonicalQuery": "In a Holidaze"
+        "canonicalQuery": "Dune: Part Three"
       }
     },
     {
@@ -294,8 +365,71 @@
       "sourceRank": 1
     },
     {
-      "title": "Trinity",
+      "title": "Pride and Prejudice",
       "kind": "tv",
+      "year": 2026,
+      "origin": "GB",
+      "originName": "United Kingdom",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "288672",
+      "poster": "https://image.tmdb.org/t/p/w780/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+      "description": "When wealthy bachelors arrive in their neighborhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr. Bingley, while Elizabeth clashes with Bingley's proud friend Mr. Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+      "genre": [
+        "Drama"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Emma Corrin",
+        "Jack Lowden",
+        "Olivia Colman",
+        "Rufus Sewell"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "TV-PG",
+      "voteAverage": 6.1,
+      "previewUrl": "https://www.youtube.com/watch?v=_A8hp6afV-0",
+      "availability": {
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/288672"
+      },
+      "sourceRank": 4,
+      "keywords": [
+        "Pride and Prejudice",
+        "Pride and Prejudice 2026",
+        "where to watch Pride and Prejudice",
+        "Drama series",
+        "Emma Corrin",
+        "Jack Lowden"
+      ],
+      "longTailKeywords": [
+        "where to watch Pride and Prejudice 2026",
+        "Pride and Prejudice streaming in Brazil and United States",
+        "Pride and Prejudice cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Pride and Prejudice (2026) | MatchApp Ai",
+        "description": "When wealthy bachelors arrive in their neighborhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. J",
+        "keywords": [
+          "Pride and Prejudice",
+          "Pride and Prejudice 2026",
+          "where to watch Pride and Prejudice",
+          "Drama series",
+          "Emma Corrin",
+          "Jack Lowden",
+          "where to watch Pride and Prejudice 2026",
+          "Pride and Prejudice streaming in Brazil and United States",
+          "Pride and Prejudice cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
+        ],
+        "canonicalQuery": "Pride and Prejudice"
+      }
+    },
+    {
+      "title": "In a Holidaze",
+      "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
@@ -304,29 +438,29 @@
         "Netflix",
         "Netflix Standard with Ads"
       ],
-      "tmdbId": "294607",
-      "poster": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+      "tmdbId": "1588626",
+      "poster": "https://image.tmdb.org/t/p/w780/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
+      "description": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
       "genre": [
-        "War & Politics",
-        "Drama",
-        "Crime"
+        "Romance",
+        "Comedy",
+        "Fantasy"
       ],
       "inLanguage": "en",
       "cast": [
-        "Gugu Mbatha-Raw",
-        "Richard Madden",
-        "J. D. Pardo",
-        "Marcia Gay Harden"
+        "Maddie Ziegler",
+        "Graham Phillips",
+        "Rob Lowe",
+        "Elias Kacavas"
       ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 5.7,
-      "previewUrl": "https://www.youtube.com/watch?v=oMeVvhr7GZw",
+      "runtimeMinutes": 107,
+      "contentRating": "PG-13",
+      "voteAverage": 7,
+      "previewUrl": "https://www.youtube.com/watch?v=5f1H5Rk9l4o",
       "availability": {
         "BR": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/294607-trinity/watch?locale=BR",
+          "link": "https://www.themoviedb.org/movie/1588626-in-a-holidaze/watch?locale=BR",
           "rent": [],
           "stream": [
             "Netflix",
@@ -336,7 +470,7 @@
         },
         "GB": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/294607-trinity/watch?locale=GB",
+          "link": "https://www.themoviedb.org/movie/1588626-in-a-holidaze/watch?locale=GB",
           "rent": [],
           "stream": [
             "Netflix",
@@ -346,7 +480,7 @@
         },
         "PT": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/294607-trinity/watch?locale=PT",
+          "link": "https://www.themoviedb.org/movie/1588626-in-a-holidaze/watch?locale=PT",
           "rent": [],
           "stream": [
             "Netflix"
@@ -355,7 +489,7 @@
         },
         "US": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/294607-trinity/watch?locale=US",
+          "link": "https://www.themoviedb.org/movie/1588626-in-a-holidaze/watch?locale=US",
           "rent": [],
           "stream": [
             "Netflix",
@@ -365,272 +499,113 @@
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/294607"
-      },
-      "sourceRank": 4,
-      "keywords": [
-        "Trinity",
-        "Trinity 2026",
-        "where to watch Trinity",
-        "War & Politics series",
-        "Drama series",
-        "Crime series",
-        "Netflix trending series",
-        "Netflix Standard with Ads trending series",
-        "Gugu Mbatha-Raw",
-        "Richard Madden"
-      ],
-      "longTailKeywords": [
-        "where to watch Trinity 2026",
-        "Trinity streaming in Brazil and United States",
-        "Trinity cast synopsis trailer and where to watch",
-        "what War & Politics to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Trinity (2026) | MatchApp Ai",
-        "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
-        "keywords": [
-          "Trinity",
-          "Trinity 2026",
-          "where to watch Trinity",
-          "War & Politics series",
-          "Drama series",
-          "Crime series",
-          "Netflix trending series",
-          "Netflix Standard with Ads trending series",
-          "Gugu Mbatha-Raw",
-          "Richard Madden",
-          "where to watch Trinity 2026",
-          "Trinity streaming in Brazil and United States",
-          "Trinity cast synopsis trailer and where to watch",
-          "what War & Politics to watch this week"
-        ],
-        "canonicalQuery": "Trinity"
-      }
-    },
-    {
-      "title": "Whalefall",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1255833",
-      "poster": "https://image.tmdb.org/t/p/w780/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "genre": [
-        "Thriller"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Austin Abrams",
-        "Josh Brolin",
-        "Elisabeth Shue",
-        "John Ortiz"
-      ],
-      "runtimeMinutes": 106,
-      "contentRating": "PG-13",
-      "voteAverage": 7.07,
-      "previewUrl": "https://www.youtube.com/watch?v=1dyCLoB0-nA",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-15"
-        },
-        "GB": {
-          "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "link": "https://www.themoviedb.org/movie/1255833-whalefall/watch?locale=GB",
-          "rent": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-16"
-        },
-        "PT": {
-          "buy": [
-            "Rakuten TV",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1255833-whalefall/watch?locale=PT",
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-15"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/1255833-whalefall/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-16"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1255833"
+        "source_page_url": "https://www.themoviedb.org/movie/1588626"
       },
       "sourceRank": 5,
       "keywords": [
-        "Whalefall",
-        "Whalefall 2026",
-        "where to watch Whalefall",
-        "Thriller movie",
-        "Austin Abrams",
-        "Josh Brolin"
+        "In a Holidaze",
+        "In a Holidaze 2026",
+        "where to watch In a Holidaze",
+        "Romance movie",
+        "Comedy movie",
+        "Fantasy movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Maddie Ziegler",
+        "Graham Phillips"
       ],
       "longTailKeywords": [
-        "where to watch Whalefall 2026",
-        "Whalefall streaming in Brazil and United States",
-        "Whalefall cast synopsis trailer and where to watch",
-        "what Thriller to watch this week"
+        "where to watch In a Holidaze 2026",
+        "In a Holidaze streaming in Brazil and United States",
+        "In a Holidaze cast synopsis trailer and where to watch",
+        "what Romance to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Whalefall (2026) | MatchApp Ai",
-        "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm ",
+        "title": "Where to watch In a Holidaze (2026) | MatchApp Ai",
+        "description": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christ",
         "keywords": [
-          "Whalefall",
-          "Whalefall 2026",
-          "where to watch Whalefall",
-          "Thriller movie",
-          "Austin Abrams",
-          "Josh Brolin",
-          "where to watch Whalefall 2026",
-          "Whalefall streaming in Brazil and United States",
-          "Whalefall cast synopsis trailer and where to watch",
-          "what Thriller to watch this week"
+          "In a Holidaze",
+          "In a Holidaze 2026",
+          "where to watch In a Holidaze",
+          "Romance movie",
+          "Comedy movie",
+          "Fantasy movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Maddie Ziegler",
+          "Graham Phillips",
+          "where to watch In a Holidaze 2026",
+          "In a Holidaze streaming in Brazil and United States",
+          "In a Holidaze cast synopsis trailer and where to watch",
+          "what Romance to watch this week"
         ],
-        "canonicalQuery": "Whalefall"
+        "canonicalQuery": "In a Holidaze"
       }
     },
     {
-      "title": "Bad Monkey",
-      "kind": "tv",
-      "year": 2024,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Apple TV",
-      "platforms": [
-        "Apple TV",
-        "Apple TV Amazon Channel"
-      ],
-      "tmdbId": "130853",
-      "poster": "https://image.tmdb.org/t/p/w780/sDbpr5VoxlcQvzvWFECr7bXCAwg.jpg",
-      "description": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+      "title": "My Crazy Feminist Girlfriend",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "JP",
+      "originName": "Japan",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "1591961",
+      "poster": "https://image.tmdb.org/t/p/w780/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+      "description": "After seven years, his ex returns as an unapologetic feminist, clashing head-on without compromising \"love\" nor \"rights.\"",
       "genre": [
-        "Comedy",
-        "Crime"
+        "Romance",
+        "Comedy"
       ],
-      "inLanguage": "en",
+      "inLanguage": "ja",
       "cast": [
-        "Vince Vaughn",
-        "Natalie Martinez",
-        "John Ortiz",
-        "Charlotte Lawrence"
+        "Mei Nagano",
+        "Taisei Kido",
+        "Junki Tozuka",
+        "Maho Nonami"
       ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 7.2,
-      "previewUrl": "https://www.youtube.com/watch?v=RokJ4M2UjNc",
+      "runtimeMinutes": 99,
+      "contentRating": "",
+      "voteAverage": 6.5,
+      "previewUrl": "",
       "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Apple TV",
-            "Apple TV Amazon Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Apple TV",
-            "Apple TV Amazon Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Apple TV",
-            "Apple TV Amazon Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Apple TV",
-            "Apple TV Amazon Channel"
-          ],
-          "cinema_release_date": null
-        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/130853"
+        "source_page_url": "https://www.themoviedb.org/movie/1591961"
       },
       "sourceRank": 6,
       "keywords": [
-        "Bad Monkey",
-        "Bad Monkey 2024",
-        "where to watch Bad Monkey",
-        "Comedy series",
-        "Crime series",
-        "Apple TV trending series",
-        "Apple TV Amazon Channel trending series",
-        "Vince Vaughn",
-        "Natalie Martinez"
+        "My Crazy Feminist Girlfriend",
+        "My Crazy Feminist Girlfriend 2026",
+        "where to watch My Crazy Feminist Girlfriend",
+        "Romance movie",
+        "Comedy movie",
+        "Mei Nagano",
+        "Taisei Kido"
       ],
       "longTailKeywords": [
-        "where to watch Bad Monkey 2024",
-        "Bad Monkey streaming in Brazil and United States",
-        "Bad Monkey cast synopsis trailer and where to watch",
-        "what Comedy to watch this week"
+        "where to watch My Crazy Feminist Girlfriend 2026",
+        "My Crazy Feminist Girlfriend streaming in Brazil and United States",
+        "My Crazy Feminist Girlfriend cast synopsis trailer and where to watch",
+        "what Romance to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Bad Monkey (2024) | MatchApp Ai",
-        "description": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. ",
+        "title": "Where to watch My Crazy Feminist Girlfriend (2026) | MatchApp Ai",
+        "description": "After seven years, his ex returns as an unapologetic feminist, clashing head-on without compromising \"love\" nor \"rights.\"",
         "keywords": [
-          "Bad Monkey",
-          "Bad Monkey 2024",
-          "where to watch Bad Monkey",
-          "Comedy series",
-          "Crime series",
-          "Apple TV trending series",
-          "Apple TV Amazon Channel trending series",
-          "Vince Vaughn",
-          "Natalie Martinez",
-          "where to watch Bad Monkey 2024",
-          "Bad Monkey streaming in Brazil and United States",
-          "Bad Monkey cast synopsis trailer and where to watch",
-          "what Comedy to watch this week"
+          "My Crazy Feminist Girlfriend",
+          "My Crazy Feminist Girlfriend 2026",
+          "where to watch My Crazy Feminist Girlfriend",
+          "Romance movie",
+          "Comedy movie",
+          "Mei Nagano",
+          "Taisei Kido",
+          "where to watch My Crazy Feminist Girlfriend 2026",
+          "My Crazy Feminist Girlfriend streaming in Brazil and United States",
+          "My Crazy Feminist Girlfriend cast synopsis trailer and where to watch",
+          "what Romance to watch this week"
         ],
-        "canonicalQuery": "Bad Monkey"
+        "canonicalQuery": "My Crazy Feminist Girlfriend"
       }
     },
     {
@@ -693,100 +668,6 @@
       "sourceRank": 2
     },
     {
-      "title": "Dune: Part Three",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1170608",
-      "poster": "https://image.tmdb.org/t/p/w780/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "genre": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Jason Momoa",
-        "Florence Pugh"
-      ],
-      "runtimeMinutes": 150,
-      "contentRating": "PG-13",
-      "voteAverage": 0,
-      "previewUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-15"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-18"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-17"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-18"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1170608"
-      },
-      "sourceRank": 7,
-      "keywords": [
-        "Dune: Part Three",
-        "Dune: Part Three 2026",
-        "where to watch Dune: Part Three",
-        "Science Fiction movie",
-        "Adventure movie",
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "longTailKeywords": [
-        "where to watch Dune: Part Three 2026",
-        "Dune: Part Three streaming in Brazil and United States",
-        "Dune: Part Three cast synopsis trailer and where to watch",
-        "what Science Fiction to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Dune: Part Three (2026) | MatchApp Ai",
-        "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies",
-        "keywords": [
-          "Dune: Part Three",
-          "Dune: Part Three 2026",
-          "where to watch Dune: Part Three",
-          "Science Fiction movie",
-          "Adventure movie",
-          "Timothée Chalamet",
-          "Zendaya",
-          "where to watch Dune: Part Three 2026",
-          "Dune: Part Three streaming in Brazil and United States",
-          "Dune: Part Three cast synopsis trailer and where to watch",
-          "what Science Fiction to watch this week"
-        ],
-        "canonicalQuery": "Dune: Part Three"
-      }
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "kind": "movie",
       "year": 2026,
@@ -816,7 +697,7 @@
       ],
       "runtimeMinutes": 145,
       "contentRating": "PG-13",
-      "voteAverage": 8.4,
+      "voteAverage": 8.44,
       "previewUrl": "https://www.youtube.com/watch?v=P3uI5sLosKU",
       "availability": {
         "BR": {
@@ -890,7 +771,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/969681"
       },
-      "sourceRank": 8,
+      "sourceRank": 7,
       "keywords": [
         "Spider-Man: Brand New Day",
         "Spider-Man: Brand New Day 2026",
@@ -932,6 +813,118 @@
       }
     },
     {
+      "title": "Whalefall",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1255833",
+      "poster": "https://image.tmdb.org/t/p/w780/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "genre": [
+        "Thriller"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Austin Abrams",
+        "Josh Brolin",
+        "Elisabeth Shue",
+        "John Ortiz"
+      ],
+      "runtimeMinutes": 106,
+      "contentRating": "PG-13",
+      "voteAverage": 7.15,
+      "previewUrl": "https://www.youtube.com/watch?v=1dyCLoB0-nA",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-15"
+        },
+        "GB": {
+          "buy": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "link": "https://www.themoviedb.org/movie/1255833-whalefall/watch?locale=GB",
+          "rent": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-10-16"
+        },
+        "PT": {
+          "buy": [
+            "Rakuten TV",
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/movie/1255833-whalefall/watch?locale=PT",
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-15"
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/movie/1255833-whalefall/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-10-16"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1255833"
+      },
+      "sourceRank": 8,
+      "keywords": [
+        "Whalefall",
+        "Whalefall 2026",
+        "where to watch Whalefall",
+        "Thriller movie",
+        "Austin Abrams",
+        "Josh Brolin"
+      ],
+      "longTailKeywords": [
+        "where to watch Whalefall 2026",
+        "Whalefall streaming in Brazil and United States",
+        "Whalefall cast synopsis trailer and where to watch",
+        "what Thriller to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Whalefall (2026) | MatchApp Ai",
+        "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm ",
+        "keywords": [
+          "Whalefall",
+          "Whalefall 2026",
+          "where to watch Whalefall",
+          "Thriller movie",
+          "Austin Abrams",
+          "Josh Brolin",
+          "where to watch Whalefall 2026",
+          "Whalefall streaming in Brazil and United States",
+          "Whalefall cast synopsis trailer and where to watch",
+          "what Thriller to watch this week"
+        ],
+        "canonicalQuery": "Whalefall"
+      }
+    },
+    {
       "title": "Violent Night 2",
       "kind": "movie",
       "year": 2026,
@@ -940,7 +933,7 @@
       "platform": "Cinemas",
       "platforms": [],
       "tmdbId": "1078446",
-      "poster": "https://image.tmdb.org/t/p/w780/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
       "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
       "genre": [
         "Action",
@@ -955,7 +948,7 @@
       ],
       "runtimeMinutes": 110,
       "contentRating": "R",
-      "voteAverage": 6.6,
+      "voteAverage": 6.5,
       "previewUrl": "https://www.youtube.com/watch?v=FmM2giDwLAE",
       "availability": {
         "BR": {
@@ -1085,305 +1078,312 @@
       "sourceRank": 3
     },
     {
-      "title": "Street Fighter",
+      "title": "The Gallerist",
       "kind": "movie",
       "year": 2026,
-      "origin": "JP",
-      "originName": "Japan",
+      "origin": "US",
+      "originName": "United States",
       "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "1153576",
-      "poster": "https://image.tmdb.org/t/p/w780/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "tmdbId": "1379537",
+      "poster": "https://image.tmdb.org/t/p/w780/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "description": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
       "genre": [
+        "Comedy",
+        "Drama"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Natalie Portman",
+        "Jenna Ortega",
+        "Sterling K. Brown",
+        "Daniel Brühl"
+      ],
+      "runtimeMinutes": 94,
+      "contentRating": "R",
+      "voteAverage": 6,
+      "previewUrl": "https://www.youtube.com/watch?v=2ZW9QDB_PHA",
+      "availability": {
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-04"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1379537"
+      },
+      "sourceRank": 10,
+      "keywords": [
+        "The Gallerist",
+        "The Gallerist 2026",
+        "where to watch The Gallerist",
+        "Comedy movie",
+        "Drama movie",
+        "Natalie Portman",
+        "Jenna Ortega"
+      ],
+      "longTailKeywords": [
+        "where to watch The Gallerist 2026",
+        "The Gallerist streaming in Brazil and United States",
+        "The Gallerist cast synopsis trailer and where to watch",
+        "what Comedy to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Gallerist (2026) | MatchApp Ai",
+        "description": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+        "keywords": [
+          "The Gallerist",
+          "The Gallerist 2026",
+          "where to watch The Gallerist",
+          "Comedy movie",
+          "Drama movie",
+          "Natalie Portman",
+          "Jenna Ortega",
+          "where to watch The Gallerist 2026",
+          "The Gallerist streaming in Brazil and United States",
+          "The Gallerist cast synopsis trailer and where to watch",
+          "what Comedy to watch this week"
+        ],
+        "canonicalQuery": "The Gallerist"
+      }
+    },
+    {
+      "title": "The Odyssey",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "GB",
+      "originName": "United Kingdom",
+      "platform": "Claro tv+",
+      "platforms": [
+        "Claro tv+"
+      ],
+      "tmdbId": "1368337",
+      "poster": "https://image.tmdb.org/t/p/w780/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "genre": [
+        "Adventure",
         "Action",
         "Fantasy"
       ],
       "inLanguage": "en",
       "cast": [
-        "Andrew Koji",
-        "Noah Centineo",
-        "Callina Liang",
-        "David Dastmalchian"
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway",
+        "Robert Pattinson"
       ],
-      "runtimeMinutes": 120,
-      "contentRating": "PG-13",
-      "voteAverage": 6.44,
-      "previewUrl": "https://www.youtube.com/watch?v=U6sbm1OaJb8",
+      "runtimeMinutes": 173,
+      "contentRating": "R",
+      "voteAverage": 8.03,
+      "previewUrl": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
       "availability": {
         "BR": {
-          "buy": [],
-          "link": null,
+          "buy": [
+            "Apple TV Store",
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=BR",
           "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-15"
+          "stream": [
+            "Claro tv+"
+          ],
+          "cinema_release_date": "2026-07-16"
         },
         "GB": {
           "buy": [
-            "Rakuten TV"
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
           ],
-          "link": "https://www.themoviedb.org/movie/1153576-street-fighter/watch?locale=GB",
-          "rent": [
-            "Rakuten TV"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-16"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=GB",
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-10-15"
+          "cinema_release_date": "2026-07-17"
+        },
+        "PT": {
+          "buy": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=PT",
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-07-16"
         },
         "US": {
           "buy": [
             "Amazon Video",
             "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
             "Fandango At Home"
           ],
-          "link": "https://www.themoviedb.org/movie/1153576-street-fighter/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "JustWatch TV Store",
-            "Fandango At Home",
-            "Plex"
-          ],
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=US",
+          "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-10-16"
+          "cinema_release_date": "2026-07-17"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1153576"
-      },
-      "sourceRank": 10,
-      "keywords": [
-        "Street Fighter",
-        "Street Fighter 2026",
-        "where to watch Street Fighter",
-        "Action movie",
-        "Fantasy movie",
-        "Andrew Koji",
-        "Noah Centineo"
-      ],
-      "longTailKeywords": [
-        "where to watch Street Fighter 2026",
-        "Street Fighter streaming in Brazil and United States",
-        "Street Fighter cast synopsis trailer and where to watch",
-        "what Action to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Street Fighter (2026) | MatchApp Ai",
-        "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourna",
-        "keywords": [
-          "Street Fighter",
-          "Street Fighter 2026",
-          "where to watch Street Fighter",
-          "Action movie",
-          "Fantasy movie",
-          "Andrew Koji",
-          "Noah Centineo",
-          "where to watch Street Fighter 2026",
-          "Street Fighter streaming in Brazil and United States",
-          "Street Fighter cast synopsis trailer and where to watch",
-          "what Action to watch this week"
-        ],
-        "canonicalQuery": "Street Fighter"
-      }
-    },
-    {
-      "title": "Clayface",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1400940",
-      "poster": "https://image.tmdb.org/t/p/w780/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "genre": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Tom Rhys Harries",
-        "Naomi Ackie",
-        "Eddie Marsan",
-        "Max Minghella"
-      ],
-      "runtimeMinutes": 109,
-      "contentRating": "R",
-      "voteAverage": 7.44,
-      "previewUrl": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-22"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-19"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-22"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-23"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1400940"
+        "source_page_url": "https://www.themoviedb.org/movie/1368337"
       },
       "sourceRank": 11,
       "keywords": [
-        "Clayface",
-        "Clayface 2026",
-        "where to watch Clayface",
-        "Horror movie",
-        "Thriller movie",
-        "Science Fiction movie",
-        "Tom Rhys Harries",
-        "Naomi Ackie"
+        "The Odyssey",
+        "The Odyssey 2026",
+        "where to watch The Odyssey",
+        "Adventure movie",
+        "Action movie",
+        "Fantasy movie",
+        "Claro tv+ trending movie",
+        "Matt Damon",
+        "Tom Holland"
       ],
       "longTailKeywords": [
-        "where to watch Clayface 2026",
-        "Clayface streaming in Brazil and United States",
-        "Clayface cast synopsis trailer and where to watch",
-        "what Horror to watch this week"
+        "where to watch The Odyssey 2026",
+        "The Odyssey streaming in Brazil and United States",
+        "The Odyssey cast synopsis trailer and where to watch",
+        "what Adventure to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Clayface (2026) | MatchApp Ai",
-        "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfig",
+        "title": "Where to watch The Odyssey (2026) | MatchApp Ai",
+        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront ",
         "keywords": [
-          "Clayface",
-          "Clayface 2026",
-          "where to watch Clayface",
-          "Horror movie",
-          "Thriller movie",
-          "Science Fiction movie",
-          "Tom Rhys Harries",
-          "Naomi Ackie",
-          "where to watch Clayface 2026",
-          "Clayface streaming in Brazil and United States",
-          "Clayface cast synopsis trailer and where to watch",
-          "what Horror to watch this week"
+          "The Odyssey",
+          "The Odyssey 2026",
+          "where to watch The Odyssey",
+          "Adventure movie",
+          "Action movie",
+          "Fantasy movie",
+          "Claro tv+ trending movie",
+          "Matt Damon",
+          "Tom Holland",
+          "where to watch The Odyssey 2026",
+          "The Odyssey streaming in Brazil and United States",
+          "The Odyssey cast synopsis trailer and where to watch",
+          "what Adventure to watch this week"
         ],
-        "canonicalQuery": "Clayface"
+        "canonicalQuery": "The Odyssey"
       }
     },
     {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "kind": "movie",
+      "title": "Trinity",
+      "kind": "tv",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1300968",
-      "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "294607",
+      "poster": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
       "genre": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
+        "War & Politics",
+        "Drama",
+        "Crime"
       ],
       "inLanguage": "en",
       "cast": [
-        "Joseph Zada",
-        "Jesse Plemons",
-        "Mckenna Grace",
-        "Ralph Fiennes"
+        "Gugu Mbatha-Raw",
+        "Richard Madden",
+        "J. D. Pardo",
+        "Marcia Gay Harden"
       ],
-      "runtimeMinutes": 159,
-      "contentRating": "PG-13",
-      "voteAverage": 7.65,
-      "previewUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 5.7,
+      "previewUrl": "https://www.youtube.com/watch?v=oMeVvhr7GZw",
       "availability": {
         "BR": {
           "buy": [],
-          "link": null,
+          "link": "https://www.themoviedb.org/tv/294607-trinity/watch?locale=BR",
           "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-18"
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
         },
         "GB": {
           "buy": [],
-          "link": null,
+          "link": "https://www.themoviedb.org/tv/294607-trinity/watch?locale=GB",
           "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-18"
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
         },
         "PT": {
           "buy": [],
-          "link": null,
+          "link": "https://www.themoviedb.org/tv/294607-trinity/watch?locale=PT",
           "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-19"
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
         },
         "US": {
           "buy": [],
-          "link": null,
+          "link": "https://www.themoviedb.org/tv/294607-trinity/watch?locale=US",
           "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-20"
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1300968"
+        "source_page_url": "https://www.themoviedb.org/tv/294607"
       },
       "sourceRank": 12,
       "keywords": [
-        "The Hunger Games: Sunrise on the Reaping",
-        "The Hunger Games: Sunrise on the Reaping 2026",
-        "where to watch The Hunger Games: Sunrise on the Reaping",
-        "Science Fiction movie",
-        "Action movie",
-        "Adventure movie",
-        "Joseph Zada",
-        "Jesse Plemons"
+        "Trinity",
+        "Trinity 2026",
+        "where to watch Trinity",
+        "War & Politics series",
+        "Drama series",
+        "Crime series",
+        "Netflix trending series",
+        "Netflix Standard with Ads trending series",
+        "Gugu Mbatha-Raw",
+        "Richard Madden"
       ],
       "longTailKeywords": [
-        "where to watch The Hunger Games: Sunrise on the Reaping 2026",
-        "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
-        "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
-        "what Science Fiction to watch this week"
+        "where to watch Trinity 2026",
+        "Trinity streaming in Brazil and United States",
+        "Trinity cast synopsis trailer and where to watch",
+        "what War & Politics to watch this week"
       ],
       "seo": {
-        "title": "Where to watch The Hunger Games: Sunrise on the Reaping (2026) | MatchApp Ai",
-        "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Ga",
+        "title": "Where to watch Trinity (2026) | MatchApp Ai",
+        "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
         "keywords": [
-          "The Hunger Games: Sunrise on the Reaping",
-          "The Hunger Games: Sunrise on the Reaping 2026",
-          "where to watch The Hunger Games: Sunrise on the Reaping",
-          "Science Fiction movie",
-          "Action movie",
-          "Adventure movie",
-          "Joseph Zada",
-          "Jesse Plemons",
-          "where to watch The Hunger Games: Sunrise on the Reaping 2026",
-          "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
-          "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
-          "what Science Fiction to watch this week"
+          "Trinity",
+          "Trinity 2026",
+          "where to watch Trinity",
+          "War & Politics series",
+          "Drama series",
+          "Crime series",
+          "Netflix trending series",
+          "Netflix Standard with Ads trending series",
+          "Gugu Mbatha-Raw",
+          "Richard Madden",
+          "where to watch Trinity 2026",
+          "Trinity streaming in Brazil and United States",
+          "Trinity cast synopsis trailer and where to watch",
+          "what War & Politics to watch this week"
         ],
-        "canonicalQuery": "The Hunger Games: Sunrise on the Reaping"
+        "canonicalQuery": "Trinity"
       }
     },
     {
@@ -1448,69 +1448,323 @@
       "sourceRank": 4
     },
     {
-      "title": "The Odyssey",
+      "title": "Empress of Flames",
+      "kind": "tv",
+      "year": 2026,
+      "origin": "TH",
+      "originName": "Thailand",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "334379",
+      "poster": "https://image.tmdb.org/t/p/w780/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+      "description": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
+      "genre": [
+        "Drama"
+      ],
+      "inLanguage": "th",
+      "cast": [
+        "Pimchanok Luevisadpaibul",
+        "Narilya Gulmongkolpech",
+        "Khemanit Jamikorn",
+        "Prin Suparat"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "16",
+      "voteAverage": 7,
+      "previewUrl": "",
+      "availability": {
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/334379"
+      },
+      "sourceRank": 13,
+      "keywords": [
+        "Empress of Flames",
+        "Empress of Flames 2026",
+        "where to watch Empress of Flames",
+        "Drama series",
+        "Pimchanok Luevisadpaibul",
+        "Narilya Gulmongkolpech"
+      ],
+      "longTailKeywords": [
+        "where to watch Empress of Flames 2026",
+        "Empress of Flames streaming in Brazil and United States",
+        "Empress of Flames cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Empress of Flames (2026) | MatchApp Ai",
+        "description": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
+        "keywords": [
+          "Empress of Flames",
+          "Empress of Flames 2026",
+          "where to watch Empress of Flames",
+          "Drama series",
+          "Pimchanok Luevisadpaibul",
+          "Narilya Gulmongkolpech",
+          "where to watch Empress of Flames 2026",
+          "Empress of Flames streaming in Brazil and United States",
+          "Empress of Flames cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
+        ],
+        "canonicalQuery": "Empress of Flames"
+      }
+    },
+    {
+      "title": "Clayface",
       "kind": "movie",
       "year": 2026,
-      "origin": "GB",
-      "originName": "United Kingdom",
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1400940",
+      "poster": "https://image.tmdb.org/t/p/w780/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "genre": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Tom Rhys Harries",
+        "Naomi Ackie",
+        "Eddie Marsan",
+        "Max Minghella"
+      ],
+      "runtimeMinutes": 109,
+      "contentRating": "R",
+      "voteAverage": 7.52,
+      "previewUrl": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-22"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-19"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-22"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-23"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1400940"
+      },
+      "sourceRank": 14,
+      "keywords": [
+        "Clayface",
+        "Clayface 2026",
+        "where to watch Clayface",
+        "Horror movie",
+        "Thriller movie",
+        "Science Fiction movie",
+        "Tom Rhys Harries",
+        "Naomi Ackie"
+      ],
+      "longTailKeywords": [
+        "where to watch Clayface 2026",
+        "Clayface streaming in Brazil and United States",
+        "Clayface cast synopsis trailer and where to watch",
+        "what Horror to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Clayface (2026) | MatchApp Ai",
+        "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfig",
+        "keywords": [
+          "Clayface",
+          "Clayface 2026",
+          "where to watch Clayface",
+          "Horror movie",
+          "Thriller movie",
+          "Science Fiction movie",
+          "Tom Rhys Harries",
+          "Naomi Ackie",
+          "where to watch Clayface 2026",
+          "Clayface streaming in Brazil and United States",
+          "Clayface cast synopsis trailer and where to watch",
+          "what Horror to watch this week"
+        ],
+        "canonicalQuery": "Clayface"
+      }
+    },
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1300968",
+      "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "genre": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Joseph Zada",
+        "Jesse Plemons",
+        "Mckenna Grace",
+        "Ralph Fiennes"
+      ],
+      "runtimeMinutes": 159,
+      "contentRating": "PG-13",
+      "voteAverage": 7.66,
+      "previewUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-18"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-18"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-19"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-20"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1300968"
+      },
+      "sourceRank": 15,
+      "keywords": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Hunger Games: Sunrise on the Reaping 2026",
+        "where to watch The Hunger Games: Sunrise on the Reaping",
+        "Science Fiction movie",
+        "Action movie",
+        "Adventure movie",
+        "Joseph Zada",
+        "Jesse Plemons"
+      ],
+      "longTailKeywords": [
+        "where to watch The Hunger Games: Sunrise on the Reaping 2026",
+        "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
+        "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
+        "what Science Fiction to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Hunger Games: Sunrise on the Reaping (2026) | MatchApp Ai",
+        "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Ga",
+        "keywords": [
+          "The Hunger Games: Sunrise on the Reaping",
+          "The Hunger Games: Sunrise on the Reaping 2026",
+          "where to watch The Hunger Games: Sunrise on the Reaping",
+          "Science Fiction movie",
+          "Action movie",
+          "Adventure movie",
+          "Joseph Zada",
+          "Jesse Plemons",
+          "where to watch The Hunger Games: Sunrise on the Reaping 2026",
+          "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
+          "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
+          "what Science Fiction to watch this week"
+        ],
+        "canonicalQuery": "The Hunger Games: Sunrise on the Reaping"
+      }
+    },
+    {
+      "title": "Street Fighter",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "JP",
+      "originName": "Japan",
       "platform": "Claro tv+",
       "platforms": [
         "Claro tv+"
       ],
-      "tmdbId": "1368337",
-      "poster": "https://image.tmdb.org/t/p/w780/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "tmdbId": "1153576",
+      "poster": "https://image.tmdb.org/t/p/w780/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "genre": [
-        "Adventure",
         "Action",
         "Fantasy"
       ],
       "inLanguage": "en",
       "cast": [
-        "Matt Damon",
-        "Tom Holland",
-        "Anne Hathaway",
-        "Robert Pattinson"
+        "Andrew Koji",
+        "Noah Centineo",
+        "Callina Liang",
+        "David Dastmalchian"
       ],
-      "runtimeMinutes": 173,
-      "contentRating": "R",
-      "voteAverage": 8,
-      "previewUrl": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
+      "runtimeMinutes": 120,
+      "contentRating": "PG-13",
+      "voteAverage": 6.44,
+      "previewUrl": "https://www.youtube.com/watch?v=U6sbm1OaJb8",
       "availability": {
         "BR": {
           "buy": [
             "Apple TV Store",
             "Amazon Video"
           ],
-          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=BR",
-          "rent": [],
+          "link": "https://www.themoviedb.org/movie/1153576-street-fighter/watch?locale=BR",
+          "rent": [
+            "Apple TV Store",
+            "Amazon Video"
+          ],
           "stream": [
             "Claro tv+"
           ],
-          "cinema_release_date": "2026-07-16"
+          "cinema_release_date": "2026-10-15"
         },
         "GB": {
           "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
+            "Rakuten TV"
           ],
-          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=GB",
-          "rent": [],
+          "link": "https://www.themoviedb.org/movie/1153576-street-fighter/watch?locale=GB",
+          "rent": [
+            "Rakuten TV"
+          ],
           "stream": [],
-          "cinema_release_date": "2026-07-17"
+          "cinema_release_date": "2026-10-16"
         },
         "PT": {
-          "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=PT",
+          "buy": [],
+          "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-07-16"
+          "cinema_release_date": "2026-10-15"
         },
         "US": {
           "buy": [
@@ -1520,229 +1774,13 @@
             "YouTube",
             "Fandango At Home"
           ],
-          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=US",
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-07-17"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1368337"
-      },
-      "sourceRank": 13,
-      "keywords": [
-        "The Odyssey",
-        "The Odyssey 2026",
-        "where to watch The Odyssey",
-        "Adventure movie",
-        "Action movie",
-        "Fantasy movie",
-        "Claro tv+ trending movie",
-        "Matt Damon",
-        "Tom Holland"
-      ],
-      "longTailKeywords": [
-        "where to watch The Odyssey 2026",
-        "The Odyssey streaming in Brazil and United States",
-        "The Odyssey cast synopsis trailer and where to watch",
-        "what Adventure to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Odyssey (2026) | MatchApp Ai",
-        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront ",
-        "keywords": [
-          "The Odyssey",
-          "The Odyssey 2026",
-          "where to watch The Odyssey",
-          "Adventure movie",
-          "Action movie",
-          "Fantasy movie",
-          "Claro tv+ trending movie",
-          "Matt Damon",
-          "Tom Holland",
-          "where to watch The Odyssey 2026",
-          "The Odyssey streaming in Brazil and United States",
-          "The Odyssey cast synopsis trailer and where to watch",
-          "what Adventure to watch this week"
-        ],
-        "canonicalQuery": "The Odyssey"
-      }
-    },
-    {
-      "title": "Blade Runner 2099",
-      "kind": "tv",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Amazon Prime Video",
-      "platforms": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads",
-        "Amazon Prime Video Free with Ads",
-        "Amazon MX Player"
-      ],
-      "tmdbId": "171802",
-      "poster": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-      "genre": [
-        "Sci-Fi & Fantasy",
-        "Drama"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Michelle Yeoh",
-        "Hunter Schafer",
-        "Dimitri Abold",
-        "Lewis Gribben"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-14",
-      "voteAverage": 6.19,
-      "previewUrl": "https://www.youtube.com/watch?v=1d4x_eSdqNc",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads",
-            "Amazon Prime Video Free with Ads",
-            "Amazon MX Player"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/171802"
-      },
-      "sourceRank": 14,
-      "keywords": [
-        "Blade Runner 2099",
-        "Blade Runner 2099 2026",
-        "where to watch Blade Runner 2099",
-        "Sci-Fi & Fantasy series",
-        "Drama series",
-        "Amazon Prime Video trending series",
-        "Amazon Prime Video with Ads trending series",
-        "Michelle Yeoh",
-        "Hunter Schafer"
-      ],
-      "longTailKeywords": [
-        "where to watch Blade Runner 2099 2026",
-        "Blade Runner 2099 streaming in Brazil and United States",
-        "Blade Runner 2099 cast synopsis trailer and where to watch",
-        "what Sci-Fi & Fantasy to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Blade Runner 2099 (2026) | MatchApp Ai",
-        "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes o",
-        "keywords": [
-          "Blade Runner 2099",
-          "Blade Runner 2099 2026",
-          "where to watch Blade Runner 2099",
-          "Sci-Fi & Fantasy series",
-          "Drama series",
-          "Amazon Prime Video trending series",
-          "Amazon Prime Video with Ads trending series",
-          "Michelle Yeoh",
-          "Hunter Schafer",
-          "where to watch Blade Runner 2099 2026",
-          "Blade Runner 2099 streaming in Brazil and United States",
-          "Blade Runner 2099 cast synopsis trailer and where to watch",
-          "what Sci-Fi & Fantasy to watch this week"
-        ],
-        "canonicalQuery": "Blade Runner 2099"
-      }
-    },
-    {
-      "title": "You Can See Everything",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1765072",
-      "poster": "https://image.tmdb.org/t/p/w780/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "genre": [
-        "Documentary"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Elizabeth Holmes",
-        "Nathan Fielder",
-        "Billy Evans",
-        "Amanda Seyfried"
-      ],
-      "runtimeMinutes": 175,
-      "contentRating": "R",
-      "voteAverage": 8.42,
-      "previewUrl": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-26"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-20"
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1765072-you-can-see-everything/watch?locale=PT",
-          "rent": [
-            "Rakuten TV"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-11-12"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/1765072-you-can-see-everything/watch?locale=US",
+          "link": "https://www.themoviedb.org/movie/1153576-street-fighter/watch?locale=US",
           "rent": [
             "Amazon Video",
             "Apple TV Store",
+            "JustWatch TV Store",
+            "Google Play Movies",
+            "YouTube",
             "Fandango At Home",
             "Plex"
           ],
@@ -1751,100 +1789,43 @@
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1765072"
-      },
-      "sourceRank": 15,
-      "keywords": [
-        "You Can See Everything",
-        "You Can See Everything 2026",
-        "where to watch You Can See Everything",
-        "Documentary movie",
-        "Elizabeth Holmes",
-        "Nathan Fielder"
-      ],
-      "longTailKeywords": [
-        "where to watch You Can See Everything 2026",
-        "You Can See Everything streaming in Brazil and United States",
-        "You Can See Everything cast synopsis trailer and where to watch",
-        "what Documentary to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch You Can See Everything (2026) | MatchApp Ai",
-        "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What",
-        "keywords": [
-          "You Can See Everything",
-          "You Can See Everything 2026",
-          "where to watch You Can See Everything",
-          "Documentary movie",
-          "Elizabeth Holmes",
-          "Nathan Fielder",
-          "where to watch You Can See Everything 2026",
-          "You Can See Everything streaming in Brazil and United States",
-          "You Can See Everything cast synopsis trailer and where to watch",
-          "what Documentary to watch this week"
-        ],
-        "canonicalQuery": "You Can See Everything"
-      }
-    },
-    {
-      "title": "World War II: Behind Enemy Lines",
-      "kind": "tv",
-      "year": 2026,
-      "origin": "GB",
-      "originName": "United Kingdom",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "343798",
-      "poster": "https://image.tmdb.org/t/p/w780/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-      "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
-      "genre": [
-        "Documentary",
-        "War & Politics"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Josh Brolin"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 7.4,
-      "previewUrl": "https://www.youtube.com/watch?v=7eqt8zY3D0Y",
-      "availability": {
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/343798"
+        "source_page_url": "https://www.themoviedb.org/movie/1153576"
       },
       "sourceRank": 16,
       "keywords": [
-        "World War II: Behind Enemy Lines",
-        "World War II: Behind Enemy Lines 2026",
-        "where to watch World War II: Behind Enemy Lines",
-        "Documentary series",
-        "War & Politics series",
-        "Josh Brolin"
+        "Street Fighter",
+        "Street Fighter 2026",
+        "where to watch Street Fighter",
+        "Action movie",
+        "Fantasy movie",
+        "Claro tv+ trending movie",
+        "Andrew Koji",
+        "Noah Centineo"
       ],
       "longTailKeywords": [
-        "where to watch World War II: Behind Enemy Lines 2026",
-        "World War II: Behind Enemy Lines streaming in Brazil and United States",
-        "World War II: Behind Enemy Lines cast synopsis trailer and where to watch",
-        "what Documentary to watch this week"
+        "where to watch Street Fighter 2026",
+        "Street Fighter streaming in Brazil and United States",
+        "Street Fighter cast synopsis trailer and where to watch",
+        "what Action to watch this week"
       ],
       "seo": {
-        "title": "Where to watch World War II: Behind Enemy Lines (2026) | MatchApp Ai",
-        "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+        "title": "Where to watch Street Fighter (2026) | MatchApp Ai",
+        "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourna",
         "keywords": [
-          "World War II: Behind Enemy Lines",
-          "World War II: Behind Enemy Lines 2026",
-          "where to watch World War II: Behind Enemy Lines",
-          "Documentary series",
-          "War & Politics series",
-          "Josh Brolin",
-          "where to watch World War II: Behind Enemy Lines 2026",
-          "World War II: Behind Enemy Lines streaming in Brazil and United States",
-          "World War II: Behind Enemy Lines cast synopsis trailer and where to watch",
-          "what Documentary to watch this week"
+          "Street Fighter",
+          "Street Fighter 2026",
+          "where to watch Street Fighter",
+          "Action movie",
+          "Fantasy movie",
+          "Claro tv+ trending movie",
+          "Andrew Koji",
+          "Noah Centineo",
+          "where to watch Street Fighter 2026",
+          "Street Fighter streaming in Brazil and United States",
+          "Street Fighter cast synopsis trailer and where to watch",
+          "what Action to watch this week"
         ],
-        "canonicalQuery": "World War II: Behind Enemy Lines"
+        "canonicalQuery": "Street Fighter"
       }
     }
   ]
