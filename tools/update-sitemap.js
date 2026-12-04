@@ -149,8 +149,15 @@ function gitLastmodForUrl(loc, fallback, publishedLastmod, sitemapRevision) {
                 return validLastmod(publishedLastmod, fallback);
             } catch (error) { if (error.status !== 1) throw error; }
         }
-        const iso = execFileSync('git', ['log', '-1', '--format=%cI', '--', rel], {cwd:ROOT, encoding:'utf8'}).trim();
-        return validLastmod(iso, fallback);
+        // The brand workflow only normalizes existing HTML presentation.
+        // Preserve the published render date if that is the only later commit.
+        const range = publishedLastmod && sitemapRevision ? [`${sitemapRevision}..HEAD`] : [];
+        const iso = execFileSync('git', [
+            'log', '-1', '--format=%cI', '--invert-grep',
+            '--grep=^Normalize public MatchApp branding \\[brand-normalized\\]$',
+            ...range, '--', rel
+        ], {cwd:ROOT, encoding:'utf8'}).trim();
+        return validLastmod(iso || publishedLastmod, fallback);
     } catch (_) {
         return fallback;
     }
