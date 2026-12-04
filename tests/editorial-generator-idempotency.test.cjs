@@ -81,6 +81,33 @@ test('an unchanged committed sitemap does not acquire a new index timestamp on t
   assert.deepEqual([f.read('sitemap.xml'),f.read('sitemaps.xml')],saved);assert.equal(f.git('status','--porcelain'),'','unchanged checks must not cause commits or Pages requests');
  }finally{f.close();}
 });
+test('brand-only commits preserve published dates and never mask a later editorial change', () => {
+ const f = sitemapFixture();
+ try {
+  const page = path.join(f.dir, 'index.html');
+  const publishPage = (content, message, date) => {
+   fs.appendFileSync(page, content);
+   f.git('add', 'index.html');
+   const commit = spawnSync('git', ['commit', '-m', message], {
+    cwd: f.dir, encoding: 'utf8',
+    env: {...process.env, GIT_AUTHOR_DATE: date, GIT_COMMITTER_DATE: date}
+   });
+   assert.equal(commit.status, 0, commit.stderr);
+  };
+  const brand = 'Normalize public MatchApp branding [brand-normalized]';
+  f.run('2026-10-19T12:00:00Z');
+  f.git('add', 'sitemap.xml', 'sitemaps.xml');
+  f.git('commit', '-m', 'published sitemap');
+  const original = f.read('sitemap.xml');
+  publishPage('<link rel="icon" href="/icon.svg">', brand, '2026-10-20T12:00:00Z');
+  f.run('2026-10-20T13:00:00Z');
+  assert.equal(f.read('sitemap.xml'), original);
+  publishPage('<p>New guide information</p>', 'Update guide', '2026-10-21T12:00:00Z');
+  publishPage('<link rel="icon" href="/icon.png">', brand, '2026-10-22T12:00:00Z');
+  f.run('2026-10-22T13:00:00Z');
+  assert.ok(f.read('sitemap.xml').includes('<loc>https://matchapp.tv/</loc>\n        <lastmod>2026-10-21T12:00:00+00:00</lastmod>'));
+ } finally { f.close(); }
+});
 test('a genuine sitemap URL-set change advances its index timestamp and includes the new canonical route',()=>{
  const f=sitemapFixture();try{
   f.run('2026-10-19T12:00:00Z');f.git('add','.');f.git('commit','-m','generated sitemap');

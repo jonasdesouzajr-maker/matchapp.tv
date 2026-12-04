@@ -1,3 +1,7 @@
+## Search Console after content publication
+
+For automatic news and content rotations, new public pages, substantial edits and retirements, run `node tools/update-sitemap.js` after generation and before the final checks. Review the changed canonical URLs and their modification dates. Include the sitemap and its index in the same change when they change. Run the search audit on the exact candidate before pushing. Verify the deployed pages, sitemap and Search Console processing after publication. If only the deployed sitemap needs repair, run the existing Refresh sitemap workflow on main.
+
 ## Approved simpler browser Home — 2026-12-03
 
 The owner approved the plain browser Home mockup and explicitly requested implementation: the Format, Mood and Platform choices and Find My Match action must be visible on the opening screen. Keep the Android download invitation in the measured fixed header with the approved app icon and official Google Play badge. This current request supersedes the older no-permanent-install-strip instruction for browser Home. Use the exact English invitation “BETTER ON CHROME” with a user-activated arrow and truthful device-specific handoff/fallback behavior. Preserve all existing matching functionality and supported languages; use no browser animation or decorative effects.
