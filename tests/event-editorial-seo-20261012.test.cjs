@@ -59,7 +59,16 @@ test('CCXP reunion schedule links to the organiser and to the right film',()=>{
   const event=events.find(item=>item.slug==='ccxp-2026');
   const html=read('events/ccxp-2026/index.html');
   assert.match(html,/Friday, 4 December/);
-  assert.match(html,/Elijah Wood, Dominic Monaghan and Billy Boyd/);
+  const pt=read('pt-br/ccxp-2026/index.html');
+  const schemaOf=page=>JSON.parse(page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  const expected=event.performers.map(name=>({'@type':'Person',name}));
+  assert.deepEqual(schemaOf(html)['@graph'].find(node=>node['@type']==='Event').performer,expected);
+  assert.deepEqual(schemaOf(pt).about.performer,expected);
+  for(const page of [html,pt]){
+    const visible=page.slice(page.indexOf('<main'));
+    for(const name of event.performers)assert.ok(visible.includes(name));
+    assert.ok(visible.includes('https://www.ccxp.com.br/programacao/c4kriss0zyvwavrj7y7ftmwd/'));
+  }
   assert.match(html,/Photos and autographs are scheduled for 3 and 4 December/);
   assert.ok(html.includes('href="https://ccxp.com.br/fellowship-forever/"'));
   assert.ok(html.includes(encodeURIComponent(event.featuredTitles[0])));

@@ -117,7 +117,8 @@ for(const e of events){
  // Calendar boundaries drive lifecycle; date-only sources must not imply exact opening hours in search.
  const schema={'@context':'https://schema.org','@graph':[
   {'@type':'WebPage',name:e.title+' event guide',url,description:e.synopsis,keywords:e.keywords,dateModified:e.updatedAt||'2026-09-24',isPartOf:{'@type':'WebSite',name:'MatchApp.tv',url:SITE}},
-  {'@type':'Event',name:e.title,startDate:e.datePrecision==='date'?e.start.slice(0,10):e.start,endDate:e.datePrecision==='date'?e.end.slice(0,10):e.end,eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',location:{'@type':'Place',name:e.location,address:e.address},description:e.synopsis,image,keywords:e.keywords,url:e.official,organizer:{'@type':'Organization',name:e.organizer,url:e.official}},
+  {'@type':'Event',name:e.title,startDate:e.datePrecision==='date'?e.start.slice(0,10):e.start,endDate:e.datePrecision==='date'?e.end.slice(0,10):e.end,eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',location:{'@type':'Place',name:e.location,address:e.address},description:e.synopsis,image,keywords:e.keywords,url:e.official,organizer:{'@type':'Organization',name:e.organizer,url:e.official},
+   ...(e.performers?.length ? {performer:e.performers.map(name=>({'@type':'Person',name}))} : {})},
   {'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'MatchApp.tv',item:SITE+'/'},{'@type':'ListItem',position:2,name:'Global events',item:SITE+'/events-archive.html'},{'@type':'ListItem',position:3,name:e.title,item:url}]}
  ]};
  const programme=Array.isArray(e.programmeNotes)&&e.programmeNotes.length?'<section class="premium-card event-source-card"><h2>'+esc(e.programmeHeading)+'</h2>'+e.programmeNotes.map(note=>'<p>'+esc(note)+'</p>').join('')+'</section>':'';
