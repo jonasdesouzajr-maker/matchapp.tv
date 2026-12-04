@@ -7,6 +7,7 @@ const root=path.join(__dirname,'..');
 const routes=Object.freeze([
  {page:'index.html',image:'share-preview-2026.jpg'},
  {page:'discover.html',image:'share-preview-2026.jpg'},
+ {page:'featured/american-horror-story-13/index.html',image:'share-preview-2026.jpg'},
  {page:'lumina-pair/index.html',image:'lumina-pair/lumina-social-en.jpg'},
  {page:'lumina-par/index.html',image:'lumina-par/lumina-social-pt-br.jpg'}
 ]);
