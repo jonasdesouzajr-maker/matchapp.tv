@@ -53,3 +53,12 @@ This remediation is NOT a site-wide commercial-license grant: matching still use
 - Asset: `assets/brand/google-play-badge-en.png`, the unmodified 646 × 250 English badge from Google's official distribution URL: https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png .
 - Verified source and local asset SHA-256: `f72611e2df8e88204009fd896d05d5e8e83c77009c63943bbffa169559934849` (4,904 bytes).
 - The persistent browser Home invitation uses the existing approved MatchApp icon and links to the verified listing https://play.google.com/store/apps/details?id=com.jonas.papercup . Its accessible download label follows the selected language; the official badge artwork remains unchanged.
+
+
+## AHS13 editorial promotion — December 4, 2026
+
+The static Home spotlight and `/featured/american-horror-story-13/` use the existing original `assets/news/topics/entertainment.svg` clapperboard/camera illustration, unchanged. Both presentations label it “Illustration · MatchApp Ai”; the existing illustration-label helper supplies the selected language. The image is a generic MatchApp editorial illustration, not official American Horror Story artwork. The Home hydration function requests this same original image instead of restoring the press-kit poster.
+
+The article's social cards use the existing owner-approved 1200×630 `share-preview-2026.jpg`, with content-derived revision stamping through `tools/sync-social-previews.cjs`. The generic illustration is not assigned as `TVSeason.image` or as a studio logo. The pre-existing incorrect `productionCompany.logo` poster reference has been removed.
+
+The official trailer/source links, selected-title catalog mappings and original poster files are unchanged. This targeted promotion cleanup does not establish rights to those separate catalog assets, provide TMDB commercial authorization, or identify Google's unreported copyright trigger.
