@@ -50,7 +50,7 @@ test('event regeneration preserves Kota accuracy and other events retain their l
  vm.runInNewContext(script,{
   __dirname:path.join(root,'tools'),console:{log(){}},Date,
   require(name){
-   if(name==='fs')return {...fs,mkdirSync(){},writeFileSync(file,content){writes.set(path.relative(root,file),content);}};
+   if(name==='fs')return {...fs,mkdirSync(){},writeFileSync(file,content){writes.set(path.relative(root,file).split(path.sep).join('/'),content);}};
    if(name==='./finalize-brand.js')return {finalizeBrand(){}};
    if(name==='./event-lifecycle')return require('../tools/event-lifecycle');
    return require(name);

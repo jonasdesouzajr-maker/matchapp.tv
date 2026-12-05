@@ -52,7 +52,8 @@ exec "$MATCHAPP_FIXTURE_REAL_GIT" "$@"
 `,{mode:0o755});
  const env={...process.env,MATCHAPP_FIXTURE_BINARY:bashPath(binary),MATCHAPP_FIXTURE_REAL_GIT:realGit.stdout.trim(),MATCHAPP_FIXTURE_TRACE:bashPath(trace),MATCHAPP_FIXTURE_CASE:'normal',GITHUB_REF_NAME:'main',GITHUB_OUTPUT:bashPath(output)};
  return {dir,work,remote,base,binary,env,output,trace,
-  execute(script,scenario='normal'){return run(BASH,['-c','export PATH="$MATCHAPP_FIXTURE_BINARY:/usr/bin:/bin"\nset -euo pipefail\n'+script],work,{...env,MATCHAPP_FIXTURE_CASE:scenario});},
+  // Keep Git's installed helper executables available while the fixture commands take precedence.
+  execute(script,scenario='normal'){return run(BASH,['-c','export PATH="$MATCHAPP_FIXTURE_BINARY:$PATH"\nset -euo pipefail\n'+script],work,{...env,MATCHAPP_FIXTURE_CASE:scenario});},
   changed(){return fs.existsSync(output)&&fs.readFileSync(output,'utf8').includes('changed=1');},
   close(){fs.rmSync(dir,{recursive:true,force:true});}};
 }

@@ -20,7 +20,7 @@ function harness(){
     .replace("const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');","const ROOT='/fixture';");
   assert.ok(!definitions.includes('import.meta'),'fixture isolates every filesystem write');
   const api=vm.runInNewContext(definitions+'\n;({page,buildPick,write,main,isoWeekKey});',{
-    fs:fakeFs,path,URL,httpsUrl,cinemaAssets,process:{env:{}},
+    fs:fakeFs,path:path.posix,URL,httpsUrl,cinemaAssets,process:{env:{}},
     console:{log:text=>logs.push(text),error:text=>logs.push(text)},
     fetch(){throw Error('Security fixture must never fetch or publish');}
   });
