@@ -12,3 +12,6 @@
 *.xml text=auto eol=lf
 *.yml text=auto eol=lf
 *.yaml text=auto eol=lf
+
+# Preserve exact artwork bytes, including vendor archive line endings.
+*.svg -text
