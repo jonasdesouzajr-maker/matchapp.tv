@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "nativeVersionCode": 216,
+  "sourceHashes": [
+    {
+      "file": "app/src/main/java/tv/matchapp/ai/MainActivity.kt",
+      "sha256": "85231bae0ef5b8b8edd1412e6989286c51d63b751d9efcc741a85d5d918cc143"
+    },
+    {
+      "file": "app/src/main/java/tv/matchapp/ai/data/Catalog.kt",
+      "sha256": "7163415854f5f4f5c7e70cf9f1afd9d0b7981aabf451c1aa4cb1014810b61fca"
+    },
+    {
+      "file": "app/src/main/assets/native-labels.json",
+      "sha256": "bf806ada5b27b774d813136e41a841bb2ce61abd2e25361b5991c8ad1c854562"
+    }
+  ],
+  "locales": [
+    "en",
+    "pt-BR",
+    "es",
+    "fr",
+    "de",
+    "it",
+    "tr",
+    "ru",
+    "ar",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "lookup": "Catalog.label uses inline English for en, inline Portuguese for pt-BR, and a nonblank English-keyed native-labels.json value or the English fallback for other locales.",
+  "controls": [
+    {
+      "englishKey": "▶  Find my match",
+      "inlinePtBr": "▶  Encontrar meu match",
+      "sourceLocations": [
+        {
+          "file": "app/src/main/java/tv/matchapp/ai/MainActivity.kt",
+          "line": 828,
+          "call": "tr(\"▶  Encontrar meu match\",\"▶  Find my match\")"
+        }
+      ],
+      "translations": {
+        "en": "Find My Match",
+        "ja": "マッチを見つける",
+        "de": "Mein Match finden",
+        "zh-CN": "找到我的推荐",
+        "zh-TW": "找到我的推薦",
+        "hi": "मेरा मैच खोजें",
+        "id": "Temukan rekomendasi saya",
+        "ko": "내 매치 찾기",
+        "ar": "اعثر على اختياري",
+        "fr": "Trouver mon match",
+        "tr": "Eşleşmemi bul",
+        "es": "Encontrar mi match",
+        "it": "Trova il mio match",
+        "pt-BR": "Encontrar meu match",
+        "ru": "Найти мой вариант"
+      }
+    },
+    {
+      "englishKey": "▶  Ask AI",
+      "inlinePtBr": "▶  Perguntar à IA",
+      "sourceLocations": [
+        {
+          "file": "app/src/main/java/tv/matchapp/ai/MainActivity.kt",
+          "line": 909,
+          "call": "tr(\"▶  Perguntar à IA\", \"▶  Ask AI\")"
+        }
+      ],
+      "translations": {
+        "pt-BR": "▶  Perguntar à IA",
+        "es": "▶ Preguntar a la IA",
+        "fr": "▶ Demander à l'IA",
+        "de": "▶ KI fragen",
+        "it": "▶ Chiedi all'IA",
+        "tr": "▶ Yapay Zekaya Sor",
+        "ru": "▶ Спросить ИИ",
+        "ar": "▶ اسأل الذكاء الاصطناعي",
+        "hi": "▶ एआई से पूछें",
+        "id": "▶ Tanya AI",
+        "ja": "▶ AIに質問",
+        "ko": "▶ AI에게 질문하기",
+        "zh-CN": "▶ 询问 AI",
+        "zh-TW": "▶ 詢問 AI",
+        "en": "▶  Ask AI"
+      }
+    },
+    {
+      "englishKey": "Listen",
+      "inlinePtBr": "Ouvir",
+      "sourceLocations": [
+        {
+          "file": "app/src/main/java/tv/matchapp/ai/MainActivity.kt",
+          "line": 945,
+          "call": "tr(\"Ouvir\",\"Listen\")"
+        }
+      ],
+      "translations": {
+        "en": "Read reply aloud",
+        "ja": "返答を読み上げる",
+        "de": "Antwort vorlesen",
+        "zh-CN": "朗读回复",
+        "zh-TW": "朗讀回覆",
+        "hi": "जवाब ज़ोर से पढ़ें",
+        "id": "Bacakan balasan",
+        "ko": "답변 소리 내어 읽기",
+        "ar": "قراءة الرد بصوت عالٍ",
+        "fr": "Lire la réponse à voix haute",
+        "tr": "Yanıtı sesli oku",
+        "es": "Leer respuesta en voz alta",
+        "it": "Leggi la risposta ad alta voce",
+        "pt-BR": "Ler resposta em voz alta",
+        "ru": "Прочитать ответ вслух"
+      }
+    },
+    {
+      "englishKey": "Watch later",
+      "inlinePtBr": "Assistir depois",
+      "sourceLocations": [
+        {
+          "file": "app/src/main/java/tv/matchapp/ai/MainActivity.kt",
+          "line": 986,
+          "call": "tr(\"Assistir depois\", \"Watch later\")"
+        }
+      ],
+      "translations": {
+        "pt-BR": "Assistir depois",
+        "es": "Ver más tarde",
+        "fr": "Regarder plus tard",
+        "de": "Später ansehen",
+        "it": "Guarda più tardi",
+        "tr": "Daha sonra izle",
+        "ru": "Смотреть позже",
+        "ar": "المشاهدة لاحقًا",
+        "hi": "बाद में देखें",
+        "id": "Tonton nanti",
+        "ja": "後で見る",
+        "ko": "나중에 보기",
+        "zh-CN": "稍后观看",
+        "zh-TW": "稍後觀看",
+        "en": "Watch later"
+      }
+    },
+    {
+      "englishKey": "History",
+      "inlinePtBr": "Histórico",
+      "sourceLocations": [
+        {
+          "file": "app/src/main/java/tv/matchapp/ai/MainActivity.kt",
+          "line": 986,
+          "call": "tr(\"Histórico\", \"History\")"
+        }
+      ],
+      "translations": {
+        "pt-BR": "Histórico",
+        "es": "Historial",
+        "fr": "Historique",
+        "de": "Verlauf",
+        "it": "Cronologia",
+        "tr": "Geçmiş",
+        "ru": "История",
+        "ar": "السجل",
+        "hi": "इतिहास",
+        "id": "Riwayat",
+        "ja": "履歴",
+        "ko": "시청 기록",
+        "zh-CN": "历史记录",
+        "zh-TW": "歷史記錄",
+        "en": "History"
+      }
+    },
+    {
+      "englishKey": "Watched",
+      "inlinePtBr": "Já vi",
+      "sourceLocations": [
+        {
+          "file": "app/src/main/java/tv/matchapp/ai/MainActivity.kt",
+          "line": 986,
+          "call": "tr(\"Já vi\", \"Watched\")"
+        }
+      ],
+      "translations": {
+        "pt-BR": "Já vi",
+        "es": "Vistos",
+        "fr": "Visionnés",
+        "de": "Angesehen",
+        "it": "Visti",
+        "tr": "İzlenenler",
+        "ru": "Просмотрено",
+        "ar": "تمت المشاهدة",
+        "hi": "देखे गए",
+        "id": "Ditonton",
+        "ja": "視聴済み",
+        "ko": "시청한 콘텐츠",
+        "zh-CN": "已观看",
+        "zh-TW": "已觀看",
+        "en": "Watched"
+      }
+    },
+    {
+      "englishKey": "Match Together",
+      "inlinePtBr": "Match Together",
+      "sourceLocations": [
+        {
+          "file": "app/src/main/java/tv/matchapp/ai/MainActivity.kt",
+          "line": 1144,
+          "call": "tr(\"Match Together\", \"Match Together\")"
+        }
+      ],
+      "translations": {
+        "en": "Match Together",
+        "ja": "一緒にマッチ",
+        "de": "Gemeinsam matchen",
+        "zh-CN": "一起匹配",
+        "zh-TW": "一起配對",
+        "hi": "साथ में मैच",
+        "id": "Match Bersama",
+        "ko": "함께 매치",
+        "ar": "تطابق معًا",
+        "fr": "Match à deux",
+        "tr": "Birlikte eşleş",
+        "es": "Match en pareja",
+        "it": "Match in coppia",
+        "pt-BR": "Match Together",
+        "ru": "Подбор вдвоём"
+      }
+    },
+    {
+      "englishKey": "Visit official website",
+      "inlinePtBr": "Visitar site oficial",
+      "sourceLocations": [
+        {
+          "file": "app/src/main/java/tv/matchapp/ai/MainActivity.kt",
+          "line": 1162,
+          "call": "tr(\"Visitar site oficial\", \"Visit official website\")"
+        }
+      ],
+      "translations": {
+        "pt-BR": "Visitar site oficial",
+        "es": "Visita el sitio web oficial",
+        "fr": "Visiter le site officiel",
+        "de": "Offizielle Website besuchen",
+        "it": "Visita il sito ufficiale",
+        "tr": "Resmi web sitesini ziyaret edin",
+        "ru": "Посетите официальный сайт",
+        "ar": "تفضل بزيارة الموقع الرسمي",
+        "hi": "आधिकारिक वेबसाइट पर जाएँ",
+        "id": "Kunjungi situs web resmi",
+        "ja": "公式サイトをご覧ください",
+        "ko": "공식 웹사이트 방문",
+        "zh-CN": "访问官方网站",
+        "zh-TW": "訪問官方網站",
+        "en": "Visit official website"
+      }
+    }
+  ]
+}
