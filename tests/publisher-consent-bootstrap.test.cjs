@@ -57,9 +57,23 @@ test('published browser routes establish defaults before requesting Google tags'
   }finally{dom.window.close()}
  }
 });
-test('every tagged public browser document carries the canonical early defaults',()=>{
- const result=require('../tools/audit-publisher-consent.cjs').audit();
+test('every tagged public browser document carries the canonical early defaults',async()=>{
+ const result=await require('../tools/audit-publisher-consent.cjs').audit();
  assert.ok(result.checked>1500);assert.deepEqual(result.failures,[]);
+});
+test('batched consent audit awaits nested pages and retains every invalid-default finding',async()=>{
+ const root=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'publisher-consent-audit-'));
+ const tag='<script src="https://www.googletagmanager.com/gtag/js?id=fixture"></script>';
+ const html=scripts=>'<html><head>'+scripts+'</head><body></body></html>';
+ try{
+  fs.mkdirSync(path.join(root,'nested'));
+  for(let i=0;i<16;i++)fs.writeFileSync(path.join(root,'valid-'+i+'.html'),html(SCRIPT+tag));
+  const invalid={missing:tag,late:tag+SCRIPT,duplicate:SCRIPT+SCRIPT+tag,changed:SCRIPT.replace('2000','2001')+tag};
+  for(const [name,scripts]of Object.entries(invalid))fs.writeFileSync(path.join(root,'nested',name+'.html'),html(scripts));
+  const result=await require('../tools/audit-publisher-consent.cjs').audit(root);
+  assert.equal(result.checked,20);
+  assert.deepEqual(result.failures.sort(),Object.keys(invalid).map(name=>path.join('nested',name+'.html')).sort());
+ }finally{fs.rmSync(root,{recursive:true,force:true});}
 });
 test('the shared generator finalizer protects future tagged pages without refreshing source content',()=>{
  const {cinemaAssets}=require('../tools/finalize-brand.js');

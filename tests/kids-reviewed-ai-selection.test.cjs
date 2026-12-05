@@ -47,9 +47,10 @@ async function handler(answers){
  const latency=require('../supabase/functions/gemini-proxy/latency-config.mjs');
  const exclusions=require('../supabase/functions/gemini-proxy/discover-exclusions.mjs');
  const selection=require('../supabase/functions/gemini-proxy/kids-selection.mjs');
+ const presentation=require('../supabase/functions/gemini-proxy/native-discover-presentation.mjs');
  const {adultLanguageTag}=require('../supabase/functions/_shared/adult-language.mjs');
  const c=vm.createContext({adultLanguageTag,Request,Response,URL,Headers,AbortController,setTimeout,clearTimeout,crypto:require('node:crypto').webcrypto,atob,
-  console:{info(){},warn(){},error(){}},...latency,...exclusions,...selection,
+  console:{info(){},warn(){},error(){}},...latency,...exclusions,...selection,...presentation,
   createClient:()=>({rpc:async()=>({data:{allowed:true}})}),
   callOpenAIPrimary:async()=>null,callOpenRouterFirst:async()=>null,callGroqBackup:async()=>null,
   Deno:{serve:fn=>{serve=fn},env:{get:name=>name==='GEMINI_FREE_API_KEY'?'unit-test-only-key':''}},

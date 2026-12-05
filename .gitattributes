@@ -1,0 +1,17 @@
+# Source extraction, generated-content comparisons and migration digests use LF.
+# Keep normalized/new text stable on Windows; auto preserves legacy CRLF blobs.
+# Do not renormalize historical migrations or unrelated committed source bytes.
+*.js text=auto eol=lf
+*.cjs text=auto eol=lf
+*.mjs text=auto eol=lf
+*.ts text=auto eol=lf
+*.sql text=auto eol=lf
+*.html text=auto eol=lf
+*.css text=auto eol=lf
+*.json text=auto eol=lf
+*.xml text=auto eol=lf
+*.yml text=auto eol=lf
+*.yaml text=auto eol=lf
+
+# Preserve exact artwork bytes, including vendor archive line endings.
+*.svg -text
