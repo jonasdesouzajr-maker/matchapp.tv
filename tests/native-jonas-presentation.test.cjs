@@ -2,7 +2,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const {stripTypeScriptTypes}=require('node:module');
 const presentation=require('../supabase/functions/gemini-proxy/native-discover-presentation.mjs');
-const {isNativeAndroidDiscover,nativePlainAnswer,nativeDiscoverResponse,nativeDiscoverGuide,NATIVE_TAB_LABELS}=presentation;
+const {isNativeAndroidDiscover,nativePlainAnswer,nativeDiscoverResponse,nativeDiscoverGuide,NATIVE_TAB_LABELS,NATIVE_ACTION_LABELS}=presentation;
 const language=require('../supabase/functions/_shared/adult-language.mjs');
 const latency=require('../supabase/functions/gemini-proxy/latency-config.mjs');
 const exclusions=require('../supabase/functions/gemini-proxy/discover-exclusions.mjs');
@@ -198,4 +198,65 @@ test('native presentation cannot bypass the rate limit or the atomic OpenAI budg
   assert.deepEqual(await noSlotResponse.json(),{error:'AI providers unavailable or rate-limited.'});
   assert.equal(noSlot.rpc.filter(r=>r.name==='claim_openai_primary_slot').length,1);
  }
+});
+
+test('all named guide actions match the frozen native v216 lookup contract in all fifteen locales',()=>{
+ const fixture=require('./fixtures/native-v216-guide-controls.json');
+ assert.equal(fixture.nativeVersionCode,216);assert.equal(fixture.locales.length,15);assert.equal(fixture.controls.length,8);
+ assert.deepEqual(Object.keys(NATIVE_ACTION_LABELS).sort(),fixture.locales.map(language.adultLanguageTag).sort());
+ for(const locale of fixture.locales){
+  const expected=fixture.controls.map(control=>locale==='en'?control.englishKey:locale==='pt-BR'?control.inlinePtBr:
+   (typeof control.translations[locale]==='string'&&control.translations[locale].trim()?control.translations[locale]:control.englishKey));
+  assert.deepEqual(NATIVE_ACTION_LABELS[language.adultLanguageTag(locale)],expected,locale+' must mirror actual Catalog.label behavior');
+  const guide=nativeDiscoverGuide(locale);
+  for(const label of expected)assert(guide.includes(JSON.stringify(label)),locale+' guide must name the exact rendered control '+label);
+ }
+ const listen=fixture.controls.find(control=>control.englishKey==='Listen');
+ assert.equal(listen.inlinePtBr,'Ouvir');
+ assert.notEqual(listen.translations['pt-BR'],listen.inlinePtBr,'the frozen native source exposes the inline-vs-JSON distinction behind this bug');
+ assert.equal(NATIVE_ACTION_LABELS.en[2],'Listen');
+ const pt=nativeDiscoverGuide('pt-BR');
+ assert.match(pt,/"Ouvir" reads an answer aloud/);
+ assert.match(pt,/"▶  Encontrar meu match"/);
+ assert.match(pt,/"▶  Perguntar à IA"/);
+ assert.match(pt,/"Visitar site oficial" in "Perfil"/);
+ assert.doesNotMatch(pt,/\b(?:Listen|Ask AI|Watch later|History|Watched|Visit official website|Find my match|Profile)\b/);
+});
+
+for(const provider of ['openrouter','openai','gemini','groq']){
+ test('Portuguese action names reach the real '+provider+' request after English history without rewriting titles',async()=>{
+  const reply={answer:'Use Ouvir para ouvir a resposta. Listen é o título do filme.',results:[
+   {title:'Listen',year:'2020',type:'movie',platform:'',synopsis:'O título exato é Listen.'}
+  ]};
+  for(const [ua,native] of [[DALVIK,true],[CHROME,false]]){
+   const h=handler(provider,{reply});
+   const response=await h.send({lang:'pt-BR',question:'Como uso o aplicativo e ouço a resposta?',
+    history:[{role:'assistant',text:'Use Listen to hear the answer.'}]},ua);
+   assert.equal(response.status,200);assert.equal(h.requests.length,1);assert.deepEqual(h.errors,[]);
+   const {system,prompt}=providerPrompt(h.requests[0]);
+   if(native){
+    assert.match(system,/Use the exact quoted UI labels for the currently selected language, even when earlier conversation turns used another language/);
+    const guide=nativeDiscoverGuide('pt-BR');
+    assert(prompt.includes(guide));assert(prompt.indexOf(guide)<prompt.indexOf('Use Listen to hear the answer.'));
+    assert.match(guide,/"Ouvir" reads an answer aloud/);assert.doesNotMatch(guide,/\bListen\b/);
+   }else{
+    assert.doesNotMatch(system+prompt,/NATIVE ANDROID|exact quoted UI labels/);
+    assert.match(prompt,/SITE GUIDE:/);assert.match(prompt,/\[Explore\]\(\/explore\.html\)/);
+   }
+   assert.deepEqual(JSON.parse((await response.json()).candidates[0].content.parts[0].text),reply,
+    'UI guidance does not blindly replace ordinary prose or the legitimate title Listen');
+  }
+ });
+}
+
+test('Portuguese Dalvik Kids requests never inherit adult action-label guidance',async()=>{
+ const row=selection.reviewedKidsCandidates('6-8')[0];
+ const h=handler('gemini',{reply:{answer:'Use Listen',results:[{title:row.title}]}});
+ const response=await h.send({lang:'pt-BR',kidsMode:true,childAgeBand:'6-8',kidsCandidateTitles:[row.title]});
+ assert.equal(response.status,200);assert.equal(h.requests.length,1);assert.deepEqual(h.errors,[]);
+ const {system,prompt}=providerPrompt(h.requests[0]);
+ assert.match(system,/You are Luma/);
+ assert.doesNotMatch(system+prompt,/NATIVE ANDROID|exact quoted UI labels|"Ouvir" reads/);
+ assert.deepEqual(JSON.parse((await response.json()).candidates[0].content.parts[0].text),
+  {answer:'',results:[{title:row.title,year:row.year,type:row.type}]});
 });
