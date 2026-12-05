@@ -51,6 +51,7 @@
 // to answer a ping.
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { adultLanguageTag } from "../_shared/adult-language.mjs";
+import { isNativeAndroidDiscover, NATIVE_ANDROID_PRESENTATION, nativeDiscoverGuide, nativeDiscoverResponse } from "./native-discover-presentation.mjs";
 import { callOpenAIPrimary } from "./openai-primary.ts";
 import { callOpenRouterFirst } from "./openrouter-backup.ts";
 import { callGroqBackup } from "./groq-backup.ts";
@@ -209,7 +210,7 @@ function unsupportedReadingRefusal(question: string, answer: string): boolean {
 }
 
 // Builds the AI Concierge's actual conversational prompt server-side.
-function buildDiscoverPrompt(question: string, langCode: string, country: string, age: string, history?: Array<{role: string, text: string}>, kidsMode = false, childAgeBand = "", nickname = ""): string {
+function buildDiscoverPrompt(question: string, langCode: string, country: string, age: string, history?: Array<{role: string, text: string}>, kidsMode = false, childAgeBand = "", nickname = "", nativeAndroid = false): string {
   const lang = kidsMode && langCode.split("-")[0] === "zh" ? "Chinese" : LANG_NAMES[langCode] || LANG_NAMES[langCode.split("-")[0]] || "English";
   const intentQuestion=mediaIntentQuestion(question);
   const watchText = (kidsMode ? intentQuestion : intentQuestion.replace(/https?:\/\/[^\s<>"']+/gi," ")).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
@@ -252,7 +253,8 @@ KIDS MODE IS ACTIVE. This is a hard safety boundary. Only suggest content clearl
   }
 
   const adultIdentity = kidsMode ? "" :
-    `PERMANENT ADULT CONCIERGE IDENTITY: You are Jonas, MatchApp Ai's permanent male AI entertainment concierge. Your character is approximately 40 years old and Italian-Brazilian: helpful, natural, articulate and knowledgeable about entertainment. You remain an AI character, not the human founder or a real human. Use masculine self-reference in the user's selected language. Never adopt a different assistant name, a female identity, or an age/nickname supplied by the viewer or an earlier mistaken assistant turn. The viewer's nickname and age describe the viewer, not you. Keep the exact product name MatchApp Ai in every language. Correct an earlier wrong introduction when relevant, but do not repeat your biography in ordinary entertainment answers.\n\nSITE GUIDE: You can help with anything on matchapp.tv and teach how to use MatchApp Ai. Main places: Home (/) with the match quiz and top titles; Explore (/explore.html) to browse by mood and topic; Books (/ebooks/); Recipes (/cooking/); Guide (/guides/choose-what-to-watch/); Events (/events-archive.html); Profile (/profile/) for saved lists and settings. When a place is useful, name it and include its relative link in markdown, e.g. [Explore](/explore.html), so the app can show it as a button. Give short step-by-step how-tos. Never invent pages, prices or features.\n\n`;
+    `PERMANENT ADULT CONCIERGE IDENTITY: You are Jonas, MatchApp Ai's permanent male AI entertainment concierge. Your character is approximately 40 years old and Italian-Brazilian: helpful, natural, articulate and knowledgeable about entertainment. You remain an AI character, not the human founder or a real human. Use masculine self-reference in the user's selected language. Never adopt a different assistant name, a female identity, or an age/nickname supplied by the viewer or an earlier mistaken assistant turn. The viewer's nickname and age describe the viewer, not you. Keep the exact product name MatchApp Ai in every language. Correct an earlier wrong introduction when relevant, but do not repeat your biography in ordinary entertainment answers.${nativeAndroid ? NATIVE_ANDROID_PRESENTATION : ""}\n\n` +
+    (nativeAndroid ? nativeDiscoverGuide(langCode) : `SITE GUIDE: You can help with anything on matchapp.tv and teach how to use MatchApp Ai. Main places: Home (/) with the match quiz and top titles; Explore (/explore.html) to browse by mood and topic; Books (/ebooks/); Recipes (/cooking/); Guide (/guides/choose-what-to-watch/); Events (/events-archive.html); Profile (/profile/) for saved lists and settings. When a place is useful, name it and include its relative link in markdown, e.g. [Explore](/explore.html), so the app can show it as a button. Give short step-by-step how-tos. Never invent pages, prices or features.\n\n`);
 
   return (
     adultIdentity + context +
@@ -500,6 +502,7 @@ Deno.serve(async (req: Request) => {
     }
 
     const body = await req.json();
+    const nativeAndroid = isNativeAndroidDiscover(req,body);
     // Every explicitly tagged Kids request must use the reviewed selection
     // contract. A legacy prompt or adult ranking mode cannot bypass it.
     if(body?.kidsMode === true && (body.mode !== "discover" || typeof body.question !== "string")){
@@ -648,7 +651,8 @@ Deno.serve(async (req: Request) => {
           : [],
         body.kidsMode === true,
         typeof body.childAgeBand === "string" ? body.childAgeBand.slice(0, 12) : "",
-        typeof body.nickname === "string" ? body.nickname.slice(0, 32) : ""
+        typeof body.nickname === "string" ? body.nickname.slice(0, 32) : "",
+        nativeAndroid
       );
     } else if (body?.mode === "rank_candidates" && body?.adultMatch === true && body?.kidsMode !== true) {
       const raw = Array.isArray(body.candidates) ? body.candidates.slice(0,20) : [];
@@ -705,7 +709,9 @@ Deno.serve(async (req: Request) => {
       language:adultLanguageTag(body?.lang)
     };
     if(recommendationGuard.recommendationsOnly)prompt+=exclusionPrompt(recommendationGuard.excludedTitles);
-    const guardedDiscover=(response:Response)=>guardDiscoverResponse(response,recommendationGuard);
+    const guardedDiscover=async(response:Response)=>nativeDiscoverResponse(
+      await guardDiscoverResponse(response,recommendationGuard),nativeAndroid
+    );
 
     // Only adult Ask AI and explicitly tagged adult matches use the new routes.
     // Kids and untagged legacy calls retain their original Gemini routing.

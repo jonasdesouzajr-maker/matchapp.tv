@@ -1,5 +1,5 @@
 // Functional release identifier must match release.json.
-window.MATCHAPP_BUILD = '2026.11.04.1';
+window.MATCHAPP_BUILD = '2026.12.05.1';
 
 
 /* Search freshness + truthfulness layer. */
