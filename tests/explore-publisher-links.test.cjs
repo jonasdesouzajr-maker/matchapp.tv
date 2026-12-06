@@ -23,6 +23,6 @@ test('Explore links both Adv_Dev_Ops games to their official Google Play package
   assert.match(css, /grid-template-columns: repeat\(2, minmax\(0, 1fr\)\)/);
   assert.match(browser, /grid-template-columns: repeat\(2,minmax\(0,1fr\)\)/);
   assert.match(html, /publisher=20261206-2/);
-  assert.match(parent, /browser-presentation\\.css\\?v=20261206-publisher1/);
-  assert.match(parent, /explore-games-20261118\\.js\\?v=20261206-publisher1/);
+  assert.ok(parent.includes("browser-presentation.css?v=20261206-publisher1"));
+  assert.ok(parent.includes("explore-games-20261118.js?v=20261206-publisher1"));
 });
