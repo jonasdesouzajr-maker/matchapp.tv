@@ -117,7 +117,11 @@ html.ma-plain-browser .ref-explore-hero { justify-items: center !important; text
 html.ma-plain-browser .ref-explore-hero-copy { margin-inline: auto !important; }
 html.ma-plain-browser .ref-explore-hero :is(.hub-title,.hub-lede,.ref-explore-primary) { margin-inline: auto !important; }
 @media (max-width: 640px) {
-  html.ma-plain-browser #ma-explore-games { grid-template-columns: minmax(0,1fr) !important; }
+  html.ma-plain-browser #ma-explore-games { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 8px !important; }
+  html.ma-plain-browser #ma-explore-games .explore-game-card { grid-template-columns: 2.25rem minmax(0,1fr) !important; gap: 6px 8px !important; padding: 10px !important; }
+  html.ma-plain-browser #ma-explore-games img { width: 2.25rem !important; height: 2.25rem !important; }
+  html.ma-plain-browser #ma-explore-games h3 { font-size: .88rem !important; line-height: 1.25 !important; }
+  html.ma-plain-browser #ma-explore-games p { font-size: .76rem !important; line-height: 1.4 !important; }
 }
 html.ma-plain-browser body.page-home .container > [data-browser-banner] {
   width: calc(100% - 24px) !important;
