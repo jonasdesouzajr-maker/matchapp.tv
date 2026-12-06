@@ -10,7 +10,7 @@ if (window.top === window && !window.MatchAppFx && !window.MatchAppNativeAuth &&
       const sheet = document.createElement('link');
       sheet.id = 'ma-browser-presentation';
       sheet.rel = 'stylesheet';
-      sheet.href = '/patches/browser-presentation.css?v=20261203-1';
+      sheet.href = '/patches/browser-presentation.css?v=20261206-publisher1';
       document.head.prepend(sheet);
     }
   }
