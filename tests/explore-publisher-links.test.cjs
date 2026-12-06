@@ -10,6 +10,7 @@ test('Explore links both Adv_Dev_Ops games to their official Google Play package
   const js = read('patches/explore-games-20261118.js');
   const css = read('patches/explore-games-20261118.css');
   const browser = read('patches/browser-presentation.css');
+  const parent = read('patches/jonas-adult-page.js');
   for (const source of [html, js]) {
     assert.match(source, /com\.reelforge\.cinemaclash/);
     assert.match(source, /com\.jonas\.luminamatch/);
@@ -21,4 +22,7 @@ test('Explore links both Adv_Dev_Ops games to their official Google Play package
   assert.match(html, /MEMORUNA/);
   assert.match(css, /grid-template-columns: repeat\(2, minmax\(0, 1fr\)\)/);
   assert.match(browser, /grid-template-columns: repeat\(2,minmax\(0,1fr\)\)/);
+  assert.match(html, /publisher=20261206-2/);
+  assert.match(parent, /browser-presentation\\.css\\?v=20261206-publisher1/);
+  assert.match(parent, /explore-games-20261118\\.js\\?v=20261206-publisher1/);
 });
