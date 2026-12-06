@@ -2,13 +2,37 @@
 button[data-lumina-trigger], .lm-home-button, #lm-home-play {
   display: none !important;
 }
-.explore-games {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 20px;
+.explore-publisher {
   max-width: 920px;
   margin: 24px auto;
   padding: 0 16px;
+}
+.explore-publisher-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0 0 12px;
+  color: #f5f0e8;
+}
+.explore-publisher-heading h2 {
+  margin: 0;
+  color: #e5c158;
+  font-size: 1.12rem;
+}
+.explore-publisher-heading a {
+  color: #e5c158;
+  font-size: .85rem;
+  font-weight: 700;
+}
+.explore-games {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0;
 }
 .explore-game-card {
   background: linear-gradient(145deg, #1a1030, #0d0614);
@@ -26,7 +50,12 @@ button[data-lumina-trigger], .lm-home-button, #lm-home-play {
   object-fit: contain;
   margin: 16px 16px 0;
 }
-article.explore-game-card { cursor: default; }
+@media (max-width: 420px) {
+  .explore-game-card img { width: 52px; height: 52px; margin: 12px 12px 0; }
+  .explore-game-card h3 { margin: 10px 12px 4px; font-size: .98rem; }
+  .explore-game-card p { margin: 0 12px 12px; font-size: .82rem; }
+}
+
 .explore-game-card h3 {
   margin: 12px 16px 4px;
   font-size: 1.1rem;
