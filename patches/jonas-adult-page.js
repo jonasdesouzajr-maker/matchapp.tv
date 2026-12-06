@@ -378,7 +378,7 @@ window.MatchAppPlayHeadline = function(locale) {
   if (/\/explore(\.html)?\/?$/.test(location.pathname) && !document.getElementById('ma-explore-games-js')) {
     var s=document.createElement('script');
     s.id='ma-explore-games-js';
-    s.src='/patches/explore-games-20261118.js?v=1';
+    s.src='/patches/explore-games-20261118.js?v=20261206-publisher1';
     s.defer=true;
     (document.head||document.documentElement).appendChild(s);
   }
