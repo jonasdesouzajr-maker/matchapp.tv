@@ -1,107 +1,10 @@
 {
   "schemaVersion": 2,
-  "weekOf": "2026-11-30",
-  "updated": "2026-12-06T13:51:45.159Z",
+  "weekOf": "2026-12-07",
+  "updated": "2026-12-07T16:01:55.156Z",
   "label": "Latest titles trending right now",
   "sourceNote": "Movie and TV positions refresh from MatchApp’s current TMDB daily trend metadata; verified official music-video releases from monitored top-artist channels refresh daily with release dates, YouTube view counts, direct links, keywords and structured metadata. Availability can vary by country.",
   "titles": [
-    {
-      "title": "Clayface",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1400940",
-      "poster": "https://image.tmdb.org/t/p/w780/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "genre": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Tom Rhys Harries",
-        "Naomi Ackie",
-        "Eddie Marsan",
-        "Max Minghella"
-      ],
-      "runtimeMinutes": 109,
-      "contentRating": "R",
-      "voteAverage": 7.6,
-      "previewUrl": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-22"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-19"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-22"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-23"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1400940"
-      },
-      "sourceRank": 1,
-      "keywords": [
-        "Clayface",
-        "Clayface 2026",
-        "where to watch Clayface",
-        "Horror movie",
-        "Thriller movie",
-        "Science Fiction movie",
-        "Tom Rhys Harries",
-        "Naomi Ackie"
-      ],
-      "longTailKeywords": [
-        "where to watch Clayface 2026",
-        "Clayface streaming in Brazil and United States",
-        "Clayface cast synopsis trailer and where to watch",
-        "what Horror to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Clayface (2026) | MatchApp Ai",
-        "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfig",
-        "keywords": [
-          "Clayface",
-          "Clayface 2026",
-          "where to watch Clayface",
-          "Horror movie",
-          "Thriller movie",
-          "Science Fiction movie",
-          "Tom Rhys Harries",
-          "Naomi Ackie",
-          "where to watch Clayface 2026",
-          "Clayface streaming in Brazil and United States",
-          "Clayface cast synopsis trailer and where to watch",
-          "what Horror to watch this week"
-        ],
-        "canonicalQuery": "Clayface"
-      }
-    },
     {
       "title": "Avengers: Doomsday",
       "kind": "movie",
@@ -111,7 +14,7 @@
       "platform": "Cinemas",
       "platforms": [],
       "tmdbId": "1003596",
-      "poster": "https://image.tmdb.org/t/p/w780/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/zHTxblqPcqRpA93ex2Hj0RdpVBs.jpg",
       "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "genre": [
         "Science Fiction",
@@ -155,7 +58,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1003596"
       },
-      "sourceRank": 2,
+      "sourceRank": 1,
       "keywords": [
         "Avengers: Doomsday",
         "Avengers: Doomsday 2026",
@@ -193,353 +96,109 @@
       }
     },
     {
-      "title": "Sacred Jewel",
-      "kind": "tv",
+      "title": "Clayface",
+      "kind": "movie",
       "year": 2026,
-      "origin": "KR",
-      "originName": "South Korea",
-      "platform": "",
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "258862",
-      "poster": "https://image.tmdb.org/t/p/w780/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-      "description": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+      "tmdbId": "1400940",
+      "poster": "https://image.tmdb.org/t/p/w780/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "genre": [
-        "Drama",
-        "Action & Adventure"
-      ],
-      "inLanguage": "ko",
-      "cast": [
-        "Ahn Bo-hyun",
-        "Lee Sung-min",
-        "Claudia Kim",
-        "Ha Yoon-kyung"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "",
-      "voteAverage": 7.3,
-      "previewUrl": "https://www.youtube.com/watch?v=7tcOmzjf2m0",
-      "availability": {
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/258862"
-      },
-      "sourceRank": 3,
-      "keywords": [
-        "Sacred Jewel",
-        "Sacred Jewel 2026",
-        "where to watch Sacred Jewel",
-        "Drama series",
-        "Action & Adventure series",
-        "Ahn Bo-hyun",
-        "Lee Sung-min"
-      ],
-      "longTailKeywords": [
-        "where to watch Sacred Jewel 2026",
-        "Sacred Jewel streaming in Brazil and United States",
-        "Sacred Jewel cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Sacred Jewel (2026) | MatchApp Ai",
-        "description": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An e",
-        "keywords": [
-          "Sacred Jewel",
-          "Sacred Jewel 2026",
-          "where to watch Sacred Jewel",
-          "Drama series",
-          "Action & Adventure series",
-          "Ahn Bo-hyun",
-          "Lee Sung-min",
-          "where to watch Sacred Jewel 2026",
-          "Sacred Jewel streaming in Brazil and United States",
-          "Sacred Jewel cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
-        ],
-        "canonicalQuery": "Sacred Jewel"
-      }
-    },
-    {
-      "title": "The Weeknd — Hong Kong (feat. 王菲季候風)",
-      "kind": "music-video",
-      "year": 2026,
-      "origin": "",
-      "platform": "YouTube",
-      "tmdbId": null,
-      "poster": "/assets/music-videos/hX9S94XsySk.jpg",
-      "url": "https://www.youtube.com/watch?v=hX9S94XsySk",
-      "artist": "The Weeknd",
-      "songTitle": "Hong Kong (feat. 王菲季候風)",
-      "publishedAt": "2026-11-12T16:00:33+00:00",
-      "viewCount": 28747437,
-      "viewCountCheckedAt": "2026-11-26",
-      "channel": "The Weeknd",
-      "channelUrl": "https://www.youtube.com/@TheWeeknd",
-      "description": "Official The Weeknd music video for “Hong Kong (feat. 王菲季候風)”, released on YouTube 2026-11-12 with 28,747,437 verified views at the latest daily check.",
-      "genre": [
-        "Music video"
-      ],
-      "inLanguage": "en",
-      "keywords": [
-        "The Weeknd",
-        "Hong Kong (feat. 王菲季候風)",
-        "official music video",
-        "latest official music videos",
-        "YouTube music video",
-        "2026 music releases",
-        "The Weeknd new music video",
-        "The Weeknd Hong Kong (feat. 王菲季候風) official music video",
-        "The Weeknd music videos",
-        "2026 music video releases"
-      ],
-      "longTailKeywords": [
-        "The Weeknd Hong Kong (feat. 王菲季候風) official music video YouTube",
-        "where to watch The Weeknd Hong Kong (feat. 王菲季候風) music video",
-        "new The Weeknd music video 2026",
-        "The Weeknd Hong Kong (feat. 王菲季候風) release date",
-        "The Weeknd Hong Kong (feat. 王菲季候風) YouTube views"
-      ],
-      "seo": {
-        "title": "The Weeknd — Hong Kong (feat. 王菲季候風) official music video | MatchApp Ai",
-        "description": "Official The Weeknd music video for “Hong Kong (feat. 王菲季候風)”, released on YouTube 2026-11-12 with 28,747,437 verified views at the latest daily check.",
-        "keywords": [
-          "The Weeknd",
-          "Hong Kong (feat. 王菲季候風)",
-          "official music video",
-          "YouTube music video",
-          "2026 music releases",
-          "The Weeknd Hong Kong (feat. 王菲季候風) official music video",
-          "The Weeknd music videos",
-          "2026 music video releases",
-          "latest official music videos"
-        ],
-        "canonicalQuery": "The Weeknd Hong Kong (feat. 王菲季候風) official music video"
-      },
-      "source": "verified-official-music-video",
-      "sourceRank": 1
-    },
-    {
-      "title": "The Man with the Bag",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Amazon Prime Video",
-      "platforms": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
-      ],
-      "tmdbId": "1137888",
-      "poster": "https://image.tmdb.org/t/p/w780/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "genre": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
+        "Horror",
+        "Thriller",
+        "Science Fiction"
       ],
       "inLanguage": "en",
       "cast": [
-        "Alan Ritchson",
-        "Arnold Schwarzenegger",
-        "Awkwafina",
-        "Michael Cyril Creighton"
+        "Tom Rhys Harries",
+        "Naomi Ackie",
+        "Eddie Marsan",
+        "Max Minghella"
       ],
-      "runtimeMinutes": 114,
-      "contentRating": "PG",
-      "voteAverage": 6.49,
-      "previewUrl": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1137888"
-      },
-      "sourceRank": 4,
-      "keywords": [
-        "The Man with the Bag",
-        "The Man with the Bag 2026",
-        "where to watch The Man with the Bag",
-        "Family movie",
-        "Comedy movie",
-        "Action movie",
-        "Amazon Prime Video trending movie",
-        "Amazon Prime Video with Ads trending movie",
-        "Alan Ritchson",
-        "Arnold Schwarzenegger"
-      ],
-      "longTailKeywords": [
-        "where to watch The Man with the Bag 2026",
-        "The Man with the Bag streaming in Brazil and United States",
-        "The Man with the Bag cast synopsis trailer and where to watch",
-        "what Family to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Man with the Bag (2026) | MatchApp Ai",
-        "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa ",
-        "keywords": [
-          "The Man with the Bag",
-          "The Man with the Bag 2026",
-          "where to watch The Man with the Bag",
-          "Family movie",
-          "Comedy movie",
-          "Action movie",
-          "Amazon Prime Video trending movie",
-          "Amazon Prime Video with Ads trending movie",
-          "Alan Ritchson",
-          "Arnold Schwarzenegger",
-          "where to watch The Man with the Bag 2026",
-          "The Man with the Bag streaming in Brazil and United States",
-          "The Man with the Bag cast synopsis trailer and where to watch",
-          "what Family to watch this week"
-        ],
-        "canonicalQuery": "The Man with the Bag"
-      }
-    },
-    {
-      "title": "The Gallerist",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1379537",
-      "poster": "https://image.tmdb.org/t/p/w780/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "description": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
-      "genre": [
-        "Comedy",
-        "Drama"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Natalie Portman",
-        "Jenna Ortega",
-        "Youssef Kerkour",
-        "Zach Galifianakis"
-      ],
-      "runtimeMinutes": 89,
+      "runtimeMinutes": 109,
       "contentRating": "R",
-      "voteAverage": 6.5,
-      "previewUrl": "https://www.youtube.com/watch?v=2ZW9QDB_PHA",
+      "voteAverage": 7.61,
+      "previewUrl": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
       "availability": {
         "BR": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1379537-the-gallerist/watch?locale=BR",
+          "link": null,
           "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
+          "stream": [],
+          "cinema_release_date": "2026-10-22"
         },
         "GB": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1379537-the-gallerist/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
+          "link": "https://www.themoviedb.org/movie/1400940-clayface/watch?locale=GB",
+          "rent": [
+            "Amazon Video"
           ],
-          "cinema_release_date": null
+          "stream": [],
+          "cinema_release_date": "2026-10-19"
         },
         "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1379537-the-gallerist/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
+          "buy": [
+            "Rakuten TV",
+            "Amazon Video"
           ],
-          "cinema_release_date": null
+          "link": "https://www.themoviedb.org/movie/1400940-clayface/watch?locale=PT",
+          "rent": [
+            "Rakuten TV",
+            "Filmin Plus",
+            "Amazon Video"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-10-22"
         },
         "US": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-12-04"
+          "cinema_release_date": "2026-10-23"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1379537"
+        "source_page_url": "https://www.themoviedb.org/movie/1400940"
       },
-      "sourceRank": 5,
+      "sourceRank": 2,
       "keywords": [
-        "The Gallerist",
-        "The Gallerist 2026",
-        "where to watch The Gallerist",
-        "Comedy movie",
-        "Drama movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Natalie Portman",
-        "Jenna Ortega"
+        "Clayface",
+        "Clayface 2026",
+        "where to watch Clayface",
+        "Horror movie",
+        "Thriller movie",
+        "Science Fiction movie",
+        "Tom Rhys Harries",
+        "Naomi Ackie"
       ],
       "longTailKeywords": [
-        "where to watch The Gallerist 2026",
-        "The Gallerist streaming in Brazil and United States",
-        "The Gallerist cast synopsis trailer and where to watch",
-        "what Comedy to watch this week"
+        "where to watch Clayface 2026",
+        "Clayface streaming in Brazil and United States",
+        "Clayface cast synopsis trailer and where to watch",
+        "what Horror to watch this week"
       ],
       "seo": {
-        "title": "Where to watch The Gallerist (2026) | MatchApp Ai",
-        "description": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+        "title": "Where to watch Clayface (2026) | MatchApp Ai",
+        "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfig",
         "keywords": [
-          "The Gallerist",
-          "The Gallerist 2026",
-          "where to watch The Gallerist",
-          "Comedy movie",
-          "Drama movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Natalie Portman",
-          "Jenna Ortega",
-          "where to watch The Gallerist 2026",
-          "The Gallerist streaming in Brazil and United States",
-          "The Gallerist cast synopsis trailer and where to watch",
-          "what Comedy to watch this week"
+          "Clayface",
+          "Clayface 2026",
+          "where to watch Clayface",
+          "Horror movie",
+          "Thriller movie",
+          "Science Fiction movie",
+          "Tom Rhys Harries",
+          "Naomi Ackie",
+          "where to watch Clayface 2026",
+          "Clayface streaming in Brazil and United States",
+          "Clayface cast synopsis trailer and where to watch",
+          "what Horror to watch this week"
         ],
-        "canonicalQuery": "The Gallerist"
+        "canonicalQuery": "Clayface"
       }
     },
     {
@@ -601,7 +260,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1170608"
       },
-      "sourceRank": 6,
+      "sourceRank": 3,
       "keywords": [
         "Dune: Part Three",
         "Dune: Part Three 2026",
@@ -637,63 +296,63 @@
       }
     },
     {
-      "title": "Olivia Rodrigo — expectations (feat. Chappell Roan)",
+      "title": "The Weeknd — Hong Kong (feat. 王菲季候風)",
       "kind": "music-video",
       "year": 2026,
       "origin": "",
       "platform": "YouTube",
       "tmdbId": null,
-      "poster": "/assets/music-videos/gsZauX8gwxo.jpg",
-      "url": "https://www.youtube.com/watch?v=gsZauX8gwxo",
-      "artist": "Olivia Rodrigo",
-      "songTitle": "expectations (feat. Chappell Roan)",
-      "publishedAt": "2026-10-16T00:00:10+00:00",
-      "viewCount": 29277239,
+      "poster": "/assets/music-videos/hX9S94XsySk.jpg",
+      "url": "https://www.youtube.com/watch?v=hX9S94XsySk",
+      "artist": "The Weeknd",
+      "songTitle": "Hong Kong (feat. 王菲季候風)",
+      "publishedAt": "2026-11-12T16:00:33+00:00",
+      "viewCount": 28747437,
       "viewCountCheckedAt": "2026-11-26",
-      "channel": "OliviaRodrigoVEVO",
-      "channelUrl": "https://www.youtube.com/@OliviaRodrigoVEVO",
-      "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 29,277,239 verified views at the latest daily check.",
+      "channel": "The Weeknd",
+      "channelUrl": "https://www.youtube.com/@TheWeeknd",
+      "description": "Official The Weeknd music video for “Hong Kong (feat. 王菲季候風)”, released on YouTube 2026-11-12 with 28,747,437 verified views at the latest daily check.",
       "genre": [
         "Music video"
       ],
       "inLanguage": "en",
       "keywords": [
-        "Olivia Rodrigo",
-        "expectations (feat. Chappell Roan)",
+        "The Weeknd",
+        "Hong Kong (feat. 王菲季候風)",
         "official music video",
         "latest official music videos",
         "YouTube music video",
         "2026 music releases",
-        "Olivia Rodrigo new music video",
-        "Olivia Rodrigo expectations (feat. Chappell Roan) official music video",
-        "Olivia Rodrigo music videos",
+        "The Weeknd new music video",
+        "The Weeknd Hong Kong (feat. 王菲季候風) official music video",
+        "The Weeknd music videos",
         "2026 music video releases"
       ],
       "longTailKeywords": [
-        "Olivia Rodrigo expectations (feat. Chappell Roan) official music video YouTube",
-        "where to watch Olivia Rodrigo expectations (feat. Chappell Roan) music video",
-        "new Olivia Rodrigo music video 2026",
-        "Olivia Rodrigo expectations (feat. Chappell Roan) release date",
-        "Olivia Rodrigo expectations (feat. Chappell Roan) YouTube views"
+        "The Weeknd Hong Kong (feat. 王菲季候風) official music video YouTube",
+        "where to watch The Weeknd Hong Kong (feat. 王菲季候風) music video",
+        "new The Weeknd music video 2026",
+        "The Weeknd Hong Kong (feat. 王菲季候風) release date",
+        "The Weeknd Hong Kong (feat. 王菲季候風) YouTube views"
       ],
       "seo": {
-        "title": "Olivia Rodrigo — expectations (feat. Chappell Roan) official music video | MatchApp Ai",
-        "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 29,277,239 verified views at the latest daily check.",
+        "title": "The Weeknd — Hong Kong (feat. 王菲季候風) official music video | MatchApp Ai",
+        "description": "Official The Weeknd music video for “Hong Kong (feat. 王菲季候風)”, released on YouTube 2026-11-12 with 28,747,437 verified views at the latest daily check.",
         "keywords": [
-          "Olivia Rodrigo",
-          "expectations (feat. Chappell Roan)",
+          "The Weeknd",
+          "Hong Kong (feat. 王菲季候風)",
           "official music video",
           "YouTube music video",
           "2026 music releases",
-          "Olivia Rodrigo expectations (feat. Chappell Roan) official music video",
-          "Olivia Rodrigo music videos",
+          "The Weeknd Hong Kong (feat. 王菲季候風) official music video",
+          "The Weeknd music videos",
           "2026 music video releases",
           "latest official music videos"
         ],
-        "canonicalQuery": "Olivia Rodrigo expectations (feat. Chappell Roan) official music video"
+        "canonicalQuery": "The Weeknd Hong Kong (feat. 王菲季候風) official music video"
       },
       "source": "verified-official-music-video",
-      "sourceRank": 2
+      "sourceRank": 1
     },
     {
       "title": "The Odyssey",
@@ -777,7 +436,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1368337"
       },
-      "sourceRank": 7,
+      "sourceRank": 4,
       "keywords": [
         "The Odyssey",
         "The Odyssey 2026",
@@ -817,70 +476,284 @@
       }
     },
     {
-      "title": "Gift",
+      "title": "Sacred Jewel",
       "kind": "tv",
       "year": 2026,
       "origin": "KR",
       "originName": "South Korea",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "302987",
-      "poster": "https://image.tmdb.org/t/p/w780/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-      "description": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
+      "platform": "Amazon Prime Video",
+      "platforms": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ],
+      "tmdbId": "258862",
+      "poster": "https://image.tmdb.org/t/p/w780/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+      "description": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
       "genre": [
-        "Sci-Fi & Fantasy",
-        "Drama"
+        "Drama",
+        "Action & Adventure"
       ],
       "inLanguage": "ko",
       "cast": [
-        "Kim Woo-bin",
-        "Seo Eun-soo",
-        "Cha Been",
-        "Han Si-hyun"
+        "Ahn Bo-hyun",
+        "Lee Sung-min",
+        "Claudia Kim",
+        "Ha Yoon-kyung"
       ],
       "runtimeMinutes": null,
-      "contentRating": "",
-      "voteAverage": 2,
-      "previewUrl": "https://www.youtube.com/watch?v=pBKCq3m-f8s",
+      "contentRating": "TV-MA",
+      "voteAverage": 8,
+      "previewUrl": "https://www.youtube.com/watch?v=7tcOmzjf2m0",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/258862-sinui-guseul/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/258862-sinui-guseul/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/258862-sinui-guseul/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/258862-sinui-guseul/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/302987"
+        "source_page_url": "https://www.themoviedb.org/tv/258862"
       },
-      "sourceRank": 8,
+      "sourceRank": 5,
       "keywords": [
-        "Gift",
-        "Gift 2026",
-        "where to watch Gift",
-        "Sci-Fi & Fantasy series",
+        "Sacred Jewel",
+        "Sacred Jewel 2026",
+        "where to watch Sacred Jewel",
         "Drama series",
-        "Kim Woo-bin",
-        "Seo Eun-soo"
+        "Action & Adventure series",
+        "Amazon Prime Video trending series",
+        "Amazon Prime Video with Ads trending series",
+        "Ahn Bo-hyun",
+        "Lee Sung-min"
       ],
       "longTailKeywords": [
-        "where to watch Gift 2026",
-        "Gift streaming in Brazil and United States",
-        "Gift cast synopsis trailer and where to watch",
-        "what Sci-Fi & Fantasy to watch this week"
+        "where to watch Sacred Jewel 2026",
+        "Sacred Jewel streaming in Brazil and United States",
+        "Sacred Jewel cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Gift (2026) | MatchApp Ai",
-        "description": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
+        "title": "Where to watch Sacred Jewel (2026) | MatchApp Ai",
+        "description": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An e",
         "keywords": [
-          "Gift",
-          "Gift 2026",
-          "where to watch Gift",
-          "Sci-Fi & Fantasy series",
+          "Sacred Jewel",
+          "Sacred Jewel 2026",
+          "where to watch Sacred Jewel",
           "Drama series",
-          "Kim Woo-bin",
-          "Seo Eun-soo",
-          "where to watch Gift 2026",
-          "Gift streaming in Brazil and United States",
-          "Gift cast synopsis trailer and where to watch",
-          "what Sci-Fi & Fantasy to watch this week"
+          "Action & Adventure series",
+          "Amazon Prime Video trending series",
+          "Amazon Prime Video with Ads trending series",
+          "Ahn Bo-hyun",
+          "Lee Sung-min",
+          "where to watch Sacred Jewel 2026",
+          "Sacred Jewel streaming in Brazil and United States",
+          "Sacred Jewel cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
         ],
-        "canonicalQuery": "Gift"
+        "canonicalQuery": "Sacred Jewel"
       }
+    },
+    {
+      "title": "The Gallerist",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "1379537",
+      "poster": "https://image.tmdb.org/t/p/w780/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "description": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "genre": [
+        "Comedy",
+        "Drama"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Natalie Portman",
+        "Jenna Ortega",
+        "Catherine Zeta-Jones",
+        "Da'Vine Joy Randolph"
+      ],
+      "runtimeMinutes": 89,
+      "contentRating": "R",
+      "voteAverage": 6.4,
+      "previewUrl": "https://www.youtube.com/watch?v=2ZW9QDB_PHA",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1379537-the-gallerist/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1379537-the-gallerist/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1379537-the-gallerist/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-04"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1379537"
+      },
+      "sourceRank": 6,
+      "keywords": [
+        "The Gallerist",
+        "The Gallerist 2026",
+        "where to watch The Gallerist",
+        "Comedy movie",
+        "Drama movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Natalie Portman",
+        "Jenna Ortega"
+      ],
+      "longTailKeywords": [
+        "where to watch The Gallerist 2026",
+        "The Gallerist streaming in Brazil and United States",
+        "The Gallerist cast synopsis trailer and where to watch",
+        "what Comedy to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Gallerist (2026) | MatchApp Ai",
+        "description": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+        "keywords": [
+          "The Gallerist",
+          "The Gallerist 2026",
+          "where to watch The Gallerist",
+          "Comedy movie",
+          "Drama movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Natalie Portman",
+          "Jenna Ortega",
+          "where to watch The Gallerist 2026",
+          "The Gallerist streaming in Brazil and United States",
+          "The Gallerist cast synopsis trailer and where to watch",
+          "what Comedy to watch this week"
+        ],
+        "canonicalQuery": "The Gallerist"
+      }
+    },
+    {
+      "title": "Olivia Rodrigo — expectations (feat. Chappell Roan)",
+      "kind": "music-video",
+      "year": 2026,
+      "origin": "",
+      "platform": "YouTube",
+      "tmdbId": null,
+      "poster": "/assets/music-videos/gsZauX8gwxo.jpg",
+      "url": "https://www.youtube.com/watch?v=gsZauX8gwxo",
+      "artist": "Olivia Rodrigo",
+      "songTitle": "expectations (feat. Chappell Roan)",
+      "publishedAt": "2026-10-16T00:00:10+00:00",
+      "viewCount": 29277239,
+      "viewCountCheckedAt": "2026-11-26",
+      "channel": "OliviaRodrigoVEVO",
+      "channelUrl": "https://www.youtube.com/@OliviaRodrigoVEVO",
+      "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 29,277,239 verified views at the latest daily check.",
+      "genre": [
+        "Music video"
+      ],
+      "inLanguage": "en",
+      "keywords": [
+        "Olivia Rodrigo",
+        "expectations (feat. Chappell Roan)",
+        "official music video",
+        "latest official music videos",
+        "YouTube music video",
+        "2026 music releases",
+        "Olivia Rodrigo new music video",
+        "Olivia Rodrigo expectations (feat. Chappell Roan) official music video",
+        "Olivia Rodrigo music videos",
+        "2026 music video releases"
+      ],
+      "longTailKeywords": [
+        "Olivia Rodrigo expectations (feat. Chappell Roan) official music video YouTube",
+        "where to watch Olivia Rodrigo expectations (feat. Chappell Roan) music video",
+        "new Olivia Rodrigo music video 2026",
+        "Olivia Rodrigo expectations (feat. Chappell Roan) release date",
+        "Olivia Rodrigo expectations (feat. Chappell Roan) YouTube views"
+      ],
+      "seo": {
+        "title": "Olivia Rodrigo — expectations (feat. Chappell Roan) official music video | MatchApp Ai",
+        "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 29,277,239 verified views at the latest daily check.",
+        "keywords": [
+          "Olivia Rodrigo",
+          "expectations (feat. Chappell Roan)",
+          "official music video",
+          "YouTube music video",
+          "2026 music releases",
+          "Olivia Rodrigo expectations (feat. Chappell Roan) official music video",
+          "Olivia Rodrigo music videos",
+          "2026 music video releases",
+          "latest official music videos"
+        ],
+        "canonicalQuery": "Olivia Rodrigo expectations (feat. Chappell Roan) official music video"
+      },
+      "source": "verified-official-music-video",
+      "sourceRank": 2
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -912,7 +785,7 @@
       ],
       "runtimeMinutes": 145,
       "contentRating": "PG-13",
-      "voteAverage": 8.4,
+      "voteAverage": 8.44,
       "previewUrl": "https://www.youtube.com/watch?v=P3uI5sLosKU",
       "availability": {
         "BR": {
@@ -986,7 +859,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/969681"
       },
-      "sourceRank": 9,
+      "sourceRank": 7,
       "keywords": [
         "Spider-Man: Brand New Day",
         "Spider-Man: Brand New Day 2026",
@@ -1025,6 +898,221 @@
           "what Science Fiction to watch this week"
         ],
         "canonicalQuery": "Spider-Man: Brand New Day"
+      }
+    },
+    {
+      "title": "Wildwood",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "791523",
+      "poster": "https://image.tmdb.org/t/p/w780/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "genre": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan",
+        "Mahershala Ali"
+      ],
+      "runtimeMinutes": 132,
+      "contentRating": "PG-13",
+      "voteAverage": 8.45,
+      "previewUrl": "https://www.youtube.com/watch?v=bJQGtSeLPII",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-29"
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/791523-wildwood/watch?locale=GB",
+          "rent": [
+            "Amazon Video"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-10-23"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-29"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-23"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/791523"
+      },
+      "sourceRank": 8,
+      "keywords": [
+        "Wildwood",
+        "Wildwood 2026",
+        "where to watch Wildwood",
+        "Animation movie",
+        "Adventure movie",
+        "Fantasy movie",
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay"
+      ],
+      "longTailKeywords": [
+        "where to watch Wildwood 2026",
+        "Wildwood streaming in Brazil and United States",
+        "Wildwood cast synopsis trailer and where to watch",
+        "what Animation to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Wildwood (2026) | MatchApp Ai",
+        "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a de",
+        "keywords": [
+          "Wildwood",
+          "Wildwood 2026",
+          "where to watch Wildwood",
+          "Animation movie",
+          "Adventure movie",
+          "Fantasy movie",
+          "Peyton Elizabeth Lee",
+          "Jacob Tremblay",
+          "where to watch Wildwood 2026",
+          "Wildwood streaming in Brazil and United States",
+          "Wildwood cast synopsis trailer and where to watch",
+          "what Animation to watch this week"
+        ],
+        "canonicalQuery": "Wildwood"
+      }
+    },
+    {
+      "title": "The Man with the Bag",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Amazon Prime Video",
+      "platforms": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ],
+      "tmdbId": "1137888",
+      "poster": "https://image.tmdb.org/t/p/w780/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "genre": [
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Alan Ritchson",
+        "Arnold Schwarzenegger",
+        "Awkwafina",
+        "Michael Cyril Creighton"
+      ],
+      "runtimeMinutes": 114,
+      "contentRating": "PG",
+      "voteAverage": 6.55,
+      "previewUrl": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1137888"
+      },
+      "sourceRank": 9,
+      "keywords": [
+        "The Man with the Bag",
+        "The Man with the Bag 2026",
+        "where to watch The Man with the Bag",
+        "Family movie",
+        "Comedy movie",
+        "Action movie",
+        "Amazon Prime Video trending movie",
+        "Amazon Prime Video with Ads trending movie",
+        "Alan Ritchson",
+        "Arnold Schwarzenegger"
+      ],
+      "longTailKeywords": [
+        "where to watch The Man with the Bag 2026",
+        "The Man with the Bag streaming in Brazil and United States",
+        "The Man with the Bag cast synopsis trailer and where to watch",
+        "what Family to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Man with the Bag (2026) | MatchApp Ai",
+        "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa ",
+        "keywords": [
+          "The Man with the Bag",
+          "The Man with the Bag 2026",
+          "where to watch The Man with the Bag",
+          "Family movie",
+          "Comedy movie",
+          "Action movie",
+          "Amazon Prime Video trending movie",
+          "Amazon Prime Video with Ads trending movie",
+          "Alan Ritchson",
+          "Arnold Schwarzenegger",
+          "where to watch The Man with the Bag 2026",
+          "The Man with the Bag streaming in Brazil and United States",
+          "The Man with the Bag cast synopsis trailer and where to watch",
+          "what Family to watch this week"
+        ],
+        "canonicalQuery": "The Man with the Bag"
       }
     },
     {
@@ -1087,115 +1175,234 @@
       "sourceRank": 3
     },
     {
-      "title": "Whalefall",
+      "title": "Signal",
+      "kind": "tv",
+      "year": 2016,
+      "origin": "KR",
+      "originName": "South Korea",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Amazon Prime Video",
+        "Netflix Standard with Ads",
+        "Amazon Prime Video with Ads",
+        "Tencent Video",
+        "The Roku Channel",
+        "Tubi TV",
+        "Amasian TV"
+      ],
+      "tmdbId": "64840",
+      "poster": "https://image.tmdb.org/t/p/w780/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "description": "Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "genre": [
+        "Crime",
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "inLanguage": "ko",
+      "cast": [
+        "Lee Je-hoon",
+        "Kim Hye-soo",
+        "Cho Jin-woong",
+        "Ahn Jae-hong"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 8.2,
+      "previewUrl": "https://www.youtube.com/watch?v=JnX9ctyNrAI",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/64840-sigeuneol/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Amazon Prime Video",
+            "Netflix Standard with Ads",
+            "Amazon Prime Video with Ads",
+            "Tencent Video"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/64840-sigeuneol/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Amazon Prime Video",
+            "Netflix Standard with Ads",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/64840-sigeuneol/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Tencent Video"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/64840-sigeuneol/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Amazon Prime Video",
+            "Netflix Standard with Ads",
+            "Amazon Prime Video with Ads",
+            "Tencent Video",
+            "The Roku Channel",
+            "Tubi TV",
+            "Amasian TV"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/64840"
+      },
+      "sourceRank": 10,
+      "keywords": [
+        "Signal",
+        "Signal 2016",
+        "where to watch Signal",
+        "Crime series",
+        "Mystery series",
+        "Sci-Fi & Fantasy series",
+        "Netflix trending series",
+        "Amazon Prime Video trending series",
+        "Lee Je-hoon",
+        "Kim Hye-soo"
+      ],
+      "longTailKeywords": [
+        "where to watch Signal 2016",
+        "Signal streaming in Brazil and United States",
+        "Signal cast synopsis trailer and where to watch",
+        "what Crime to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Signal (2016) | MatchApp Ai",
+        "description": "Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+        "keywords": [
+          "Signal",
+          "Signal 2016",
+          "where to watch Signal",
+          "Crime series",
+          "Mystery series",
+          "Sci-Fi & Fantasy series",
+          "Netflix trending series",
+          "Amazon Prime Video trending series",
+          "Lee Je-hoon",
+          "Kim Hye-soo",
+          "where to watch Signal 2016",
+          "Signal streaming in Brazil and United States",
+          "Signal cast synopsis trailer and where to watch",
+          "what Crime to watch this week"
+        ],
+        "canonicalQuery": "Signal"
+      }
+    },
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
       "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "1255833",
-      "poster": "https://image.tmdb.org/t/p/w780/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "tmdbId": "1300968",
+      "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "genre": [
-        "Thriller"
+        "Science Fiction",
+        "Action",
+        "Adventure"
       ],
       "inLanguage": "en",
       "cast": [
-        "Austin Abrams",
-        "Josh Brolin",
-        "Elisabeth Shue",
-        "John Ortiz"
+        "Joseph Zada",
+        "Jesse Plemons",
+        "Mckenna Grace",
+        "Ralph Fiennes"
       ],
-      "runtimeMinutes": 106,
+      "runtimeMinutes": 159,
       "contentRating": "PG-13",
-      "voteAverage": 7.17,
-      "previewUrl": "https://www.youtube.com/watch?v=1dyCLoB0-nA",
+      "voteAverage": 7.6,
+      "previewUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
       "availability": {
         "BR": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-10-15"
+          "cinema_release_date": "2026-11-18"
         },
         "GB": {
-          "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "link": "https://www.themoviedb.org/movie/1255833-whalefall/watch?locale=GB",
-          "rent": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-16"
-        },
-        "PT": {
-          "buy": [
-            "Rakuten TV",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1255833-whalefall/watch?locale=PT",
+          "buy": [],
+          "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-10-15"
+          "cinema_release_date": "2026-11-18"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-19"
         },
         "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/1255833-whalefall/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home"
-          ],
+          "buy": [],
+          "link": null,
+          "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-10-16"
+          "cinema_release_date": "2026-11-20"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1255833"
+        "source_page_url": "https://www.themoviedb.org/movie/1300968"
       },
-      "sourceRank": 10,
+      "sourceRank": 11,
       "keywords": [
-        "Whalefall",
-        "Whalefall 2026",
-        "where to watch Whalefall",
-        "Thriller movie",
-        "Austin Abrams",
-        "Josh Brolin"
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Hunger Games: Sunrise on the Reaping 2026",
+        "where to watch The Hunger Games: Sunrise on the Reaping",
+        "Science Fiction movie",
+        "Action movie",
+        "Adventure movie",
+        "Joseph Zada",
+        "Jesse Plemons"
       ],
       "longTailKeywords": [
-        "where to watch Whalefall 2026",
-        "Whalefall streaming in Brazil and United States",
-        "Whalefall cast synopsis trailer and where to watch",
-        "what Thriller to watch this week"
+        "where to watch The Hunger Games: Sunrise on the Reaping 2026",
+        "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
+        "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
+        "what Science Fiction to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Whalefall (2026) | MatchApp Ai",
-        "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm ",
+        "title": "Where to watch The Hunger Games: Sunrise on the Reaping (2026) | MatchApp Ai",
+        "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Ga",
         "keywords": [
-          "Whalefall",
-          "Whalefall 2026",
-          "where to watch Whalefall",
-          "Thriller movie",
-          "Austin Abrams",
-          "Josh Brolin",
-          "where to watch Whalefall 2026",
-          "Whalefall streaming in Brazil and United States",
-          "Whalefall cast synopsis trailer and where to watch",
-          "what Thriller to watch this week"
+          "The Hunger Games: Sunrise on the Reaping",
+          "The Hunger Games: Sunrise on the Reaping 2026",
+          "where to watch The Hunger Games: Sunrise on the Reaping",
+          "Science Fiction movie",
+          "Action movie",
+          "Adventure movie",
+          "Joseph Zada",
+          "Jesse Plemons",
+          "where to watch The Hunger Games: Sunrise on the Reaping 2026",
+          "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
+          "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
+          "what Science Fiction to watch this week"
         ],
-        "canonicalQuery": "Whalefall"
+        "canonicalQuery": "The Hunger Games: Sunrise on the Reaping"
       }
     },
     {
@@ -1227,7 +1434,7 @@
       ],
       "runtimeMinutes": 149,
       "contentRating": "NR",
-      "voteAverage": 7.77,
+      "voteAverage": 7.7,
       "previewUrl": "https://www.youtube.com/watch?v=1Zydh3CSMYA",
       "availability": {
         "BR": {
@@ -1273,7 +1480,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1402181"
       },
-      "sourceRank": 11,
+      "sourceRank": 12,
       "keywords": [
         "Scene",
         "Scene 2026",
@@ -1312,103 +1519,6 @@
           "what Comedy to watch this week"
         ],
         "canonicalQuery": "Scene"
-      }
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1300968",
-      "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "genre": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Joseph Zada",
-        "Jesse Plemons",
-        "Mckenna Grace",
-        "Ralph Fiennes"
-      ],
-      "runtimeMinutes": 159,
-      "contentRating": "PG-13",
-      "voteAverage": 7.64,
-      "previewUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-18"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-18"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-19"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-20"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1300968"
-      },
-      "sourceRank": 12,
-      "keywords": [
-        "The Hunger Games: Sunrise on the Reaping",
-        "The Hunger Games: Sunrise on the Reaping 2026",
-        "where to watch The Hunger Games: Sunrise on the Reaping",
-        "Science Fiction movie",
-        "Action movie",
-        "Adventure movie",
-        "Joseph Zada",
-        "Jesse Plemons"
-      ],
-      "longTailKeywords": [
-        "where to watch The Hunger Games: Sunrise on the Reaping 2026",
-        "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
-        "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
-        "what Science Fiction to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Hunger Games: Sunrise on the Reaping (2026) | MatchApp Ai",
-        "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Ga",
-        "keywords": [
-          "The Hunger Games: Sunrise on the Reaping",
-          "The Hunger Games: Sunrise on the Reaping 2026",
-          "where to watch The Hunger Games: Sunrise on the Reaping",
-          "Science Fiction movie",
-          "Action movie",
-          "Adventure movie",
-          "Joseph Zada",
-          "Jesse Plemons",
-          "where to watch The Hunger Games: Sunrise on the Reaping 2026",
-          "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
-          "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
-          "what Science Fiction to watch this week"
-        ],
-        "canonicalQuery": "The Hunger Games: Sunrise on the Reaping"
       }
     },
     {
@@ -1473,270 +1583,257 @@
       "sourceRank": 4
     },
     {
-      "title": "Hope",
+      "title": "LA BOLA NEGRA",
       "kind": "movie",
       "year": 2026,
-      "origin": "KR",
-      "originName": "South Korea",
-      "platform": "MUBI",
+      "origin": "ES",
+      "originName": "Spain",
+      "platform": "Netflix",
       "platforms": [
-        "MUBI",
-        "MUBI Amazon Channel"
+        "Netflix"
       ],
-      "tmdbId": "1058424",
-      "poster": "https://image.tmdb.org/t/p/w780/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-      "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+      "tmdbId": "1422041",
+      "poster": "https://image.tmdb.org/t/p/w780/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+      "description": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "genre": [
-        "Science Fiction",
-        "Mystery",
-        "Action"
+        "Drama",
+        "War"
       ],
-      "inLanguage": "ko",
+      "inLanguage": "es",
       "cast": [
-        "Hwang Jung-min",
-        "Zo In-sung",
-        "Hoyeon",
-        "Alicia Vikander"
+        "Guitarricadelafuente",
+        "Miguel Bernardeau",
+        "Carlos González",
+        "Milo Quifes"
       ],
-      "runtimeMinutes": 157,
+      "runtimeMinutes": 159,
       "contentRating": "R",
-      "voteAverage": 6.96,
-      "previewUrl": "https://www.youtube.com/watch?v=OFaJzL83y0Q",
+      "voteAverage": 7.79,
+      "previewUrl": "https://www.youtube.com/watch?v=lBVxKt0gKDY",
       "availability": {
         "BR": {
-          "buy": [
-            "Apple TV Store",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1058424-hopeu/watch?locale=BR",
+          "buy": [],
+          "link": null,
           "rent": [],
-          "stream": [
-            "MUBI",
-            "MUBI Amazon Channel"
-          ],
-          "cinema_release_date": "2026-10-08"
+          "stream": [],
+          "cinema_release_date": "2027-01-21"
         },
         "GB": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1058424-hopeu/watch?locale=GB",
-          "rent": [
-            "Apple TV Store",
-            "Amazon Video",
-            "Sky Store",
-            "BFI Player"
-          ],
+          "link": null,
+          "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-09-25"
+          "cinema_release_date": "2026-11-06"
         },
         "PT": {
-          "buy": [
-            "Apple TV Store",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1058424-hopeu/watch?locale=PT",
-          "rent": [
-            "Apple TV Store",
-            "Amazon Video"
-          ],
+          "buy": [],
+          "link": null,
+          "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-09-10"
+          "cinema_release_date": "2026-11-05"
         },
         "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home"
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1422041-la-bola-negra/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix"
           ],
-          "link": "https://www.themoviedb.org/movie/1058424-hopeu/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-09-09"
+          "cinema_release_date": "2026-10-16"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1058424"
+        "source_page_url": "https://www.themoviedb.org/movie/1422041"
       },
       "sourceRank": 13,
       "keywords": [
-        "Hope",
-        "Hope 2026",
-        "where to watch Hope",
-        "Science Fiction movie",
-        "Mystery movie",
-        "Action movie",
-        "MUBI trending movie",
-        "MUBI Amazon Channel trending movie",
-        "Hwang Jung-min",
-        "Zo In-sung"
+        "LA BOLA NEGRA",
+        "LA BOLA NEGRA 2026",
+        "where to watch LA BOLA NEGRA",
+        "Drama movie",
+        "War movie",
+        "Netflix trending movie",
+        "Guitarricadelafuente",
+        "Miguel Bernardeau"
       ],
       "longTailKeywords": [
-        "where to watch Hope 2026",
-        "Hope streaming in Brazil and United States",
-        "Hope cast synopsis trailer and where to watch",
-        "what Science Fiction to watch this week"
+        "where to watch LA BOLA NEGRA 2026",
+        "LA BOLA NEGRA streaming in Brazil and United States",
+        "LA BOLA NEGRA cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Hope (2026) | MatchApp Ai",
-        "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on",
+        "title": "Where to watch LA BOLA NEGRA (2026) | MatchApp Ai",
+        "description": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
         "keywords": [
-          "Hope",
-          "Hope 2026",
-          "where to watch Hope",
-          "Science Fiction movie",
-          "Mystery movie",
-          "Action movie",
-          "MUBI trending movie",
-          "MUBI Amazon Channel trending movie",
-          "Hwang Jung-min",
-          "Zo In-sung",
-          "where to watch Hope 2026",
-          "Hope streaming in Brazil and United States",
-          "Hope cast synopsis trailer and where to watch",
-          "what Science Fiction to watch this week"
+          "LA BOLA NEGRA",
+          "LA BOLA NEGRA 2026",
+          "where to watch LA BOLA NEGRA",
+          "Drama movie",
+          "War movie",
+          "Netflix trending movie",
+          "Guitarricadelafuente",
+          "Miguel Bernardeau",
+          "where to watch LA BOLA NEGRA 2026",
+          "LA BOLA NEGRA streaming in Brazil and United States",
+          "LA BOLA NEGRA cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
         ],
-        "canonicalQuery": "Hope"
+        "canonicalQuery": "LA BOLA NEGRA"
       }
     },
     {
-      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "title": "Spider-Man: Beyond the Spider-Verse",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
-      "platform": "Disney Plus",
-      "platforms": [
-        "Disney Plus"
-      ],
-      "tmdbId": "1519780",
-      "poster": "https://image.tmdb.org/t/p/w780/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
-      "description": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "911916",
+      "poster": "https://image.tmdb.org/t/p/w780/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg",
+      "description": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
       "genre": [
         "Animation",
-        "Comedy",
-        "Family"
+        "Action",
+        "Adventure",
+        "Science Fiction"
       ],
       "inLanguage": "en",
       "cast": [
-        "Jacob Isaac Peterson",
-        "Chris Diamantopoulos",
-        "Erica Cerra",
-        "Hunter Dillon"
+        "Shameik Moore",
+        "Jharrel Jerome",
+        "Brian Tyree Henry",
+        "Oscar Isaac"
       ],
-      "runtimeMinutes": 74,
-      "contentRating": "PG",
-      "voteAverage": 6.3,
-      "previewUrl": "https://www.youtube.com/watch?v=O8JuMijNEAU",
+      "runtimeMinutes": 160,
+      "contentRating": "",
+      "voteAverage": 0,
+      "previewUrl": "https://www.youtube.com/watch?v=pDFKv81BxFU",
       "availability": {
         "BR": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1519780-diary-of-a-wimpy-kid-christmas-the-getaway/watch?locale=BR",
+          "link": null,
           "rent": [],
-          "stream": [
-            "Disney Plus"
-          ],
-          "cinema_release_date": null
+          "stream": [],
+          "cinema_release_date": "2027-06-17"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-06-18"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-06-17"
         },
         "US": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1519780-diary-of-a-wimpy-kid-christmas-the-getaway/watch?locale=US",
+          "link": null,
           "rent": [],
-          "stream": [
-            "Disney Plus"
-          ],
-          "cinema_release_date": null
+          "stream": [],
+          "cinema_release_date": "2027-06-18"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1519780"
+        "source_page_url": "https://www.themoviedb.org/movie/911916"
       },
       "sourceRank": 14,
       "keywords": [
-        "Diary of a Wimpy Kid Christmas: The Getaway",
-        "Diary of a Wimpy Kid Christmas: The Getaway 2026",
-        "where to watch Diary of a Wimpy Kid Christmas: The Getaway",
+        "Spider-Man: Beyond the Spider-Verse",
+        "Spider-Man: Beyond the Spider-Verse 2026",
+        "where to watch Spider-Man: Beyond the Spider-Verse",
         "Animation movie",
-        "Comedy movie",
-        "Family movie",
-        "Disney Plus trending movie",
-        "Jacob Isaac Peterson",
-        "Chris Diamantopoulos"
+        "Action movie",
+        "Adventure movie",
+        "Shameik Moore",
+        "Jharrel Jerome"
       ],
       "longTailKeywords": [
-        "where to watch Diary of a Wimpy Kid Christmas: The Getaway 2026",
-        "Diary of a Wimpy Kid Christmas: The Getaway streaming in Brazil and United States",
-        "Diary of a Wimpy Kid Christmas: The Getaway cast synopsis trailer and where to watch",
+        "where to watch Spider-Man: Beyond the Spider-Verse 2026",
+        "Spider-Man: Beyond the Spider-Verse streaming in Brazil and United States",
+        "Spider-Man: Beyond the Spider-Verse cast synopsis trailer and where to watch",
         "what Animation to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Diary of a Wimpy Kid Christmas: The Getaway (2026) | MatchApp Ai",
-        "description": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort",
+        "title": "Where to watch Spider-Man: Beyond the Spider-Verse (2026) | MatchApp Ai",
+        "description": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe w",
         "keywords": [
-          "Diary of a Wimpy Kid Christmas: The Getaway",
-          "Diary of a Wimpy Kid Christmas: The Getaway 2026",
-          "where to watch Diary of a Wimpy Kid Christmas: The Getaway",
+          "Spider-Man: Beyond the Spider-Verse",
+          "Spider-Man: Beyond the Spider-Verse 2026",
+          "where to watch Spider-Man: Beyond the Spider-Verse",
           "Animation movie",
-          "Comedy movie",
-          "Family movie",
-          "Disney Plus trending movie",
-          "Jacob Isaac Peterson",
-          "Chris Diamantopoulos",
-          "where to watch Diary of a Wimpy Kid Christmas: The Getaway 2026",
-          "Diary of a Wimpy Kid Christmas: The Getaway streaming in Brazil and United States",
-          "Diary of a Wimpy Kid Christmas: The Getaway cast synopsis trailer and where to watch",
+          "Action movie",
+          "Adventure movie",
+          "Shameik Moore",
+          "Jharrel Jerome",
+          "where to watch Spider-Man: Beyond the Spider-Verse 2026",
+          "Spider-Man: Beyond the Spider-Verse streaming in Brazil and United States",
+          "Spider-Man: Beyond the Spider-Verse cast synopsis trailer and where to watch",
           "what Animation to watch this week"
         ],
-        "canonicalQuery": "Diary of a Wimpy Kid Christmas: The Getaway"
+        "canonicalQuery": "Spider-Man: Beyond the Spider-Verse"
       }
     },
     {
-      "title": "Blade Runner 2099",
+      "title": "The Chosen",
       "kind": "tv",
-      "year": 2026,
+      "year": 2019,
       "origin": "US",
       "originName": "United States",
-      "platform": "Amazon Prime Video",
+      "platform": "Netflix",
       "platforms": [
+        "Netflix",
         "Amazon Prime Video",
+        "Globoplay",
+        "Netflix Standard with Ads",
         "Amazon Prime Video with Ads",
-        "Amazon Prime Video Free with Ads",
-        "Amazon MX Player"
+        "fuboTV",
+        "Pure Flix",
+        "BYUtv"
       ],
-      "tmdbId": "171802",
-      "poster": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
+      "tmdbId": "85077",
+      "poster": "https://image.tmdb.org/t/p/w780/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "description": "The life of Christ through the eyes of those who encountered him.",
       "genre": [
-        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Family",
         "Drama"
       ],
       "inLanguage": "en",
       "cast": [
-        "Michelle Yeoh",
-        "Hunter Schafer",
-        "Dimitri Abold",
-        "Lewis Gribben"
+        "Elizabeth Tabish"
       ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-14",
-      "voteAverage": 6.23,
-      "previewUrl": "https://www.youtube.com/watch?v=1d4x_eSdqNc",
+      "runtimeMinutes": 60,
+      "contentRating": "TV-PG",
+      "voteAverage": 8.88,
+      "previewUrl": "https://www.youtube.com/watch?v=5CVj41dtkIA",
       "availability": {
         "BR": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=BR",
+          "link": "https://www.themoviedb.org/tv/85077-the-chosen/watch?locale=BR",
           "rent": [],
           "stream": [
+            "Netflix",
             "Amazon Prime Video",
+            "Globoplay",
+            "Netflix Standard with Ads",
             "Amazon Prime Video with Ads"
           ],
           "cinema_release_date": null
         },
         "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=GB",
+          "buy": [
+            "Apple TV Store",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "link": "https://www.themoviedb.org/tv/85077-the-chosen/watch?locale=GB",
           "rent": [],
           "stream": [
             "Amazon Prime Video",
@@ -1746,7 +1843,7 @@
         },
         "PT": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=PT",
+          "link": "https://www.themoviedb.org/tv/85077-the-chosen/watch?locale=PT",
           "rent": [],
           "stream": [
             "Amazon Prime Video"
@@ -1754,182 +1851,127 @@
           "cinema_release_date": null
         },
         "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=US",
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/tv/85077-the-chosen/watch?locale=US",
           "rent": [],
           "stream": [
             "Amazon Prime Video",
+            "fuboTV",
+            "Pure Flix",
             "Amazon Prime Video with Ads",
-            "Amazon Prime Video Free with Ads",
-            "Amazon MX Player"
+            "BYUtv"
           ],
           "cinema_release_date": null
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/171802"
+        "source_page_url": "https://www.themoviedb.org/tv/85077"
       },
       "sourceRank": 15,
       "keywords": [
-        "Blade Runner 2099",
-        "Blade Runner 2099 2026",
-        "where to watch Blade Runner 2099",
-        "Sci-Fi & Fantasy series",
+        "The Chosen",
+        "The Chosen 2019",
+        "where to watch The Chosen",
+        "Action & Adventure series",
+        "Family series",
         "Drama series",
+        "Netflix trending series",
         "Amazon Prime Video trending series",
-        "Amazon Prime Video with Ads trending series",
-        "Michelle Yeoh",
-        "Hunter Schafer"
+        "Elizabeth Tabish"
       ],
       "longTailKeywords": [
-        "where to watch Blade Runner 2099 2026",
-        "Blade Runner 2099 streaming in Brazil and United States",
-        "Blade Runner 2099 cast synopsis trailer and where to watch",
-        "what Sci-Fi & Fantasy to watch this week"
+        "where to watch The Chosen 2019",
+        "The Chosen streaming in Brazil and United States",
+        "The Chosen cast synopsis trailer and where to watch",
+        "what Action & Adventure to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Blade Runner 2099 (2026) | MatchApp Ai",
-        "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes o",
+        "title": "Where to watch The Chosen (2019) | MatchApp Ai",
+        "description": "The life of Christ through the eyes of those who encountered him.",
         "keywords": [
-          "Blade Runner 2099",
-          "Blade Runner 2099 2026",
-          "where to watch Blade Runner 2099",
-          "Sci-Fi & Fantasy series",
+          "The Chosen",
+          "The Chosen 2019",
+          "where to watch The Chosen",
+          "Action & Adventure series",
+          "Family series",
           "Drama series",
+          "Netflix trending series",
           "Amazon Prime Video trending series",
-          "Amazon Prime Video with Ads trending series",
-          "Michelle Yeoh",
-          "Hunter Schafer",
-          "where to watch Blade Runner 2099 2026",
-          "Blade Runner 2099 streaming in Brazil and United States",
-          "Blade Runner 2099 cast synopsis trailer and where to watch",
-          "what Sci-Fi & Fantasy to watch this week"
+          "Elizabeth Tabish",
+          "where to watch The Chosen 2019",
+          "The Chosen streaming in Brazil and United States",
+          "The Chosen cast synopsis trailer and where to watch",
+          "what Action & Adventure to watch this week"
         ],
-        "canonicalQuery": "Blade Runner 2099"
+        "canonicalQuery": "The Chosen"
       }
     },
     {
-      "title": "Street Fighter",
-      "kind": "movie",
+      "title": "Gift",
+      "kind": "tv",
       "year": 2026,
-      "origin": "JP",
-      "originName": "Japan",
-      "platform": "Claro tv+",
-      "platforms": [
-        "Claro tv+"
-      ],
-      "tmdbId": "1153576",
-      "poster": "https://image.tmdb.org/t/p/w780/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "origin": "KR",
+      "originName": "South Korea",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "302987",
+      "poster": "https://image.tmdb.org/t/p/w780/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+      "description": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
       "genre": [
-        "Action",
-        "Fantasy"
+        "Drama"
       ],
-      "inLanguage": "en",
+      "inLanguage": "ko",
       "cast": [
-        "Andrew Koji",
-        "Noah Centineo",
-        "Callina Liang",
-        "David Dastmalchian"
+        "Kim Woo-bin",
+        "Seo Eun-soo",
+        "Cha Been",
+        "Han Si-hyun"
       ],
-      "runtimeMinutes": 120,
-      "contentRating": "PG-13",
-      "voteAverage": 6.44,
-      "previewUrl": "https://www.youtube.com/watch?v=U6sbm1OaJb8",
+      "runtimeMinutes": null,
+      "contentRating": "TV-14",
+      "voteAverage": 2,
+      "previewUrl": "https://www.youtube.com/watch?v=pBKCq3m-f8s",
       "availability": {
-        "BR": {
-          "buy": [
-            "Apple TV Store",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1153576-street-fighter/watch?locale=BR",
-          "rent": [
-            "Apple TV Store",
-            "Amazon Video"
-          ],
-          "stream": [
-            "Claro tv+"
-          ],
-          "cinema_release_date": "2026-10-15"
-        },
-        "GB": {
-          "buy": [
-            "Rakuten TV"
-          ],
-          "link": "https://www.themoviedb.org/movie/1153576-street-fighter/watch?locale=GB",
-          "rent": [
-            "Rakuten TV"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-16"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-15"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "YouTube",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/1153576-street-fighter/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "JustWatch TV Store",
-            "Google Play Movies",
-            "YouTube",
-            "Fandango At Home",
-            "Plex"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-16"
-        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1153576"
+        "source_page_url": "https://www.themoviedb.org/tv/302987"
       },
       "sourceRank": 16,
       "keywords": [
-        "Street Fighter",
-        "Street Fighter 2026",
-        "where to watch Street Fighter",
-        "Action movie",
-        "Fantasy movie",
-        "Claro tv+ trending movie",
-        "Andrew Koji",
-        "Noah Centineo"
+        "Gift",
+        "Gift 2026",
+        "where to watch Gift",
+        "Drama series",
+        "Kim Woo-bin",
+        "Seo Eun-soo"
       ],
       "longTailKeywords": [
-        "where to watch Street Fighter 2026",
-        "Street Fighter streaming in Brazil and United States",
-        "Street Fighter cast synopsis trailer and where to watch",
-        "what Action to watch this week"
+        "where to watch Gift 2026",
+        "Gift streaming in Brazil and United States",
+        "Gift cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Street Fighter (2026) | MatchApp Ai",
-        "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourna",
+        "title": "Where to watch Gift (2026) | MatchApp Ai",
+        "description": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
         "keywords": [
-          "Street Fighter",
-          "Street Fighter 2026",
-          "where to watch Street Fighter",
-          "Action movie",
-          "Fantasy movie",
-          "Claro tv+ trending movie",
-          "Andrew Koji",
-          "Noah Centineo",
-          "where to watch Street Fighter 2026",
-          "Street Fighter streaming in Brazil and United States",
-          "Street Fighter cast synopsis trailer and where to watch",
-          "what Action to watch this week"
+          "Gift",
+          "Gift 2026",
+          "where to watch Gift",
+          "Drama series",
+          "Kim Woo-bin",
+          "Seo Eun-soo",
+          "where to watch Gift 2026",
+          "Gift streaming in Brazil and United States",
+          "Gift cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
         ],
-        "canonicalQuery": "Street Fighter"
+        "canonicalQuery": "Gift"
       }
     }
   ]
