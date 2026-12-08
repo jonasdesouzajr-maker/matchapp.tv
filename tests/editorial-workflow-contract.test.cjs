@@ -26,7 +26,10 @@ test('one daily refresh replaces every superseded recurring source writer',()=>{
  const yml=flow('unified-refresh');
  assert.match(yml,/cron: '30 4 \* \* \*'/);
  assert.match(yml,/workflow_dispatch:/);
- assert.match(yml,/push:[\s\S]*branches: \[main\][\s\S]*paths:[\s\S]*\.github\/workflows\/unified-refresh\.yml/);
+ const push=yml.match(/  push:\n([\s\S]*?)(?=\n\S)/)?.[1]||'';
+ assert.match(push,/branches: \[main\]/);
+ assert.match(push,/paths:[\s\S]*'tools\/unified-refresh\.cjs'/,'generator source changes retain their scoped main trigger');
+ assert.doesNotMatch(push,/\.github\/workflows\/unified-refresh\.yml/,'coordination-only repairs must not regenerate content alongside normal push Pages');
  assert.equal((yml.match(/cron:/g)||[]).length,1,'only one daily trigger');
  for(const name of retired)assert.equal(fs.existsSync(path.join(root,'.github/workflows',name+'.yml')),false,name+' must not remain a competing owner');
  for(const name of publishers.filter(x=>x!=='unified-refresh'))assert.doesNotMatch(flow(name),/schedule:|cron:/,name+' is event/manual only');

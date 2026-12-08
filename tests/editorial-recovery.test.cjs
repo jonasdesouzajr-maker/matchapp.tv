@@ -22,6 +22,8 @@ test('the unified fingerprint covers all former pipeline code and ignores ordina
   assert.ok(recovery.SOURCES['unified-refresh.yml'].includes('tools/refresh-news-rss.js'));
   assert.ok(recovery.SOURCES['unified-refresh.yml'].includes('tools/fetch-availability.js'));
   assert.ok(recovery.SOURCES['unified-refresh.yml'].includes('tools/sync-catalog-media.js'));
+  assert.ok(recovery.SOURCES['unified-refresh.yml'].includes('tools/unified-refresh-smoke-proof.cjs'));
+  assert.ok(recovery.SOURCES['unified-refresh.yml'].includes('tools/release-smoke-dispatch.cjs'));
  }finally{f.close();}
 });
 test('only the unified daily owner is schedulable; recovery waits the full 75-minute grace',()=>{

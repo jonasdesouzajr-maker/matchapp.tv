@@ -37,7 +37,9 @@ test('a GDELT first-seen timestamp is parsed exactly; no fabricated publication 
 test('one daily pipeline generates the sports snapshot before the sole news publication',()=>{
  const daily=read('.github/workflows/unified-refresh.yml'),runner=read('tools/unified-refresh.cjs');
  assert.match(daily,/cron: '30 4 \* \* \*'/);
- assert.match(daily,/push:[\s\S]*branches: \[main\][\s\S]*paths:[\s\S]*\.github\/workflows\/unified-refresh\.yml/);
+ const push=daily.match(/  push:\n([\s\S]*?)(?=\n\S)/)?.[1]||'';
+ assert.match(push,/branches: \[main\][\s\S]*paths:[\s\S]*'tools\/unified-refresh\.cjs'/);
+ assert.doesNotMatch(push,/\.github\/workflows\/unified-refresh\.yml/,'coordination-only edits do not regenerate sports/news alongside normal Pages');
  assert.doesNotMatch(daily,/push:[\s\S]*news\/\*\*/);
  assert.match(daily,/group: matchapp-content-publish/);
  assert.match(daily,/cancel-in-progress: false/);
