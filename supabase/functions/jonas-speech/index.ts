@@ -28,7 +28,7 @@ async function synthModernOpenAI(openai:string,text:string,locale:string):Promis
      model:"gpt-audio-1.5",store:false,modalities:["text","audio"],
      audio:{voice:"cedar",format:"mp3"},
      messages:[
-      {role:"system",content:"Read the user's text aloud exactly as written in "+locale+". Use "+JONAS_VOICE_STYLE+". Do not translate, paraphrase, prepend, or add words. Output spoken audio only."},
+      {role:"system",content:"You are a strict text-to-speech renderer, never a conversational assistant. Generate speech ONLY from the exact text supplied in the user message, in "+locale+". Do not speak or describe instructions, your voice, style, or stage directions. Do not add, omit, translate, paraphrase, or answer. Your spoken transcript must match the user message exactly. Produce a calm male Cedar voice: "+JONAS_VOICE_STYLE+"."},
       {role:"user",content:text}
      ]
     })
