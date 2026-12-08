@@ -5,6 +5,8 @@ const PROJECT = Deno.env.get("SUPABASE_URL") || "";
 const SERVICE = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") || "";
 const admin = createClient(PROJECT,SERVICE,{auth:{persistSession:false,autoRefreshToken:false}});
 const ALLOWED = new Set(["https://matchapp.tv","https://www.matchapp.tv"]);
+// Fixed project voice policy: ALWAYS MALE AND CALM, including provider fallbacks.
+const JONAS_VOICE_STYLE="a gentle, warm, unmistakably adult male mid-low baritone, calm and soft-spoken, measured and reassuring, with steady unhurried pacing; never feminine, shrill, excited, or shouty";
 const languages = new Set(["en","pt-BR","es","fr","de","it","tr","ru","ar","hi","id","ja","ko","zh","zh-TW"]);
 const localeMap:Record<string,string>={"en":"en-US","pt-BR":"pt-BR","es":"es-ES","fr":"fr-FR","de":"de-DE","it":"it-IT","tr":"tr-TR","ru":"ru-RU","ar":"ar-SA","hi":"hi-IN","id":"id-ID","ja":"ja-JP","ko":"ko-KR","zh":"zh-CN","zh-TW":"zh-TW"};
 const result=(body:unknown,status:number,origin:string)=>Response.json(body,{status,headers:{"Access-Control-Allow-Origin":origin,"Access-Control-Allow-Headers":"content-type,authorization,apikey","Access-Control-Allow-Methods":"POST,OPTIONS","Vary":"Origin","Cache-Control":"no-store"}});
@@ -26,7 +28,7 @@ async function synthModernOpenAI(openai:string,text:string,locale:string):Promis
      model:"gpt-audio-1.5",store:false,modalities:["text","audio"],
      audio:{voice:"cedar",format:"mp3"},
      messages:[
-      {role:"system",content:"Read the user's text aloud exactly as written in "+locale+". Use a warm, clear, adult masculine baritone. Do not translate, paraphrase, prepend, or add words. Output spoken audio only."},
+      {role:"system",content:"Read the user's text aloud exactly as written in "+locale+". Use "+JONAS_VOICE_STYLE+". Do not translate, paraphrase, prepend, or add words. Output spoken audio only."},
       {role:"user",content:text}
      ]
     })
@@ -43,7 +45,11 @@ async function synthModernOpenAI(openai:string,text:string,locale:string):Promis
       for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
       return {audio:bytes,provider:"openai-modern",mime:"audio/mpeg"};
      }
-    }else console.error("[jonas-speech] Modern voice rejected: missing audio or transcript mismatch");
+    }else {
+     // Only log the fixed public canary phrase; never log a real user's text.
+     if(text==="Hello from Jonas.")console.error("[jonas-speech] Public canary transcript",String(spoken?.transcript||"").slice(0,120));
+     console.error("[jonas-speech] Modern voice rejected",typeof spoken?.data==="string"?"transcript_mismatch_or_invalid_audio":"audio_missing");
+    }
    }else console.error("[jonas-speech] Modern OpenAI HTTP",response.status);
   }catch(error){console.error("[jonas-speech] Modern OpenAI unavailable",String(error).slice(0,80));}
  return null;
@@ -59,7 +65,7 @@ async function synth(text:string,locale:string,stream=false,allowElevenLabs=fals
     body:JSON.stringify({
      model:"gpt-4o-mini-tts",voice:"cedar",response_format:stream?"pcm":"mp3",speed:1,
      input:text,
-     instructions:"Speak ONLY the supplied text in its original language ("+locale+"). A warm, confident, distinctly masculine, mid-low baritone voice for Jonas, an adult entertainment concierge. Clear, naturally paced, articulate, not robotic. Never change the meaning, add speech or switch language."
+     instructions:"Speak ONLY the supplied text in its original language ("+locale+"). Use "+JONAS_VOICE_STYLE+". The voice represents Jonas, the adult entertainment concierge. Speak clearly and naturally, never robotically. Never change the meaning, add speech or switch language."
     })
    });
    if(resp.ok){
@@ -94,13 +100,14 @@ async function synth(text:string,locale:string,stream=false,allowElevenLabs=fals
  // MP3 is returned as buffered audio, including to clients that requested PCM.
  // Those clients already decode non-PCM responses using WebAudio.
  const elevenKey=Deno.env.get("ELEVENLABS_API_KEY")?.trim();
- const elevenVoice=Deno.env.get("ELEVENLABS_VOICE_ID")?.trim()||"JBFqnCBsd6RMkjVDRZzb";
+ // George is an established male premade voice; never accept an unverified custom/female override.
+ const elevenVoice="JBFqnCBsd6RMkjVDRZzb";
  if(elevenKey&&allowElevenLabs){
   try{
    const response=await fetch("https://api.elevenlabs.io/v1/text-to-speech/"+encodeURIComponent(elevenVoice)+"?output_format=mp3_44100_128",{
     method:"POST",signal:AbortSignal.timeout(9000),
     headers:{"xi-api-key":elevenKey,"Content-Type":"application/json"},
-    body:JSON.stringify({text,model_id:"eleven_flash_v2_5",voice_settings:{stability:0.55,similarity_boost:0.75,speed:0.95}})
+    body:JSON.stringify({text,model_id:"eleven_flash_v2_5",voice_settings:{stability:0.70,similarity_boost:0.75,speed:0.92}})
    });
    if(response.ok){
     const data=new Uint8Array(await response.arrayBuffer());
@@ -115,7 +122,7 @@ async function synth(text:string,locale:string,stream=false,allowElevenLabs=fals
     method:"POST",signal:AbortSignal.timeout(18000),
     headers:{"x-goog-api-key":google,"Content-Type":"application/json"},
     body:JSON.stringify({
-     contents:[{parts:[{text:"Speak verbatim in "+locale+" with a warm deep masculine voice. Do not add, omit or translate words.\\n"+text}]}],
+     contents:[{parts:[{text:"Speak verbatim in "+locale+" using "+JONAS_VOICE_STYLE+". Do not add, omit or translate words.\\n"+text}]}],
      generationConfig:{responseModalities:["AUDIO"],speechConfig:{voiceConfig:{prebuiltVoiceConfig:{voiceName:"Charon"}}}}
     })
    });

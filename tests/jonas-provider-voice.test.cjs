@@ -72,3 +72,19 @@ test('failed modern migration canary still falls back to working legacy Cedar',a
  assert.equal(s.calls[1].body.model,'gpt-4o-mini-tts');
  assert.equal(r.headers.get('X-Jonas-Voice'),'male-cedar');
 });
+
+test('all Jonas voice providers stay locked to calm adult male delivery',async()=>{
+ const s=server(),r=await s.request();
+ assert.equal(r.status,200);
+ assert.equal(s.calls[0].body.voice,'cedar');
+ assert.match(s.calls[0].body.instructions,/male mid-low baritone/);
+ assert.match(s.calls[0].body.instructions,/calm/);
+ const gemini=server(503),fallback=await gemini.request();
+ assert.equal(fallback.status,200);
+ assert.match(gemini.calls[1].body.contents[0].parts[0].text,/calm/);
+ assert.equal(gemini.calls[1].body.generationConfig.speechConfig.voiceConfig.prebuiltVoiceConfig.voiceName,'Charon');
+ const modern=server(503,503,200),modernResponse=await modern.request();
+ assert.equal(modernResponse.status,200);
+ assert.equal(modern.calls[2].body.audio.voice,'cedar');
+ assert.match(modern.calls[2].body.messages[0].content,/calm/);
+});
