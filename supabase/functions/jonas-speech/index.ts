@@ -28,7 +28,7 @@ async function synthModernOpenAI(openai:string,text:string,locale:string):Promis
      model:"gpt-audio-1.5",store:false,modalities:["text","audio"],
      audio:{voice:"cedar",format:"mp3"},
      messages:[
-      {role:"system",content:"Read the user's text aloud exactly as written in "+locale+". Use "+JONAS_VOICE_STYLE+. Do not translate, paraphrase, prepend, or add words. Output spoken audio only."},
+      {role:"system",content:"Read the user's text aloud exactly as written in "+locale+". Use "+JONAS_VOICE_STYLE+". Do not translate, paraphrase, prepend, or add words. Output spoken audio only."},
       {role:"user",content:text}
      ]
     })
@@ -65,7 +65,7 @@ async function synth(text:string,locale:string,stream=false,allowElevenLabs=fals
     body:JSON.stringify({
      model:"gpt-4o-mini-tts",voice:"cedar",response_format:stream?"pcm":"mp3",speed:1,
      input:text,
-     instructions:"Speak ONLY the supplied text in its original language ("+locale+"). Use "+JONAS_VOICE_STYLE+. The voice represents Jonas, the adult entertainment concierge. Speak clearly and naturally, never robotically. Never change the meaning, add speech or switch language."
+     instructions:"Speak ONLY the supplied text in its original language ("+locale+"). Use "+JONAS_VOICE_STYLE+". The voice represents Jonas, the adult entertainment concierge. Speak clearly and naturally, never robotically. Never change the meaning, add speech or switch language."
     })
    });
    if(resp.ok){
