@@ -105,6 +105,40 @@ async function synth(text:string,locale:string,stream=false,allowElevenLabs=fals
    } else console.error("[jonas-speech] Gemini TTS HTTP",response.status);
   }catch(error){console.error("[jonas-speech] Gemini TTS unavailable",String(error).slice(0,90));}
  }
+ // Last-resort compatible audio provider for the January 2027 Speech API shutdown.
+ // Do not change the normal Cedar route or the existing Gemini/ElevenLabs fallback.
+ // Chat Completions returns a complete MP3; stream-capable clients already handle
+ // buffered MP3 responses when a live PCM route is unavailable.
+ if(openai){
+  try{
+   const response=await fetch("https://api.openai.com/v1/chat/completions",{
+    method:"POST",signal:AbortSignal.timeout(18000),
+    headers:{"Authorization":"Bearer "+openai,"Content-Type":"application/json"},
+    body:JSON.stringify({
+     model:"gpt-audio-1.5",store:false,modalities:["text","audio"],
+     audio:{voice:"cedar",format:"mp3"},
+     messages:[
+      {role:"system",content:"Read the user's text aloud exactly as written in "+locale+". Use a warm, clear, adult masculine baritone. Do not translate, paraphrase, prepend, or add words. Output spoken audio only."},
+      {role:"user",content:text}
+     ]
+    })
+   });
+   if(response.ok){
+    const data=await response.json();
+    const spoken=data?.choices?.[0]?.message?.audio;
+    const normalized=(value:string)=>value.normalize("NFKC").toLocaleLowerCase().replace(/[\p{P}\p{S}\s]/gu,"");
+    if(typeof spoken?.transcript==="string"&&normalized(spoken.transcript)===normalized(text)&&
+       typeof spoken?.data==="string"&&spoken.data.length<5_400_000){
+     const raw=atob(spoken.data);
+     if(raw.length>100&&raw.length<4_000_000){
+      const bytes=new Uint8Array(raw.length);
+      for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+      return {audio:bytes,provider:"openai",mime:"audio/mpeg"};
+     }
+    }else console.error("[jonas-speech] Modern voice rejected: missing audio or transcript mismatch");
+   }else console.error("[jonas-speech] Modern OpenAI HTTP",response.status);
+  }catch(error){console.error("[jonas-speech] Modern OpenAI unavailable",String(error).slice(0,80));}
+ }
  // Never substitute an unverified voice provider; fail closed. 
  return null;
 }
