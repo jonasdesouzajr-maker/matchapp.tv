@@ -8,7 +8,8 @@ on:
   push:
     branches: [main]
     paths:
-      - '.github/workflows/unified-refresh.yml'
+      # Coordination-only changes use normal push validation/Pages; they do not
+      # regenerate content or compete with that same push's deployment.
       - 'tools/unified-refresh.cjs'
 
 permissions:
@@ -24,7 +25,8 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    # 40 minutes for preparation/evidence, 120 for serialized Pages, 20 for discovery.
+    timeout-minutes: 180
     env:
       # Catalog enrichment obtains the existing short-lived GitHub OIDC token.
       # Regional availability retains its existing server-side TMDB secrets.
@@ -126,17 +128,25 @@ jobs:
               return sha;
             }
             async function waitForExisting(workflow, key, requestedAt) {
-              evidence[key] = evidence[key] || {workflow, requestedAt, status: 'awaiting-existing-run'};
+              // Pages includes its owned smoke. Allow one 50-minute queued
+              // predecessor, this 50-minute job, and 20 minutes of startup margin.
+              const waitMinutes = {'pages-deploy.yml': 120, 'indexnow.yml': 20}[workflow];
+              if (!waitMinutes) throw new Error(`No bounded wait is defined for ${workflow}.`);
+              const deadline = Date.now() + waitMinutes * 60 * 1000;
+              evidence[key] = {...(evidence[key] || {workflow, requestedAt, status: 'awaiting-existing-run'}),
+                waitMinutes, deadlineAt: new Date(deadline).toISOString()};
               save();
-              const deadline = Date.now() + 20 * 60 * 1000;
               while (Date.now() < deadline) {
                 const runs = await github.paginate(github.rest.actions.listWorkflowRuns, {owner, repo, workflow_id: workflow, event: 'workflow_dispatch', created: `>=${requestedAt}`, per_page: 100});
                 const matches = runs.filter(run => run.head_sha === expectedSha && run.created_at >= requestedAt);
                 if (matches.length > 1) throw new Error(`Multiple ${workflow} runs match this request; stop rather than guess notification ownership.`);
                 const run = matches[0];
                 if (run) {
-                  evidence[key] = {...evidence[key], runId: run.id, url: run.html_url, status: run.status, conclusion: run.conclusion};
+                  if (!Number.isSafeInteger(run.id) || run.id < 1 || !Number.isSafeInteger(run.run_attempt) || run.run_attempt < 1) throw new Error(`Invalid ${workflow} run identity.`);
+                  const changed = evidence[key].runId !== run.id || evidence[key].status !== run.status || evidence[key].conclusion !== run.conclusion;
+                  evidence[key] = {...evidence[key], runId: run.id, runAttempt: run.run_attempt, url: run.html_url, status: run.status, conclusion: run.conclusion};
                   save();
+                  if (changed) core.info(`${workflow}: ${run.status}/${run.conclusion || 'pending'}; ${run.html_url}; deadline ${evidence[key].deadlineAt}`);
                   if (run.status === 'completed') {
                     if (run.conclusion !== 'success') throw new Error(`${workflow} did not succeed: ${run.conclusion}; ${run.html_url}`);
                     return;
@@ -144,7 +154,7 @@ jobs:
                 }
                 await sleep(10000);
               }
-              throw new Error(`${workflow} completion was not confirmed; its existing request must be reconciled before any retry.`);
+              throw new Error(`${workflow} completion was not confirmed within ${waitMinutes} minutes; last status ${evidence[key].status}; ${evidence[key].url || 'run not found'}. Its existing request must be reconciled before any retry.`);
             }
             async function dispatchAndConfirm(workflow, key) {
               // Actions timestamps have whole-second precision.
@@ -179,6 +189,12 @@ jobs:
                 // This coordinator never submits a second changed-content ping.
                 await waitForExisting('indexnow.yml', 'discovery', evidence.pages.requestedAt);
               }
+              evidence.browserOwner = evidence.pages ? 'pages-deploy.yml' : 'unified-refresh.yml';
+              core.setOutput('browser_required', !evidence.pages);
+              if (evidence.pages) {
+                core.setOutput('pages_run_id', evidence.pages.runId);
+                core.setOutput('pages_run_attempt', evidence.pages.runAttempt);
+              }
               evidence.status = 'success';
               evidence.completedAt = new Date().toISOString();
               save();
@@ -190,10 +206,111 @@ jobs:
               throw error;
             }
 
+      - name: Resolve proof from the successful Pages attempt
+        if: steps.delivery.outputs.pages_run_id != ''
+        id: pages_proof
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs = require('node:fs');
+            const {findProofArtifact} = require('./tools/unified-refresh-smoke-proof.cjs');
+            const delivery = JSON.parse(fs.readFileSync('artifacts/unified-refresh/delivery.json', 'utf8'));
+            const evidence = {expectedSha: delivery.expectedSha, owner: 'pages-deploy.yml',
+              pagesRunId: delivery.pages.runId, pagesRunAttempt: delivery.pages.runAttempt,
+              status: 'pending', startedAt: new Date().toISOString()};
+            const save = () => fs.writeFileSync('artifacts/unified-refresh/browser.json', JSON.stringify(evidence, null, 2) + '\n');
+            save();
+            try {
+              evidence.pagesArtifact = await findProofArtifact({github, ...context.repo,
+                runId: evidence.pagesRunId, headSha: evidence.expectedSha,
+                name: `MatchApp-release-smoke-delivery-${evidence.pagesRunAttempt}`});
+              save();
+              core.setOutput('artifact_id', evidence.pagesArtifact.id);
+            } catch (error) {
+              evidence.status = 'failed-or-unconfirmed'; evidence.error = error.message; save(); throw error;
+            }
+
+      - name: Read the exact Pages smoke reservation artifact
+        if: steps.delivery.outputs.pages_run_id != ''
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2, Node.js 24
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.delivery.outputs.pages_run_id }}
+          artifact-ids: ${{ steps.pages_proof.outputs.artifact_id }}
+          path: ${{ runner.temp }}/unified-pages-proof
+          digest-mismatch: error
+
+      - name: Verify Pages ownership and resolve its smoke evidence
+        if: steps.delivery.outputs.pages_run_id != ''
+        id: smoke_proof
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs = require('node:fs');
+            const {findProofArtifact, verifyOwnedSmoke} = require('./tools/unified-refresh-smoke-proof.cjs');
+            const file = 'artifacts/unified-refresh/browser.json';
+            const evidence = JSON.parse(fs.readFileSync(file, 'utf8'));
+            const save = () => fs.writeFileSync(file, JSON.stringify(evidence, null, 2) + '\n');
+            try {
+              const reservation = JSON.parse(fs.readFileSync(`${process.env.RUNNER_TEMP}/unified-pages-proof/delivery.json`, 'utf8'));
+              if (!Number.isSafeInteger(reservation.smokeRunId) || reservation.smokeRunId < 1) throw new Error('Pages did not record a valid smoke run ID.');
+              const {data: run} = await github.rest.actions.getWorkflowRun({...context.repo, run_id: reservation.smokeRunId});
+              Object.assign(evidence, verifyOwnedSmoke(reservation, run, evidence));
+              evidence.smokeArtifact = await findProofArtifact({github, ...context.repo,
+                runId: evidence.smokeRunId, name: 'MatchApp-live-browser-screenshots',
+                notBefore: evidence.smokeRunStartedAt});
+              save();
+              core.setOutput('run_id', evidence.smokeRunId);
+              core.setOutput('artifact_id', evidence.smokeArtifact.id);
+            } catch (error) {
+              evidence.status = 'failed-or-unconfirmed'; evidence.error = error.message; save(); throw error;
+            }
+
+      - name: Read the existing owned browser report and SHA markers
+        if: steps.delivery.outputs.pages_run_id != ''
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2, Node.js 24
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.smoke_proof.outputs.run_id }}
+          artifact-ids: ${{ steps.smoke_proof.outputs.artifact_id }}
+          path: ${{ runner.temp }}/unified-smoke-proof
+          digest-mismatch: error
+
+      - name: Verify exact production proof without another browser run
+        if: steps.delivery.outputs.pages_run_id != ''
+        shell: bash
+        run: |
+          set -euo pipefail
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const {verifySmokeReport} = require('./tools/unified-refresh-smoke-proof.cjs');
+          const {fetchDeploymentMarker} = require('./tools/deployment-marker.cjs');
+          const file = 'artifacts/unified-refresh/browser.json';
+          const evidence = JSON.parse(fs.readFileSync(file, 'utf8'));
+          const save = () => fs.writeFileSync(file, JSON.stringify(evidence, null, 2) + '\n');
+          const read = name => fs.readFileSync(`${process.env.RUNNER_TEMP}/unified-smoke-proof/${name}`, 'utf8');
+          (async () => {
+            try {
+              const proof = verifySmokeReport(evidence, {expected: read('expected-sha.txt'),
+                tested: read('tested-sha.txt'), after: read('after-sha.txt'), report: JSON.parse(read('report.json'))});
+              const liveSha = (await fetchDeploymentMarker('https://matchapp.tv')).trim();
+              if (liveSha !== evidence.expectedSha) throw new Error('Production advanced before owned smoke proof was confirmed.');
+              Object.assign(evidence, proof, {liveSha, completedAt: new Date().toISOString()});
+              save();
+              fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\nPages-owned production proof: ${evidence.checks} passed for exact SHA ${evidence.testedSha}; ${evidence.smokeUrl}. External-source warnings remain in the evidence.\n`);
+            } catch (error) {
+              evidence.status = 'failed-or-unconfirmed'; evidence.error = error.message; save();
+              console.error(error.message); process.exitCode = 1;
+            }
+          })();
+          NODE
+
       - name: Install the existing pinned live-browser runtime
+        if: steps.delivery.outputs.browser_required == 'true'
         run: npx playwright install --with-deps chromium
 
       - name: Verify the exact published revision in the real production browser
+        if: steps.delivery.outputs.browser_required == 'true'
         timeout-minutes: 24
         shell: bash
         run: |

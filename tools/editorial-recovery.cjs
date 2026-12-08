@@ -16,6 +16,7 @@ const MINUTE=60000;
 const SOURCES={
  'unified-refresh.yml':[
   'tools/unified-refresh.cjs','tools/editorial-recovery.cjs','tools/sync-catalog-media.js',
+  'tools/unified-refresh-smoke-proof.cjs','tools/release-smoke-dispatch.cjs',
   'tools/fetch-availability.js','tools/availability-evidence.cjs','tools/availability-page-policy.cjs',
   'tools/refresh-sports-discovery.js','tools/sports-partner-feed.js','tools/refresh-news-rss.js',
   'tools/refresh-music-videos.js','tools/billboard-music.js','tools/spotify-music-videos.js',
