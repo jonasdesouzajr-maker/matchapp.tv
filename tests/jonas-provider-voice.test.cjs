@@ -23,7 +23,7 @@ test('OpenAI always uses Cedar and refuses client voice overrides',async()=>{
  assert.equal(s.calls.length,1);assert.equal(s.calls[0].body.voice,'cedar');
  assert.match(s.calls[0].body.instructions,/pt-BR/);
  assert.equal(r.headers.get('X-Jonas-Voice'),'male-cedar');
- assert.equal(r.headers.get('Access-Control-Expose-Headers'),'X-Jonas-Voice');
+ assert.equal(r.headers.get('Access-Control-Expose-Headers'),'X-Jonas-Voice,X-Jonas-Voice-Backend');
 });
 test('Cedar receives distinct spoken locales for Traditional Chinese, Simplified Chinese and Korean',async()=>{
  for(const [lang,locale] of [['zh-TW','zh-TW'],['zh-HK','zh-TW'],['zh-Hant','zh-TW'],['zh-Hans-HK','zh-CN'],['ko-KR','ko-KR']]){
