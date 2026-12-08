@@ -15,8 +15,42 @@ async function fingerprint(value:string){
 }
 // Keep the existing buffered contract for older clients. New clients can play
 // Cedar's 24 kHz signed little-endian PCM as it arrives, before synthesis ends.
-async function synth(text:string,locale:string,stream=false,allowElevenLabs=false):Promise<{audio:Uint8Array|ReadableStream<Uint8Array>,provider:string,mime:string}|null>{
+// One bounded modern-voice request. The returned transcript must match the
+// supplied text before accepting generated audio.
+async function synthModernOpenAI(openai:string,text:string,locale:string):Promise<{audio:Uint8Array,provider:string,mime:string}|null>{
+  try{
+   const response=await fetch("https://api.openai.com/v1/chat/completions",{
+    method:"POST",signal:AbortSignal.timeout(18000),
+    headers:{"Authorization":"Bearer "+openai,"Content-Type":"application/json"},
+    body:JSON.stringify({
+     model:"gpt-audio-1.5",store:false,modalities:["text","audio"],
+     audio:{voice:"cedar",format:"mp3"},
+     messages:[
+      {role:"system",content:"Read the user's text aloud exactly as written in "+locale+". Use a warm, clear, adult masculine baritone. Do not translate, paraphrase, prepend, or add words. Output spoken audio only."},
+      {role:"user",content:text}
+     ]
+    })
+   });
+   if(response.ok){
+    const data=await response.json();
+    const spoken=data?.choices?.[0]?.message?.audio;
+    const normalized=(value:string)=>value.normalize("NFKC").toLocaleLowerCase().replace(/[\p{P}\p{S}\s]/gu,"");
+    if(typeof spoken?.transcript==="string"&&normalized(spoken.transcript)===normalized(text)&&
+       typeof spoken?.data==="string"&&spoken.data.length<5_400_000){
+     const raw=atob(spoken.data);
+     if(raw.length>100&&raw.length<4_000_000){
+      const bytes=new Uint8Array(raw.length);
+      for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+      return {audio:bytes,provider:"openai-modern",mime:"audio/mpeg"};
+     }
+    }else console.error("[jonas-speech] Modern voice rejected: missing audio or transcript mismatch");
+   }else console.error("[jonas-speech] Modern OpenAI HTTP",response.status);
+  }catch(error){console.error("[jonas-speech] Modern OpenAI unavailable",String(error).slice(0,80));}
+ return null;
+}
+async function synth(text:string,locale:string,stream=false,allowElevenLabs=false,preferModern=false):Promise<{audio:Uint8Array|ReadableStream<Uint8Array>,provider:string,mime:string}|null>{
  const openai=Deno.env.get("OPENAI_API_KEY")?.trim();
+ if(openai&&preferModern){const modern=await synthModernOpenAI(openai,text,locale);if(modern)return modern;}
  if(openai){
   try{
    const resp=await fetch("https://api.openai.com/v1/audio/speech",{
@@ -105,40 +139,8 @@ async function synth(text:string,locale:string,stream=false,allowElevenLabs=fals
    } else console.error("[jonas-speech] Gemini TTS HTTP",response.status);
   }catch(error){console.error("[jonas-speech] Gemini TTS unavailable",String(error).slice(0,90));}
  }
- // Last-resort compatible audio provider for the January 2027 Speech API shutdown.
- // Do not change the normal Cedar route or the existing Gemini/ElevenLabs fallback.
- // Chat Completions returns a complete MP3; stream-capable clients already handle
- // buffered MP3 responses when a live PCM route is unavailable.
- if(openai){
-  try{
-   const response=await fetch("https://api.openai.com/v1/chat/completions",{
-    method:"POST",signal:AbortSignal.timeout(18000),
-    headers:{"Authorization":"Bearer "+openai,"Content-Type":"application/json"},
-    body:JSON.stringify({
-     model:"gpt-audio-1.5",store:false,modalities:["text","audio"],
-     audio:{voice:"cedar",format:"mp3"},
-     messages:[
-      {role:"system",content:"Read the user's text aloud exactly as written in "+locale+". Use a warm, clear, adult masculine baritone. Do not translate, paraphrase, prepend, or add words. Output spoken audio only."},
-      {role:"user",content:text}
-     ]
-    })
-   });
-   if(response.ok){
-    const data=await response.json();
-    const spoken=data?.choices?.[0]?.message?.audio;
-    const normalized=(value:string)=>value.normalize("NFKC").toLocaleLowerCase().replace(/[\p{P}\p{S}\s]/gu,"");
-    if(typeof spoken?.transcript==="string"&&normalized(spoken.transcript)===normalized(text)&&
-       typeof spoken?.data==="string"&&spoken.data.length<5_400_000){
-     const raw=atob(spoken.data);
-     if(raw.length>100&&raw.length<4_000_000){
-      const bytes=new Uint8Array(raw.length);
-      for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
-      return {audio:bytes,provider:"openai",mime:"audio/mpeg"};
-     }
-    }else console.error("[jonas-speech] Modern voice rejected: missing audio or transcript mismatch");
-   }else console.error("[jonas-speech] Modern OpenAI HTTP",response.status);
-  }catch(error){console.error("[jonas-speech] Modern OpenAI unavailable",String(error).slice(0,80));}
- }
+ // Modern OpenAI is tried at the end when normal providers fail.
+ if(openai&&!preferModern){const modern=await synthModernOpenAI(openai,text,locale);if(modern)return modern;}
  // Never substitute an unverified voice provider; fail closed. 
  return null;
 }
@@ -166,7 +168,7 @@ Deno.serve(async(req:Request)=>{
  const bucket=await fingerprint(userId?"user:"+userId:"guest:"+trustedIp);
  const {data:allowed,error:limitError}=await admin.rpc("jonas_speech_reserve",{p_bucket:bucket,p_limit:userId?35:12,p_global_limit:700});
  if(limitError||allowed!==true)return result({error:"speech_limit_reached"},429,origin);
- const speech=await synth(text,localeMap[language],body?.stream===true,body?.voiceVersion===2);
+ const speech=await synth(text,localeMap[language],body?.stream===true,body?.voiceVersion===2,body?.voiceVersion===3);
  if(!speech)return result({error:"speech_provider_unavailable"},503,origin);
- return new Response(speech.audio,{status:200,headers:{...headers,"Content-Type":speech.mime,"X-Jonas-Voice":speech.provider==="openai"?"male-cedar":speech.provider==="elevenlabs"?"male-elevenlabs":"male-charon","Access-Control-Expose-Headers":"X-Jonas-Voice","Cache-Control":"private,no-store",...(speech.audio instanceof Uint8Array?{"Content-Length":String(speech.audio.length)}:{})}});
+ return new Response(speech.audio,{status:200,headers:{...headers,"Content-Type":speech.mime,"X-Jonas-Voice":(speech.provider==="openai"||speech.provider==="openai-modern")?"male-cedar":speech.provider==="elevenlabs"?"male-elevenlabs":"male-charon","X-Jonas-Voice-Backend":speech.provider,"Access-Control-Expose-Headers":"X-Jonas-Voice,X-Jonas-Voice-Backend","Cache-Control":"private,no-store",...(speech.audio instanceof Uint8Array?{"Content-Length":String(speech.audio.length)}:{})}});
 });
