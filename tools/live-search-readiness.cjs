@@ -14,7 +14,9 @@ async function auditLiveSearch(base='https://matchapp.tv',request=fetch,canonica
   // separately from the address used to fetch the candidate's actual files.
   for(let attempt=0;attempt<maxAttempts;attempt++){
    try{
-    const r=await request(origin+target.pathname+target.search,{signal:AbortSignal.timeout(12000),cache:'no-store'});
+    // Sitemap entries must return their own 200. Following a redirect here
+    // would hide a noncanonical URL behind its destination's successful 200.
+    const r=await request(origin+target.pathname+target.search,{signal:AbortSignal.timeout(12000),cache:'no-store',redirect:'manual'});
     if(r.status!==200)throw Error('HTTP '+r.status+' '+url);
     circuit.failures=0;return {text:await r.text(),robots:r.headers.get('x-robots-tag')||''};
    }catch(error){
