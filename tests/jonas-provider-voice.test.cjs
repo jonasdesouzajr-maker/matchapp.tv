@@ -16,14 +16,14 @@ function server(openStatus=200,geminiStatus=200,modernStatus=503){
    return new Response(JSON.stringify({candidates:[{content:{parts:[{inlineData:{data:btoa('a'.repeat(400))}}]}}]}),{status:geminiStatus});
   }});
  vm.runInContext(stripTypeScriptTypes(source.replace(/^import .*;\s*$/gm,'')),context);
- return {calls,request:(lang='pt-BR')=>handler(new Request('https://example.test',{method:'POST',headers:{Origin:'https://matchapp.tv','Content-Type':'application/json'},body:JSON.stringify({text:'Olá, sou o Jonas.',lang,voice:'female'})}))};
+ return {calls,request:(lang='pt-BR',voiceVersion=undefined)=>handler(new Request('https://example.test',{method:'POST',headers:{Origin:'https://matchapp.tv','Content-Type':'application/json'},body:JSON.stringify({text:'Olá, sou o Jonas.',lang,voice:'female',voiceVersion})}))};
 }
 test('OpenAI always uses Cedar and refuses client voice overrides',async()=>{
  const s=server(),r=await s.request();assert.equal(r.status,200);
  assert.equal(s.calls.length,1);assert.equal(s.calls[0].body.voice,'cedar');
  assert.match(s.calls[0].body.instructions,/pt-BR/);
  assert.equal(r.headers.get('X-Jonas-Voice'),'male-cedar');
- assert.equal(r.headers.get('Access-Control-Expose-Headers'),'X-Jonas-Voice');
+ assert.equal(r.headers.get('Access-Control-Expose-Headers'),'X-Jonas-Voice,X-Jonas-Voice-Backend');
 });
 test('Cedar receives distinct spoken locales for Traditional Chinese, Simplified Chinese and Korean',async()=>{
  for(const [lang,locale] of [['zh-TW','zh-TW'],['zh-HK','zh-TW'],['zh-Hant','zh-TW'],['zh-Hans-HK','zh-CN'],['ko-KR','ko-KR']]){
@@ -53,4 +53,22 @@ test('modern OpenAI fallback keeps Cedar voice and private, verbatim output afte
  assert.equal(modern.modalities[1],'audio');
  assert.equal(r.headers.get('X-Jonas-Voice'),'male-cedar');
  assert.equal(r.headers.get('Content-Type'),'audio/mpeg');
+});
+
+test('modern migration canary uses gpt-audio-1.5 first and retains Cedar identity',async()=>{
+ const s=server(200,200,200),r=await s.request('en',3);
+ assert.equal(r.status,200);
+ assert.equal(s.calls.length,1);
+ assert.equal(s.calls[0].body.model,'gpt-audio-1.5');
+ assert.equal(s.calls[0].body.audio.voice,'cedar');
+ assert.equal(s.calls[0].body.store,false);
+ assert.equal(r.headers.get('X-Jonas-Voice'),'male-cedar');
+ assert.equal(r.headers.get('X-Jonas-Voice-Backend'),'openai-modern');
+});
+test('failed modern migration canary still falls back to working legacy Cedar',async()=>{
+ const s=server(200,200,503),r=await s.request('en',3);
+ assert.equal(r.status,200);
+ assert.equal(s.calls.length,2);
+ assert.equal(s.calls[1].body.model,'gpt-4o-mini-tts');
+ assert.equal(r.headers.get('X-Jonas-Voice'),'male-cedar');
 });
