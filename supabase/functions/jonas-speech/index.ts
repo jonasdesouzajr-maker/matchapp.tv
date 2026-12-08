@@ -126,7 +126,7 @@ async function synth(text:string,locale:string,stream=false,allowElevenLabs=fals
    if(response.ok){
     const data=await response.json();
     const spoken=data?.choices?.[0]?.message?.audio;
-    const normalized=(value:string)=>value.normalize("NFKC").toLocaleLowerCase().replace(/[\\p{P}\\p{S}\\s]/gu,"");
+    const normalized=(value:string)=>value.normalize("NFKC").toLocaleLowerCase().replace(/[\p{P}\p{S}\s]/gu,"");
     if(typeof spoken?.transcript==="string"&&normalized(spoken.transcript)===normalized(text)&&
        typeof spoken?.data==="string"&&spoken.data.length<5_400_000){
      const raw=atob(spoken.data);
