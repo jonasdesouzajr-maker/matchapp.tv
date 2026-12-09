@@ -1,54 +1,22 @@
 {
-  "updated_at": "2026-12-07T16:01:55.786Z",
-  "source_policy": "GDELT Project DOC 2.0; directly linked canonical URLs, no article-body/image republication and no betting guides",
+  "updated_at": "2026-12-09T18:18:19.102Z",
+  "source_policy": "Authorized publisher RSS/Atom; directly linked canonical URLs, no article-body/image republication and no betting guides",
   "items": [
     {
-      "id": "f7abe9ce",
-      "title": "A great reward for him – F1 rivals applaud Isack Hadjar maiden pole position ahead of 2026 Formula 1 Abu Dhabi Grand Prix",
-      "url": "https://www.formula1.com/en/latest/article/a-great-reward-for-him-f1-rivals-applaud-hadjars-maiden-pole-position-in-abu-dhabi.ccK1Wciu5vL49ySMmoZu0",
-      "source": "Formula 1",
-      "source_domain": "formula1.com",
-      "source_home": "https://formula1.com",
+      "id": "630c1024",
+      "title": "How can Australia’s ageing Test team cope during cricket’s most gruelling schedule ever?",
+      "url": "https://theconversation.com/how-can-australias-ageing-test-team-cope-during-crickets-most-gruelling-schedule-ever-296684",
+      "source": "The Conversation",
+      "source_domain": "theconversation.com",
+      "source_home": "https://theconversation.com",
       "country": "GLOBAL",
       "category": "sports",
-      "sport": "Formula 1",
-      "event_type": "Formula 1",
-      "published_at": "2026-12-05T21:30:00.000Z",
-      "timestamp_kind": "discovered",
-      "image": null,
-      "discovery_source": "GDELT Project DOC 2.0"
-    },
-    {
-      "id": "0757dcc7",
-      "title": "He was on fire – Max Verstappen praises Red Bull team mate Isack Hadjar after maiden pole position ahead of 2026 Formula 1 Abu Dhabi Grand Prix",
-      "url": "https://www.formula1.com/en/latest/article/he-was-on-fire-verstappen-praises-hadjar-after-maiden-pole-position-ahead-of-abu-dhabi-grand-prix.2f9uYYg4ZtvvrFJuRzo7hu",
-      "source": "Formula 1",
-      "source_domain": "formula1.com",
-      "source_home": "https://formula1.com",
-      "country": "GLOBAL",
-      "category": "sports",
-      "sport": "Formula 1",
-      "event_type": "Formula 1",
-      "published_at": "2026-12-05T21:30:00.000Z",
-      "timestamp_kind": "discovered",
-      "image": null,
-      "discovery_source": "GDELT Project DOC 2.0"
-    },
-    {
-      "id": "9dce9629",
-      "title": "What To Watch For in the 2026 Abu Dhabi Grand Prix : Hadjar chasing his first win , track limits , and Red Bull vs McLaren",
-      "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-abu-dhabi-grand-prix.2vxmhQHVPoK8Y86OCqux4D",
-      "source": "Formula 1",
-      "source_domain": "formula1.com",
-      "source_home": "https://formula1.com",
-      "country": "GLOBAL",
-      "category": "sports",
-      "sport": "Formula 1",
-      "event_type": "Formula 1",
-      "published_at": "2026-12-05T21:30:00.000Z",
-      "timestamp_kind": "discovered",
-      "image": null,
-      "discovery_source": "GDELT Project DOC 2.0"
+      "sport": "Sports",
+      "event_type": "Sports",
+      "published_at": "2026-12-08T22:41:27.000Z",
+      "timestamp_kind": "published",
+      "discovery_source": "Authorized publisher RSS/Atom",
+      "image": null
     }
   ]
 }
