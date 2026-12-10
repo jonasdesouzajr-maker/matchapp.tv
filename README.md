@@ -1,4 +1,4 @@
-# 🍿 MatchApp Ai
+# 🍿 MatchApp Ai — matchapp.tv
 
 MatchApp is an AI entertainment concierge for finding movies, series, K-dramas, anime, novelas, micro-dramas, podcasts, music and other supported entertainment based on a user's explicit mood and criteria.
 
@@ -17,13 +17,13 @@ The production site is **https://matchapp.tv**. The legacy `matchapp.cc` domain 
 * **Match Together / Friends:** private collaborative matching flows for registered users.
 * **Authentication and entitlements:** Supabase Auth/Postgres enforce account state, quota and paid entitlements server-side for signed-in users.
 * **Payments:** Stripe checkout/webhook fulfillment only grants entitlements after verified payment confirmation.
-* **Monetization:** Google AdSense is limited to approved publisher surfaces and never gates authentication, pricing, account management or match results.
+* **Monetization:** Eligible browser pages use consent-aware Adsterra placements. See [the advertising contract](ADSENSE_LOCK.md) for publisher exclusions and the legacy AdSense anchors.
 
 ## 🛠️ Tech Stack
 
 * **Frontend:** Vanilla HTML, CSS and JavaScript.
 * **Backend/Auth:** Supabase (Postgres, Auth and Edge Functions).
-* **Hosting/CI:** GitHub + Pages deployment workflow for `matchapp.tv`.
+* **Production hosting:** GitHub Pages behind Cloudflare. The [Pages deployment workflow](.github/workflows/pages-deploy.yml) publishes and verifies production.
 * **Payments:** Stripe.
 * **Entertainment metadata:** TMDB and reviewed MatchApp catalog data.
 
@@ -38,9 +38,11 @@ The production site is **https://matchapp.tv**. The legacy `matchapp.cc` domain 
 
 ## 📱 Android
 
-The Android Studio project is under `android-studio/` and contains two separate WebView shells:
+The `android-studio/` project contains the website's legacy WebView shells:
 
 * `:app` → standard MatchApp experience.
 * `:kidsapp` → Kids-only experience.
 
-Both intentionally render the live production site rather than maintaining a duplicated native copy of the web UI.
+Both render the live production site. The current native Android and Android TV app is distributed through [Google Play](https://play.google.com/store/apps/details?id=com.jonas.papercup).
+
+The [MatchApp Ai companion](https://github.com/jonasdesouzajr-maker/matchapp-ai) is maintained in its own repository.
