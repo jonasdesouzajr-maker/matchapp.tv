@@ -2,6 +2,8 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const fs=require('node:fs'),path=require('node:path');
 const {JSDOM}=require('jsdom');
+const {homeEventOrder}=require('../tools/event-lifecycle');
+const verifiedEvents=require('../tools/global-events.json');
 const ROOT=path.join(__dirname,'..'),read=p=>fs.readFileSync(path.join(ROOT,p),'utf8');
 
 test('Home puts its one compact Bookworms matcher IMMEDIATELY below Find what to watch here, not Ask AI',()=>{
@@ -34,7 +36,14 @@ test('Home events use the existing auto-swipe viewport with accessible left/righ
  assert.ok(rail.classList.contains('global-event-grid'));
  assert.ok(rail.classList.contains('events-viewport'));
  assert.equal(home.querySelectorAll('#events-viewport').length,1);
- assert.ok(rail.querySelectorAll('article.global-event').length>=1);
+ const cards=[...rail.querySelectorAll('article.global-event')];
+ assert.equal(home.querySelector('.ge-sum-count')?.textContent,String(cards.length));
+ const renderedSlugs=new Set(cards.map(card=>card.dataset.eventSlug));
+ // A committed page can still contain a card that expired since the last refresh.
+ // Every currently eligible event must appear, and there may be none.
+ for(const event of homeEventOrder(verifiedEvents)){
+  assert.ok(renderedSlugs.has(event.slug),`Missing eligible Home event: ${event.slug}`);
+ }
  const prev=home.querySelector('button.events-prev'),next=home.querySelector('button.events-next');
  assert.equal(prev?.getAttribute('data-rail-dir'),'-1');
  assert.equal(next?.getAttribute('data-rail-dir'),'1');
