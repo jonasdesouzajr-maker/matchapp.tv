@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-09T18:18:19.102Z",
+  "updated_at": "2026-12-11T21:17:51.645Z",
   "source_policy": "Authorized publisher RSS/Atom; directly linked canonical URLs, no article-body/image republication and no betting guides",
   "items": [
+    {
+      "id": "f21416d8",
+      "title": "All Blacks score a record sponsorship – but can NZ Rugby sustain its domestic game?",
+      "url": "https://theconversation.com/all-blacks-score-a-record-sponsorship-but-can-nz-rugby-sustain-its-domestic-game-298488",
+      "source": "The Conversation",
+      "source_domain": "theconversation.com",
+      "source_home": "https://theconversation.com",
+      "country": "GLOBAL",
+      "category": "sports",
+      "sport": "Sports",
+      "event_type": "Sports",
+      "published_at": "2026-12-10T22:03:16.000Z",
+      "timestamp_kind": "published",
+      "discovery_source": "Authorized publisher RSS/Atom",
+      "image": null
+    },
     {
       "id": "630c1024",
       "title": "How can Australia’s ageing Test team cope during cricket’s most gruelling schedule ever?",
