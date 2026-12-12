@@ -110,9 +110,9 @@ test('source transport fallback is constrained to approved canonical sources wit
  assert.match(f,/collectLicensedPartnerLinks/);
  assert.match(p,/GAMBLING/);
  assert.match(p,/image:null/);
- assert.ok(news.split("'").includes('theconversation.com'));
+ assert.ok(news.split("'").some(host=>host==='theconversation.com'));
  assert.equal(news.toLowerCase().indexOf('sportbusy.com'),-1);
- assert.ok(home.split("'").includes('theconversation.com'));
+ assert.ok(home.split("'").some(host=>host==='theconversation.com'));
  assert.equal(home.toLowerCase().indexOf('sportbusy.com'),-1);
  assert.match(news,/timestamp_kind/);
 });

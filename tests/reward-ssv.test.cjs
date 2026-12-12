@@ -55,7 +55,10 @@ test('even correctly signed callbacks cannot change the configured unit, amount,
 test('duplicate, encoded-name, missing and malformed parameters are rejected before key lookup',async()=>{
  const missing=values();
  delete missing.custom_data;
- const bad=[raw()+'&reward_amount=3',raw()+'&%72eward_amount=3',raw(missing),raw().replace('Match%20Tokens','Match%2ZTokens'),raw().replace('Match%20Tokens','%C0%AF'),raw()+'&custom_data=x'];
+ const withRawReward=encoded=>raw().split('&').map(pair=>
+  pair.startsWith('reward_item=')?'reward_item='+encoded:pair
+ ).join('&');
+ const bad=[raw()+'&reward_amount=3',raw()+'&%72eward_amount=3',raw(missing),withRawReward('Match%2ZTokens'),withRawReward('%C0%AF'),raw()+'&custom_data=x'];
  for(const input of bad)await assert.rejects(verify(signed(input)),m.RewardVerificationError);
 });
 test('signature and key ID must be the final two parameters with no fragment or duplicate signature',async()=>{

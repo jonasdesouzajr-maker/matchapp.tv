@@ -129,7 +129,7 @@ async function oidcToken(){
 }
 function summaryMarkdown(catalog,result){
   // Only numeric counters from the API belong in a GitHub Markdown summary.
-  const count=value=>Number.isSafeInteger(value)&&value>=0?value:'n/a';
+  const count=value=>Number.isSafeInteger(value)&&value>=0?Math.trunc(value).toString(10):'n/a';
   return `## MatchApp catalog media refresh\n\n- Input titles: ${catalog.length}\n- Catalog attempted: ${count(result.catalog_attempted)}\n- Catalog resolved: ${count(result.catalog_resolved)}\n- Trending resolved: ${count(result.trending_resolved)}\n- Rows upserted: ${count(result.upserted)}\n- Duration: ${count(result.duration_ms)} ms\n`;
 }
 async function main(){

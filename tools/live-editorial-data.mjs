@@ -9,9 +9,15 @@ const CONFIG_FILES=['ai-check.html','reset.html','billing-check.html'];
 function readPublicConfig(){
   for(const rel of CONFIG_FILES){
     const file=path.join(ROOT,rel);
-    if(!fs.existsSync(file))continue;
-    const src=fs.readFileSync(file,'utf8');
-    const key=publicClient.publicKey(src);
+    let fd,key;
+    try {
+      fd=fs.openSync(file,fs.constants.O_RDONLY|(fs.constants.O_NOFOLLOW||0));
+      const stat=fs.fstatSync(fd);
+      if(!stat.isFile()||stat.nlink!==1||stat.size>1024*1024)continue;
+      key=publicClient.publicKey(fs.readFileSync(fd,'utf8'));
+    } catch (error) {
+      if(error.code!=='ENOENT')throw error;
+    } finally { if(fd!==undefined)fs.closeSync(fd); }
     if(key)return {url:publicClient.origin,key};
   }
   throw new Error('Public Supabase client config not found in the existing browser config files.');
@@ -60,7 +66,11 @@ export async function fetchLiveTrending(limit=20){
   endpoint.searchParams.set('select',fields);
   endpoint.searchParams.set('order','trending_rank.asc');
   endpoint.searchParams.set('limit',String(Math.max(8,Math.min(40,limit))));
-  const res=await fetch(endpoint,{redirect:'error',signal:AbortSignal.timeout(30000),headers:{apikey:key,authorization:`Bearer ${key}`,accept:'application/json'}});
+  if(endpoint.origin!==publicClient.origin)throw new Error('Unexpected catalog origin');
+  const headers=new Headers({accept:'application/json'});
+  headers.set('apikey',key);
+  headers.set('authorization','Bearer '+key);
+  const res=await fetch(endpoint,{redirect:'error',signal:AbortSignal.timeout(30000),headers});
   if(!res.ok)throw new Error(`Supabase trending fetch failed: HTTP ${res.status}`);
   const raw=await res.json();
   const rows=(Array.isArray(raw)?raw:[]).filter(row=>

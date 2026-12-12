@@ -15,6 +15,8 @@ test('publisher preserves exact output bytes and rejects unexpected paths, types
   const content = JSON.stringify({titles: {'Café': {tmdbId: 1}}}, null, 2);
   publish(root, file, content);
   assert.throws(() => publish(root, file, '{'));
+  assert.throws(() => publish(root, file, '{"titles":{"Movie":{"tmdbId":"unverified"}}}'));
+  assert.throws(() => publish(root, file, '{"titles":{"Movie":{"tmdbId":42,"regions":{"BR":{"link":"https://example.org/?locale=BR"}}}}}'));
   assert.throws(() => publish(root, file, '[]'));
   assert.throws(() => publish(root, 'data/extra.json', content));
   assert.throws(() => publish(root, 'assets/music-videos/abcdefghijk.jpg', Buffer.alloc(4000)));

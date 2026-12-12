@@ -101,8 +101,17 @@ async function main(){
    const asset=readLocalAsset(checkout,new URL(event.request.url).pathname,publicAssets);
    if(!asset)return await rpc('Fetch.continueRequest',{requestId:id});
    const {relative,type,body}=asset;
-   await rpc('Fetch.fulfillRequest',{requestId:id,responseCode:200,responseHeaders:[{name:'Content-Type',value:type},{name:'Cache-Control',value:'no-store'},{name:'X-Content-Type-Options',value:'nosniff'}],body:body.toString('base64')});
-   served.set(relative,{path:relative,bytes:body.length,sha256:crypto.createHash('sha256').update(body).digest('hex')});
+   if(!Buffer.isBuffer(body)||!Object.values(mime).includes(type))throw Error('Invalid public artifact');
+   const digest=crypto.createHash('sha256').update(body).digest();
+   const headers=[
+    {name:'Content-Type',value:type},
+    {name:'Cache-Control',value:'no-store'},
+    {name:'X-Content-Type-Options',value:'nosniff'},
+    {name:'Content-Length',value:String(body.length)},
+    {name:'Content-Digest',value:'sha-256=:'+digest.toString('base64')+':'}
+   ];
+   await rpc('Fetch.fulfillRequest',{requestId:id,responseCode:200,responseHeaders:headers,body:body.toString('base64')});
+   served.set(relative,{path:relative,bytes:body.length,sha256:digest.toString('hex')});
    fs.writeFileSync(path.join(out,'webview-overlay-served.json'),JSON.stringify({scope:'Isolated QA WebView; local checkout overlay, not production deployment',resources:[...served.values()]},null,2));
   }catch(error){await rpc('Fetch.continueRequest',{requestId:id}).catch(()=>{});}
  }
