@@ -50,5 +50,5 @@ test('public shell and optional React adapter do not display stored OMDb scores 
   assert.doesNotMatch(html+react,/OMDB_API_KEY|Critical ratings from OMDb/);
   assert.doesNotMatch(react,/functions\.invoke|ratings\.(imdb|metacritic|rottenTomatoes)/);
   assert.match(react,/ratings: null/);
-  assert.match(react,/https:\/\/www\.imdb\.com\/title\//);
+  assert.ok(react.includes("'https://www.imdb.com/title/' + imdbId"));
 });

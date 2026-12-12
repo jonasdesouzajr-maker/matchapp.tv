@@ -413,12 +413,17 @@
             const labelText = fieldLabel(label);
             label.style.display = 'none';
 
-            const icon = FIELD_ICONS[sel.id] || '•';
-            toggleBtn.innerHTML =
-                '<span class="crit-toggle-icon" aria-hidden="true">' + icon + '</span>' +
-                '<span class="crit-toggle-label">' + labelText + '</span>' +
-                '<span class="crit-toggle-summary"></span>' +
-                '<span class="crit-toggle-chevron" aria-hidden="true">⌄</span>';
+            function addTogglePart(className, text, decorative = false) {
+                const part = document.createElement('span');
+                part.className = className;
+                part.textContent = text;
+                if (decorative) part.setAttribute('aria-hidden', 'true');
+                toggleBtn.appendChild(part);
+            }
+            addTogglePart('crit-toggle-icon', FIELD_ICONS[sel.id] || '•', true);
+            addTogglePart('crit-toggle-label', labelText);
+            addTogglePart('crit-toggle-summary', '');
+            addTogglePart('crit-toggle-chevron', '⌄', true);
 
             wrap.insertBefore(toggleBtn, label);
             wrap.classList.add('crit-collapsible');

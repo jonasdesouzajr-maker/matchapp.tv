@@ -10,7 +10,14 @@ const server=http.createServer((req,res)=>{
   res.writeHead(200,{'Content-Type':'audio/pcm;rate=24000','X-Jonas-Voice':'male-cedar'});
   res.write(pcm.subarray(0,48000));setTimeout(()=>res.end(pcm.subarray(48000)),700);return;
  }
- try{let f=path.resolve(root,'.'+route);if(!f.startsWith(root+path.sep)&&f!==root)throw Error();if(fs.statSync(f).isDirectory())f=path.join(f,'index.html');res.setHeader('Content-Type',types[path.extname(f)]||'application/octet-stream');res.end(fs.readFileSync(f))}catch{res.writeHead(404).end()}
+ try {
+  const f=path.resolve(root,'.'+route,route.endsWith('/')?'index.html':'');
+  if(!f.startsWith(root+path.sep)) throw Error();
+  const bytes=require('./publication-files.cjs').readOptional(f,null);
+  if(bytes===undefined) throw Error();
+  res.setHeader('Content-Type',types[path.extname(f)]||'application/octet-stream');
+  res.end(bytes);
+ } catch { res.writeHead(404).end(); }
 });
 (async()=>{
  await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;

@@ -121,10 +121,16 @@
 
   async function renderEventQuery(){
     if(window.__MATCHAPP_EVENT_RENDERED)return;const raw=new URLSearchParams(location.search).get('event');if(!raw)return;
-    let path='';try{const u=new URL(raw,location.origin);if(u.origin===location.origin&&u.pathname.startsWith('/events/'))path=u.pathname;}catch(_){}
-    if(!path)return;
+    let path;
+    try {
+      const u = new URL(raw, location.origin);
+      if (u.origin !== location.origin || u.username || u.password) return;
+      const match = /^\/events\/([A-Za-z0-9_-]+)(?:\/(?:index\.html)?)?$/.exec(u.pathname);
+      if (!match) return;
+      path = '/events/' + encodeURIComponent(match[1]) + '/';
+    } catch (_) { return; }
     try{
-      const res=await fetch(path,{credentials:'same-origin'});if(!res.ok)throw new Error('event');
+      const res=await fetch(path,{mode:'same-origin',credentials:'same-origin',redirect:'error'});if(!res.ok)throw new Error('event');
       const doc=new DOMParser().parseFromString(await res.text(),'text/html');
       const hero=doc.querySelector('.event-detail-hero'),title=doc.querySelector('h1')?.textContent?.trim()||'Event';
       const image=hero?.querySelector('img')?.getAttribute('src')||'';

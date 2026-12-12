@@ -149,6 +149,8 @@ function providersFromResponse(data, checkedAt) {
         const pack = { checkedAt, status: 'not_reported' };
         for (const [source,target] of [['flatrate','stream'],['rent','rent'],['buy','buy'],['free','free'],['ads','ads']]) {
             const values = Array.isArray(r[source]) ? [...new Set(r[source].map(p=>p?.provider_name).filter(n=>typeof n==='string'&&n.trim()))] : [];
+            if (values.length>300 || values.some(n=>n.length>256 || /[\u0000-\u001f\u007f<>]/.test(n)))
+                throw Error('Unexpected provider label');
             if(values.length) { pack[target]=values; pack.status='available'; }
         }
         if (typeof r.link==='string') pack.link=r.link;
@@ -169,7 +171,10 @@ function partitionProviderObservations(providers) {
     for(const [code,raw] of Object.entries(providers||{})) {
         if(!REGIONS.includes(code)||!raw||typeof raw!=='object')throw new Error('Invalid provider observation');
         const record=structuredClone(raw),link=httpsUrl(record.link);
-        const regional=link&&new URL(link).searchParams.get('locale')===code;
+        const url=link && new URL(link);
+        const regional=url && link.length<=2048 && url.origin==='https://www.themoviedb.org' &&
+            /^\/(?:movie|tv)\/\d+(?:-[^/]+)?\/watch\/?$/.test(url.pathname) &&
+            url.searchParams.get('locale')===code;
         const hasOffers=['stream','rent','buy','free','ads'].some(k=>Array.isArray(record[k])&&record[k].length);
         if(regional) { regions[code]=record; continue; }
         if(hasOffers||record.status!=='not_reported')throw new Error('Provider options require their original region-qualified source link');
@@ -247,8 +252,8 @@ async function main() {
 
     if (!sourceChecks) throw new Error('No provider responses were confirmed; the existing availability file has been preserved.');
     fs.mkdirSync(path.join(ROOT, 'data'), { recursive: true });
-    fs.writeFileSync(
-        path.join(ROOT, 'data', 'availability.json'),
+    const {publish} = require('./checked-publication.cjs');
+    publish(ROOT, 'data/availability.json',
         JSON.stringify({ schemaVersion: 2, generated: new Date().toISOString(), source: 'TMDB / JustWatch', titles: availability }, null, 2)
     );
 

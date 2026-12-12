@@ -1,6 +1,7 @@
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
+const {readOptional, publish} = require('./publication-files.cjs');
 const { JSDOM } = require('jsdom');
 const root = path.resolve(__dirname, '..');
 const site = 'https://matchapp.tv';
@@ -69,10 +70,10 @@ function refreshPublicFiles(scopes) {
   for (const file of publicFiles.keys()) {
     if (scopes && !scopes.some(scope=>file===scope || scope.endsWith('/') && file.startsWith(scope))) continue;
     const full = path.join(root,file);
-    if (!fs.existsSync(full)) continue; // A source may retire a page before its sitemap is rebuilt.
-    const original = fs.readFileSync(full,'utf8');
+    const original = readOptional(full);
+    if (original === undefined) continue; // Pages can retire before a sitemap rebuild.
     const html = publicHeadForHtml(original,file);
-    if (html !== original) {fs.writeFileSync(full,html); changed++;}
+    if (html !== original) { publish(full, html); changed++; }
   }
   return changed;
 }

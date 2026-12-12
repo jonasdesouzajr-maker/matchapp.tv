@@ -181,8 +181,10 @@ async function runDiagnostic() {
     try {
         const res = await fetch('/pricing.js?cachebust=&amp;premium=20261020-2&amp;dialogs=20261020-1' + Date.now());
         const txt = await res.text();
-        const found = [...txt.matchAll(/https:\/\/buy\.stripe\.com\/[A-Za-z0-9]+/g)];
-        const unique = [...new Set(found.map(m => m[0]))];
+        const found = [...txt.matchAll(/^[ \t]*\w+[ \t]*:[ \t]*(['"])([^'"\r\n]+)\1,?[ \t]*$/gm)]
+            .map(match => match[2])
+            .filter(url => /^https:\/\/buy\.stripe\.com\/[A-Za-z0-9]+$/.test(url));
+        const unique = [...new Set(found)];
         raw.paymentLinks = {};
         unique.forEach((url, i) => {
             raw.paymentLinks['link_' + i] = url;

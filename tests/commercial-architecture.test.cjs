@@ -20,8 +20,8 @@ test('commercial tiers are finite and use one 3-5-10-50 included-action model',(
   assert.match(pricing,/50[^\n]*included AI actions/i);
   assert.doesNotMatch(pricing,/5×\s*VIP|5x\s*VIP|team seats|for every seat/i);
 
-  const vip=[...locale.matchAll(/'pricing\.vipm\.f1':\s*'((?:\\.|[^'])*)'/g)].map(m=>m[1]);
-  const biz=[...locale.matchAll(/'pricing\.biz\.f1':\s*'((?:\\.|[^'])*)'/g)].map(m=>m[1]);
+  const vip=[...locale.matchAll(/'pricing\.vipm\.f1':\s*'((?:\\.|[^'\\])*)'/g)].map(m=>m[1]);
+  const biz=[...locale.matchAll(/'pricing\.biz\.f1':\s*'((?:\\.|[^'\\])*)'/g)].map(m=>m[1]);
   assert.equal(vip.length,14);
   assert.equal(biz.length,14);
   assert(vip.every(v=>/10/.test(v)));

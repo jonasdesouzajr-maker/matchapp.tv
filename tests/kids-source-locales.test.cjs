@@ -11,7 +11,8 @@ test('all fourteen family-discovery languages have complete authored controls, w
  }
 });
 test('real family-discovery handlers repaint every language, preserve controls and display only verified metadata',async()=>{
- const d=new JSDOM(read('kids/index.html').replace(/<script\b[\s\S]*?<\/script>/g,''),{url:'https://matchapp.tv/kids/',runScripts:'outside-only'}),w=d.window;
+ const d=new JSDOM(read('kids/index.html'),{url:'https://matchapp.tv/kids/',runScripts:'outside-only'}),w=d.window;
+ w.document.querySelectorAll('script').forEach(script=>script.remove());
  try{
   w.MatchAppKidsAgePolicy=require('../kids/age-rating-policy.js');
   const identity={tmdbId:123,kind:'movie',title:'Gentle Forest',originalTitle:'Gentle Forest',year:'2021',adult:false};

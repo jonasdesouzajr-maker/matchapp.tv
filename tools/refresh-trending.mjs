@@ -1,11 +1,13 @@
+import {fileURLToPath} from 'node:url';
 import fs from 'node:fs';
+import publication from './checked-publication.cjs';
 import billboardMusic from './billboard-music.js';
 import spotifyMusic from './spotify-music-videos.js';
 import path from 'node:path';
 import {cinemaAssets} from './finalize-brand.js';
 import {fetchLiveTrending,primaryPlatform,platformNames,countryName} from './live-editorial-data.mjs';
 
-const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');
+const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const uniq=a=>[...new Set(a.filter(Boolean))];
 const isoDay=d=>new Date(d).toISOString().slice(0,10);
@@ -117,6 +119,13 @@ async function main(){
   const music=readMusicVideos();
   const titles=interleave(live,music);
   if(titles.filter(x=>x.kind!=='music-video').length<12)throw new Error('Not enough verified live movie/TV titles to publish Top Titles.');
+  for(const t of titles){
+    const video=t.kind==='music-video';
+    const validImage=video ? /^\/assets\/music-videos\/[\w-]{11}\.jpg$/.test(t.poster)
+      : /^https:\/\/image\.tmdb\.org\/t\/p\/(?:w\d+|original)\/[\w.-]+\.(?:jpeg|jpg|png|webp)$/i.test(t.poster);
+    if(!validImage||typeof t.title!=='string'||!t.title.trim()||t.title.length>1024||typeof t.description!=='string'||t.description.length>65536)
+      throw new Error('Unexpected trending card data. Keeping previous page.');
+  }
 
   const updated=new Date().toISOString();
   const data={
@@ -157,7 +166,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M7J3NNBN" height="0" width="0" style="display:none;visibility:hidden" title="Analytics"></iframe></noscript>
 <header><a href="/" aria-label="MatchApp Ai home">MatchApp Ai</a></header><main><h1>Latest titles trending right now</h1><p class="intro">${esc(data.sourceNote)} Updated ${esc(isoDay(updated))}. Rankings are discovery signals, not endorsements; streaming availability changes by region.</p><p class="intro" data-caine-guide-link><a href="/guides/michael-caine-christopher-nolan-movies/">Michael Caine’s Nolan movies: where to start</a> · <a lang="pt-BR" href="/guides/filmes-michael-caine-christopher-nolan/">Filmes de Michael Caine com Christopher Nolan</a></p><p class="intro" data-november-guide-link><a href="/guides/thanksgiving-streaming-trends-2026/">November 25 guide: Thanksgiving episodes, cinema and streaming deals</a> · <a lang="pt-BR" href="/guides/filmes-series-em-alta-novembro-2026/">Filmes e séries em alta no Brasil</a></p><p class="intro" data-october-guide-link><a href="/guides/streaming-music-books-october-2026/#october-30-book-screen"><span data-october-copy="bookLink">October 30 guide: books, screen adaptations and slow-burn romance</span></a></p>${yearInSearchSpotlight}<section class="grid">${cards}</section>${bookSpotlight}${billboardMusic.renderBillboard(musicInventory.billboard,musicInventory.items,{fold:false})}${spotifyMusic.renderSpotify(musicInventory.spotifyVideos)}<p><a href="/#trending-rail">Browse Top Titles on the MatchApp Ai home page</a> · <a href="/discover.html">Ask MatchApp Ai what fits your mood</a></p></main><footer><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/cookies.html">Cookies</a></footer></body></html>`,'trending/this-week/index.html');
   fs.mkdirSync(path.join(ROOT,'trending/this-week'),{recursive:true});
-  fs.writeFileSync(path.join(ROOT,'trending/this-week/index.html'),html);
+  publication.publish(ROOT,'trending/this-week/index.html',html);
   console.log(JSON.stringify({ok:true,updated,titles:titles.length,movieTv:live.length,musicVideos:music.length,top:titles.slice(0,5).map(x=>x.title)}));
 }
 main().catch(err=>{console.error('[refresh-trending] '+(err?.stack||err));process.exitCode=1;});

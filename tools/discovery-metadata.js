@@ -8,6 +8,7 @@
  // charts. These are relevant discovery intents, not keyword-volume guarantees.
 const fs = require('node:fs');
 const path = require('node:path');
+const {readOptional, publish} = require('./publication-files.cjs');
 const ROOT = path.join(__dirname, '..');
 const pages = {};
 function page(file, title, description, keywords) {
@@ -158,10 +159,10 @@ function applyFiles(prefix) {
   for (const file of Object.keys(pages)) {
     if (prefix && !file.startsWith(prefix)) continue;
     const full = path.join(ROOT, file);
-    if (!fs.existsSync(full)) continue;
-    const original = fs.readFileSync(full, 'utf8');
+    const original = readOptional(full);
+    if (original === undefined) continue;
     const result = enrichMetadata(original, file);
-    if (original !== result) { fs.writeFileSync(full, result); count++; }
+    if (original !== result) { publish(full, result); count++; }
   }
   return count;
 }

@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'..'),html=fs.readFileSync(path.join(root,'jon
 test('Jonas page has original, specific search metadata and one canonical',()=>{
  assert.match(html,/<title>Jonas AI:/);assert.match(html,/content="index,follow,max-image-preview:large"/);
  assert.equal((html.match(/rel="canonical"/g)||[]).length,1);
- assert.ok(html.includes('https://matchapp.tv/jonas/'));assert.ok(html.includes('/jonas/og-jonas.jpg'));
+ assert.ok(html.includes('rel="canonical" href="https://matchapp.tv/jonas/"'));assert.ok(html.includes('/jonas/og-jonas.jpg'));
  assert.ok(fs.statSync(asset).size>30000);
 });
 test('structured data describes supported features with no fabricated reviews',()=>{

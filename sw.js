@@ -59,5 +59,6 @@ self.addEventListener('notificationclick', (event) => {
 });
 
 self.addEventListener('message', (event) => {
+    if (event.origin !== self.location.origin) return;
     if (event.data && event.data.type === 'SKIP_WAITING') self.skipWaiting();
 });

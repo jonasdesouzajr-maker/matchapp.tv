@@ -29,6 +29,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const {readOptional, publish} = require('./publication-files.cjs');
 
 const ROOT = path.join(__dirname, '..');
 const MIN_TITLES = 8;
@@ -431,8 +432,8 @@ function main() {
         const dir = path.join(ROOT, f.kind, slug(f.key));
         const file = path.join(dir, 'index.html');
         fs.mkdirSync(dir, { recursive: true });
-        const previous = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
-        fs.writeFileSync(file, retainLongtail(previous, buildPage({ ...f, items, related })), 'utf8');
+        const previous = readOptional(file) ?? '';
+        publish(file, retainLongtail(previous, buildPage({ ...f, items, related })));
         urls.push(`${SITE}/${f.kind}/${slug(f.key)}/`);
         written++;
     });

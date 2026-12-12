@@ -1,5 +1,6 @@
 import { createClient } from "npm:@supabase/supabase-js@2.105.0";
 import { Resend } from "npm:resend@6.32.0";
+import { parseFragment } from "npm:parse5@7.3.0";
 
 const SUPABASE_URL=Deno.env.get("SUPABASE_URL")??"";
 const SERVICE_KEY=Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")??"";
@@ -49,13 +50,20 @@ const SUPPORT_SCHEMA={
 };
 
 function clamp(v:unknown,n:number){return String(v??"").trim().slice(0,n)}
+// Extract plain text once. The parser decodes entities without executing mail content.
 function stripHtml(html:string){
-  return html.replace(/<style[\s\S]*?<\/style>/gi," ")
-    .replace(/<script[\s\S]*?<\/script>/gi," ")
-    .replace(/<br\s*\/?>/gi,"\n").replace(/<\/p>/gi,"\n")
-    .replace(/<[^>]+>/g," ").replace(/&nbsp;/g," ")
-    .replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">")
-    .replace(/[ \t]+/g," ").replace(/\n{3,}/g,"\n\n").trim();
+  const parts:string[]=[];
+  const ignored=new Set(["script","style","template","noscript","head","iframe","svg"]);
+  const stack=[...parseFragment(html.slice(0,500000)).childNodes].reverse();
+  while(stack.length){
+    const node=stack.pop()!;
+    if("tagName" in node){
+      if(ignored.has(node.tagName))continue;
+      if(["p","br","div","li","tr"].includes(node.tagName))parts.push("\n");
+      for(let i=node.childNodes.length-1;i>=0;i--)stack.push(node.childNodes[i]);
+    }else if("value" in node && node.nodeName==="#text")parts.push(node.value);
+  }
+  return parts.join("").replace(/[ \t\u00a0]+/g," ").replace(/\n{3,}/g,"\n\n").trim();
 }
 function extractEmail(v:string){
   const m=v.match(/<([^<>\s]+@[^<>\s]+)>/);

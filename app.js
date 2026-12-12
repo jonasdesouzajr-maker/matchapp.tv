@@ -1035,7 +1035,7 @@ async function getRichMetadata(title, categoryHint, hints) {
 // attached, so when a catalog entry declares what it actually is, we can pick
 // the right one instead of trusting whichever happened to rank first.
 // ----------------------------------------------------
-const SHOW_META_CACHE = {};
+const SHOW_META_CACHE = new Map();
 
 function scoreCandidate(show, hints) {
     let score = 0;
@@ -1068,7 +1068,8 @@ function scoreCandidate(show, hints) {
 }
 
 function stripTags(html) {
-    return String(html || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+    // A summary is plain text. Ignore tags and residual markup from broken feeds.
+    return String(html || '').replace(/<[^<>]*>/g, ' ').replace(/[<>]/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
 /**
@@ -1078,7 +1079,7 @@ function stripTags(html) {
 async function fetchTitleMeta(title, hints) {
     if (!title) return null;
     const key = title.toLowerCase();
-    if (SHOW_META_CACHE[key]) return SHOW_META_CACHE[key];
+    if (SHOW_META_CACHE.has(key)) return SHOW_META_CACHE.get(key);
     hints = hints || {};
 
     try {
@@ -1132,7 +1133,7 @@ async function fetchTitleMeta(title, hints) {
             } catch (e) { /* cast is optional */ }
         }
 
-        SHOW_META_CACHE[key] = meta;
+        SHOW_META_CACHE.set(key, meta);
         return meta;
     } catch (e) {
         return null;
@@ -5998,28 +5999,21 @@ function initLiveStrip() {
 document.addEventListener('DOMContentLoaded', initLiveStrip);
 
 // ----------------------------------------------------
-// SPOTLIGHT POSTER HYDRATION
-// The AHS card shipped with a hand-made text-only JPEG, which looks like a
-// placeholder next to real poster art. American Horror Story is a genuine
-// series, so it resolves through the same TVMaze/iTunes chain every other
-// title in this app uses — no special-casing, no scraping, and the artwork
-// stays hosted by the provider. The local JPEG paints instantly and stays
-// put if the lookup finds nothing, so this can only ever improve the card.
+// SPOTLIGHT ILLUSTRATION HYDRATION
+// The editorial promotion uses documented original MatchApp artwork. Keep this
+// local hydration in sync with its static HTML so it cannot restore press-kit
+// imagery. Selected-title catalog artwork retains its separate mappings.
 // ----------------------------------------------------
 async function hydrateSpotlightPoster() {
     const img = document.getElementById('spotlight-poster-img');
     if (!img) return;
     try {
-        const real = '/ahs13-official.png?v=185';
-        // Only swap for genuine artwork — never downgrade to the generated
-        // text placeholder, which would look worse than what we already have.
-        if (real && !real.includes('placehold.co') && !real.startsWith('data:')) {
-            const probe = new Image();
-            probe.onload = () => { img.src = real; };
-            probe.onerror = () => { /* keep the local poster */ };
-            probe.src = real;
-        }
-    } catch (e) { /* keep the local poster */ }
+        const illustration = '/assets/news/topics/entertainment.svg';
+        const probe = new Image();
+        probe.onload = () => { img.src = illustration; img.alt = 'MatchApp Ai'; };
+        probe.onerror = () => { /* keep the static editorial illustration */ };
+        probe.src = illustration;
+    } catch (e) { /* keep the static editorial illustration */ }
 }
 document.addEventListener('DOMContentLoaded', hydrateSpotlightPoster);
 
@@ -6563,7 +6557,8 @@ window.saveSpotlightTitle = function () {
     }
     list.unshift({
         title: SPOTLIGHT.title,
-        posterUrl: document.getElementById('spotlight-poster-img')?.src || '',
+        // The visible promotion is a labelled illustration, not catalog key art.
+        posterUrl: VERIFIED_POSTERS[SPOTLIGHT.title] || '',
         platform: SPOTLIGHT.platform,
         streamUrl: SPOTLIGHT.streamUrl,
         isAudio: false,

@@ -18,7 +18,7 @@ test('home center rules join ma-reference and do not resize ad rails', () => {
   assert.match(css, /min-height:\s*clamp\(128px, 15vw, 188px\)/);
   assert.doesNotMatch(css, /grid-template-columns/);
   assert.doesNotMatch(css, /sidebar-ad/);
-  const embedded = JSON.parse(js.match(/var CSS = ("(?:\\.|[^"])*");/)[1]);
+  const embedded = JSON.parse(js.match(/var CSS = ("(?:\\.|[^"\\])*");/)[1]);
   assert.equal(embedded, css);
   assert.match(adult, /home-center-grid-20261118\.js\?v=20261118-5/);
   assert.match(home, /jonas-adult-page\.js\?v=20261118-grid5/);

@@ -8,6 +8,14 @@
     Boolean(window.MatchAppNativeAuth || window.MatchAppNativeExperience || window.MatchAppNativePageState) ||
     document.documentElement.classList.contains('matchapp-android') ||
     new URLSearchParams(location.search).get('utm_source') === 'android_app';
+  // Only the guide routes published by tools/build-halloween.cjs may be linked.
+  const guidePaths = new Map([
+    ['en', '/halloween/'], ['pt-BR', '/halloween/pt-br/'], ['es', '/halloween/es/'],
+    ['fr', '/halloween/fr/'], ['de', '/halloween/de/'], ['it', '/halloween/it/'],
+    ['tr', '/halloween/tr/'], ['ru', '/halloween/ru/'], ['ar', '/halloween/ar/'],
+    ['hi', '/halloween/hi/'], ['id', '/halloween/id/'], ['ja', '/halloween/ja/'],
+    ['ko', '/halloween/ko/'], ['zh', '/halloween/zh/'], ['zh-TW', '/halloween/zh-tw/']
+  ]);
   let expiryTimer;
   const events = ['matchapp:langchange', 'matchapp:languagechange', 'matchapp:language-changed'];
   function language() {
@@ -29,13 +37,14 @@
   function paint() {
     if (!card.isConnected) return;
     if (native() || Date.now() >= expires || !/^\/(?:index\.html)?$/.test(location.pathname)) { remove(); return; }
-    const key = language(), copy = window.MatchAppHalloweenPromo?.[key];
+    const key = language(), route = guidePaths.get(key);
+    const copy = route && window.MatchAppHalloweenPromo?.[key];
     if (!copy) { card.hidden = true; return; }
     card.lang = key;
     card.dir = key === 'ar' ? 'rtl' : 'ltr';
     card.querySelectorAll('[data-hw-promo]').forEach(node => { node.textContent = copy[node.dataset.hwPromo]; });
     const link = card.querySelector('a');
-    link.href = '/halloween/' + (key === 'en' ? '' : key.toLowerCase() + '/');
+    link.href = route;
     const art = card.querySelector('img');
     art.alt = copy.posterAlt;
     if (!art.getAttribute('src')) {

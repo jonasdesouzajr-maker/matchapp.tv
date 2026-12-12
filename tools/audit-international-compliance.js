@@ -16,7 +16,7 @@ const bannerLoaded=home.includes('legal-kit.js')||(home.includes('settings.js')&
 if(!bannerLoaded)flag('action-required','UNLOADED_BANNER','index.html','Existing legal-kit cookie UI is not loaded by homepage');
 if(legal.includes('match_cookie_choice')&&!/gtag\s*\(\s*['"]consent['"]|__tcfapi|window\.googlefc/.test(legal))flag('action-required','CHOICE_NOT_WIRED','legal-kit.js','Cookie choice is stored locally without observed tracker/CMP enforcement in this file');
 const kids=read('kids/index.html');
-if(/pagead2\.googlesyndication\.com\/pagead\/js|googletagmanager\.com\/gtm\.js/.test(kids))flag('blocker','KIDS_ENTRY_TRACKER','kids/index.html','Inspect child-directed page tracking before deployment');
+if(['pagead2.googlesyndication.com/pagead/js','googletagmanager.com/gtm.js'].some(token=>kids.toLowerCase().includes(token)))flag('blocker','KIDS_ENTRY_TRACKER','kids/index.html','Inspect child-directed page tracking before deployment');
 const affiliate=read('ebooks/affiliate-links.js'),matcher=read('ebooks/ebook-matcher.js');
 if(!affiliate.includes('unapprovedAppContext')||!affiliate.includes("m==='BR'"))flag('blocker','AFFILIATE_SCOPE','ebooks/affiliate-links.js','Approved-market and unapproved-installed-app exclusion must remain enforced');
 if(/GGKEY:[A-Z0-9]+/.test(matcher))flag('blocker','NON_AFFILIATE_GOOGLE_KEY','ebooks/ebook-matcher.js','Book ID must never masquerade as an affiliate token');

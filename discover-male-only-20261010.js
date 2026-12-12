@@ -549,17 +549,28 @@ function discoverWatchUrl(item) {
     }
     if (item && item._viewing && item._viewing.href) return item._viewing.href;
     if (item && item.watchUrl) return item.watchUrl;
+    // Ignore JustWatch's default US route only when it is the destination.
+    function usablePlatformUrl(url) {
+        if (!url) return false;
+        try {
+            const target = new URL(url);
+            if (target.protocol !== 'https:' || target.username || target.password) return false;
+            const host = target.hostname.replace(/\.$/, '');
+            const justWatch = host === 'justwatch.com' || host.endsWith('.justwatch.com');
+            return !(justWatch && /^\/us(?:\/|$)/i.test(target.pathname));
+        } catch (_) { return false; }
+    }
     if (typeof platformSearchUrl === 'function' && item && item.platform && item.platform !== 'any' &&
         typeof PLATFORMS !== 'undefined' && PLATFORMS[item.platform]) {
         const url = platformSearchUrl(item.platform, title);
-        if (url && !/justwatch\.com\/us\//i.test(url)) return url;
+        if (usablePlatformUrl(url)) return url;
     }
     try {
         if (typeof CONTENT_CATALOG !== 'undefined') {
             const e = CONTENT_CATALOG.find(x => x.title === item.title);
             if (e && e.platform && e.platform !== 'any' && typeof platformSearchUrl === 'function') {
                 const url = platformSearchUrl(e.platform, e.title);
-                if (url && !/justwatch\.com\/us\//i.test(url)) return url;
+                if (usablePlatformUrl(url)) return url;
             }
         }
     } catch (err) {}
@@ -2120,12 +2131,17 @@ async function showTitleInfoCard(titleName) {
 }
 
 
-async function showEventInfoCard(eventPath) {
-    let path = '';
+function discoverEventPath(raw) {
     try {
-        const u = new URL(String(eventPath || ''), location.origin);
-        if (u.origin === location.origin && u.pathname.startsWith('/events/')) path = u.pathname;
-    } catch (_) {}
+        const u = new URL(raw, location.origin);
+        if (u.origin !== location.origin || u.username || u.password) return '';
+        const match = /^\/events\/([A-Za-z0-9_-]+)(?:\/(?:index\.html)?)?$/.exec(u.pathname);
+        return match ? '/events/' + encodeURIComponent(match[1]) + '/' : '';
+    } catch (_) { return ''; }
+}
+
+async function showEventInfoCard(eventPath) {
+    const path = discoverEventPath(eventPath);
     if (!path) return false;
 
     const emptyEl = document.getElementById('discover-empty');
@@ -2134,7 +2150,7 @@ async function showEventInfoCard(eventPath) {
     if (loadEl) loadEl.style.display = 'none';
 
     try {
-        const response = await fetch(path, { credentials: 'same-origin' });
+        const response = await fetch(path, { mode: 'same-origin', credentials: 'same-origin', redirect: 'error' });
         if (!response.ok) return false;
         const doc = new DOMParser().parseFromString(await response.text(), 'text/html');
         const hero = doc.querySelector('.event-detail-hero');
@@ -2253,7 +2269,8 @@ async function runDiscovery() {
         if (loadEl) loadEl.style.display = 'none';
         const shown = await showEventInfoCard(eventPath);
         if (shown) return;
-        try { location.href = new URL(eventPath, location.origin).pathname; } catch (_) {}
+        const path = discoverEventPath(eventPath);
+        if (path) location.href = path;
         return;
     }
 

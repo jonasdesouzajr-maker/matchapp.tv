@@ -39,7 +39,7 @@ test('the higher-impression Kota guide offers original verifiable visitor detail
  assert.match(html,/Before visiting or looking for coverage/);
  assert.match(html,/in-person cultural fair/);
  assert.match(html,/does not independently confirm/);
- assert.match(html,/https:\/\/www.incredibleindia.gov.in/);
+ assert.ok(html.includes('href="https://www.incredibleindia.gov.in/en/festivals-and-events/rajasthan/dussehra-fair-2026"'));
  assert.equal((html.match(/Before visiting or looking for coverage/g)||[]).length,1);
 });
 test('generated pages have source-owned instructions and protected pages untouched',()=>{

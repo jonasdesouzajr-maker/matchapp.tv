@@ -93,7 +93,7 @@ test('new audiobook controls preserve responsive artwork fit, existing sitemap a
  assert.match(css,/ebook-audio-search/);
  assert.match(css,/object-fit:contain/);
  assert.match(hub,/verified audiobook editions/i);
- assert.match(hub,/librivox\.org/);
+ assert.ok(hub.includes('href="https://librivox.org/search?action=search"'));
  assert.match(hub,/audiobook recommendations by genre/i);
  assert(sitemap.includes('<loc>https://matchapp.tv/ebooks/</loc>'));
 });

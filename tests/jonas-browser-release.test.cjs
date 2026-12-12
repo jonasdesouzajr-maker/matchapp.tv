@@ -84,5 +84,7 @@ test('original Homepage navigation advertises Jonas without moving Match Togethe
  assert.match(portalCss,/\.ma-jonas-web-entry/);
  const generator=load('tools/update-sitemap.js');
  assert.ok(generator.includes('${SITE}/jonas/'));
- assert.ok(load('sitemap.xml').includes('https://matchapp.tv/jonas/'));
+ const sitemap=new JSDOM(load('sitemap.xml'),{contentType:'text/xml'});
+ try { assert.ok([...sitemap.window.document.querySelectorAll('loc')].some(loc=>loc.textContent==='https://matchapp.tv/jonas/')); }
+ finally { sitemap.window.close(); }
 });

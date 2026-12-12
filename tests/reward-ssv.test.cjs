@@ -53,7 +53,12 @@ test('even correctly signed callbacks cannot change the configured unit, amount,
  for(const changes of [{ad_unit:'9999999999'},{reward_amount:'300'},{reward_amount:'3.0'},{reward_item:'Credits'},{custom_data:'short'},{user_id:'anonymous'},{transaction_id:'not-a-hex-transaction'},{ad_network:'google'}])await assert.rejects(verify(url(changes)),m.RewardVerificationError);
 });
 test('duplicate, encoded-name, missing and malformed parameters are rejected before key lookup',async()=>{
- const bad=[raw()+'&reward_amount=3',raw()+'&%72eward_amount=3',raw().replace('custom_data='+('a'.repeat(64))+'&',''),raw().replace('Match%20Tokens','Match%2ZTokens'),raw().replace('Match%20Tokens','%C0%AF'),raw()+'&custom_data=x'];
+ const missing=values();
+ delete missing.custom_data;
+ const withRawReward=encoded=>raw().split('&').map(pair=>
+  pair.startsWith('reward_item=')?'reward_item='+encoded:pair
+ ).join('&');
+ const bad=[raw()+'&reward_amount=3',raw()+'&%72eward_amount=3',raw(missing),withRawReward('Match%2ZTokens'),withRawReward('%C0%AF'),raw()+'&custom_data=x'];
  for(const input of bad)await assert.rejects(verify(signed(input)),m.RewardVerificationError);
 });
 test('signature and key ID must be the final two parameters with no fragment or duplicate signature',async()=>{
