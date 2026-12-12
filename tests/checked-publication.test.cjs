@@ -34,6 +34,46 @@ test('music thumbnail checks require a complete, bounded JPEG envelope', () => {
   assert.equal(validThumbnail(Buffer.alloc(3 * 1024 * 1024)), false);
 });
 
+test('publication checks the entire scan and preserves the prior poster on failure', t => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'matchapp-poster-test-'));
+  t.after(() => fs.rmSync(root, {recursive: true, force: true}));
+  const file = 'assets/music-videos/abcdefghijk.jpg';
+  fs.mkdirSync(path.join(root, 'assets/music-videos'), {recursive: true});
+  // Synthetic marker stream with byte stuffing and a restart marker.
+  const image = Buffer.concat([
+    Buffer.from([0xff, 0xd8, 0xff, 0xc0, 0, 11, 8, 0, 32, 0, 32, 1, 1, 0x11, 0]),
+    Buffer.from([0xff, 0xda, 0, 8, 1, 1, 0, 0, 63, 0, 0xff, 0, 0xff, 0xd0]),
+    Buffer.alloc(3072), Buffer.from([0xff, 0xd9])
+  ]);
+  publish(root, file, image);
+  const extra = Buffer.concat([image, Buffer.from('trailing data'), Buffer.from([0xff, 0xd9])]);
+  assert.throws(() => publish(root, file, extra), /thumbnail/);
+  const badScan = Buffer.from(image);
+  badScan[18] = 10;
+  assert.throws(() => publish(root, file, badScan), /thumbnail/);
+  assert.deepEqual(fs.readFileSync(path.join(root, file)), image);
+});
+
+test('publication binds upstream links and labels to the expected catalog', t => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'matchapp-catalog-test-'));
+  t.after(() => fs.rmSync(root, {recursive: true, force: true}));
+  for (const directory of ['data', 'kids']) fs.mkdirSync(path.join(root, directory));
+  const report = (link, stream = ['Cinema']) => JSON.stringify({
+    titles: {Film: {tmdbId: 42, kind: 'movie', regions: {BR: {link, stream}}}}
+  });
+  const file = 'data/availability.json';
+  const good = 'https://www.themoviedb.org/movie/42-film/watch?locale=BR';
+  publish(root, file, report(good));
+  for (const link of [good.replace('42', '43'), good.replace('movie', 'tv'), good + '&locale=US'])
+    assert.throws(() => publish(root, file, report(link)), /provider URL/);
+  assert.throws(() => publish(root, file, report(good, ['<label>'])), /provider label/);
+  assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root, file))), JSON.parse(report(good)));
+  const artwork = poster => JSON.stringify({titles: {Film: {poster, source: 'TMDB'}}});
+  publish(root, 'kids/artwork.json', artwork('https://image.tmdb.org/t/p/w780/title.jpg'));
+  for (const poster of ['https://image.tmdb.org/profile/title.jpg', 'https://image.tmdb.org/t/p/w780/title.html'])
+    assert.throws(() => publish(root, 'kids/artwork.json', artwork(poster)), /artwork provider/);
+});
+
 test('offer records require a TMDB source page and a bounded provider name', () => {
   const checkedAt = new Date().toISOString();
   const record = link => ({results: {BR: {link, flatrate: [{provider_name: 'Provider'}]}}});

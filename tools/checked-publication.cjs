@@ -27,16 +27,25 @@ function validateReportOrCatalog(relative, value) {
       if (!Number.isSafeInteger(row.tmdbId) || row.tmdbId <= 0) throw Error('Missing title ID');
       for (const [country, region] of Object.entries(row.regions || {})) {
         const link = new URL(region.link);
+        const watch = /^\/(movie|tv)\/(\d+)(?:-[^/]+)?\/watch\/?$/.exec(link.pathname);
         if (link.origin !== 'https://www.themoviedb.org' || link.username || link.password ||
-            link.searchParams.get('locale') !== country ||
+            !watch || watch[1] !== row.kind || Number(watch[2]) !== row.tmdbId ||
+            link.hash || link.search !== '?locale=' + country ||
             !['BR','US','GB','PT'].includes(country)) throw Error('Invalid regional provider URL');
+        for (const field of ['stream','rent','buy','free','ads']) {
+          const labels = region[field];
+          if (labels !== undefined && (!Array.isArray(labels) || labels.length > 300 ||
+              labels.some(s => typeof s !== 'string' || !s.trim() || s.length > 256 || /[\u0000-\u001f\u007f<>]/.test(s))))
+            throw Error('Invalid provider label');
+        }
       }
     } else {
       const poster = new URL(row.poster);
-      const sourceMatches = (row.source === 'TMDB' && poster.hostname === 'image.tmdb.org') ||
-        (row.source === 'TVMaze' && poster.hostname === 'static.tvmaze.com') ||
-        (row.source === 'Apple' && /^is[1-5]-ssl\.mzstatic\.com$/.test(poster.hostname));
-      if (!sourceMatches || poster.protocol !== 'https:' || poster.port || poster.username || poster.password)
+      const sourceMatches = (row.source === 'TMDB' && poster.hostname === 'image.tmdb.org' && /^\/t\/p\/(w\d+|original)\/[\w.-]+$/.test(poster.pathname)) ||
+        (row.source === 'TVMaze' && poster.hostname === 'static.tvmaze.com' && poster.pathname.startsWith('/uploads/images/')) ||
+        (row.source === 'Apple' && /^is[1-5]-ssl\.mzstatic\.com$/.test(poster.hostname) && poster.pathname.startsWith('/image/'));
+      if (!sourceMatches || poster.protocol !== 'https:' || poster.port || poster.username || poster.password ||
+          poster.href.length > 2048 || !/\.(?:jpe?g|png|webp)$/i.test(poster.pathname))
         throw Error('Unexpected artwork provider');
     }
   }
@@ -55,6 +64,12 @@ function checkTrendingPage(html) {
       for (const node of [card, ...card.querySelectorAll('*')]) {
         if (node.getAttributeNames().some(name => /^on/i.test(name))) throw Error('Unexpected event handler');
       }
+      for (const img of card.querySelectorAll('img')) {
+        const src = img.getAttribute('src') || '';
+        if (img.hasAttribute('srcset') || (!/^\/assets\/music-videos\/[\w-]{11}\.jpg$/.test(src) &&
+            !/^https:\/\/image\.tmdb\.org\/t\/p\/(?:w\d+|original)\/[\w.-]+\.(?:jpeg|jpg|png|webp)$/i.test(src)))
+          throw Error('Unexpected trending poster');
+      }
       for (const link of card.querySelectorAll('a')) {
         const url = link.getAttribute('href') || '';
         if (!url.startsWith('/discover.html?q=') && !/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(url))
@@ -64,12 +79,14 @@ function checkTrendingPage(html) {
   } finally { dom.window.close(); }
 }
 
-// Publish only an expected data file or a verified, size-bounded YouTube poster.
-// Stage beside the destination so failures preserve the last good file and a
-// pre-existing link at the destination can never be followed during the write.
-function publish(root, relative, data) {
+// Validate a private snapshot before opening the staging file. The caller can
+// reuse its download buffer without changing bytes that passed validation.
+function publicationBytes(relative, data) {
   if (/^assets\/music-videos\/[\w-]{11}\.jpg$/.test(relative)) {
-    if (!validThumbnail(data) || !validFrame(data)) throw Error('Invalid music video thumbnail');
+    if (!validThumbnail(data)) throw Error('Invalid music video thumbnail');
+    const snapshot = Uint8Array.from(data);
+    if (!validFrame(Buffer.from(snapshot.buffer))) throw Error('Invalid music video thumbnail');
+    return snapshot;
   } else {
     const limit = targets.get(relative);
     if (!limit || typeof data !== 'string' || !data || Buffer.byteLength(data) > limit)
@@ -82,13 +99,21 @@ function publish(root, relative, data) {
       // Re-serialize the validated structure, preserving the publisher's formatting.
       const newline = data.endsWith('\n') ? '\n' : '';
       data = JSON.stringify(value, null, 2) + newline;
-      if (relative === 'artifacts/live-smoke/report.json') data = data.replace(/</g, '\\u003c');
-      if (Buffer.byteLength(data) > limit) throw Error('Publication exceeds size limit');
+      data = data.replace(/</g, '\\u003c');
     } else {
       if (!/^<!doctype html>/i.test(data) || !/<\/html>\s*$/i.test(data)) throw Error('Incomplete trending page');
       checkTrendingPage(data);
     }
+    const bytes = new TextEncoder().encode(data);
+    if (bytes.length > limit) throw Error('Publication exceeds size limit');
+    return bytes;
   }
+}
+
+// Stage beside the destination so failures preserve the last good file and a
+// pre-existing link at the destination can never be followed during the write.
+function publish(root, relative, data) {
+  const bytes = publicationBytes(relative, data);
   const base = fs.realpathSync(root);
   const output = path.join(base, relative);
   const parent = path.dirname(output);
@@ -96,26 +121,42 @@ function publish(root, relative, data) {
   const staging = fs.mkdtempSync(path.join(parent, '.matchapp-publish-'));
   const temporary = path.join(staging, 'content');
   try {
-    fs.writeFileSync(temporary, data, {flag: 'wx', mode: relative.startsWith('artifacts/') ? 0o600 : 0o644});
+    fs.writeFileSync(temporary, bytes, {flag: 'wx', mode: relative.startsWith('artifacts/') ? 0o600 : 0o644});
     fs.renameSync(temporary, output);
   } finally {
     fs.rmSync(staging, {recursive: true, force: true});
   }
 }
 
-// Reject a fake JPEG envelope and implausible decode dimensions before publishing.
+// Inspect every scan, including progressive JPEGs. A second image or trailing
+// data after an early end marker must not pass just because the last bytes match.
 function validFrame(bytes) {
-  let framed = false;
-  for (let i = 2; i + 4 < bytes.length;) {
+  if (!validThumbnail(bytes)) return false;
+  let framed = false, scanned = false;
+  for (let i = 2; i < bytes.length;) {
     if (bytes[i++] !== 0xff) return false;
     while (bytes[i] === 0xff) i++;
-    if (i + 3 >= bytes.length) return false;
     const marker = bytes[i++];
+    if (marker === 0xd9) return scanned && i === bytes.length;
+    if (i + 2 > bytes.length || marker === 0 || marker === 0xd8) return false;
     const length = bytes.readUInt16BE(i);
     if (length < 2 || i + length > bytes.length - 2) return false;
-    if (marker === 0xda) return framed && length >= 6 && i + length < bytes.length - 2;
+    if (marker === 0xda) {
+      if (!framed || length < 8 || length !== 6 + 2 * bytes[i + 2]) return false;
+      i += length;
+      const start = i;
+      while (i < bytes.length) {
+        if (bytes[i] !== 0xff) { i++; continue; }
+        const next = bytes[i + 1];
+        if (next === 0 || (next >= 0xd0 && next <= 0xd7)) { i += 2; continue; }
+        break;
+      }
+      if (i === start) return false;
+      scanned = true;
+      continue;
+    }
     if ([0xc0, 0xc1, 0xc2].includes(marker)) {
-      if (length < 11) return false;
+      if (framed || length < 11 || length !== 8 + 3 * bytes[i + 7]) return false;
       const height = bytes.readUInt16BE(i + 3), width = bytes.readUInt16BE(i + 5);
       if (!height || !width || width > 4096 || height > 4096) return false;
       framed = true;

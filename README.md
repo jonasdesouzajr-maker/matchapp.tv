@@ -1,58 +1,57 @@
-[![MatchApp Ai](share-preview-2026.jpg)](https://matchapp.tv/)
+[![Two viewers share a remote as the sun sets over Rio de Janeiro](docs/images/movie-night-rio.webp)](https://matchapp.tv/together.html)
 
 # MatchApp Ai
 
-[![Pages](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/pages-deploy.yml/badge.svg?branch=main)](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/pages-deploy.yml) [![CodeQL](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/codeql.yml)
+**What can we both watch tonight?** One person wants a comedy. The other has a streaming subscription and an age limit in mind. Match Together checks each title against both sets of choices, then shows the same pick on both screens.
 
-[Meet Jonas Junior](https://matchapp.tv/founder/) · [Choose a film together](https://matchapp.tv/together.html) · [Report a security concern](.github/SECURITY.md)
+[Try Match Together](https://matchapp.tv/together.html) · [Explore solo](https://matchapp.tv/) · [Guia em português](docs/match-together.pt-BR.md) · [Android & TV](https://play.google.com/store/apps/details?id=com.jonas.papercup)
 
-## Local checks
+[![Website validation](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/site-validation.yml/badge.svg?branch=main)](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/site-validation.yml) [![Pages](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/pages-deploy.yml/badge.svg?branch=main)](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/pages-deploy.yml) [![CodeQL](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/codeql.yml)
 
-Use Node.js 24 and run `npm ci`, `npm run build`, `npm test` and `npm run audit:site` from the repository root. Check the resulting diff before committing. For a content release, update the sitemap with `node tools/update-sitemap.js` before running the audits. Read [the repository guide](AGENTS.md) for the rules that protect matching, advertising and localized pages.
+## Follow one recommendation
 
-MatchApp is an AI entertainment concierge for finding movies, series, K-dramas, anime, novelas, micro-dramas, podcasts, music and other supported entertainment based on a user's explicit mood and criteria.
+The most important line in [the classic session resolver](together.js) is the call to `participants.every(…)`. A title can enter the shortlist only if it fits **each person**. A disagreement in the summary of shared preferences never cancels an individual requirement.
 
-The production site is **https://matchapp.tv**. The legacy `matchapp.cc` domain is retained only for migration/redirect purposes.
+| Step | What happens | Read the code |
+| --- | --- | --- |
+| 1 · Collect | A signed-in host creates a session and shares its link. The guest submits a second set of preferences. | [Session UI](together.html) · [Session logic](together.js) |
+| 2 · Filter | The browser checks each candidate against each viewer’s choices, regional availability and exclusions. | [Matching policy](matching-policy.js) |
+| 3 · Rank | The ranker can select an ID from a shortlist of up to 20. If there’s no usable ranking, the browser can still use an eligible candidate. | [AI ranking](match-ai-rank.js) |
+| 4 · Agree | The host verifies the title and reserves it. The first result saved for the session wins. Both devices read that result. | [Resolution and polling](together.js) · [Database migrations](supabase/migrations) |
 
-**Try MatchApp Ai:** [open the live discovery app](https://matchapp.tv/?utm_source=github&utm_medium=referral&utm_campaign=repo_readme) · [plan a movie night](https://matchapp.tv/watch-night/?utm_source=github&utm_medium=referral&utm_campaign=repo_readme) · [search where to watch](https://matchapp.tv/where-to-watch/?utm_source=github&utm_medium=referral&utm_campaign=repo_readme) · [RSS picks](https://matchapp.tv/feed.xml)
+**What if nothing fits?** The classic flow asks the viewers to change their choices. A request for a fresh title can also lose a race to another session. [The regression tests](tests/together-matching-reliability-20261018.test.cjs) show why a losing session must never display a speculative pick.
 
-## ✨ Core Features
+## Run the same checks
 
-* **Exact matching:** explicit user-selected criteria remain requirements; the matcher never silently swaps them for unrelated content.
-* **Never-dead-end recovery:** duplicate/history pressure is recovered without violating explicit criteria; Kids Mode keeps hard age and safety boundaries.
-* **AI Concierge:** Ask AI shares the included daily allowance with Matches, while paid Ask AI credits and Extra Matches remain separate top-ups.
-* **Current included daily allowance:** Guest **3**, Registered **5**, VIP **10**, Business **50**.
-* **Where to Watch:** verified title identity and regional provider/cinema information are used when available, with safe fallbacks when availability is unknown.
-* **Kids Mode:** curated independent Kids catalog with conservative safety rules and age-band enforcement.
-* **Match Together / Friends:** private collaborative matching flows for registered users.
-* **Authentication and entitlements:** Supabase Auth/Postgres enforce account state, quota and paid entitlements server-side for signed-in users.
-* **Payments:** Stripe checkout/webhook fulfillment only grants entitlements after verified payment confirmation.
-* **Monetization:** Eligible browser pages use consent-aware Adsterra placements. See [the advertising contract](ADSENSE_LOCK.md) for publisher exclusions and the legacy AdSense anchors.
+Use Node.js 24 and npm. From a clean checkout, run the focused test first. It uses local catalog fixtures and simulated sessions.
 
-## 🛠️ Tech Stack
+```sh
+npm ci --ignore-scripts
+node --test tests/together-matching-reliability-20261018.test.cjs
+```
 
-* **Frontend:** Vanilla HTML, CSS and JavaScript.
-* **Backend/Auth:** Supabase (Postgres, Auth and Edge Functions).
-* **Production hosting:** GitHub Pages behind Cloudflare. The [Pages deployment workflow](.github/workflows/pages-deploy.yml) publishes and verifies production.
-* **Payments:** Stripe.
-* **Entertainment metadata:** TMDB and reviewed MatchApp catalog data.
+For the full website checks, run the following commands. The build synchronizes social preview references, so review the final diff.
 
-## 🚀 Quota / Top-up Model
+```sh
+npm run build
+npm test
+npm run audit:site
+node tools/check-content-rotation.js
+git diff --stat
+```
 
-1. Included AI actions are consumed first: **3 Guest / 5 Registered / 10 VIP / 50 Business per day**.
-2. An included AI action may be one Match or one Ask AI request.
-3. Once the included allowance is exhausted, **Extra Matches** extend Matches only.
-4. **Ask AI credits** extend Ask AI only.
-5. Share rewards can grant bonus Matches under the server-enforced reward limits.
-6. Signed-in quota enforcement is server-side; anonymous usage is necessarily browser-local because there is no authenticated identity to meter.
+## Where the pieces live
 
-## 📱 Android
+| Area | Entry points |
+| --- | --- |
+| Find something to watch | [Home](index.html) · [Discovery](discover.js) · [Title details](title-experience.js) · [Where to watch](https://matchapp.tv/where-to-watch/) |
+| Talk with Jonas | [Browser assistant](jonas/jonas.js) · [Speech](supabase/functions/jonas-speech) · [Discovery](discover.html) |
+| Accounts and billing | [Supabase functions](supabase/functions) · [Schema history](supabase/migrations) · [Activity sync](activity-cloud-bridge.js) |
+| Kids and family | [Kids experience](kids/) · [Age and source checks](tests/kids-source-rated.test.cjs) |
+| Publish the website | [Validation](.github/workflows/site-validation.yml) · [Staging](tools/stage-pages.cjs) · [GitHub Pages](.github/workflows/pages-deploy.yml) · [Live checks](.github/workflows/release-smoke.yml) |
 
-The `android-studio/` project contains the website's legacy WebView shells:
+The public site uses HTML, CSS and JavaScript, with Supabase for authentication, Postgres and server functions. Public URLs follow the checkout’s directory structure. GitHub Pages serves [matchapp.tv](https://matchapp.tv/) behind Cloudflare. The deployment writes its [commit ID](https://matchapp.tv/deployment-sha.txt) before the live checks run.
 
-* `:app` → standard MatchApp experience.
-* `:kidsapp` → Kids-only experience.
+The [separate companion](https://github.com/jonasdesouzajr-maker/matchapp-ai) has a React web app and a local Python version. Both demonstrate Jonas and Aureya with curated replies. The browser assistant above is part of this site. The [older WebView projects](android-studio/) are retained for compatibility. The current native Android and TV source is private.
 
-Both render the live production site. The current native Android and Android TV app is distributed through [Google Play](https://play.google.com/store/apps/details?id=com.jonas.papercup).
-
-The [MatchApp Ai companion](https://github.com/jonasdesouzajr-maker/matchapp-ai) is maintained in its own repository.
+[Jonas Junior · Rio de Janeiro](https://matchapp.tv/founder/) · [Development guide](AGENTS.md) · [Advertising rules](ADSENSE_LOCK.md) · [Report a security concern privately](.github/SECURITY.md)

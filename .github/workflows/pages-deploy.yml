@@ -88,11 +88,19 @@ jobs:
         run: |
           printf '%s\n' "$GITHUB_SHA" > deployment-sha.txt
           test "$(cat deployment-sha.txt)" = "$GITHUB_SHA"
+      - name: Stage runtime files outside the repository
+        id: stage
+        shell: bash
+        run: |
+          set -euo pipefail
+          site="$(node tools/stage-pages.cjs)"
+          test -d "$site" && test -f "$site/.well-known/assetlinks.json"
+          echo "path=$site" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0 (Node.js 24 uploader)
         with:
           name: github-pages-${{ github.run_attempt }}
-          path: .
-          # v3 included dotfiles; v5 defaults to excluding them. Preserve the live artifact.
+          path: ${{ steps.stage.outputs.path }}
+          # Keep domain association files and .nojekyll in the staged site.
           include-hidden-files: true
       # Upload finalization can precede artifact visibility in the Actions API.
       # Deploy-pages queries that API immediately and otherwise fails with "Found 0 artifact(s)".

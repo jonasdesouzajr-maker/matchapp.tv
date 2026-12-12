@@ -5,6 +5,8 @@ const fs=require('node:fs');
 const os=require('node:os');
 const path=require('node:path');
 const vm=require('node:vm');
+const crypto=require('node:crypto');
+const {execFileSync}=require('node:child_process');
 const source=fs.readFileSync(path.join(__dirname,'../tools/qa-webview-overlay-20261021.cjs'),'utf8');
 const overlay=require('../tools/qa-webview-overlay-20261021.cjs');
 
@@ -40,10 +42,34 @@ test('QA inventory includes only committed regular files in known public web pat
  const safe=definitions(fs,{execFileSync(command,args,options){
   calls.push({command,args,options});return args[2]==='rev-parse'?checkout+'\n':listing;
  }});
- assert.deepEqual([...safe.loadPublicAssets(checkout)].sort(),publicFiles.map(file=>'/'+file).sort());
+ assert.deepEqual([...safe.loadPublicAssets(checkout).keys()].sort(),publicFiles.map(file=>'/'+file).sort());
  assert.equal(calls.length,2);assert.ok(calls.every(call=>call.command==='git'&&call.args[0]==='-C'&&call.args[1]===checkout));
  assert.deepEqual(Array.from(calls[1].args),['-C',checkout,'ls-tree','--full-tree','-r','-z','HEAD']);
  assert.equal(calls[1].options.encoding,'utf8');
+}));
+
+test('QA pins the public Git snapshot and includes staged edits only by explicit choice',()=>withCheckout(checkout=>{
+ const git=(...args)=>execFileSync('git',['-C',checkout,'-c','core.hooksPath=disabled-hooks','-c','user.name=QA','-c','user.email=qa@example.invalid',...args]);
+ const file=path.join(checkout,'index.html');
+ git('init','-q');
+ fs.writeFileSync(file,'Committed');
+ git('add','index.html');
+ git('commit','--no-gpg-sign','-qm','Fixture');
+ fs.writeFileSync(file,'Staged');
+ fs.writeFileSync(path.join(checkout,'extra.js'),'STAGED ONLY');
+ git('add','index.html','extra.js');
+ const head=overlay.loadPublicAssets(checkout);
+ const staged=overlay.loadPublicAssets(checkout,true);
+ assert.equal(overlay.readPublicSnapshot(checkout,'/',staged).worktreeMatches,true);
+ fs.writeFileSync(file,'PRIVATE EDIT');
+ git('add','index.html');
+ const committed=overlay.readPublicSnapshot(checkout,'/',head);
+ assert.equal(committed.body.toString(),'Committed');
+ assert.equal(committed.worktreeMatches,false);
+ assert.equal(overlay.readPublicSnapshot(checkout,'/',staged).body.toString(),'Staged');
+ assert.equal(overlay.readPublicSnapshot(checkout,'/extra.js',staged),null);
+ const invalidBlob=definitions(fs,{execFileSync:()=>Buffer.from('Mismatched bytes')});
+ assert.throws(()=>invalidBlob.readPublicSnapshot(checkout,'/',staged),/Unexpected QA blob/);
 }));
 
 test('QA inventory fails closed for a nested root or a checkout without a committed public home',()=>withCheckout((checkout,parent)=>{
@@ -139,7 +165,14 @@ test('QA overlay startup and interception keep file bytes on the loopback debugg
    send(data){const message=JSON.parse(data);sent.push(message);queueMicrotask(()=>this.listeners.message({data:JSON.stringify({id:message.id,result:{}})}));}
    close(){}
   }
-  function localRequire(name){return name==='node:child_process'?{execFileSync(command,args){return args[2]==='rev-parse'?checkout+'\n':treeEntry('index.html');}}:require(name);}localRequire.main=module;
+  const snapshot=Buffer.from('APPROVED HOME');
+  const oid=crypto.createHash('sha1').update('blob '+snapshot.length+'\0').update(snapshot).digest('hex');
+  function localRequire(name){return name==='node:child_process'?{execFileSync(command,args){
+   if(args[2]==='rev-parse')return checkout+'\n';
+   if(args[2]==='ls-tree')return treeEntry('index.html').replace('a'.repeat(40),oid);
+   assert.deepEqual(Array.from(args),['-C',checkout,'--no-replace-objects','cat-file','blob',oid]);
+   return snapshot;
+  }}:require(name);}localRequire.main=module;
   vm.runInNewContext(source,{module,require:localRequire,__dirname:path.join(__dirname,'../tools'),URL,Buffer,AbortSignal,
    process:{env:{MATCHAPP_QA_ROOT:checkout,MATCHAPP_QA_OUTPUT:path.join(parent,'evidence')},once(){}},
    console:{log:ready,error(error){assert.fail(error.message);}},setTimeout(){return 0;},WebSocket:LocalSocket,
@@ -149,6 +182,7 @@ test('QA overlay startup and interception keep file bytes on the loopback debugg
    ]};}
   });
   await started;
+  fs.writeFileSync(path.join(checkout,'index.html'),'UNPUBLISHED LOCAL EDIT');
   assert.deepEqual(connections,['ws://127.0.0.1:9223/devtools/page/123']);
   assert.equal(fetches[0].url,'http://127.0.0.1:9223/json/list');assert.equal(fetches[0].options.redirect,'error');assert.ok(fetches[0].options.signal);
   for(const [id,url,method] of [['public','https://matchapp.tv/','GET'],['foreign','https://matchapp.tv.evil.example/','GET'],['private','https://matchapp.tv/reports/private.json','GET'],['untracked','https://matchapp.tv/assets/local-config.json','GET'],['post','https://matchapp.tv/','POST'],['malformed','https://matchapp.tv/%invalid','GET']])socket.listeners.message({data:JSON.stringify({method:'Fetch.requestPaused',params:{requestId:id,request:{url,method}}})});
@@ -158,5 +192,7 @@ test('QA overlay startup and interception keep file bytes on the loopback debugg
   assert.deepEqual(sent.filter(message=>message.method==='Fetch.continueRequest').map(message=>message.params.requestId).sort(),['foreign','malformed','post','private','untracked']);
   const evidence=JSON.parse(fs.readFileSync(path.join(parent,'evidence/webview-overlay-served.json'),'utf8'));
   assert.equal(evidence.resources.length,1);assert.equal(evidence.resources[0].path,'/');assert.equal(evidence.resources[0].bytes,13);
+  assert.equal(evidence.resources[0].objectId,oid);assert.equal(evidence.resources[0].worktreeMatches,false);
+  assert.equal(JSON.stringify(sent).includes(Buffer.from('UNPUBLISHED LOCAL EDIT').toString('base64')),false);
  }finally{fs.rmSync(parent,{recursive:true,force:true});}
 });

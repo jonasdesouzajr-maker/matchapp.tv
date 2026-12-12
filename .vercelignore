@@ -4,3 +4,11 @@ tests
 supabase
 *.log
 android-studio
+
+# Developer evidence and CI inputs are not part of the browser deployment.
+.github/
+reports/
+docs/
+artifacts/
+ops/
+*.md

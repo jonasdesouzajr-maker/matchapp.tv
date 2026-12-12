@@ -6,3 +6,8 @@ search-audit-results.json
 # Rebuildable Android Studio artifacts; retain native source and signing files.
 android-studio/.gradle/
 android-studio/**/build/
+
+# Local QA output is reproducible and stays out of the public website.
+/reports/android-ui-20261021/
+/artifacts/live-smoke/
+*.log
