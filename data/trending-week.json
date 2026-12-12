@@ -1,10 +1,119 @@
 {
   "schemaVersion": 2,
   "weekOf": "2026-12-07",
-  "updated": "2026-12-11T21:17:51.085Z",
+  "updated": "2026-12-12T19:59:35.443Z",
   "label": "Latest titles trending right now",
   "sourceNote": "Movie and TV positions refresh from MatchApp’s current TMDB daily trend metadata; verified official music-video releases from monitored top-artist channels refresh daily with release dates, YouTube view counts, direct links, keywords and structured metadata. Availability can vary by country.",
   "titles": [
+    {
+      "title": "Bad Day",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "1515392",
+      "poster": "https://image.tmdb.org/t/p/w780/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+      "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "genre": [
+        "Comedy"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Cameron Diaz",
+        "Rhenzy Feliz",
+        "Danielle Brooks",
+        "Jessica Belkin"
+      ],
+      "runtimeMinutes": 103,
+      "contentRating": "PG-13",
+      "voteAverage": 6.36,
+      "previewUrl": "https://www.youtube.com/watch?v=zHSYXDLH4io",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1515392"
+      },
+      "sourceRank": 1,
+      "keywords": [
+        "Bad Day",
+        "Bad Day 2026",
+        "where to watch Bad Day",
+        "Comedy movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Cameron Diaz",
+        "Rhenzy Feliz"
+      ],
+      "longTailKeywords": [
+        "where to watch Bad Day 2026",
+        "Bad Day streaming in Brazil and United States",
+        "Bad Day cast synopsis trailer and where to watch",
+        "what Comedy to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Bad Day (2026) | MatchApp Ai",
+        "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+        "keywords": [
+          "Bad Day",
+          "Bad Day 2026",
+          "where to watch Bad Day",
+          "Comedy movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Cameron Diaz",
+          "Rhenzy Feliz",
+          "where to watch Bad Day 2026",
+          "Bad Day streaming in Brazil and United States",
+          "Bad Day cast synopsis trailer and where to watch",
+          "what Comedy to watch this week"
+        ],
+        "canonicalQuery": "Bad Day"
+      }
+    },
     {
       "title": "Avengers: Doomsday",
       "kind": "movie",
@@ -30,7 +139,7 @@
       ],
       "runtimeMinutes": 152,
       "contentRating": "PG-13",
-      "voteAverage": 7.6,
+      "voteAverage": 7.7,
       "previewUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
       "availability": {
         "BR": {
@@ -58,7 +167,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1003596"
       },
-      "sourceRank": 1,
+      "sourceRank": 2,
       "keywords": [
         "Avengers: Doomsday",
         "Avengers: Doomsday 2026",
@@ -96,160 +205,118 @@
       }
     },
     {
-      "title": "Bad Day",
+      "title": "Proxies",
       "kind": "movie",
       "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "1515392",
-      "poster": "https://image.tmdb.org/t/p/w780/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
-      "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "origin": "ES",
+      "originName": "Spain",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "1623160",
+      "poster": "https://image.tmdb.org/t/p/w780/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
       "genre": [
-        "Comedy"
+        "Mystery",
+        "Thriller",
+        "Drama"
       ],
-      "inLanguage": "en",
+      "inLanguage": "es",
       "cast": [
-        "Cameron Diaz",
-        "Ed O'Neill",
-        "Rhenzy Feliz",
-        "Danielle Brooks"
+        "Eduard Fernández",
+        "Mario Casas",
+        "Blanca Suárez",
+        "Nicolás Francella"
       ],
-      "runtimeMinutes": 103,
-      "contentRating": "PG-13",
-      "voteAverage": 6.36,
-      "previewUrl": "https://www.youtube.com/watch?v=zHSYXDLH4io",
-      "availability": {
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1515392"
-      },
-      "sourceRank": 2,
-      "keywords": [
-        "Bad Day",
-        "Bad Day 2026",
-        "where to watch Bad Day",
-        "Comedy movie",
-        "Cameron Diaz",
-        "Ed O'Neill"
-      ],
-      "longTailKeywords": [
-        "where to watch Bad Day 2026",
-        "Bad Day streaming in Brazil and United States",
-        "Bad Day cast synopsis trailer and where to watch",
-        "what Comedy to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Bad Day (2026) | MatchApp Ai",
-        "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-        "keywords": [
-          "Bad Day",
-          "Bad Day 2026",
-          "where to watch Bad Day",
-          "Comedy movie",
-          "Cameron Diaz",
-          "Ed O'Neill",
-          "where to watch Bad Day 2026",
-          "Bad Day streaming in Brazil and United States",
-          "Bad Day cast synopsis trailer and where to watch",
-          "what Comedy to watch this week"
-        ],
-        "canonicalQuery": "Bad Day"
-      }
-    },
-    {
-      "title": "Dune: Part Three",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1170608",
-      "poster": "https://image.tmdb.org/t/p/w780/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "genre": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Jason Momoa",
-        "Florence Pugh"
-      ],
-      "runtimeMinutes": 151,
-      "contentRating": "PG-13",
-      "voteAverage": 5.3,
-      "previewUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
+      "runtimeMinutes": 126,
+      "contentRating": "R",
+      "voteAverage": 8.4,
+      "previewUrl": "https://www.youtube.com/watch?v=drVqSxPSa6w",
       "availability": {
         "BR": {
           "buy": [],
-          "link": null,
+          "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=BR",
           "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-15"
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
         },
         "GB": {
           "buy": [],
-          "link": null,
+          "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=GB",
           "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-15"
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
         },
         "PT": {
           "buy": [],
-          "link": null,
+          "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=PT",
           "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-17"
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
         },
         "US": {
           "buy": [],
-          "link": null,
+          "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=US",
           "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-18"
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1170608"
+        "source_page_url": "https://www.themoviedb.org/movie/1623160"
       },
       "sourceRank": 3,
       "keywords": [
-        "Dune: Part Three",
-        "Dune: Part Three 2026",
-        "where to watch Dune: Part Three",
-        "Science Fiction movie",
-        "Adventure movie",
-        "Timothée Chalamet",
-        "Zendaya"
+        "Proxies",
+        "Proxies 2026",
+        "where to watch Proxies",
+        "Mystery movie",
+        "Thriller movie",
+        "Drama movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Eduard Fernández",
+        "Mario Casas"
       ],
       "longTailKeywords": [
-        "where to watch Dune: Part Three 2026",
-        "Dune: Part Three streaming in Brazil and United States",
-        "Dune: Part Three cast synopsis trailer and where to watch",
-        "what Science Fiction to watch this week"
+        "where to watch Proxies 2026",
+        "Proxies streaming in Brazil and United States",
+        "Proxies cast synopsis trailer and where to watch",
+        "what Mystery to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Dune: Part Three (2026) | MatchApp Ai",
-        "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies",
+        "title": "Where to watch Proxies (2026) | MatchApp Ai",
+        "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
         "keywords": [
-          "Dune: Part Three",
-          "Dune: Part Three 2026",
-          "where to watch Dune: Part Three",
-          "Science Fiction movie",
-          "Adventure movie",
-          "Timothée Chalamet",
-          "Zendaya",
-          "where to watch Dune: Part Three 2026",
-          "Dune: Part Three streaming in Brazil and United States",
-          "Dune: Part Three cast synopsis trailer and where to watch",
-          "what Science Fiction to watch this week"
+          "Proxies",
+          "Proxies 2026",
+          "where to watch Proxies",
+          "Mystery movie",
+          "Thriller movie",
+          "Drama movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Eduard Fernández",
+          "Mario Casas",
+          "where to watch Proxies 2026",
+          "Proxies streaming in Brazil and United States",
+          "Proxies cast synopsis trailer and where to watch",
+          "what Mystery to watch this week"
         ],
-        "canonicalQuery": "Dune: Part Three"
+        "canonicalQuery": "Proxies"
       }
     },
     {
@@ -312,73 +379,97 @@
       "sourceRank": 1
     },
     {
-      "title": "Proxies",
+      "title": "Dune: Part Three",
       "kind": "movie",
       "year": 2026,
-      "origin": "ES",
-      "originName": "Spain",
-      "platform": "",
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "1623160",
-      "poster": "https://image.tmdb.org/t/p/w780/fRgomFlxYExJnCfjBmsXNoQyf6q.jpg",
-      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "tmdbId": "1170608",
+      "poster": "https://image.tmdb.org/t/p/w780/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "genre": [
-        "Thriller",
-        "Crime",
-        "Drama",
-        "Mystery"
+        "Science Fiction",
+        "Adventure"
       ],
-      "inLanguage": "es",
+      "inLanguage": "en",
       "cast": [
-        "Eduard Fernández",
-        "Mario Casas",
-        "Blanca Suárez",
-        "Nicolás Francella"
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Florence Pugh"
       ],
-      "runtimeMinutes": 126,
-      "contentRating": "",
-      "voteAverage": 0,
-      "previewUrl": "https://www.youtube.com/watch?v=drVqSxPSa6w",
+      "runtimeMinutes": 151,
+      "contentRating": "PG-13",
+      "voteAverage": 5.1,
+      "previewUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-15"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-15"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-17"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-18"
+        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1623160"
+        "source_page_url": "https://www.themoviedb.org/movie/1170608"
       },
       "sourceRank": 4,
       "keywords": [
-        "Proxies",
-        "Proxies 2026",
-        "where to watch Proxies",
-        "Thriller movie",
-        "Crime movie",
-        "Drama movie",
-        "Eduard Fernández",
-        "Mario Casas"
+        "Dune: Part Three",
+        "Dune: Part Three 2026",
+        "where to watch Dune: Part Three",
+        "Science Fiction movie",
+        "Adventure movie",
+        "Timothée Chalamet",
+        "Zendaya"
       ],
       "longTailKeywords": [
-        "where to watch Proxies 2026",
-        "Proxies streaming in Brazil and United States",
-        "Proxies cast synopsis trailer and where to watch",
-        "what Thriller to watch this week"
+        "where to watch Dune: Part Three 2026",
+        "Dune: Part Three streaming in Brazil and United States",
+        "Dune: Part Three cast synopsis trailer and where to watch",
+        "what Science Fiction to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Proxies (2026) | MatchApp Ai",
-        "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+        "title": "Where to watch Dune: Part Three (2026) | MatchApp Ai",
+        "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies",
         "keywords": [
-          "Proxies",
-          "Proxies 2026",
-          "where to watch Proxies",
-          "Thriller movie",
-          "Crime movie",
-          "Drama movie",
-          "Eduard Fernández",
-          "Mario Casas",
-          "where to watch Proxies 2026",
-          "Proxies streaming in Brazil and United States",
-          "Proxies cast synopsis trailer and where to watch",
-          "what Thriller to watch this week"
+          "Dune: Part Three",
+          "Dune: Part Three 2026",
+          "where to watch Dune: Part Three",
+          "Science Fiction movie",
+          "Adventure movie",
+          "Timothée Chalamet",
+          "Zendaya",
+          "where to watch Dune: Part Three 2026",
+          "Dune: Part Three streaming in Brazil and United States",
+          "Dune: Part Three cast synopsis trailer and where to watch",
+          "what Science Fiction to watch this week"
         ],
-        "canonicalQuery": "Proxies"
+        "canonicalQuery": "Dune: Part Three"
       }
     },
     {
@@ -387,14 +478,16 @@
       "year": 2026,
       "origin": "KR",
       "originName": "South Korea",
-      "platform": "",
-      "platforms": [],
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
       "tmdbId": "256726",
       "poster": "https://image.tmdb.org/t/p/w780/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
       "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
       "genre": [
-        "Drama",
-        "War & Politics"
+        "Drama"
       ],
       "inLanguage": "ko",
       "cast": [
@@ -404,10 +497,49 @@
         "Cha Seung-won"
       ],
       "runtimeMinutes": null,
-      "contentRating": "16",
-      "voteAverage": 8,
+      "contentRating": "TV-MA",
+      "voteAverage": 7.2,
       "previewUrl": "https://www.youtube.com/watch?v=jotnnMcKTBU",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/tv/256726"
@@ -418,7 +550,8 @@
         "Tantara 2026",
         "where to watch Tantara",
         "Drama series",
-        "War & Politics series",
+        "Netflix trending series",
+        "Netflix Standard with Ads trending series",
         "Song Hye-kyo",
         "Gong Yoo"
       ],
@@ -436,7 +569,8 @@
           "Tantara 2026",
           "where to watch Tantara",
           "Drama series",
-          "War & Politics series",
+          "Netflix trending series",
+          "Netflix Standard with Ads trending series",
           "Song Hye-kyo",
           "Gong Yoo",
           "where to watch Tantara 2026",
@@ -462,8 +596,8 @@
       "poster": "https://image.tmdb.org/t/p/w780/c71BpBKqHB8eu3aUG2R48SSGYQq.jpg",
       "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
       "genre": [
-        "Comedy",
-        "Action"
+        "Action",
+        "Comedy"
       ],
       "inLanguage": "sv",
       "cast": [
@@ -474,7 +608,7 @@
       ],
       "runtimeMinutes": 105,
       "contentRating": "R",
-      "voteAverage": 7.89,
+      "voteAverage": 6.56,
       "previewUrl": "https://www.youtube.com/watch?v=G18Dztgn81c",
       "availability": {
         "BR": {
@@ -525,8 +659,8 @@
         "Permafrost",
         "Permafrost 2026",
         "where to watch Permafrost",
-        "Comedy movie",
         "Action movie",
+        "Comedy movie",
         "Netflix trending movie",
         "Netflix Standard with Ads trending movie",
         "Björn Gustafsson",
@@ -536,7 +670,7 @@
         "where to watch Permafrost 2026",
         "Permafrost streaming in Brazil and United States",
         "Permafrost cast synopsis trailer and where to watch",
-        "what Comedy to watch this week"
+        "what Action to watch this week"
       ],
       "seo": {
         "title": "Where to watch Permafrost (2026) | MatchApp Ai",
@@ -545,8 +679,8 @@
           "Permafrost",
           "Permafrost 2026",
           "where to watch Permafrost",
-          "Comedy movie",
           "Action movie",
+          "Comedy movie",
           "Netflix trending movie",
           "Netflix Standard with Ads trending movie",
           "Björn Gustafsson",
@@ -554,7 +688,7 @@
           "where to watch Permafrost 2026",
           "Permafrost streaming in Brazil and United States",
           "Permafrost cast synopsis trailer and where to watch",
-          "what Comedy to watch this week"
+          "what Action to watch this week"
         ],
         "canonicalQuery": "Permafrost"
       }
@@ -619,115 +753,228 @@
       "sourceRank": 2
     },
     {
-      "title": "The Murder of JonBenét Ramsey",
-      "kind": "tv",
+      "title": "Wildwood",
+      "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "270596",
-      "poster": "https://image.tmdb.org/t/p/w780/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "791523",
+      "poster": "https://image.tmdb.org/t/p/w780/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "genre": [
-        "Drama",
-        "Crime"
+        "Animation",
+        "Adventure",
+        "Fantasy"
       ],
       "inLanguage": "en",
       "cast": [
-        "Melissa McCarthy",
-        "Clive Owen",
-        "Emily Mitchell",
-        "Garrett Hedlund"
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan",
+        "Mahershala Ali"
       ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 6.67,
-      "previewUrl": "https://www.youtube.com/watch?v=3cSNBmJxHhg",
+      "runtimeMinutes": 132,
+      "contentRating": "PG-13",
+      "voteAverage": 8.26,
+      "previewUrl": "https://www.youtube.com/watch?v=bJQGtSeLPII",
       "availability": {
         "BR": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=BR",
+          "link": null,
           "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
+          "stream": [],
+          "cinema_release_date": "2026-10-29"
         },
         "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
+          "buy": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
           ],
-          "cinema_release_date": null
+          "link": "https://www.themoviedb.org/movie/791523-wildwood/watch?locale=GB",
+          "rent": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-10-23"
         },
         "PT": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=PT",
+          "link": null,
           "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
+          "stream": [],
+          "cinema_release_date": "2026-10-29"
         },
         "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
           ],
-          "cinema_release_date": null
+          "link": "https://www.themoviedb.org/movie/791523-wildwood/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-10-23"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/270596"
+        "source_page_url": "https://www.themoviedb.org/movie/791523"
       },
       "sourceRank": 7,
       "keywords": [
-        "The Murder of JonBenét Ramsey",
-        "The Murder of JonBenét Ramsey 2026",
-        "where to watch The Murder of JonBenét Ramsey",
-        "Drama series",
-        "Crime series",
-        "Netflix trending series",
-        "Netflix Standard with Ads trending series",
-        "Melissa McCarthy",
-        "Clive Owen"
+        "Wildwood",
+        "Wildwood 2026",
+        "where to watch Wildwood",
+        "Animation movie",
+        "Adventure movie",
+        "Fantasy movie",
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay"
       ],
       "longTailKeywords": [
-        "where to watch The Murder of JonBenét Ramsey 2026",
-        "The Murder of JonBenét Ramsey streaming in Brazil and United States",
-        "The Murder of JonBenét Ramsey cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
+        "where to watch Wildwood 2026",
+        "Wildwood streaming in Brazil and United States",
+        "Wildwood cast synopsis trailer and where to watch",
+        "what Animation to watch this week"
       ],
       "seo": {
-        "title": "Where to watch The Murder of JonBenét Ramsey (2026) | MatchApp Ai",
-        "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+        "title": "Where to watch Wildwood (2026) | MatchApp Ai",
+        "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a de",
         "keywords": [
-          "The Murder of JonBenét Ramsey",
-          "The Murder of JonBenét Ramsey 2026",
-          "where to watch The Murder of JonBenét Ramsey",
-          "Drama series",
-          "Crime series",
-          "Netflix trending series",
-          "Netflix Standard with Ads trending series",
-          "Melissa McCarthy",
-          "Clive Owen",
-          "where to watch The Murder of JonBenét Ramsey 2026",
-          "The Murder of JonBenét Ramsey streaming in Brazil and United States",
-          "The Murder of JonBenét Ramsey cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
+          "Wildwood",
+          "Wildwood 2026",
+          "where to watch Wildwood",
+          "Animation movie",
+          "Adventure movie",
+          "Fantasy movie",
+          "Peyton Elizabeth Lee",
+          "Jacob Tremblay",
+          "where to watch Wildwood 2026",
+          "Wildwood streaming in Brazil and United States",
+          "Wildwood cast synopsis trailer and where to watch",
+          "what Animation to watch this week"
         ],
-        "canonicalQuery": "The Murder of JonBenét Ramsey"
+        "canonicalQuery": "Wildwood"
+      }
+    },
+    {
+      "title": "How to Rob a Bank",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1437511",
+      "poster": "https://image.tmdb.org/t/p/w780/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "genre": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Nicholas Hoult",
+        "Zoë Kravitz",
+        "Pete Davidson",
+        "John C. Reilly"
+      ],
+      "runtimeMinutes": 126,
+      "contentRating": "R",
+      "voteAverage": 6.46,
+      "previewUrl": "https://www.youtube.com/watch?v=MVvWKh336m4",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-12"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-13"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-12"
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/movie/1437511-how-to-rob-a-bank/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home",
+            "Plex"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-11-13"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1437511"
+      },
+      "sourceRank": 8,
+      "keywords": [
+        "How to Rob a Bank",
+        "How to Rob a Bank 2026",
+        "where to watch How to Rob a Bank",
+        "Action movie",
+        "Crime movie",
+        "Thriller movie",
+        "Nicholas Hoult",
+        "Zoë Kravitz"
+      ],
+      "longTailKeywords": [
+        "where to watch How to Rob a Bank 2026",
+        "How to Rob a Bank streaming in Brazil and United States",
+        "How to Rob a Bank cast synopsis trailer and where to watch",
+        "what Action to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch How to Rob a Bank (2026) | MatchApp Ai",
+        "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FB",
+        "keywords": [
+          "How to Rob a Bank",
+          "How to Rob a Bank 2026",
+          "where to watch How to Rob a Bank",
+          "Action movie",
+          "Crime movie",
+          "Thriller movie",
+          "Nicholas Hoult",
+          "Zoë Kravitz",
+          "where to watch How to Rob a Bank 2026",
+          "How to Rob a Bank streaming in Brazil and United States",
+          "How to Rob a Bank cast synopsis trailer and where to watch",
+          "what Action to watch this week"
+        ],
+        "canonicalQuery": "How to Rob a Bank"
       }
     },
     {
@@ -757,7 +1004,7 @@
       ],
       "runtimeMinutes": 109,
       "contentRating": "R",
-      "voteAverage": 7.71,
+      "voteAverage": 7.7,
       "previewUrl": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
       "availability": {
         "BR": {
@@ -831,7 +1078,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1400940"
       },
-      "sourceRank": 8,
+      "sourceRank": 9,
       "keywords": [
         "Clayface",
         "Clayface 2026",
@@ -868,112 +1115,6 @@
           "what Horror to watch this week"
         ],
         "canonicalQuery": "Clayface"
-      }
-    },
-    {
-      "title": "How to Rob a Bank",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1437511",
-      "poster": "https://image.tmdb.org/t/p/w780/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-      "genre": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Nicholas Hoult",
-        "Zoë Kravitz",
-        "Pete Davidson",
-        "John C. Reilly"
-      ],
-      "runtimeMinutes": 126,
-      "contentRating": "R",
-      "voteAverage": 6.4,
-      "previewUrl": "https://www.youtube.com/watch?v=MVvWKh336m4",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-12"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-13"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-12"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/1437511-how-to-rob-a-bank/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home",
-            "Plex"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-11-13"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1437511"
-      },
-      "sourceRank": 9,
-      "keywords": [
-        "How to Rob a Bank",
-        "How to Rob a Bank 2026",
-        "where to watch How to Rob a Bank",
-        "Action movie",
-        "Crime movie",
-        "Thriller movie",
-        "Nicholas Hoult",
-        "Zoë Kravitz"
-      ],
-      "longTailKeywords": [
-        "where to watch How to Rob a Bank 2026",
-        "How to Rob a Bank streaming in Brazil and United States",
-        "How to Rob a Bank cast synopsis trailer and where to watch",
-        "what Action to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch How to Rob a Bank (2026) | MatchApp Ai",
-        "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FB",
-        "keywords": [
-          "How to Rob a Bank",
-          "How to Rob a Bank 2026",
-          "where to watch How to Rob a Bank",
-          "Action movie",
-          "Crime movie",
-          "Thriller movie",
-          "Nicholas Hoult",
-          "Zoë Kravitz",
-          "where to watch How to Rob a Bank 2026",
-          "How to Rob a Bank streaming in Brazil and United States",
-          "How to Rob a Bank cast synopsis trailer and where to watch",
-          "what Action to watch this week"
-        ],
-        "canonicalQuery": "How to Rob a Bank"
       }
     },
     {
@@ -1034,125 +1175,6 @@
       },
       "source": "verified-official-music-video",
       "sourceRank": 3
-    },
-    {
-      "title": "Wildwood",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "791523",
-      "poster": "https://image.tmdb.org/t/p/w780/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-      "genre": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Peyton Elizabeth Lee",
-        "Jacob Tremblay",
-        "Carey Mulligan",
-        "Mahershala Ali"
-      ],
-      "runtimeMinutes": 132,
-      "contentRating": "PG-13",
-      "voteAverage": 8.29,
-      "previewUrl": "https://www.youtube.com/watch?v=bJQGtSeLPII",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-29"
-        },
-        "GB": {
-          "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "link": "https://www.themoviedb.org/movie/791523-wildwood/watch?locale=GB",
-          "rent": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-23"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-29"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "YouTube",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/791523-wildwood/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "YouTube",
-            "Fandango At Home"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-23"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/791523"
-      },
-      "sourceRank": 10,
-      "keywords": [
-        "Wildwood",
-        "Wildwood 2026",
-        "where to watch Wildwood",
-        "Animation movie",
-        "Adventure movie",
-        "Fantasy movie",
-        "Peyton Elizabeth Lee",
-        "Jacob Tremblay"
-      ],
-      "longTailKeywords": [
-        "where to watch Wildwood 2026",
-        "Wildwood streaming in Brazil and United States",
-        "Wildwood cast synopsis trailer and where to watch",
-        "what Animation to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Wildwood (2026) | MatchApp Ai",
-        "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a de",
-        "keywords": [
-          "Wildwood",
-          "Wildwood 2026",
-          "where to watch Wildwood",
-          "Animation movie",
-          "Adventure movie",
-          "Fantasy movie",
-          "Peyton Elizabeth Lee",
-          "Jacob Tremblay",
-          "where to watch Wildwood 2026",
-          "Wildwood streaming in Brazil and United States",
-          "Wildwood cast synopsis trailer and where to watch",
-          "what Animation to watch this week"
-        ],
-        "canonicalQuery": "Wildwood"
-      }
     },
     {
       "title": "Dexter: Resurrection",
@@ -1255,7 +1277,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/tv/259909"
       },
-      "sourceRank": 11,
+      "sourceRank": 10,
       "keywords": [
         "Dexter: Resurrection",
         "Dexter: Resurrection 2025",
@@ -1294,6 +1316,75 @@
           "what Crime to watch this week"
         ],
         "canonicalQuery": "Dexter: Resurrection"
+      }
+    },
+    {
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "1389765",
+      "poster": "https://image.tmdb.org/t/p/w780/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
+      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "genre": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Anson Mount",
+        "Michael Mando",
+        "Pablo Schreiber",
+        "Jack Griffo"
+      ],
+      "runtimeMinutes": 76,
+      "contentRating": "R",
+      "voteAverage": 8.5,
+      "previewUrl": "https://www.youtube.com/watch?v=zG8TU7GTaoo",
+      "availability": {
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1389765"
+      },
+      "sourceRank": 11,
+      "keywords": [
+        "Batman: Knightfall Part 2: Knightquest",
+        "Batman: Knightfall Part 2: Knightquest 2026",
+        "where to watch Batman: Knightfall Part 2: Knightquest",
+        "Animation movie",
+        "Action movie",
+        "Adventure movie",
+        "Anson Mount",
+        "Michael Mando"
+      ],
+      "longTailKeywords": [
+        "where to watch Batman: Knightfall Part 2: Knightquest 2026",
+        "Batman: Knightfall Part 2: Knightquest streaming in Brazil and United States",
+        "Batman: Knightfall Part 2: Knightquest cast synopsis trailer and where to watch",
+        "what Animation to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Batman: Knightfall Part 2: Knightquest (2026) | MatchApp Ai",
+        "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new succ",
+        "keywords": [
+          "Batman: Knightfall Part 2: Knightquest",
+          "Batman: Knightfall Part 2: Knightquest 2026",
+          "where to watch Batman: Knightfall Part 2: Knightquest",
+          "Animation movie",
+          "Action movie",
+          "Adventure movie",
+          "Anson Mount",
+          "Michael Mando",
+          "where to watch Batman: Knightfall Part 2: Knightquest 2026",
+          "Batman: Knightfall Part 2: Knightquest streaming in Brazil and United States",
+          "Batman: Knightfall Part 2: Knightquest cast synopsis trailer and where to watch",
+          "what Animation to watch this week"
+        ],
+        "canonicalQuery": "Batman: Knightfall Part 2: Knightquest"
       }
     },
     {
@@ -1503,6 +1594,129 @@
       "sourceRank": 4
     },
     {
+      "title": "Percy Jackson and the Olympians",
+      "kind": "tv",
+      "year": 2023,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Disney Plus",
+        "Netflix Standard with Ads",
+        "Hulu"
+      ],
+      "tmdbId": "103540",
+      "poster": "https://image.tmdb.org/t/p/w780/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+      "genre": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Family"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Walker Scobell",
+        "Leah Sava Jeffries",
+        "Aryan Simhadri",
+        "Charlie Bushnell"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "TV-PG",
+      "voteAverage": 7.27,
+      "previewUrl": "https://www.youtube.com/watch?v=yT1ng2tiwLA",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Disney Plus",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Disney Plus",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Disney Plus"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Disney Plus",
+            "Hulu",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/103540"
+      },
+      "sourceRank": 13,
+      "keywords": [
+        "Percy Jackson and the Olympians",
+        "Percy Jackson and the Olympians 2023",
+        "where to watch Percy Jackson and the Olympians",
+        "Action & Adventure series",
+        "Sci-Fi & Fantasy series",
+        "Drama series",
+        "Netflix trending series",
+        "Disney Plus trending series",
+        "Walker Scobell",
+        "Leah Sava Jeffries"
+      ],
+      "longTailKeywords": [
+        "where to watch Percy Jackson and the Olympians 2023",
+        "Percy Jackson and the Olympians streaming in Brazil and United States",
+        "Percy Jackson and the Olympians cast synopsis trailer and where to watch",
+        "what Action & Adventure to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Percy Jackson and the Olympians (2023) | MatchApp Ai",
+        "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-ou",
+        "keywords": [
+          "Percy Jackson and the Olympians",
+          "Percy Jackson and the Olympians 2023",
+          "where to watch Percy Jackson and the Olympians",
+          "Action & Adventure series",
+          "Sci-Fi & Fantasy series",
+          "Drama series",
+          "Netflix trending series",
+          "Disney Plus trending series",
+          "Walker Scobell",
+          "Leah Sava Jeffries",
+          "where to watch Percy Jackson and the Olympians 2023",
+          "Percy Jackson and the Olympians streaming in Brazil and United States",
+          "Percy Jackson and the Olympians cast synopsis trailer and where to watch",
+          "what Action & Adventure to watch this week"
+        ],
+        "canonicalQuery": "Percy Jackson and the Olympians"
+      }
+    },
+    {
       "title": "The Odyssey",
       "kind": "movie",
       "year": 2026,
@@ -1584,7 +1798,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1368337"
       },
-      "sourceRank": 13,
+      "sourceRank": 14,
       "keywords": [
         "The Odyssey",
         "The Odyssey 2026",
@@ -1624,294 +1838,105 @@
       }
     },
     {
-      "title": "Percy Jackson and the Olympians",
+      "title": "Amazing Night",
       "kind": "tv",
-      "year": 2023,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Disney Plus",
-        "Netflix Standard with Ads",
-        "Hulu"
-      ],
-      "tmdbId": "103540",
-      "poster": "https://image.tmdb.org/t/p/w780/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-      "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+      "year": 2024,
+      "origin": "CN",
+      "originName": "China",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "257161",
+      "poster": "https://image.tmdb.org/t/p/w780/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
+      "description": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
       "genre": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Drama",
-        "Family"
+        "Reality",
+        "Comedy"
       ],
-      "inLanguage": "en",
+      "inLanguage": "zh",
       "cast": [
-        "Walker Scobell",
-        "Leah Sava Jeffries",
-        "Aryan Simhadri",
-        "Charlie Bushnell"
+        "Ma Dong",
+        "Li Dan",
+        "Liu Siwei",
+        "Yan Peilun"
       ],
       "runtimeMinutes": null,
-      "contentRating": "TV-PG",
-      "voteAverage": 7.3,
-      "previewUrl": "https://www.youtube.com/watch?v=yT1ng2tiwLA",
+      "contentRating": "",
+      "voteAverage": 6.1,
+      "previewUrl": "",
       "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Disney Plus",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Disney Plus",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Disney Plus"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Disney Plus",
-            "Hulu",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/103540"
-      },
-      "sourceRank": 14,
-      "keywords": [
-        "Percy Jackson and the Olympians",
-        "Percy Jackson and the Olympians 2023",
-        "where to watch Percy Jackson and the Olympians",
-        "Action & Adventure series",
-        "Sci-Fi & Fantasy series",
-        "Drama series",
-        "Netflix trending series",
-        "Disney Plus trending series",
-        "Walker Scobell",
-        "Leah Sava Jeffries"
-      ],
-      "longTailKeywords": [
-        "where to watch Percy Jackson and the Olympians 2023",
-        "Percy Jackson and the Olympians streaming in Brazil and United States",
-        "Percy Jackson and the Olympians cast synopsis trailer and where to watch",
-        "what Action & Adventure to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Percy Jackson and the Olympians (2023) | MatchApp Ai",
-        "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-ou",
-        "keywords": [
-          "Percy Jackson and the Olympians",
-          "Percy Jackson and the Olympians 2023",
-          "where to watch Percy Jackson and the Olympians",
-          "Action & Adventure series",
-          "Sci-Fi & Fantasy series",
-          "Drama series",
-          "Netflix trending series",
-          "Disney Plus trending series",
-          "Walker Scobell",
-          "Leah Sava Jeffries",
-          "where to watch Percy Jackson and the Olympians 2023",
-          "Percy Jackson and the Olympians streaming in Brazil and United States",
-          "Percy Jackson and the Olympians cast synopsis trailer and where to watch",
-          "what Action & Adventure to watch this week"
-        ],
-        "canonicalQuery": "Percy Jackson and the Olympians"
-      }
-    },
-    {
-      "title": "Signal",
-      "kind": "tv",
-      "year": 2016,
-      "origin": "KR",
-      "originName": "South Korea",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Amazon Prime Video",
-        "Netflix Standard with Ads",
-        "Amazon Prime Video with Ads",
-        "Tencent Video",
-        "The Roku Channel",
-        "Tubi TV",
-        "Amasian TV"
-      ],
-      "tmdbId": "64840",
-      "poster": "https://image.tmdb.org/t/p/w780/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "description": "Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-      "genre": [
-        "Crime",
-        "Mystery",
-        "Sci-Fi & Fantasy",
-        "Drama"
-      ],
-      "inLanguage": "ko",
-      "cast": [
-        "Lee Je-hoon",
-        "Kim Hye-soo",
-        "Cho Jin-woong",
-        "Ahn Jae-hong"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 8.1,
-      "previewUrl": "https://www.youtube.com/watch?v=JnX9ctyNrAI",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/64840-sigeuneol/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Amazon Prime Video",
-            "Netflix Standard with Ads",
-            "Amazon Prime Video with Ads",
-            "Tencent Video"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/64840-sigeuneol/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Amazon Prime Video",
-            "Netflix Standard with Ads",
-            "Amazon Prime Video with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/64840-sigeuneol/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Tencent Video"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/64840-sigeuneol/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Amazon Prime Video",
-            "Netflix Standard with Ads",
-            "Amazon Prime Video with Ads",
-            "Tencent Video",
-            "The Roku Channel",
-            "Tubi TV",
-            "Amasian TV"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/64840"
+        "source_page_url": "https://www.themoviedb.org/tv/257161"
       },
       "sourceRank": 15,
       "keywords": [
-        "Signal",
-        "Signal 2016",
-        "where to watch Signal",
-        "Crime series",
-        "Mystery series",
-        "Sci-Fi & Fantasy series",
-        "Netflix trending series",
-        "Amazon Prime Video trending series",
-        "Lee Je-hoon",
-        "Kim Hye-soo"
+        "Amazing Night",
+        "Amazing Night 2024",
+        "where to watch Amazing Night",
+        "Reality series",
+        "Comedy series",
+        "Ma Dong",
+        "Li Dan"
       ],
       "longTailKeywords": [
-        "where to watch Signal 2016",
-        "Signal streaming in Brazil and United States",
-        "Signal cast synopsis trailer and where to watch",
-        "what Crime to watch this week"
+        "where to watch Amazing Night 2024",
+        "Amazing Night streaming in Brazil and United States",
+        "Amazing Night cast synopsis trailer and where to watch",
+        "what Reality to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Signal (2016) | MatchApp Ai",
-        "description": "Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+        "title": "Where to watch Amazing Night (2024) | MatchApp Ai",
+        "description": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jin",
         "keywords": [
-          "Signal",
-          "Signal 2016",
-          "where to watch Signal",
-          "Crime series",
-          "Mystery series",
-          "Sci-Fi & Fantasy series",
-          "Netflix trending series",
-          "Amazon Prime Video trending series",
-          "Lee Je-hoon",
-          "Kim Hye-soo",
-          "where to watch Signal 2016",
-          "Signal streaming in Brazil and United States",
-          "Signal cast synopsis trailer and where to watch",
-          "what Crime to watch this week"
+          "Amazing Night",
+          "Amazing Night 2024",
+          "where to watch Amazing Night",
+          "Reality series",
+          "Comedy series",
+          "Ma Dong",
+          "Li Dan",
+          "where to watch Amazing Night 2024",
+          "Amazing Night streaming in Brazil and United States",
+          "Amazing Night cast synopsis trailer and where to watch",
+          "what Reality to watch this week"
         ],
-        "canonicalQuery": "Signal"
+        "canonicalQuery": "Amazing Night"
       }
     },
     {
-      "title": "The Riot",
-      "kind": "tv",
+      "title": "In Waves",
+      "kind": "movie",
       "year": 2026,
-      "origin": "PL",
-      "originName": "PL",
+      "origin": "FR",
+      "originName": "France",
       "platform": "Netflix",
       "platforms": [
         "Netflix",
         "Netflix Standard with Ads"
       ],
-      "tmdbId": "338215",
-      "poster": "https://image.tmdb.org/t/p/w780/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+      "tmdbId": "947502",
+      "poster": "https://image.tmdb.org/t/p/w780/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
+      "description": "Amid the sun-soaked surf culture of Southern California, two lovestruck teens face a tragic twist of fate but find strength in friends and the ocean.",
       "genre": [
-        "Drama"
+        "Animation",
+        "Drama",
+        "Romance"
       ],
-      "inLanguage": "pl",
+      "inLanguage": "fr",
       "cast": [
-        "Borys Szyc",
-        "Filip Pławiak",
-        "Anita Szepelska",
-        "Artur Kujawa"
+        "Will Sharpe",
+        "Stephanie Hsu",
+        "Johnny Young",
+        "Alejandro Antonio Ruiz"
       ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 6.9,
-      "previewUrl": "",
+      "runtimeMinutes": 91,
+      "contentRating": "PG-13",
+      "voteAverage": 7.4,
+      "previewUrl": "https://www.youtube.com/watch?v=pzg0OkKku2M",
       "availability": {
         "BR": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/338215-bunt/watch?locale=BR",
+          "link": "https://www.themoviedb.org/movie/947502-in-waves/watch?locale=BR",
           "rent": [],
           "stream": [
             "Netflix",
@@ -1921,7 +1946,7 @@
         },
         "GB": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/338215-bunt/watch?locale=GB",
+          "link": "https://www.themoviedb.org/movie/947502-in-waves/watch?locale=GB",
           "rent": [],
           "stream": [
             "Netflix",
@@ -1931,7 +1956,7 @@
         },
         "PT": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/338215-bunt/watch?locale=PT",
+          "link": "https://www.themoviedb.org/movie/947502-in-waves/watch?locale=PT",
           "rent": [],
           "stream": [
             "Netflix"
@@ -1940,7 +1965,7 @@
         },
         "US": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/338215-bunt/watch?locale=US",
+          "link": "https://www.themoviedb.org/movie/947502-in-waves/watch?locale=US",
           "rent": [],
           "stream": [
             "Netflix",
@@ -1950,43 +1975,47 @@
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/338215"
+        "source_page_url": "https://www.themoviedb.org/movie/947502"
       },
       "sourceRank": 16,
       "keywords": [
-        "The Riot",
-        "The Riot 2026",
-        "where to watch The Riot",
-        "Drama series",
-        "Netflix trending series",
-        "Netflix Standard with Ads trending series",
-        "Borys Szyc",
-        "Filip Pławiak"
+        "In Waves",
+        "In Waves 2026",
+        "where to watch In Waves",
+        "Animation movie",
+        "Drama movie",
+        "Romance movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Will Sharpe",
+        "Stephanie Hsu"
       ],
       "longTailKeywords": [
-        "where to watch The Riot 2026",
-        "The Riot streaming in Brazil and United States",
-        "The Riot cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
+        "where to watch In Waves 2026",
+        "In Waves streaming in Brazil and United States",
+        "In Waves cast synopsis trailer and where to watch",
+        "what Animation to watch this week"
       ],
       "seo": {
-        "title": "Where to watch The Riot (2026) | MatchApp Ai",
-        "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+        "title": "Where to watch In Waves (2026) | MatchApp Ai",
+        "description": "Amid the sun-soaked surf culture of Southern California, two lovestruck teens face a tragic twist of fate but find strength in friends and the ocean.",
         "keywords": [
-          "The Riot",
-          "The Riot 2026",
-          "where to watch The Riot",
-          "Drama series",
-          "Netflix trending series",
-          "Netflix Standard with Ads trending series",
-          "Borys Szyc",
-          "Filip Pławiak",
-          "where to watch The Riot 2026",
-          "The Riot streaming in Brazil and United States",
-          "The Riot cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
+          "In Waves",
+          "In Waves 2026",
+          "where to watch In Waves",
+          "Animation movie",
+          "Drama movie",
+          "Romance movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Will Sharpe",
+          "Stephanie Hsu",
+          "where to watch In Waves 2026",
+          "In Waves streaming in Brazil and United States",
+          "In Waves cast synopsis trailer and where to watch",
+          "what Animation to watch this week"
         ],
-        "canonicalQuery": "The Riot"
+        "canonicalQuery": "In Waves"
       }
     }
   ]
