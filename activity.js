@@ -4,13 +4,9 @@
    A rolling record of what the user did: matches, AI questions, saves,
    removals, shares, purchases, platform clicks.
 
-   DELIBERATELY LOCAL-ONLY.
-   This never leaves the device. Two reasons, and the privacy one matters
-   more: a server-side behavioural log of what someone watches, searches and
-   buys is genuinely sensitive data, and MatchApp has no need for it — the
-   feature exists so the USER can see their own history, not so we can.
-   Keeping it in localStorage also means no table, no migration, no RLS
-   policy, and no breach surface.
+   Detailed entries stay in localStorage. When signed in, the separate
+   cloud bridge can also record a category and a short platform name.
+   Never pass the question, title, or full local entry to that bridge.
 
    RETENTION is user-controlled: entries stay until the owner deletes them
    (or the localStorage ceiling is hit). We never auto-wipe history.
@@ -172,7 +168,7 @@
     }
 
     window.MatchActivity = {
-        /* Newest first, so the panel needs no sorting and a prepend is O(1). */
+        /* Newest first, so the panel needs no sorting. */
         log(type, detail, meta) {
             if (!TYPES[type]) return;
             const list = read();
@@ -183,9 +179,14 @@
                 meta: meta || null
             });
             write(list);
+            window.MatchActivityCloud?.mirror(type, meta);
             document.dispatchEvent(new CustomEvent('matchapp:historychange'));
             // Repaint only if the panel happens to be open.
             if (document.getElementById('activity-list')) window.renderActivity();
+        },
+
+        async record(type, label, data) {
+            return window.MatchActivityCloud?.record(type, label, data);
         },
 
         all() { return read(); },

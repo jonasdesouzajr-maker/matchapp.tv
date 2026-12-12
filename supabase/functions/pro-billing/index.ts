@@ -1,5 +1,5 @@
 // New Pro endpoints; does not replace the existing Stripe/Kids/Jonas checkout.
-import Stripe from 'https://esm.sh/stripe@17.7.0?target=deno';
+import Stripe from 'https://esm.sh/stripe@17.7.0?target=denonext';
 import {createClient} from 'https://esm.sh/@supabase/supabase-js@2.105.0';
 import {PRO_PRODUCT,PRO_PORTAL,PRO_RETENTION_COUPON,PRO_PRICE_ROWS,language,market,
   catalogOffer,stripeHostedUrl} from '../_shared/pro-core.mjs';

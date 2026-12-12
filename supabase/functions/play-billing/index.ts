@@ -1,6 +1,6 @@
 import { createClient } from 'npm:@supabase/supabase-js@2.105.0';
 import { createRemoteJWKSet, jwtVerify } from 'npm:jose@6.1.0';
-import Stripe from 'https://esm.sh/stripe@17.7.0?target=deno';
+import Stripe from 'https://esm.sh/stripe@17.7.0?target=denonext';
 import { verifiedLegacySubscription } from '../_shared/pro-legacy.mjs';
 import { createBillingSession, createRetentionSession, verifyPlayPurchase } from './billing-core.mjs';
 import { GooglePlayPublisher, PlayProviderError, serviceCredentials } from './google-play.ts';
