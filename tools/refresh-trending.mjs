@@ -1,3 +1,4 @@
+import {fileURLToPath} from 'node:url';
 import fs from 'node:fs';
 import publication from './checked-publication.cjs';
 import billboardMusic from './billboard-music.js';
@@ -6,7 +7,7 @@ import path from 'node:path';
 import {cinemaAssets} from './finalize-brand.js';
 import {fetchLiveTrending,primaryPlatform,platformNames,countryName} from './live-editorial-data.mjs';
 
-const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');
+const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const uniq=a=>[...new Set(a.filter(Boolean))];
 const isoDay=d=>new Date(d).toISOString().slice(0,10);

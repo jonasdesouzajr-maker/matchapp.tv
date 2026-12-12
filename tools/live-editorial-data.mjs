@@ -1,8 +1,9 @@
+import {fileURLToPath} from 'node:url';
 import fs from 'node:fs';
 import path from 'node:path';
 import publicClient from './public-catalog-client.cjs';
 
-const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');
+const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const CONFIG_FILES=['ai-check.html','reset.html','billing-check.html'];
 
 function readPublicConfig(){

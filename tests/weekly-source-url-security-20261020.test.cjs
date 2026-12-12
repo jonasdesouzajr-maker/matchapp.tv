@@ -16,8 +16,8 @@ function harness(){
   };
   const end=source.lastIndexOf('try{main();}');
   assert.ok(end>0,'load the actual publisher definitions without invoking it');
-  const definitions=source.slice(0,end).replace(/^import .*;\n/gm,'')
-    .replace("const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');","const ROOT='/fixture';");
+  const definitions=source.slice(0,end).replace(/^import .*;\r?\n/gm,'')
+    .replace("const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');","const ROOT='/fixture';");
   assert.ok(!definitions.includes('import.meta'),'fixture isolates every filesystem write');
   const api=vm.runInNewContext(definitions+'\n;({page,buildPick,write,main,isoWeekKey});',{
     fs:fakeFs,path:path.posix,URL,httpsUrl,cinemaAssets,process:{env:{}},
