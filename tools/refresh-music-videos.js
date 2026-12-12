@@ -24,10 +24,29 @@ function releaseTitle(rawTitle,artist){
  const quoted=clean.match(new RegExp('^'+label+'(?:\\s*\\([^)]*\\))?\\s+[‘\u201c\x27\x22](.+)[’\u201d\x27\x22]$','i'));
  return quoted?quoted[1]:clean.replace(new RegExp('^'+label+'(?:\\s+(?:ft\\.?|feat\\.?)\\s+.*?)?\\s*[-–—:]\\s*','i'),'').replace(/\s+\|\s+.*$/,'').trim();
 }
+const {publish,validThumbnail}=require('./checked-publication.cjs');
+const musicOrigins=new Set([
+ 'https://www.youtube.com','https://newsroom.spotify.com','https://open.spotify.com',
+ 'https://www.billboard.com','https://www.officialcharts.com'
+]);
+const imageOrigins=new Set(['https://i.ytimg.com','https://i9.ytimg.com','https://img.youtube.com']);
 async function request(url,binary=false,timeoutMs=30000){
- const r=await fetch(url,{signal:AbortSignal.timeout(timeoutMs),headers:{'User-Agent':'Mozilla/5.0 (compatible; MatchAppEditorial/1.0)'}});
- if(!r.ok)throw Error('HTTP '+r.status+' '+url);
- return binary?Buffer.from(await r.arrayBuffer()):r.text();
+ const target=new URL(url);
+ if(target.username||target.password||!(binary?imageOrigins:musicOrigins).has(target.origin))
+  throw Error('Unexpected music source');
+ if(binary&&!/^\/vi\/[\w-]{11}\/hqdefault\.jpg$/.test(target.pathname))throw Error('Unexpected thumbnail path');
+ const r=await fetch(target,{redirect:'error',signal:AbortSignal.timeout(timeoutMs),headers:{'User-Agent':'Mozilla/5.0 (compatible; MatchAppEditorial/1.0)'}});
+ if(!r.ok)throw Error('HTTP '+r.status+' '+target.origin);
+ if(!binary)return r.text();
+ if(!/^image\/jpeg(?:\s*;|$)/i.test(r.headers.get('content-type')||''))throw Error('Unexpected thumbnail type');
+ const chunks=[];
+ let bytes=0;
+ for await(const chunk of r.body){
+  bytes+=chunk.length;
+  if(bytes>2*1024*1024)throw Error('Thumbnail too large');
+  chunks.push(chunk);
+ }
+ return Buffer.concat(chunks,bytes);
 }
 function parseFeed(xml,channelId,now=Date.now()){
  const dom=new JSDOM(xml,{contentType:'text/xml'});
@@ -84,6 +103,8 @@ async function refresh(){
  // Small batches and finite requests; partial failures retain previous records.
  for(let i=0;i<channels.length;i+=3)await Promise.all(channels.slice(i,i+3).map(async artist=>{
   try{
+   if(!/^https:\/\/www\.youtube\.com\/(?:@[\p{L}\p{N}._-]+|channel\/UC[\w-]{22})\/?$/u.test(artist.channelUrl))
+    throw Error('Invalid official channel');
    const page=await request(artist.channelUrl);
    const dom=new JSDOM(page);let channelId;
    try{const canonical=dom.window.document.querySelector('link[rel="canonical"]')?.href||'';channelId=canonical.match(/\/channel\/(UC[\w-]{22})/)?.[1]||dom.window.document.querySelector('meta[itemprop="channelId"]')?.content;}finally{dom.window.close();}
@@ -110,11 +131,13 @@ async function refresh(){
     // YouTube's alternate image hosts serve the same exact video artwork.
     for(const host of ['i.ytimg.com','i9.ytimg.com','img.youtube.com']){
      try{const candidate=await request('https://'+host+'/vi/'+row.id+'/hqdefault.jpg',true);
-      if(candidate.length>=3000&&candidate[0]===255&&candidate[1]===216){image=candidate;break;}
+      if(validThumbnail(candidate)){image=candidate;break;}
      }catch(_){/* Try the other exact-video image host within the finite budget. */}
     }
     if(!image)throw Error('Original thumbnail unavailable');
-    const poster='/assets/music-videos/'+row.id+'.jpg';fs.mkdirSync(path.join(ROOT,'assets/music-videos'),{recursive:true});fs.writeFileSync(path.join(ROOT,poster),image);
+    const poster='/assets/music-videos/'+row.id+'.jpg';
+    fs.mkdirSync(path.join(ROOT,'assets/music-videos'),{recursive:true});
+    publish(ROOT,poster.slice(1),image);
     const title=releaseTitle(row.rawTitle,artist.artist);
     byId.set(row.id,{id:row.id,artist:artist.artist,title,album:'',publishedAt:row.publishedAt,director:'',cast:[],channel:info.author_name,channelUrl:artist.channelUrl,source:url,creditsSource:url,url,thumbnail,poster,verifiedAt:new Date().toISOString().slice(0,10),...(durationSeconds!==null?{durationSeconds}:{}),...(viewCount!==null?{viewCount,viewCountCheckedAt:checkedAt}:{}),keywords:[artist.artist,title,'official music video','YouTube music video',new Date(row.publishedAt).getUTCFullYear()+' music releases']});
    }
@@ -124,7 +147,7 @@ async function refresh(){
  // already verified exact IDs too; never replace them with a recent different song.
  const chartIds=[...new Set((old.billboard?.entries||[]).map(e=>e.videoId).filter(Boolean))].slice(0,10);
  for(let i=0;i<chartIds.length;i+=3)await Promise.all(chartIds.slice(i,i+3).map(async id=>{
-  const r=byId.get(id);if(!r)return;
+  const r=byId.get(id);if(!r||!/^[a-zA-Z0-9_-]{11}$/.test(id)||r.url!=='https://www.youtube.com/watch?v='+id)return;
   try{
    const info=JSON.parse(await request('https://www.youtube.com/oembed?url='+encodeURIComponent(r.url)+'&format=json',false,10000));
    const title=info.title.replace(/\s*[\[(]?(?:official (?:music )?video|videoclipe oficial|video oficial)[\])]?\s*/ig,' ').replace(new RegExp('^'+r.artist.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\s*[-–—:]\\s*','i'),'').trim();

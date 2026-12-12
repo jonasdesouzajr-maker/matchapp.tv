@@ -7,7 +7,7 @@ const os = require('node:os');
 const copy = require('../data/founder-copy.json');
 const growthLabels = require('../patches/donate-shortcut.js');
 const base = process.env.QA_BASE_URL || 'http://127.0.0.1:18797';
-const reportDir = process.env.QA_REPORT_DIR || path.join(os.tmpdir(), 'matchapp-founder-fit');
+const reportDir = process.env.QA_REPORT_DIR || fs.mkdtempSync(path.join(os.tmpdir(), 'matchapp-founder-fit-'));
 const widths = [320, 390, 700, 800, 820, 1024, 1366, 1440];
 (async () => {
   fs.mkdirSync(reportDir, { recursive: true });

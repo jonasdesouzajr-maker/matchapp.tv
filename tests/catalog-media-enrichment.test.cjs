@@ -30,7 +30,7 @@ test('main and Kids surfaces load the same read-only media layer',()=>{
 
 test('existing ingest function enriches server-side and verifies GitHub OIDC',()=>{
   const src=read('supabase/functions/catalog-media-ingest/index.ts');
-  assert.match(src,/token\.actions\.githubusercontent\.com/);
+  assert.ok(src.includes('GITHUB_ISSUER="https://token.actions.githubusercontent.com"'));
   assert.match(src,/audience:OIDC_AUDIENCE/);
   assert.match(src,/payload\.repository!==REPOSITORY/);
   assert.match(src,/workflow_ref/);
@@ -40,7 +40,7 @@ test('existing ingest function enriches server-side and verifies GitHub OIDC',()
   assert.doesNotMatch(src,/eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+/);
   assert.match(src,/watch%2Fproviders/);
   assert.match(src,/JustWatch via TMDB/);
-  assert.match(src,/itunes\.apple\.com\/search/);
+  assert.ok(src.includes('`https://itunes.apple.com/search?term='));
   assert.match(src,/kids_approved:item\.kids_approved===true/);
 });
 

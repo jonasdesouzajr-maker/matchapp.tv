@@ -27,7 +27,7 @@ test('polished Kids styling is isolated to the parent accordion and footer, with
  for(const selector of ['#kids-match-form','#kids-age','#kids-watch-dialog','#kids-ask-form','.kids-parent-info > summary']){
   assert(doc.querySelector(selector),'unchanged working control '+selector);
  }
- assert.doesNotMatch(page,/googletagmanager\.com/i);
+ assert.equal(page.toLowerCase().indexOf('googletagmanager.com'),-1,'Kids pages must exclude GTM');
  assert.equal(doc.querySelectorAll('ins.adsbygoogle').length,0,'Kids must remain AdSense-free');assert.doesNotMatch(page,/ca-pub-|googlesyndication|\/kids\/ads\.js|kids-parent-ad/i);
 });
 test('Kids footer has branded, distinct real navigation without sacrificing legal links or original translation keys',()=>{

@@ -21,11 +21,14 @@ const GAMBLING=/(?:betting|gambling|casino|sportsbook|wager|moneyline|parlay|boo
 const SUBJECT=/(?:football|soccer|basketball|nba|wnba|tennis|formula\s*1|f1\b|motor|olympi|hockey|rugby|cricket|volleyball|sport|baseball|futebol|esporte|tenis|tênis|atl[eé]ti)/i;
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function clean(v){
- return String(v||'').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/gi,'$1')
-  .replace(/<[^>]*>/g,' ').replace(/&#x([a-f0-9]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16)))
-  .replace(/&#([0-9]+);/g,(_,n)=>String.fromCodePoint(parseInt(n,10)))
-  .replace(/&amp;/gi,'&').replace(/&quot;/gi,'"').replace(/&apos;/gi,"'")
-  .replace(/&lt;/gi,'<').replace(/&gt;/gi,'>').replace(/\s+/g,' ').trim();
+  const value=String(v||'').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/gi,'$1').replace(/<[^>]*>/g,' ');
+  const named={amp:'&',quot:'"',apos:"'",lt:'<',gt:'>'};
+  return String(value || '').replace(/&(amp|quot|apos|lt|gt|#x[\da-f]+|#\d+);/gi,(entity,key)=>{
+    const token=key.toLowerCase();
+    if(token[0]!=='#') return named[token];
+    const n=token[1]==='x'?parseInt(token.slice(2),16):Number(token.slice(1));
+    return n>0&&n<=0x10FFFF&&(n<0xD800||n>0xDFFF)?String.fromCodePoint(n):'\uFFFD';
+  }).replace(/\s+/g,' ').trim();
 }
 function tag(s,name){
  const m=String(s||'').match(new RegExp('<'+name+'(?:\\s[^>]*)?>([\\s\\S]*?)<\\/'+name+'>','i'));

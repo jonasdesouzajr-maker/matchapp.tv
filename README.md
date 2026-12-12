@@ -1,4 +1,14 @@
-# 🍿 MatchApp Ai — matchapp.tv
+[![MatchApp Ai](share-preview-2026.jpg)](https://matchapp.tv/)
+
+# MatchApp Ai
+
+[![Pages](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/pages-deploy.yml/badge.svg?branch=main)](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/pages-deploy.yml) [![CodeQL](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/jonasdesouzajr-maker/matchapp.tv/actions/workflows/codeql.yml)
+
+[Meet Jonas Junior](https://matchapp.tv/founder/) · [Choose a film together](https://matchapp.tv/together.html) · [Report a security concern](.github/SECURITY.md)
+
+## Local checks
+
+Use Node.js 24 and run `npm ci`, `npm run build`, `npm test` and `npm run audit:site` from the repository root. Check the resulting diff before committing. For a content release, update the sitemap with `node tools/update-sitemap.js` before running the audits. Read [the repository guide](AGENTS.md) for the rules that protect matching, advertising and localized pages.
 
 MatchApp is an AI entertainment concierge for finding movies, series, K-dramas, anime, novelas, micro-dramas, podcasts, music and other supported entertainment based on a user's explicit mood and criteria.
 

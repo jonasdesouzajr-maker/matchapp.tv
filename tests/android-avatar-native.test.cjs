@@ -32,7 +32,7 @@ test('Android asset origin, backend JWT, microphone permission and call stop are
  assert.match(manifest,/android\.permission\.RECORD_AUDIO/);
  assert.match(manifest,/<activity\s+android:name="\.VoiceAvatarActivity"\s+android:exported="false"/);
  assert.match(activity,/WebViewAssetLoader\.Builder/);
- assert.match(activity,/https:\/\/appassets\.androidplatform\.net\/assets\/avatar-ai\/index\.html/);
+ assert.ok(activity.includes('ASSET_ORIGIN = "https://appassets.androidplatform.net/assets/avatar-ai/index.html"'));
  assert.match(activity,/settings\.allowFileAccess = false/);
  assert.match(activity,/Manifest\.permission\.RECORD_AUDIO/);
  assert.match(activity,/PermissionRequest\.RESOURCE_AUDIO_CAPTURE/);

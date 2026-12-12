@@ -12,7 +12,7 @@ const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
 
 const root = path.resolve(__dirname, '..');
-const output = process.env.MATCHAPP_STREAMING_QA_OUT || path.join(os.tmpdir(), 'matchapp-streaming-browser-qa');
+const output = process.env.MATCHAPP_STREAMING_QA_OUT || fs.mkdtempSync(path.join(os.tmpdir(), 'matchapp-streaming-browser-qa-'));
 const languages = ['en','pt','es','fr','de','it','tr','ru','ar','hi','id','ja','ko','zh'];
 const sourceCopy = JSON.parse(fs.readFileSync(path.join(root, 'data/partnership-copy.json'), 'utf8'));
 const directoryCopy = JSON.parse(fs.readFileSync(path.join(root, 'data/streaming-directory-copy.json'), 'utf8'));

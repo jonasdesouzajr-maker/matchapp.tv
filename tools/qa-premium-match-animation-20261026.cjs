@@ -10,17 +10,22 @@ const assert = require('node:assert/strict');
   const loader = html.match(/<article id="loading-box"[\s\S]*?<\/article>/)[0];
   const styles = (html.match(/<link\b[^>]*(?:rel="stylesheet"|as="style")[^>]*>/g)||[]).map(tag=>tag.replace('rel="preload"','rel="stylesheet"')).join('\n') + (html.match(/<style\b[^>]*>[\s\S]*?<\/style>/g)||[]).join('\n');
   const server = http.createServer((req,res) => {
-    const file = path.resolve(root,'.'+decodeURIComponent(req.url.split('?')[0]));
-    if (!file.startsWith(root+path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {res.writeHead(404);res.end();return;}
-    res.setHeader('content-type',file.endsWith('.css')?'text/css; charset=utf-8':file.endsWith('.js')?'text/javascript; charset=utf-8':'text/html; charset=utf-8');
-    res.end(fs.readFileSync(file));
+    try {
+      const file=path.resolve(root,'.'+decodeURIComponent(req.url.split('?')[0]));
+      if(!file.startsWith(root+path.sep)) throw Error();
+      const bytes=require('./publication-files.cjs').readOptional(file,null);
+      if(bytes===undefined) throw Error();
+      res.setHeader('content-type',file.endsWith('.css')?'text/css; charset=utf-8':file.endsWith('.js')?'text/javascript; charset=utf-8':'text/html; charset=utf-8');
+      res.end(bytes);
+    } catch { res.writeHead(404).end(); }
   });
   await new Promise(resolve => server.listen(0,'127.0.0.1',resolve));
   const origin = `http://127.0.0.1:${server.address().port}`;
   let browser;
   try {
     browser = await chromium.launch({headless:true});
-    const out = process.env.MATCH_ANIMATION_EVIDENCE || '/tmp/match-animation-evidence';
+    const out = process.env.MATCH_ANIMATION_EVIDENCE || fs.mkdtempSync(path.join(require('node:os').tmpdir(),'match-animation-evidence-'));
+    console.log('Evidence directory',out);
     fs.mkdirSync(out,{recursive:true});
     const results = [];
     for (const width of [320,390,768,1440]) {

@@ -18,6 +18,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const {readOptional, publish} = require('./publication-files.cjs');
 
 const ROOT = path.join(__dirname, '..');
 const SITE = 'https://matchapp.tv';
@@ -423,13 +424,14 @@ function nextWatchPage(existing, generated, title, info) {
 
 function main() {
     const dataPath = path.join(ROOT, 'data', 'availability.json');
-    if (!fs.existsSync(dataPath)) {
+    const availability = readOptional(dataPath);
+    if (availability === undefined) {
         console.log('data/availability.json not found — run tools/fetch-availability.js first.');
         console.log('No pages generated. This is correct: without real data there is nothing truthful to publish.');
         return;
     }
 
-    const { titles, generated } = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+    const { titles, generated } = JSON.parse(availability);
     const catalog = loadCatalog();
     const names = Object.keys(titles);
 
@@ -453,12 +455,12 @@ function main() {
         const dir = path.join(ROOT, 'where-to-watch', slug(title));
         const file = path.join(dir, 'index.html');
         fs.mkdirSync(dir, { recursive: true });
-        const existing = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+        const existing = readOptional(file) ?? '';
         const pageHtml = enrichWatchHead(buildPage(title, info, entry, related, generated), title, info);
         // A locked editorial answer (premiere date, renewal, referral) is not
         // in the availability snapshot. Refresh its artwork only.
         const next = nextWatchPage(existing, pageHtml, title, info);
-        if (next !== existing) fs.writeFileSync(file, next, 'utf8');
+        if (next !== existing) publish(file, next);
         if (hasConfirmedOffer(info)) urls.push(`${SITE}/where-to-watch/${slug(title)}/`);
     });
 

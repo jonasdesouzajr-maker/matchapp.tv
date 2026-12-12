@@ -1,6 +1,7 @@
 /* Build exact title destinations from JustWatch's public catalogue. No keys.
    Runtime reads this local file and never accepts arbitrary external URLs. */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const {readOptional, publish} = require('./publication-files.cjs');
 const root=path.join(__dirname,'..');
 const source=fs.readFileSync(path.join(root,'kids/kids.js'),'utf8');
 const library=vm.runInNewContext(source.match(/const LIBRARY = (\[[\s\S]*?\n  \]);/)[1],{}, {timeout:1000});
@@ -9,7 +10,8 @@ const slug=s=>normalize(s).replace(/\s+/g,'-');
 const query='query FindKids($country:Country!,$search:String!){popularTitles(country:$country,first:8,filter:{searchQuery:$search}){edges{node{id objectType content(country:$country,language:en){title originalReleaseYear fullPath}}}}}';
 async function main(){
   const file=path.join(root,'kids/watch-links.json');
-  const old=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')).titles:{};
+  const snapshot=readOptional(file);
+  const old=snapshot===undefined?{}:JSON.parse(snapshot).titles;
   const titles={},missing=[];
   for(const item of library){
     const entry={title:item.title,year:item.year,type:item.type,regions:{}};
@@ -28,7 +30,7 @@ async function main(){
     }
     titles[slug(item.title)]=entry;
   }
-  fs.writeFileSync(file,JSON.stringify({updated:new Date().toISOString().slice(0,10),source:'JustWatch public title catalogue; paths identify titles, availability remains regional.',titles},null,2)+'\n');
+  publish(file,JSON.stringify({updated:new Date().toISOString().slice(0,10),source:'JustWatch public title catalogue; paths identify titles, availability remains regional.',titles},null,2)+'\n');
   console.log(JSON.stringify({titles:library.length,directLinks:Object.values(titles).reduce((n,e)=>n+Object.keys(e.regions).length,0),missing}));
 }
 main().catch(e=>{console.error(e.message);process.exitCode=1;});

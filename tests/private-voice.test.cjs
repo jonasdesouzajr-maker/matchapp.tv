@@ -15,9 +15,14 @@ test('private voice stays private, compact and independent from public branding 
   assert.match(html,/waitForIce/);
   assert.match(html,/10000/);
   assert.match(html,/private-voice-call/);
-  const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
-  assert.ok(scripts.length,'inline private voice script exists');
-  assert.doesNotThrow(()=>new Function(scripts.at(-1)[1]));
+  const dom=new (require('jsdom').JSDOM)(html);
+  try {
+    const scripts=dom.window.document.querySelectorAll('script:not([src]):not([type])');
+    assert.ok(scripts.length,'inline private voice script exists');
+    const code=scripts[scripts.length-1].textContent;
+    assert.ok(code.trim());
+    assert.doesNotThrow(()=>new (require('node:vm').Script)(code));
+  } finally { dom.window.close(); }
 });
 
 test('brand normalizer deliberately excludes private voice',()=>{

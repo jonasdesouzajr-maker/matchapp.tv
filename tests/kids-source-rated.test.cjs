@@ -44,7 +44,7 @@ test('one responsive cross-device Kids source module never edits editorial allow
  assert(page.includes('id="kids-family-expansion"'));
  assert(page.indexOf('/kids/age-rating-policy.js')<page.indexOf('/kids/source-rated-discovery.js'));
  assert(page.indexOf('/kids/kids.js')<page.indexOf('/kids/source-rated-discovery.js'));
- assert.doesNotMatch(page,/googletagmanager\.com/i);
+ assert.equal(page.toLowerCase().indexOf('googletagmanager.com'),-1,'Kids pages must exclude GTM');
  const pageDoc=new JSDOM(page).window.document;
  assert.equal(pageDoc.querySelectorAll('ins.adsbygoogle').length,0,'Kids must remain AdSense-free');
  assert.doesNotMatch(page,/ca-pub-|googlesyndication|\/kids\/ads\.js|kids-parent-ad/i);

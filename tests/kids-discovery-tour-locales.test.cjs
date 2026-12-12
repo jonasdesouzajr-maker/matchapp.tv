@@ -1,9 +1,10 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{JSDOM}=require('jsdom');
 const root=path.join(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8'),tick=()=>new Promise(r=>setTimeout(r,20));
-const html=()=>read('kids/index.html').replace(/<script\b[\s\S]*?<\/script>/g,'');
+const html=()=>read('kids/index.html');
 const languages=['en','pt-BR','es','fr','de','it','tr','ru','ar','hi','id','ja','ko','zh'];
 test('Kids browse pagination and exact-filter recovery retain all fourteen languages without spending or weakening filters',async()=>{
- const d=new JSDOM(html(),{url:'https://matchapp.tv/kids/',runScripts:'outside-only'}),w=d.window;let charges=0;
+ const d=new JSDOM(html(),{url:'https://matchapp.tv/kids/',runScripts:'outside-only'}),w=d.window;
+ w.document.querySelectorAll('script').forEach(script=>script.remove());let charges=0;
  try{
   w.matchMedia=()=>({matches:true});w.HTMLElement.prototype.scrollIntoView=()=>{};w.HTMLDialogElement.prototype.close=function(){this.open=false};
   w.tmdbLookup=async()=>null;w.fetch=async()=>({ok:true,json:async()=>JSON.parse(read('kids/watch-links.json'))});
@@ -26,6 +27,7 @@ test('Kids browse pagination and exact-filter recovery retain all fourteen langu
 });
 test('the Kids account tour covers every language, points at visible Luma and preserves completion and account data',async()=>{
  const d=new JSDOM(html(),{url:'https://matchapp.tv/kids/',runScripts:'outside-only'}),w=d.window,updates=[];
+ w.document.querySelectorAll('script').forEach(script=>script.remove());
  try{
   const user={id:'synthetic-tour-user',user_metadata:{matchapp_first_time_onboarding_v1:true,preference:'keep'}};
   w.supabaseClient={auth:{getUser:async()=>({data:{user}}),updateUser:async({data})=>{updates.push(data);return{data:{user}}}}};
@@ -56,6 +58,7 @@ test('the Kids account tour covers every language, points at visible Luma and pr
 });
 test('match result starts clear wrapped sticky headers and discard stale offsets on compact headers',async()=>{
  const d=new JSDOM(html(),{url:'https://matchapp.tv/kids/',runScripts:'outside-only'}),w=d.window,scrolls=[];
+ w.document.querySelectorAll('script').forEach(script=>script.remove());
  try{
   let position='sticky',height=178,padding='88px';const originalStyle=w.getComputedStyle.bind(w);
   const header=w.document.querySelector('.kids-header');header.getBoundingClientRect=()=>({height});

@@ -28,14 +28,15 @@ const read=rel=>fs.readFileSync(path.join(root,rel),'utf8');
 test('Public editorial routes use one approved existing GTM loader and no-script fallback',()=>{
   for(const file of [...pages,...trendsPages]){
     const html=read(file);
-    const head=html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1]||'';
-    const body=html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)?.[1]||'';
-    const scripts=[...head.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)];
-    const loaders=scripts.filter(([,code])=>code.includes('GTM-M7J3NNBN'));
-    assert.equal(loaders.length,1,file+' must contain one and only one existing GTM loader');
-    assert.match(loaders[0][1],/gtm\.js/);
-    const fallbacks=[...body.matchAll(/<noscript>\s*<iframe\b[^>]*><\/iframe>\s*<\/noscript>/gi)];
-    assert.equal(fallbacks.filter(([html])=>html.includes('ns.html?id=GTM-M7J3NNBN')).length,1,file+' must contain the matching no-script fallback');
+    const dom=new (require('jsdom').JSDOM)(html);
+    try {
+      const {head,body}=dom.window.document;
+      const loaders=[...head.querySelectorAll('script')].filter(s=>s.textContent.includes('GTM-M7J3NNBN'));
+      assert.equal(loaders.length,1,file+' must contain one and only one existing GTM loader');
+      assert.match(loaders[0].textContent,/gtm\.js/);
+      const fallbacks=body.querySelectorAll('noscript > iframe[src="https://www.googletagmanager.com/ns.html?id=GTM-M7J3NNBN"]');
+      assert.equal(fallbacks.length,1,file+' must contain the matching no-script fallback');
+    } finally { dom.window.close(); }
   }
 });
 test('editorial generators preserve GTM while Kids stays excluded',()=>{
@@ -56,6 +57,6 @@ test('Trend landing pages apply existing consent before GTM and the refresh keep
   }
   const generator=read('tools/refresh-trending.mjs');
   assert.match(generator,/cinemaAssets\(`<!doctype html>/);
-  assert.match(generator,/googletagmanager\.com\/gtm\.js/);
+  assert.ok(generator.includes("'https://www.googletagmanager.com/gtm.js?id='"));
   assert.match(generator,/ns\.html\?id=GTM-M7J3NNBN/);
 });

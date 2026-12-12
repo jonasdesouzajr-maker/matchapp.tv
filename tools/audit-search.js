@@ -4,7 +4,8 @@ const root=path.join(__dirname,'..'),issues=[],warnings=[],urls=[];
 const sm=new JSDOM(fs.readFileSync(path.join(root,'sitemap.xml'),'utf8'),{contentType:'text/xml'}).window.document;
 const fail=(url,detail)=>issues.push({url,detail});
 for(const loc of sm.querySelectorAll('loc')){
- const url=loc.textContent;urls.push(url);const u=new URL(url);let p=path.join(root,u.pathname);if(fs.statSync(p).isDirectory())p=path.join(p,'index.html');
+ const url=loc.textContent;urls.push(url);const u=new URL(url);
+ const p=path.join(root,u.pathname,u.pathname.endsWith('/')?'index.html':'');
  const d=new JSDOM(fs.readFileSync(p,'utf8')).window.document;
  if(d.querySelector('meta[name="robots"]')?.content.includes('noindex'))fail(url,'Noindex page in sitemap');
  if(d.querySelector('link[rel="canonical"]')?.href!==url)fail(url,'Canonical differs from sitemap URL');

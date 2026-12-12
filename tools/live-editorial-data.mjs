@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import publicClient from './public-catalog-client.cjs';
 
 const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');
 const CONFIG_FILES=['ai-check.html','reset.html','billing-check.html'];
@@ -9,9 +10,8 @@ function readPublicConfig(){
     const file=path.join(ROOT,rel);
     if(!fs.existsSync(file))continue;
     const src=fs.readFileSync(file,'utf8');
-    const url=src.match(/SUPABASE_URL\s*=\s*["'](https:\/\/[^"']+\.supabase\.co)["']/)?.[1];
-    const key=src.match(/SUPABASE_ANON_KEY\s*=\s*["']([^"']+)["']/)?.[1];
-    if(url&&key)return {url,key};
+    const key=publicClient.publicKey(src);
+    if(key)return {url:publicClient.origin,key};
   }
   throw new Error('Public Supabase client config not found in the existing browser config files.');
 }
@@ -59,7 +59,7 @@ export async function fetchLiveTrending(limit=20){
   endpoint.searchParams.set('select',fields);
   endpoint.searchParams.set('order','trending_rank.asc');
   endpoint.searchParams.set('limit',String(Math.max(8,Math.min(40,limit))));
-  const res=await fetch(endpoint,{headers:{apikey:key,authorization:`Bearer ${key}`,accept:'application/json'}});
+  const res=await fetch(endpoint,{redirect:'error',signal:AbortSignal.timeout(30000),headers:{apikey:key,authorization:`Bearer ${key}`,accept:'application/json'}});
   if(!res.ok)throw new Error(`Supabase trending fetch failed: HTTP ${res.status}`);
   const raw=await res.json();
   const rows=(Array.isArray(raw)?raw:[]).filter(row=>

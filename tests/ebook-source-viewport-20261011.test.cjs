@@ -4,7 +4,7 @@ test('all current curated titles have exact verified Apple or Open Library sourc
  const data=JSON.parse(read('ebooks/verified-book-index-20261011.json'));
  const seen=new Set();
  assert.equal(data.source,'Open Library + Apple Books');
- assert.equal(data.entries.length,12);
+ assert.equal(data.entries.length,13);
  for(const e of data.entries){
   assert.ok(['Open Library','Apple Books'].includes(e.source));
   if(e.source==='Open Library'){
@@ -33,8 +33,14 @@ test('browser uses same-origin verified snapshot before external searches',async
   const odisseia=await d.lookup({title:'Odisseia',author:'Homero'});
   assert.ok(odisseia.cover.includes('12606729-L.jpg'));assert.equal(odisseia.source,'Open Library');
   const crime=await d.lookup({title:'Crime e Castigo',author:'Fiódor Dostoiévski'});
-  assert.equal(crime.source,'Apple Books');assert.match(crime.cover,/mzstatic\.com/);
-  assert.ok(crime.url.includes('books.apple.com'));
+  assert.equal(crime.source,'Apple Books');const cover=new URL(crime.cover);
+  assert.equal(cover.protocol,'https:');
+  assert.ok(cover.hostname==='mzstatic.com'||cover.hostname.endsWith('.mzstatic.com'));
+  assert.equal(new URL(crime.url).origin,'https://books.apple.com');
+  const burn=await d.lookup({title:'Burn of the Everflame',author:'Penn Cole'});
+  assert.equal(burn.source,'Open Library');
+  assert.equal(burn.url,'https://openlibrary.org/works/OL45342463W');
+  assert.equal(burn.cover,'https://covers.openlibrary.org/b/id/15259750-L.jpg');
   assert.deepEqual(urls,['/ebooks/verified-book-index-20261011.json?v=20261011-a2']);
  }finally{if(oldWindow===undefined)delete global.window;else global.window=oldWindow;global.fetch=oldFetch}
 });

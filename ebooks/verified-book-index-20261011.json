@@ -134,6 +134,17 @@
                         "rating":  4.5,
                         "count":  350,
                         "url":  "https://books.apple.com/us/book/hollow-bones/id6756904796?uo=4"
+                    },
+                    {
+                        "title":  "Burn of the Everflame",
+                        "author":  "Penn Cole",
+                        "source":  "Open Library",
+                        "cover":  "https://covers.openlibrary.org/b/id/15259750-L.jpg",
+                        "year":  2026,
+                        "pages":  null,
+                        "rating":  null,
+                        "count":  null,
+                        "url":  "https://openlibrary.org/works/OL45342463W"
                     }
                 ]
 }

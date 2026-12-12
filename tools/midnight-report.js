@@ -68,14 +68,13 @@ function extractMarqueeTitles(html) {
 }
 
 function decode(s) {
-  return String(s || '')
-    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
-    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
-    .replace(/&amp;/g, '&')
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;|&apos;/g, "'")
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>');
+  const named={amp:'&',quot:'"',apos:"'",lt:'<',gt:'>'};
+  return String(s || '').replace(/&(amp|quot|apos|lt|gt|#x[\da-f]+|#\d+);/gi,(entity,key)=>{
+    const token=key.toLowerCase();
+    if(token[0]!=='#') return named[token];
+    const n=token[1]==='x'?parseInt(token.slice(2),16):Number(token.slice(1));
+    return n>0&&n<=0x10FFFF&&(n<0xD800||n>0xDFFF)?String.fromCodePoint(n):'\uFFFD';
+  });
 }
 
 function extractPickTitle(src) {

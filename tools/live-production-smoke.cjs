@@ -689,7 +689,13 @@ async function aiQuestion(page,question,expected,label){
  finally{
   if(browser)await browser.close();
   report.finished=new Date().toISOString();
-  fs.writeFileSync(path.join(dir,'report.json'),JSON.stringify(report,null,2));
+  // Treat browser messages as untrusted evidence, never as markup or active files.
+  // Keep the JSON structure and bound individual diagnostics, including stacks.
+  const evidence=JSON.stringify(report,(key,value)=>{
+   if(typeof value!=='string')return value;
+   return value.slice(0,65536).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g,'');
+  },2).replace(/</g,'\\u003c');
+  require('./checked-publication.cjs').publish(process.cwd(),'artifacts/live-smoke/report.json',evidence);
   console.log('LIVE SMOKE TOTAL '+report.checks.filter(x=>x.ok).length+' passed '+report.errors.length+' failed');
   if(report.errors.length)process.exitCode=1;
  }

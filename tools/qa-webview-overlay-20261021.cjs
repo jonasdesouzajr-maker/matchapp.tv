@@ -64,8 +64,11 @@ function readLocalAsset(checkout,pathname,publicAssets){
  file=canonical;
  const fd=fs.openSync(file,fs.constants.O_RDONLY|(fs.constants.O_NOFOLLOW||0));
  try{
-  if(!fs.fstatSync(fd).isFile())return null;
-  return {relative,type,body:fs.readFileSync(fd)};
+  const stat=fs.fstatSync(fd);
+  if(!stat.isFile()||stat.nlink!==1||stat.size>32*1024*1024)return null;
+  const body=fs.readFileSync(fd);
+  if(body.length!==stat.size)return null;
+  return {relative,type,body};
  }finally{fs.closeSync(fd);}
 }
 async function main(){
@@ -77,10 +80,20 @@ async function main(){
  const targets=await response.json();
  const target=targets.find(t=>isTrustedPage(t.url));
  if(!target)throw Error('QA WebView must be open on MatchApp first');
- const ws=new WebSocket(localDebuggerUrl(target.webSocketDebuggerUrl));
+ const debuggerUrl=localDebuggerUrl(target.webSocketDebuggerUrl);
+ const ws=new WebSocket(debuggerUrl);
  await new Promise((resolve,reject)=>{ws.addEventListener('open',resolve,{once:true});ws.addEventListener('error',reject,{once:true});});
  let next=0;const pending=new Map(),served=new Map();
- function rpc(method,params={}){return new Promise((resolve,reject)=>{const id=++next;pending.set(id,{resolve,reject});ws.send(JSON.stringify({id,method,params}));});}
+ function rpc(method,params={}){
+  // Public bytes are only intended for this exact local QA page.
+  if(ws.url!==undefined && ws.url!==debuggerUrl)throw Error('Unexpected QA socket destination');
+  if(params.body!==undefined && method!=='Fetch.fulfillRequest')throw Error('Unexpected QA payload');
+  return new Promise((resolve,reject)=>{
+   const id=++next;
+   pending.set(id,{resolve,reject});
+   ws.send(JSON.stringify({id,method,params}));
+  });
+ }
  async function intercept(event){
   const id=event.requestId;
   try{
@@ -88,7 +101,7 @@ async function main(){
    const asset=readLocalAsset(checkout,new URL(event.request.url).pathname,publicAssets);
    if(!asset)return await rpc('Fetch.continueRequest',{requestId:id});
    const {relative,type,body}=asset;
-   await rpc('Fetch.fulfillRequest',{requestId:id,responseCode:200,responseHeaders:[{name:'Content-Type',value:type},{name:'Cache-Control',value:'no-store'}],body:body.toString('base64')});
+   await rpc('Fetch.fulfillRequest',{requestId:id,responseCode:200,responseHeaders:[{name:'Content-Type',value:type},{name:'Cache-Control',value:'no-store'},{name:'X-Content-Type-Options',value:'nosniff'}],body:body.toString('base64')});
    served.set(relative,{path:relative,bytes:body.length,sha256:crypto.createHash('sha256').update(body).digest('hex')});
    fs.writeFileSync(path.join(out,'webview-overlay-served.json'),JSON.stringify({scope:'Isolated QA WebView; local checkout overlay, not production deployment',resources:[...served.values()]},null,2));
   }catch(error){await rpc('Fetch.continueRequest',{requestId:id}).catch(()=>{});}

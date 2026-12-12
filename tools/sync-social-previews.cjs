@@ -3,10 +3,12 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const crypto=require('node:crypto');
+const {readOptional, publish} = require('./publication-files.cjs');
 const root=path.join(__dirname,'..');
 const routes=Object.freeze([
  {page:'index.html',image:'share-preview-2026.jpg'},
  {page:'discover.html',image:'share-preview-2026.jpg'},
+ {page:'featured/american-horror-story-13/index.html',image:'share-preview-2026.jpg'},
  {page:'lumina-pair/index.html',image:'lumina-pair/lumina-social-en.jpg'},
  {page:'lumina-par/index.html',image:'lumina-par/lumina-social-pt-br.jpg'}
 ]);
@@ -61,15 +63,16 @@ function render(html,route,bytes){
 function syncAndroidDebugPreview(mode='write',env=process.env,preview=path.join(root,'android-studio','app','src','debug','assets','ambient-preview','discover.html'),source=path.join(root,'discover.html')){
  // Vercel intentionally omits android-studio from website-only build uploads.
  // A complete GitHub checkout MUST contain the native debug preview.
- if(!fs.existsSync(preview)){
+ const staged=readOptional(preview,null);
+ if(staged===undefined){
   if(env.GITHUB_ACTIONS==='true')throw Error('Required Android debug-preview file missing in GitHub CI: '+preview);
   console.log('Android debug preview omitted from web-only build; social artwork metadata still validated');
   return false;
  }
- const discover=fs.readFileSync(source),staged=fs.readFileSync(preview);
+ const discover=fs.readFileSync(source);
  if(!discover.equals(staged)){
   if(mode==='check')throw Error('Stale Android debug preview: discover.html is out of sync');
-  fs.writeFileSync(preview,discover);
+  publish(preview,discover);
   console.log('Synced Android debug-only discover.html preview');
  }
  return true;

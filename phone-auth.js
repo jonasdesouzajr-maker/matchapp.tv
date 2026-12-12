@@ -10,13 +10,15 @@ let resendLeft=0;
 const PENDING_KEY='matchapp_phone_verify_pending_v1';
 const PENDING_TTL_MS=10*60*1000;
 let pendingName='';
-let linkRequested=new URLSearchParams(window.location.search).get('phoneVerify')==='1';
-function scrubLink(){
-  if(!linkRequested)return;
+// The URL requests a dialog only. Supabase decides whether the provider is enabled.
+function consumeDialogRequest(){
   const url=new URL(window.location.href);
-  url.searchParams.delete('phoneVerify');
-  window.history.replaceState(null,'',url.pathname+url.search+url.hash);
-  linkRequested=false;
+  const open=url.searchParams.get('phoneVerify')==='1';
+  if(url.searchParams.has('phoneVerify')){
+    url.searchParams.delete('phoneVerify');
+    window.history.replaceState(null,'',url.pathname+url.search+url.hash);
+  }
+  return open;
 }
 function rememberPending(phone,name){
   try{sessionStorage.setItem(PENDING_KEY,JSON.stringify({phone,name,at:Date.now()}));}catch(_){}
@@ -231,24 +233,23 @@ async function providerEnabled(){
 async function syncAvailability(){
   const entry=el('phone-auth-entry');
   const panel=el('phone-auth-panel');
-  if(!entry||!panel)return;
+  if(!entry||!panel)return false;
   const enabled=await providerEnabled();
   entry.hidden=!enabled;
-  if(!enabled){
-    if(linkRequested){
-      // A verification link must open the *outer* auth dialog as well:
-      // changing the inner panel alone leaves it invisible on Home.
-      window.openAuthModal?.();
-      panel.hidden=false;
-      setStatus(lang().noProvider||strings.en.noProvider,'error');
-      scrubLink();
-    }else panel.hidden=true;
-    return;
-  }
-  if(linkRequested){
-    window.openAuthModal?.();
+  if(!enabled)panel.hidden=true;
+  return enabled;
+}
+async function initializePhoneDialog(){
+  const requested=consumeDialogRequest();
+  const enabled=await syncAvailability();
+  const panel=el('phone-auth-panel');
+  if(!requested||!panel)return;
+  window.openAuthModal?.();
+  if(enabled){
     togglePanel(true);
-    scrubLink();
+  }else{
+    panel.hidden=false;
+    setStatus(lang().noProvider||strings.en.noProvider,'error');
   }
 }
 // A link opened on another phone/browser must not request a replacement OTP:
@@ -276,7 +277,7 @@ function init(){
   el('phone-auth-number')?.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();sendCode();}});
   el('phone-auth-code')?.addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,10);});
   el('phone-auth-code')?.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();verifyCode();}});
-  syncAvailability();
+  initializePhoneDialog();
   document.addEventListener('matchapp:languagechange',applyText);
   document.addEventListener('matchapp:langchange',applyText);
   window.addEventListener('focus',syncAvailability);

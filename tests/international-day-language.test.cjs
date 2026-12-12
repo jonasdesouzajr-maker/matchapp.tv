@@ -141,7 +141,8 @@ test('CCXP all-day calendar matches the guide, preserves CRLF and opens without 
  assert.match(bytes,/\r\nDTSTART;VALUE=DATE:20261203\r\nDTEND;VALUE=DATE:20261207\r\n/);
  assert.equal(event.start.slice(0,10),'2026-12-03');
  assert.equal(event.end.slice(0,10),'2026-12-06');
- assert.ok(bytes.includes('LOCATION:'+event.location.replace(/,/g,'\\,')));
+ const location=event.location.replace(/\\|[,;]|\r\n?|\n/g,ch=>ch==='\n'||ch==='\r'||ch==='\r\n'?'\\n':'\\'+ch);
+ assert.ok(bytes.replace(/\r\n[ \t]/g,'').split('\r\n').includes('LOCATION:'+location));
  assert.ok(bytes.includes('URL:https://matchapp.tv/'+guide+'\r\n'));
  assert.doesNotMatch(bytes,/VALARM|ORGANIZER|ATTENDEE|METHOD:REQUEST/);
  for(const html of [read(guide+'index.html'),built.get(path.join(root,guide,'index.html'))]){

@@ -56,7 +56,7 @@ test('magazine recommendations obey mood, genre, region and saved exclusions',()
 test('Brazil Amazon search has permitted web tag and precedes publisher routes',()=>{
  const w=modules(),mag=w.MatchAppMagazines.items[0],aff=w.MatchAppEbookAffiliate;
  const offers=w.MatchAppMagazines.buyLinks(mag,'BR',aff);
- assert.match(offers[0].url,/amazon\.com\.br/);
+ assert.equal(new URL(offers[0].url).origin,'https://www.amazon.com.br');
  assert.equal(new URL(offers[0].url).searchParams.get('tag'),'matchapp06-20');
  assert.equal(aff.isAffiliateLink(offers[0].url),true);
  assert.equal(offers[1].url,mag.subscription);

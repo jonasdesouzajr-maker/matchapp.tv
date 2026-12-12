@@ -127,10 +127,18 @@ async function oidcToken(){
   const base=process.env.ACTIONS_ID_TOKEN_REQUEST_URL,bearer=process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN;if(!base||!bearer)throw new Error('GitHub OIDC environment is unavailable; run in GitHub Actions with id-token: write');
   const url=base+(base.includes('?')?'&':'?')+'audience='+encodeURIComponent(AUDIENCE),res=await fetch(url,{headers:{authorization:`Bearer ${bearer}`,accept:'application/json'}});if(!res.ok)throw new Error(`OIDC token request failed: ${res.status}`);const payload=await res.json();if(!payload?.value)throw new Error('OIDC response did not include a token');return payload.value;
 }
-function summaryMarkdown(catalog,result){return `## MatchApp catalog media refresh\n\n- Input titles: ${catalog.length}\n- Catalog attempted: ${result.catalog_attempted??'n/a'}\n- Catalog resolved: ${result.catalog_resolved??'n/a'}\n- Trending resolved: ${result.trending_resolved??'n/a'}\n- Rows upserted: ${result.upserted??'n/a'}\n- Duration: ${result.duration_ms??'n/a'} ms\n`;}
+function summaryMarkdown(catalog,result){
+  // Only numeric counters from the API belong in a GitHub Markdown summary.
+  const count=value=>Number.isSafeInteger(value)&&value>=0?value:'n/a';
+  return `## MatchApp catalog media refresh\n\n- Input titles: ${catalog.length}\n- Catalog attempted: ${count(result.catalog_attempted)}\n- Catalog resolved: ${count(result.catalog_resolved)}\n- Trending resolved: ${count(result.trending_resolved)}\n- Rows upserted: ${count(result.upserted)}\n- Duration: ${count(result.duration_ms)} ms\n`;
+}
 async function main(){
   const catalog=buildCatalog(),counts=catalog.reduce((m,x)=>(m[x.media_kind]=(m[x.media_kind]||0)+1,m),{});
   if(dry){console.log(JSON.stringify({ok:true,dry_run:true,titles:catalog.length,kids_approved:catalog.filter(x=>x.kids_approved).length,homepage_trending:catalog.filter(x=>x.homepage_trending).length,by_kind:counts},null,2));return;}
-  const token=await oidcToken(),res=await fetch(SYNC_URL,{method:'POST',headers:{authorization:`Bearer ${token}`,'content-type':'application/json',accept:'application/json'},body:JSON.stringify({catalog,include_trending:true})}),text=await res.text();let result;try{result=JSON.parse(text);}catch{throw new Error(`catalog-media-ingest returned non-JSON (${res.status})`);}if(!res.ok||result?.ok!==true)throw new Error(`catalog-media-ingest failed (${res.status}): ${result?.error||text.slice(0,200)}`);console.log(JSON.stringify(result,null,2));if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,summaryMarkdown(catalog,result));
+  const token=await oidcToken(),res=await fetch(SYNC_URL,{method:'POST',redirect:'error',headers:{authorization:`Bearer ${token}`,'content-type':'application/json',accept:'application/json'},body:JSON.stringify({catalog,include_trending:true})}),text=await res.text();let result;try{result=JSON.parse(text);}catch{throw new Error(`catalog-media-ingest returned non-JSON (${res.status})`);}if(!res.ok||result?.ok!==true)throw new Error(`catalog-media-ingest failed (${res.status}): ${result?.error||text.slice(0,200)}`);console.log(JSON.stringify(result,null,2));
+  if(process.env.GITHUB_STEP_SUMMARY){
+    const summary=summaryMarkdown(catalog,result);
+    fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary);
+  }
 }
 main().catch(err=>{console.error(`[catalog-media-sync] ${err?.stack||err}`);process.exitCode=1;});

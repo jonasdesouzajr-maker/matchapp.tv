@@ -6,7 +6,8 @@ const path=require('node:path');
 const root=path.join(__dirname,'..');
 const events=JSON.parse(fs.readFileSync(path.join(root,'tools/global-events.json'),'utf8'));
 const read=(name)=>fs.readFileSync(path.join(root,name),'utf8');
-const decode=(text)=>text.replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>');
+const entities={'&amp;':'&','&#39;':"'",'&quot;':'"','&lt;':'<','&gt;':'>'};
+const decode=text=>text.replace(/&(?:amp|#39|quot|lt|gt);/g,entity=>entities[entity]);
 test('all event guides use concise, unique and honest metadata',()=>{
   assert.equal(events.length,20);
   const descriptions=new Set();
@@ -67,7 +68,7 @@ test('CCXP reunion schedule links to the organiser and to the right film',()=>{
   for(const page of [html,pt]){
     const visible=page.slice(page.indexOf('<main'));
     for(const name of event.performers)assert.ok(visible.includes(name));
-    assert.ok(visible.includes('https://www.ccxp.com.br/programacao/c4kriss0zyvwavrj7y7ftmwd/'));
+    assert.ok(visible.includes('href="https://www.ccxp.com.br/programacao/c4kriss0zyvwavrj7y7ftmwd/"'));
   }
   assert.match(html,/Photos and autographs are scheduled for 3 and 4 December/);
   assert.ok(html.includes('href="https://ccxp.com.br/fellowship-forever/"'));

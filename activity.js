@@ -215,8 +215,12 @@
         return formatter ? formatter.format(-amount, unit) : new Date(ts).toLocaleString(lang);
     }
 
-    const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    function activityElement(tag, className, text) {
+        const node = document.createElement(tag);
+        node.className = className;
+        if (text != null) node.textContent = text;
+        return node;
+    }
 
     window.renderActivity = function () {
         const box = document.getElementById('activity-list');
@@ -238,25 +242,33 @@
 
         const countEl = document.getElementById('activity-count');
         if (!items.length) {
-            box.innerHTML = '<p class="activity-empty">' + esc(copy.empty) + '</p>';
+            box.replaceChildren(activityElement('p', 'activity-empty', copy.empty));
             if (countEl) countEl.textContent = '';
             return;
         }
 
         const formatter = typeof Intl.RelativeTimeFormat === 'function' ? new Intl.RelativeTimeFormat(lang, {numeric:'auto', style:'short'}) : null;
-        box.innerHTML = items.map(e => {
-            const t = TYPES[e.type] || { icon: '•', label: e.type };
-            return `<div class="activity-row">
-                <span class="activity-icon" aria-hidden="true">${t.icon}</span>
-                <div class="activity-main">
-                    <span class="activity-label">${esc(copy.types[e.type] || t.label)}</span>
-                    <span class="activity-detail">${esc(e.detail)}</span>
-                </div>
-                <span class="activity-time">${esc(timeAgo(e.ts, lang, copy, formatter))}</span>
-                <button type="button" class="activity-del" onclick="deleteActivity(${e.ts})"
-                        aria-label="${esc(copy.deleteEntry)}" title="${esc(copy.deleteEntry)}">&times;</button>
-            </div>`;
-        }).join('');
+        const rows = document.createDocumentFragment();
+        for (const e of items) {
+            const type = Object.prototype.hasOwnProperty.call(TYPES, e.type) ? TYPES[e.type] : null;
+            const row = activityElement('div', 'activity-row');
+            const icon = activityElement('span', 'activity-icon', type ? type.icon : '•');
+            icon.setAttribute('aria-hidden', 'true');
+            const main = activityElement('div', 'activity-main');
+            main.append(
+                activityElement('span', 'activity-label', type ? copy.types[e.type] || type.label : e.type),
+                activityElement('span', 'activity-detail', e.detail)
+            );
+            const time = activityElement('span', 'activity-time', timeAgo(e.ts, lang, copy, formatter));
+            const remove = activityElement('button', 'activity-del', '×');
+            remove.type = 'button';
+            remove.title = copy.deleteEntry;
+            remove.setAttribute('aria-label', copy.deleteEntry);
+            remove.addEventListener('click', () => window.deleteActivity(e.ts));
+            row.append(icon, main, time, remove);
+            rows.appendChild(row);
+        }
+        box.replaceChildren(rows);
 
         if (countEl) {
             countEl.lang = lang;

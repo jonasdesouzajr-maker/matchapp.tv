@@ -85,8 +85,8 @@ test('non-licensed RSS sources never enter approved sports fallbacks',()=>{
  assert(partner.FEEDS.some(feed=>feed.url==='https://theconversation.com/au/articles.atom'&&feed.category==='general'));
  assert(partner.FEEDS.some(feed=>feed.url==='https://theconversation.com/us/articles.atom'&&feed.category==='general'));
  assert.equal(partner.FEEDS.filter(feed=>feed.category==='general').length,2);
- assert.doesNotMatch(read('latest-news.js'),/sportbusy\.com/);
- assert.doesNotMatch(read('tools/refresh-news-rss.js'),/sportbusy\.com/);
+ assert.equal(read('latest-news.js').toLowerCase().indexOf('sportbusy.com'),-1);
+ assert.equal(read('tools/refresh-news-rss.js').toLowerCase().indexOf('sportbusy.com'),-1);
 });
 test('The Conversation approved sports Atom title retains original URL and source date without copied article body',()=>{
  const partner=require('../tools/sports-partner-feed.js');
@@ -110,10 +110,10 @@ test('source transport fallback is constrained to approved canonical sources wit
  assert.match(f,/collectLicensedPartnerLinks/);
  assert.match(p,/GAMBLING/);
  assert.match(p,/image:null/);
- assert.match(news,/theconversation\.com/);
- assert.doesNotMatch(news,/sportbusy\.com/);
- assert.match(home,/theconversation\.com/);
- assert.doesNotMatch(home,/sportbusy\.com/);
+ assert.ok(news.split("'").includes('theconversation.com'));
+ assert.equal(news.toLowerCase().indexOf('sportbusy.com'),-1);
+ assert.ok(home.split("'").includes('theconversation.com'));
+ assert.equal(home.toLowerCase().indexOf('sportbusy.com'),-1);
  assert.match(news,/timestamp_kind/);
 });
 

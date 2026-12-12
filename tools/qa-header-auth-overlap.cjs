@@ -9,7 +9,7 @@ const os = require('node:os');
 const root = path.resolve(__dirname, '..');
 const widths = [320, 360, 390, 412, 600, 768, 800, 820, 1024, 1100, 1366, 1920];
 const languages = Object.keys(require('../data/founder-copy.json'));
-const reportDir = process.env.QA_REPORT_DIR || path.join(os.tmpdir(), 'matchapp-header-auth');
+const reportDir = process.env.QA_REPORT_DIR || fs.mkdtempSync(path.join(os.tmpdir(), 'matchapp-header-auth-'));
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2' };
 const server = http.createServer((req, res) => {
  let file = path.resolve(root, '.' + decodeURIComponent(new URL(req.url, 'http://localhost').pathname));
