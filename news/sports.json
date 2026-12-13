@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:17:51.645Z",
+  "updated_at": "2026-12-13T19:25:01.371Z",
   "source_policy": "Authorized publisher RSS/Atom; directly linked canonical URLs, no article-body/image republication and no betting guides",
   "items": [
     {
@@ -14,22 +14,6 @@
       "sport": "Sports",
       "event_type": "Sports",
       "published_at": "2026-12-10T22:03:16.000Z",
-      "timestamp_kind": "published",
-      "discovery_source": "Authorized publisher RSS/Atom",
-      "image": null
-    },
-    {
-      "id": "630c1024",
-      "title": "How can Australia’s ageing Test team cope during cricket’s most gruelling schedule ever?",
-      "url": "https://theconversation.com/how-can-australias-ageing-test-team-cope-during-crickets-most-gruelling-schedule-ever-296684",
-      "source": "The Conversation",
-      "source_domain": "theconversation.com",
-      "source_home": "https://theconversation.com",
-      "country": "GLOBAL",
-      "category": "sports",
-      "sport": "Sports",
-      "event_type": "Sports",
-      "published_at": "2026-12-08T22:41:27.000Z",
       "timestamp_kind": "published",
       "discovery_source": "Authorized publisher RSS/Atom",
       "image": null
