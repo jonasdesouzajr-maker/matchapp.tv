@@ -28,6 +28,8 @@ jobs:
           cache: npm
       - name: Verify immutable AdSense contract
         run: node --test --test-isolation=none tests/adsense-lock.test.cjs
+      - name: Check dependencies for high and critical advisories
+        run: npm audit --package-lock-only --include=dev --ignore-scripts --audit-level=high
       - run: npm ci --ignore-scripts
       - name: Verify release/build metadata match
         run: |
