@@ -451,6 +451,18 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://matchapp.tv/guides/netflix-weekly-top-movie-series-by-country-december-2026/</loc>
+        <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://matchapp.tv/guides/filmes-series-em-alta-dezembro-2026/</loc>
+        <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://matchapp.tv/guides/michael-caine-christopher-nolan-movies/</loc>
         <lastmod>2026-12-02T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
@@ -500,7 +512,7 @@
     </url>
     <url>
         <loc>https://matchapp.tv/guides/choose-what-to-watch/</loc>
-        <lastmod>2026-12-03T22:28:18+00:00</lastmod>
+        <lastmod>2026-12-14T14:01:11+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
