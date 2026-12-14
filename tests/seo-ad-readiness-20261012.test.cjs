@@ -20,9 +20,12 @@ test('where-to-watch hub contains actual indexable title links in valid Collecti
  const schema=schemas.find(x=>x['@type']==='CollectionPage');
  assert.ok(schema,'CollectionPage missing');
  assert.equal(schema.url,'https://matchapp.tv/where-to-watch/');
- assert.equal(schema.mainEntity.numberOfItems,81);
- assert.equal(schema.mainEntity.itemListElement.length,81);
- assert.equal(new Set(schema.mainEntity.itemListElement.map(i=>i.url)).size,81);
+ const titles = Object.keys(JSON.parse(read('data/availability.json')).titles);
+ const items = schema.mainEntity.itemListElement;
+ assert.ok(titles.length > 0, 'Availability snapshot is empty');
+ assert.equal(schema.mainEntity.numberOfItems, titles.length);
+ assert.deepEqual(items.map(item => item.name).sort(), titles.sort());
+ assert.equal(new Set(items.map(item => item.url)).size, titles.length);
  for(const i of schema.mainEntity.itemListElement){
    assert.equal(i['@type'],'ListItem');
    assert.ok(html.includes('href="'+new URL(i.url).pathname+'"'),i.url+' lacks visible link');
