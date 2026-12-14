@@ -10,6 +10,11 @@
   const MAX_VISITS=2;
   const PLAY='https://play.google.com/store/apps/details?id=com.jonas.papercup';
   const DELAY=1100;
+  const FEATURE_DISMISSED='matchapp_play_banner_dismissed_v1';
+  function useFeaturedHomePlay(){
+    if(!android()||/Android TV|GoogleTV|AFT[\w]+|Smart-TV|; wv\)/i.test(navigator.userAgent||''))return false;
+    try{return localStorage.getItem(FEATURE_DISMISSED)!=='1';}catch(_){return true;}
+  }
   let queued=false,completed=false,homePlay=null,homePlayClaimed=false,homeInstallConfirmed=false;
 
   function nativeShell(){
@@ -135,9 +140,15 @@
     homePlay.lang=c.lang;homePlay.dir=c.lang==='ar'?'rtl':'ltr';
     homePlay.setAttribute('aria-label',c.title);
     homePlay.querySelector('strong').textContent=HOME_PLAY_TITLE[c.lang];
-    homePlay.querySelector('.ma-home-play-description').textContent='MatchApp Ai · Android';
+    const featured=homePlay.classList.contains('ma-play-featured');
+    homePlay.querySelector('.ma-home-play-description').textContent=featured
+      ? ({en:'Movie night, made easier.', 'pt-BR':'Escolha seu próximo filme no app.'}[c.lang]||'MatchApp Ai · Android')
+      : 'MatchApp Ai · Android';
     const link=homePlay.querySelector('a');link.setAttribute('aria-label',c.title);
-    link.querySelector('img').alt=c.title;
+    const badge=link.querySelector('img');badge.alt=c.title;
+    badge.src=c.lang==='pt-BR'
+      ? '/assets/brand/google-play-badge-pt-br.png' : '/assets/brand/google-play-badge-en.png';
+    homePlay.querySelector('.ma-play-close')?.setAttribute('aria-label',CLOSE[c.lang]);
     window.MatchAppReferenceHeader?.measure?.();
   }
   function removeHomePlayHeader(){
@@ -161,6 +172,20 @@
     const badge=document.createElement('img');badge.className='ma-home-play-badge';
     badge.src='/assets/brand/google-play-badge-en.png';badge.width=129;badge.height=50;badge.decoding='async';
     link.append(badge);box.append(icon,copy,link);homePlay=box;
+    if(useFeaturedHomePlay()){
+      box.classList.add('ma-play-featured');
+      const popcorn=document.createElement('img');popcorn.className='ma-play-popcorn';
+      popcorn.src='/assets/brand/play-banner-popcorn.svg';popcorn.alt='';popcorn.width=30;popcorn.height=30;
+      copy.prepend(popcorn);
+      const close=document.createElement('button');close.className='ma-play-close';
+      close.type='button';close.textContent='×';
+      close.addEventListener('click',()=>{
+        try{localStorage.setItem(FEATURE_DISMISSED,'1');}catch(_){}
+        if(document.activeElement===close)link.focus({preventScroll:true});
+        close.remove();popcorn.remove();box.classList.remove('ma-play-featured');homePlayCopy();
+      });
+      box.append(close);
+    }
     homePlayCopy();masthead.prepend(box);
     window.MatchAppReferenceHeader?.measure?.();
   }

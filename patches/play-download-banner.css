@@ -1,0 +1,61 @@
+/* An enhanced state of the measured masthead strip, never a fixed overlay. */
+@layer ma-browser-presentation {
+html body.page-home #ma-reference-header > #ma-home-play-header.ma-play-featured {
+  grid-template-columns: 36px minmax(0,1fr) clamp(102px, 31vw, 130px) 44px !important;
+  gap: clamp(4px, 1.5vw, 12px) !important;
+  min-height: 58px !important;
+  padding: 5px clamp(4px,1.6vw,12px) !important;
+  border-bottom: 1px solid #b87a66 !important;
+  background: radial-gradient(ellipse at 22% -45%,#974059 0%,transparent 62%),
+    radial-gradient(ellipse at 92% 148%,#714274 0%,transparent 58%),
+    linear-gradient(100deg,#482341,#271c43 63%,#382145) !important;
+  --cinema-text: #fff3df;
+}
+html body.page-home #ma-reference-header > #ma-home-play-header.ma-play-featured .ma-home-play-link {
+  width: 100% !important;
+}
+html body.page-home #ma-reference-header > #ma-home-play-header.ma-play-featured .ma-home-play-copy strong {
+  color: #fff3df !important;
+  overflow-wrap: anywhere;
+}
+#ma-home-play-header .ma-play-popcorn { display: none; }
+#ma-home-play-header.ma-play-featured .ma-play-popcorn {
+  display: block;
+  float: inline-end;
+  width: 30px;
+  height: 30px;
+  margin-inline: 3px;
+}
+@media (max-width: 363px) {
+  #ma-home-play-header.ma-play-featured .ma-play-popcorn { display: none; }
+}
+html body.page-home #ma-reference-header > #ma-home-play-header.ma-play-featured .ma-play-close {
+  appearance: none;
+  visibility: visible;
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  width: 44px;
+  min-width: 44px;
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: none !important;
+  padding: 0 !important;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff3df;
+  font: 500 1.45rem/1 system-ui,sans-serif;
+  cursor: pointer;
+}
+#ma-home-play-header .ma-play-close:hover { background: #ffffff1a; }
+#ma-home-play-header .ma-play-close:focus-visible { outline: 2px solid #ffe0a0; outline-offset: -3px; }
+/* Use the existing description row on wider screens without adding a second CTA. */
+@media (min-width: 381px) {
+  html body.page-home #ma-reference-header > #ma-home-play-header.ma-play-featured .ma-home-play-description {
+    display: block !important;
+    color: #f2d9e9;
+    font: 500 .72rem/1.25 system-ui,sans-serif;
+  }
+}
+}

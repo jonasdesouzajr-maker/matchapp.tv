@@ -62,3 +62,5 @@ The static Home spotlight and `/featured/american-horror-story-13/` use the exis
 The article's social cards use the existing owner-approved 1200×630 `share-preview-2026.jpg`, with content-derived revision stamping through `tools/sync-social-previews.cjs`. The generic illustration is not assigned as `TVSeason.image` or as a studio logo. The pre-existing incorrect `productionCompany.logo` poster reference has been removed.
 
 The official trailer/source links, selected-title catalog mappings and original poster files are unchanged. This targeted promotion cleanup does not establish rights to those separate catalog assets, provide TMDB commercial authorization, or identify Google's unreported copyright trigger.
+
+The Android homepage strip also uses the unchanged [official Brazilian Portuguese Google Play badge](https://play.google.com/intl/pt-BR/badges/static/images/badges/pt-br_badge_web_generic.png) in `assets/brand/google-play-badge-pt-br.png`. The decorative `play-banner-popcorn.svg` is original to MatchApp Ai and does not modify either official badge or the existing app icon.
