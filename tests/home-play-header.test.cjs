@@ -36,6 +36,7 @@ function fixture(options={}){
   if(options.legacyPrompts)for(const id of ['ma-install-offer','ma-install-chip','chrome-install-card','ma-smart-play-prompt']){
     const node=w.document.createElement('div');node.id=id;w.document.body.append(node);
   }
+  if(options.dismissed)w.localStorage.setItem('matchapp_play_banner_dismissed_v1','1');
   w.eval(source);w.document.dispatchEvent(new w.Event('DOMContentLoaded'));
   return {w,dom,items,jobs,header:()=>w.document.getElementById('ma-home-play-header'),
     get observerCount(){return observerCount;},get measureCount(){return measureCount;},
@@ -64,7 +65,7 @@ test('Home mounts one static download region ahead of the existing measured head
   assert.equal(header.querySelector('.ma-home-play-icon').getAttribute('src'),'/assets/brand/matchapp-icon-approved.png');
   assert.ok(header.querySelector('.ma-home-play-icon').classList.contains('ma-brand-orb'),'reuse the approved artwork mask');
   assert.equal(link.querySelector('img').getAttribute('src'),'/assets/brand/google-play-badge-en.png');
-  assert.equal(header.querySelector('button'),null,'the fixed download header is not a dismissible overlay');
+  assert.equal(header.querySelector('button').getAttribute('aria-label'),'Close');
   assert.equal(d.activeElement,d.body,'never autofocus the download link');
   assert.equal(d.querySelector('#ma-install-offer,#ma-install-chip,#chrome-install-card,#ma-smart-play-prompt'),null);
   assert.equal(f.jobs.size,0,'no style or reminder timers');assert.equal(f.observerCount,0,'no new DOM observer');
@@ -84,6 +85,7 @@ for(const ua of [android.replace(' Mobile',''),
   test('browser Home advertises the explicit Android destination on '+ua,async t=>{
     const f=fixture({ua});t.after(()=>f.dom.window.close());
     assert.ok(f.header());assert.match(f.header().querySelector('strong').textContent,/Android/);
+    assert.equal(!!f.header().querySelector('.ma-play-close'),/Android/.test(ua));
     await f.advance(60*60*1000);assert.equal(f.items.length,0);assert.equal(f.jobs.size,0);
   });
 }
@@ -166,4 +168,31 @@ test('Google Play badge preserves the supplied official artwork bytes',()=>{
   const bytes=fs.readFileSync(path.join(root,'assets/brand/google-play-badge-en.png'));
   assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),'f72611e2df8e88204009fd896d05d5e8e83c77009c63943bbffa169559934849');
   assert.equal(bytes.readUInt32BE(16),646);assert.equal(bytes.readUInt32BE(20),250);
+});
+
+test('a living-room browser or embedded Android webview does not get the enhanced offer',t=>{
+  for(const ua of [android+' Android TV',android.replace('Android 16)','Android 16; wv)')]){
+    const f=fixture({ua});t.after(()=>f.dom.window.close());
+    assert.equal(f.header().querySelector('.ma-play-close'),null);
+  }
+});
+
+test('closing Android artwork keeps the direct Google Play link and stores dismissal',t=>{
+  const f=fixture({lang:'pt-BR'});t.after(()=>f.dom.window.close());
+  const h=f.header(), close=h.querySelector('button'), link=h.querySelector('a');
+  assert.ok(h.classList.contains('ma-play-featured'));
+  assert.equal(close.getAttribute('aria-label'),'Fechar');
+  assert.match(link.querySelector('img').src,/google-play-badge-pt-br\.png$/);
+  close.focus();close.click();
+  assert.equal(h.querySelector('button'),null);
+  assert.equal(h.querySelector('.ma-play-popcorn'),null);
+  assert.equal(h.classList.contains('ma-play-featured'),false);
+  assert.equal(h.querySelector('a'),link);
+  assert.equal(link.href,play);
+  assert.match(link.querySelector('img').src,/google-play-badge-pt-br\.png$/);
+  assert.equal(f.w.document.activeElement,link);
+  assert.equal(f.w.localStorage.getItem('matchapp_play_banner_dismissed_v1'),'1');
+  const after=fixture({dismissed:true});t.after(()=>after.dom.window.close());
+  assert.equal(after.header().querySelector('button'),null);
+  assert.equal(after.header().querySelector('a').href,play);
 });
