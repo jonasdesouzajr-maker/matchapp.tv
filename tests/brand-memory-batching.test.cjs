@@ -3,6 +3,7 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
+const os=require('node:os');
 const {spawnSync}=require('node:child_process');
 const {brandBatches}=require('../tools/finalize-brand.js');
 const runner=path.join(__dirname,'../tools/finalize-brand.js');
@@ -35,4 +36,29 @@ test('full Brand CLI starts bounded-heap subprocesses without changing editorial
  assert.match(source,/const paths=files\(ROOT\)\.map/);
  assert.match(source,/BRAND_WORKER_COUNT=/);
  assert.match(source,/if\(require\.main===module\)runBrandCli\(\)/);
+});
+
+
+test('Brand worker leaves the paused sponsor route untouched while branding ordinary pages',t=>{
+ const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'matchapp-brand-sponsor-'));
+ t.after(()=>fs.rmSync(tmp,{recursive:true,force:true}));
+ fs.mkdirSync(path.join(tmp,'tools'));fs.mkdirSync(path.join(tmp,'sponsor'));
+ const script=path.join(tmp,'tools','finalize-brand.js');
+ fs.copyFileSync(runner,script);
+ const retired=fs.readFileSync(path.join(__dirname,'../sponsor/index.html'),'utf8');
+ const sponsor=path.join(tmp,'sponsor','index.html');
+ const ordinary=path.join(tmp,'ordinary.html');
+ fs.writeFileSync(sponsor,retired);
+ fs.writeFileSync(ordinary,retired);
+ const worker=spawnSync(process.execPath,[script,'--worker'],{
+  input:JSON.stringify(['sponsor/index.html','ordinary.html']),
+  encoding:'utf8',timeout:15000,
+  env:{...process.env,NODE_PATH:path.dirname(path.dirname(require.resolve('jsdom/package.json')))}
+ });
+ assert.equal(worker.status,0,worker.stderr);
+ assert.match(worker.stdout,/BRAND_WORKER_COUNT=1/);
+ assert.equal(fs.readFileSync(sponsor,'utf8'),retired);
+ assert.match(fs.readFileSync(ordinary,'utf8'),/script defer src="\/patches\/reference-system\.js/);
+ const {cinemaAssets}=require('../tools/finalize-brand.js');
+ assert.equal(cinemaAssets(retired,'sponsor/index.html'),retired);
 });

@@ -209,10 +209,12 @@ test('fresh worldwide guide preserves every authored language section and discov
   }finally{w.close();}
 });
 
-test('fresh sponsorship and streaming directories preserve forms, source art, markets and exact route paths',()=>{
-  const args=['tools/build-partnership-pages.cjs','for(const [route,body]of',"({sponsor:page('sponsor',sponsor),streaming:page('streaming',directory)})"];
+test('streaming stays branded while the paused sponsor template is dormant and unmodified',()=>{
+  const args=['tools/build-partnership-pages.cjs','for(const [route,body]of',"({sponsor:page('sponsor',sponsor),streaming:page('streaming',directory),emitted:pages.map(([route])=>route).join(',')})"];
   const raw=cjsTemplates(...args,unchanged),themed=cjsTemplates(...args,cinemaAssets);
-  for(const type of ['sponsor','streaming'])assertPresentationOnly(raw[type],themed[type],type+'/index.html');
+  assert.equal(themed.emitted,'streaming');
+  assert.equal(themed.sponsor,raw.sponsor);
+  assertPresentationOnly(raw.streaming,themed.streaming,'streaming/index.html');
 });
 
 test('fresh founder biography repairs copied partial theme assets without duplicating them or changing his identity',()=>{
