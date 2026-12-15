@@ -47,26 +47,20 @@ function options(frame) {
   return config;
 }
 const allow=w=>w.localStorage.setItem(consent,'allow');
-const house=panel=>panel.querySelector('.banner-house a[href="/sponsor/"]');
+const house=panel=>panel.querySelector('.banner-house,a[href="/sponsor/"]');
 
 for(const [width,expected] of [[319,null],[320,320],[390,320],[727,320],[728,728],[1280,728]]) {
   test('only a fitting approved banner loads after consent at '+width+'px',t=>{
     const f=fixture(t,{width});f.approach();
-    assert.equal(f.frames.length,0);assert.ok(house(f.host));
+    assert.equal(f.frames.length,0);assert.ok(!house(f.host));
     f.host.querySelector('button').click();f.approach();f.w.dispatchEvent(new f.w.Event('resize'));
     const frame=f.host.querySelector('iframe');
     if(expected===null){assert.equal(frame,null);assert.equal(f.frames.length,0);return;}
     assert.equal(frame.width,String(expected));assert.equal(f.frames.length,1);
     assert.equal(options(frame).key,keys[expected]);assert.equal(f.host.dataset.providerState,'requested');
-    const pending=f.host.querySelector('.banner-house');
-    assert.equal(frame.nextElementSibling,pending,'first-party advertisement follows the paid frame');
-    const style=f.w.document.createElement('style');
-    style.textContent=fs.readFileSync('browser-banner.css','utf8').split('@layer')[0];
-    f.w.document.head.appendChild(style);
-    assert.ok(!['absolute','fixed'].includes(f.w.getComputedStyle(pending).position),'house advertisement stays in normal flow');
-    assert.ok(!['absolute','fixed'].includes(f.w.getComputedStyle(pending.querySelector('a')).position),'sponsorship link must not overlay the paid frame');
+    assert.equal(frame.nextElementSibling,null,'paid frame has no adjacent sales card');
     f.w.localStorage.setItem(consent,'deny');f.w.dispatchEvent(new f.w.Event('storage'));
-    assert.equal(f.host.querySelector('iframe'),null);assert.equal(f.timers.size,0);assert.ok(house(f.host));
+    assert.equal(f.host.querySelector('iframe'),null);assert.equal(f.timers.size,0);assert.ok(!house(f.host));
   });
 }
 test('consent does not bypass viewport or document visibility',t=>{
@@ -91,10 +85,10 @@ for(const [name,configure] of Object.entries({
   gpc:w=>Object.defineProperty(w.navigator,'globalPrivacyControl',{value:true}),
   essential:w=>w.localStorage.setItem('match_cookie_choice','essential'),
   decline:w=>w.localStorage.setItem(consent,'deny')
-}))test(name+' retains first-party advertising without a provider request',t=>{
+}))test(name+' collapses all placements without a provider request',t=>{
   const f=fixture(t,{kinds:['','match','footer'],configure:w=>{allow(w);configure(w);}});
   f.panels.forEach((_,i)=>f.approach(i));assert.equal(f.frames.length,0);
-  assert.ok(f.panels.every(p=>!p.hidden&&house(p)));assert.equal(f.w.document.querySelector('script[src]'),null);
+  assert.ok(f.panels.every(p=>p.hidden&&p.children.length===0));assert.equal(f.w.document.querySelector('script[src]'),null);
 });
 for(const url of ['https://matchapp.tv/kids/','https://matchapp.tv/profile/profile.html','https://matchapp.cc/']) {
   test('no advertising outside approved routes: '+url,t=>{
@@ -111,11 +105,11 @@ test('fresh consent activates secondary slots independently at their own viewpor
 test('mobile footer cannot consume or duplicate the primary mobile unit',t=>{
   const f=fixture(t,{kinds:['','match','footer'],width:390,configure:allow});f.approach(2);f.approach(1);f.approach(0);
   assert.deepEqual(f.frames.map(frame=>options(frame).key).sort(),[keys[300],keys[320]].sort());
-  assert.equal(f.panels[2].querySelector('iframe'),null);assert.ok(house(f.panels[2]));
+  assert.equal(f.panels[2].querySelector('iframe'),null);assert.ok(!house(f.panels[2]));
 });
 test('duplicate format hosts never create duplicate paid inventory',t=>{
   const f=fixture(t,{kinds:['','match','match'],width:900,configure:allow});f.panels.forEach((_,i)=>f.approach(i));
-  assert.equal(f.frames.length,2);assert.equal(f.panels[2].querySelector('iframe'),null);assert.ok(house(f.panels[2]));
+  assert.equal(f.frames.length,2);assert.equal(f.panels[2].querySelector('iframe'),null);assert.ok(!house(f.panels[2]));
 });
 test('a loaded provider script is not a creative and retains the 45-second deadline',t=>{
   const f=fixture(t,{configure:allow});f.approach();f.notify(f.host.querySelector('iframe'),'script-loaded');
@@ -130,20 +124,18 @@ test('cross-origin frame loading remains unverified and later statuses cannot do
   f.notify(frame,'creative-visible');f.notify(frame,'script-loaded');f.notify(frame,'frame-loaded-unverified');
   assert.equal(f.host.dataset.providerState,'creative-visible');assert.equal(f.frames.length,1);
 });
-test('an unverified frame keeps its visible sponsorship card until a creative is observed',t=>{
+test('an unverified frame keeps the paid frame without rendering a sponsorship card',t=>{
   const f=fixture(t,{configure:allow});f.approach();
-  const frame=f.host.querySelector('iframe'),pending=f.host.querySelector('.banner-awaiting');
+  const frame=f.host.querySelector('iframe');
   const style=f.w.document.createElement('style');
   style.textContent=fs.readFileSync('browser-banner.css','utf8').split('@layer')[0];
   f.w.document.head.appendChild(style);
-  assert.ok(pending);assert.equal(frame.nextElementSibling,pending);
+  assert.equal(frame.nextElementSibling,null);
   for(const status of ['script-loaded','frame-loaded-unverified','script-loaded']) {
     f.notify(frame,status);
-    assert.equal(f.host.querySelector('.banner-awaiting'),pending,'an unverified load cannot remove the sponsorship card');
-    assert.equal(pending.isConnected,true);assert.equal(pending.closest('[hidden]'),null);
-    assert.notEqual(f.w.getComputedStyle(pending).display,'none');
-    assert.notEqual(f.w.getComputedStyle(pending).visibility,'hidden');
-    assert.ok(house(f.host));
+    assert.equal(f.host.querySelector('iframe'),frame);
+    assert.equal(frame.nextElementSibling,null);
+    assert.ok(!house(f.host));
   }
   assert.equal(f.host.dataset.providerState,'frame-loaded-unverified');
   f.notify(frame,'creative-visible');
@@ -167,7 +159,7 @@ test('unfilled advertisements allow one manual retry and never refresh on timers
   assert.equal(f.frames.length,1);f.host.querySelector('[data-banner-retry]').click();
   assert.equal(f.frames.length,2);assert.equal(f.host.querySelectorAll('iframe').length,1);f.expire();
   assert.equal(f.host.querySelector('[data-banner-retry]'),null);f.approach();f.w.dispatchEvent(new f.w.Event('pageshow'));
-  assert.equal(f.frames.length,2);assert.ok(house(f.host));
+  assert.equal(f.frames.length,2);assert.ok(!house(f.host));
 });
 test('manual retry still checks visibility and viewport eligibility',t=>{
   const f=fixture(t,{configure:allow});f.approach();f.notify(f.host.querySelector('iframe'),'request-failed');
@@ -188,13 +180,13 @@ test('privacy withdrawal cancels all frames and their deadlines; later callbacks
   const active=f.panels.map(p=>p.querySelector('iframe')),windows=active.map(frame=>frame.contentWindow);
   f.w.localStorage.setItem(consent,'deny');f.w.dispatchEvent(new f.w.Event('storage'));assert.equal(f.timers.size,0);
   active.forEach((frame,i)=>f.notify(frame,'creative-visible',{sourceWindow:windows[i]}));
-  assert.ok(f.panels.every(p=>!p.querySelector('iframe')&&house(p)));assert.equal(f.frames.length,3);
+  assert.ok(f.panels.every(p=>p.hidden&&p.children.length===0));assert.equal(f.frames.length,3);
   f.w.MATCHAPP_IS_AD_FREE=true;f.w.document.dispatchEvent(new f.w.Event('matchapp:profilehydrated'));
   assert.ok(f.panels.every(p=>p.hidden&&p.children.length===0));
 });
 test('narrowing the viewport removes an oversized advertisement without scaling or repeated requests',t=>{
   const f=fixture(t,{width:900,configure:allow});f.approach();assert.equal(f.host.querySelector('iframe').width,'728');
-  f.resize(0,390);assert.equal(f.host.querySelector('iframe'),null);assert.ok(house(f.host));
+  f.resize(0,390);assert.equal(f.host.querySelector('iframe'),null);assert.ok(!house(f.host));
   for(const width of [900,390,900,390])f.resize(0,width);
   assert.equal(f.frames.length,1);assert.equal(f.timers.size,0);
 });
@@ -204,7 +196,7 @@ test('desktop-to-mobile resizing cannot offer a primary retry for the footer-own
   assert.deepEqual(f.panels.map(p=>options(p.querySelector('iframe')).key),[keys[728],keys[300],keys[320]]);
   const footerFrame=f.panels[2].querySelector('iframe');
   f.panels.forEach((_,i)=>f.resize(i,390));
-  assert.equal(f.host.querySelector('iframe'),null);assert.ok(house(f.host));
+  assert.equal(f.host.querySelector('iframe'),null);assert.ok(!house(f.host));
   assert.equal(f.host.querySelector('[data-banner-retry]'),null,'the fitting 320px key is already owned by the footer');
   assert.equal(f.panels[2].querySelector('iframe'),footerFrame);assert.equal(options(footerFrame).key,keys[320]);
   f.resize(0,900);assert.ok(f.host.querySelector('[data-banner-retry]'),'its own 728px unit can be retried when it fits');
@@ -217,10 +209,10 @@ for(const [name,profile] of [['malformed profile','{broken'],['false entitlement
     const f=fixture(t,{configure:w=>{allow(w);w.localStorage.setItem('match_profile',profile);}});f.approach();assert.equal(f.frames.length,1);
   });
 }
-test('unavailable storage retains first-party advertising without silently allowing provider requests',t=>{
+test('unavailable storage retains consent choices without silently allowing provider requests',t=>{
   const f=fixture(t,{configure:w=>Object.defineProperty(w,'localStorage',{configurable:true,get(){throw new Error('Storage unavailable');}})});
-  f.approach();assert.equal(f.frames.length,0);assert.ok(house(f.host));f.host.querySelector('button').click();
-  assert.equal(f.frames.length,0);assert.equal(f.host.hidden,false);assert.ok(house(f.host));
+  f.approach();assert.equal(f.frames.length,0);assert.ok(!house(f.host));f.host.querySelector('button').click();
+  assert.equal(f.frames.length,0);assert.equal(f.host.hidden,false);assert.ok(!house(f.host));
 });
 test('cookie preferences support withdrawal without requesting an advertisement',t=>{
   const f=fixture(t,{url:'https://matchapp.tv/cookies.html',preferences:true,configure:allow});

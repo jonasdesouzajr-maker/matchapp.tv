@@ -228,31 +228,17 @@ async function runWidth(browser, base, width) {
     assert.deepEqual(invalidSources, []);
     report.checks.push({kind: 'directory-actions', width, and_filters: true, unicode_alias: true, apple_access_separation: true, showmax_successor: successor, unmapped_market_exclusion: true, https_sources: true});
 
-    await page.selectOption('#mp-language', 'pt');
-    await page.goto(base + '/sponsor/', {waitUntil: 'networkidle'});
-    await settle(page);
-    await snapshot(page, width, 'sponsor', 'pt');
-    await page.fill('[name="company"]', 'Local QA Studio');
-    await page.fill('[name="market"]', 'Brasil');
-    await page.fill('[name="goal"]', 'Local test only; no email submitted.');
-    assert.equal(await page.locator('#mp-brief').evaluate(form => form.checkValidity()), true);
-    for (const language of languages) {
-      await page.selectOption('#mp-language', language);
-      await settle(page);
-      const state = await snapshot(page, width, 'sponsor', language);
-      assert.equal(state.formCompany, 'Local QA Studio');
-    }
-    await page.selectOption('#mp-language', width === 390 ? 'ar' : 'pt');
-    await page.locator('#mp-brief').evaluate(node => node.scrollIntoView({block: 'center'}));
-    if (width === 390 || width === 1366) await capture(page, 'sponsor-' + width + '-form.png');
-
     await page.selectOption('#mp-language', 'ar');
+    await page.goto(base + '/sponsor/', {waitUntil: 'domcontentloaded'});
+    assert.equal(await page.locator('form').count(), 0);
+    assert.match(await page.locator('meta[name="robots"]').getAttribute('content'), /noindex/);
+    assert.equal(await page.locator('h1').textContent(), 'Page unavailable');
     await page.goto(base + '/streaming/', {waitUntil: 'networkidle'});
     await settle(page);
     await snapshot(page, width, 'streaming', 'ar');
     assert.equal(await page.evaluate(() => localStorage.getItem('match_lang')), 'ar');
-    report.checks.push({kind: 'cross-route-language', width, streaming_to_sponsor: 'pt', sponsor_to_streaming: 'ar', preserved: true});
-    console.log('PASS width', width, ': 28 locale layouts, directory actions, sponsor form and route persistence');
+    report.checks.push({kind: 'paused-sponsor-and-language', width, preserved: true});
+    console.log('PASS width', width, ': directory layouts, actions, paused sponsor, and route persistence');
   } finally {
     await context.close();
   }

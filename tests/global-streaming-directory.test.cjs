@@ -311,9 +311,9 @@ test('all fifteen authored locales reach generated labels and SEO without fallba
   }
 });
 
-test('authored sponsor labels survive the late generic localizer and still change language', async () => {
-  const dom = new JSDOM(read('sponsor/index.html'), {
-    url: 'https://matchapp.tv/sponsor/', runScripts: 'outside-only', pretendToBeVisual: true
+test('authored streaming labels survive the late generic localizer and still change language', async () => {
+  const dom = new JSDOM(read('streaming/index.html'), {
+    url: 'https://matchapp.tv/streaming/', runScripts: 'outside-only', pretendToBeVisual: true
   });
   try {
     const w = dom.window;
