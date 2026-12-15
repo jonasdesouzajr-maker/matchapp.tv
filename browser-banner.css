@@ -10,18 +10,8 @@
   border-block: 1px solid #736447;
 }
 [data-browser-banner][hidden], #adsterra-preferences[hidden] { display: none !important; }
-[data-browser-banner][data-stage="banner"]:empty { min-height: 1px; padding: 0; border: 0; }
+[data-browser-banner][data-stage="banner"]:empty { min-height: 1px; margin-block: 0; padding: 0; border: 0; background: transparent; }
 [data-browser-banner][data-stage="banner"] { position: relative; }
-[data-browser-banner] .banner-house { padding: 6px 12px; }
-[data-browser-banner] .banner-house a {
-  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
-  max-width: 100%; min-height: 64px; text-decoration: none;
-}
-[data-browser-banner] .banner-house img {
-  width: 44px; height: 44px; flex: 0 0 44px;
-  object-fit: contain; border-radius: 50%;
-}
-[data-browser-banner] .banner-house span { font-size: 1rem; font-weight: 650; }
 [data-browser-banner] .banner-support-note { max-width: 42rem; margin: 8px auto; padding-inline: 12px; }
 [data-browser-banner] iframe { display: block; margin: 4px auto; padding: 0; border: 0; }
 [data-browser-banner] small {

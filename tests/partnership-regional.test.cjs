@@ -13,19 +13,12 @@ test('new page copy is authored for all app languages and every rendered key exi
   assert(!dom.window.document.querySelector('script[src*="adsbygoogle"],ins.adsbygoogle'));
  }
 });
-test('sponsor inquiry encodes untrusted input, does not send requests, and preserves validation',async()=>{
- const dom=new JSDOM(read('sponsor/index.html'),{url:'https://matchapp.tv/sponsor/',runScripts:'outside-only'}),w=dom.window;
- w.MATCHAPP_PARTNERSHIP_COPY=copy;w.localStorage.setItem('match_lang','pt-BR');let copied='';
- Object.defineProperty(w.navigator,'clipboard',{value:{writeText:async x=>{copied=x;}}});
- w.eval(read('patches/partnership-pages.js'));
- assert.equal(w.document.documentElement.lang,'pt-BR');assert.equal(w.document.querySelector('h1').textContent,copy.pt.title);
- const form=w.document.getElementById('mp-brief');assert.equal(form.checkValidity(),false);
- form.elements.company.value='<script>alert(1)</script>';form.elements.market.value='Brasil';form.elements.goal.value='Film launch';
- w.document.getElementById('mp-copy').click();await new Promise(r=>setImmediate(r));
- assert(copied.includes('<script>alert(1)</script>'));assert(!w.document.querySelector('#mp-brief script'));assert.equal(w.localStorage.length,1);
- w.document.getElementById('mp-language').value='ar';w.document.getElementById('mp-language').dispatchEvent(new w.Event('change'));
- assert.equal(w.document.documentElement.dir,'rtl');assert.equal(w.document.querySelector('h1').textContent,copy.ar.title);assert.equal(form.elements.company.value,'<script>alert(1)</script>');
- assert.doesNotMatch(read('patches/partnership-pages.js'),/fetch\(|sendBeacon|\.submit\(/);w.close();
+test('retired sponsor route is non-indexable and has no sales offer or inquiry form',()=>{
+ const doc=new JSDOM(read('sponsor/index.html')).window.document;
+ assert.match(doc.querySelector('meta[name="robots"]').content,/noindex/);
+ assert.equal(doc.querySelector('form,script,a[href^="mailto:"]'),null);
+ for(const file of ['index.html','streaming/index.html'])assert.equal(new JSDOM(read(file)).window.document.querySelector('a[href="/sponsor/"]'),null);
+ for(const file of ['sitemap.xml','tools/update-sitemap.js'])assert(!read(file).includes('/sponsor/'));
 });
 test('regional filtering retains official links and works independently of matching',()=>{
  const dom=new JSDOM(read('streaming/index.html'),{url:'https://matchapp.tv/streaming/',runScripts:'outside-only'}),w=dom.window;w.MATCHAPP_PARTNERSHIP_COPY=copy;w.eval(read('patches/partnership-pages.js'));
@@ -51,7 +44,7 @@ test('Mercado catalog uses official exact art and BR-only offers without changin
 });
 test('new routes have crawlable internal links, self canonicals, and durable sitemap entries',()=>{
  const home=new JSDOM(read('index.html')).window.document;
- for(const route of ['sponsor','streaming']){
+ for(const route of ['streaming']){
   assert(home.querySelector(`a[href="/${route}/"]`));
   const doc=new JSDOM(read(route+'/index.html')).window.document;
   assert.equal(doc.querySelector('link[rel="canonical"]').href,`https://matchapp.tv/${route}/`);

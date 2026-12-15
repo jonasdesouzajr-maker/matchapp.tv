@@ -1,4 +1,4 @@
-/* In-flow Adsterra units and first-party sponsorship. */
+/* In-flow Adsterra units. */
 (() => {
   'use strict';
   const hosts = [...document.querySelectorAll('[data-browser-banner]')];
@@ -34,15 +34,6 @@
     zh: ['允许 Adsterra 使用 Cookie 和设备信息来展示横幅广告并衡量效果吗？', '允许', '拒绝', '广告', '广告偏好'],
     'zh-TW': ['允許 Adsterra 使用 Cookie 和裝置資訊來顯示橫幅廣告並衡量成效嗎？', '允許', '拒絕', '廣告', '廣告偏好']
   };
-  const sponsors = {
-    en: 'Advertise with MatchApp Ai', pt: 'Anuncie no MatchApp Ai',
-    es: 'Anúnciate en MatchApp Ai', fr: 'Annoncez sur MatchApp Ai',
-    de: 'Auf MatchApp Ai werben', it: 'Pubblicizza su MatchApp Ai',
-    tr: 'MatchApp Ai’de reklam verin', ru: 'Реклама в MatchApp Ai',
-    ar: 'أعلن على MatchApp Ai', hi: 'MatchApp Ai पर विज्ञापन दें',
-    id: 'Beriklan di MatchApp Ai', ja: 'MatchApp Ai に広告を掲載',
-    ko: 'MatchApp Ai에 광고하기', zh: '在 MatchApp Ai 投放广告', 'zh-TW': '在 MatchApp Ai 刊登廣告'
-  };
   const retryLabels = {
     en:'Retry ad', pt:'Tentar anúncio novamente', es:'Reintentar anuncio', fr:'Réessayer la publicité',
     de:'Anzeige erneut laden', it:'Riprova annuncio', tr:'Reklamı yeniden dene', ru:'Повторить загрузку рекламы',
@@ -68,21 +59,21 @@
   };
   const claimedUnits = new Map();
   const restrictedMessages = {
-    en:'Your privacy settings currently prevent Adsterra advertising. First-party sponsorship may still appear.',
-    pt:'Suas configurações de privacidade impedem anúncios da Adsterra no momento. Mensagens próprias de patrocínio ainda podem aparecer.',
-    es:'Tu configuración de privacidad impide actualmente los anuncios de Adsterra. Aún pueden aparecer mensajes propios de patrocinio.',
-    fr:'Vos paramètres de confidentialité empêchent actuellement la publicité Adsterra. Des messages de parrainage internes peuvent rester visibles.',
-    de:'Deine Datenschutzeinstellungen verhindern derzeit Adsterra-Werbung. Eigene Sponsoring-Hinweise können weiterhin erscheinen.',
-    it:'Le impostazioni sulla privacy impediscono attualmente gli annunci Adsterra. Possono comunque apparire messaggi di sponsorizzazione interni.',
-    tr:'Gizlilik ayarlarınız şu anda Adsterra reklamlarını engelliyor. Kendi sponsorluk mesajlarımız görünmeye devam edebilir.',
-    ru:'Текущие настройки конфиденциальности запрещают рекламу Adsterra. Собственные спонсорские сообщения могут по-прежнему отображаться.',
-    ar:'تمنع إعدادات الخصوصية الحالية إعلانات Adsterra. قد تستمر رسائل الرعاية الخاصة بالموقع في الظهور.',
-    hi:'आपकी गोपनीयता सेटिंग अभी Adsterra विज्ञापनों को रोकती हैं। साइट के अपने प्रायोजन संदेश फिर भी दिख सकते हैं।',
-    id:'Pengaturan privasi Anda saat ini mencegah iklan Adsterra. Pesan sponsor milik situs masih dapat muncul.',
-    ja:'現在のプライバシー設定によりAdsterra広告は無効になっています。サイト独自のスポンサー案内は表示される場合があります。',
-    ko:'현재 개인정보 설정으로 Adsterra 광고가 차단됩니다. 사이트 자체 후원 안내는 계속 표시될 수 있습니다.',
-    zh:'当前隐私设置阻止 Adsterra 广告。网站自身的赞助信息仍可能显示。',
-    'zh-TW':'目前隱私設定阻止 Adsterra 廣告。網站本身的贊助資訊仍可能顯示。'
+    en:'Your privacy settings currently prevent Adsterra advertising.',
+    pt:'Suas configurações de privacidade impedem anúncios da Adsterra no momento.',
+    es:'Tu configuración de privacidad impide actualmente los anuncios de Adsterra.',
+    fr:'Vos paramètres de confidentialité empêchent actuellement la publicité Adsterra.',
+    de:'Deine Datenschutzeinstellungen verhindern derzeit Adsterra-Werbung.',
+    it:'Le impostazioni sulla privacy impediscono attualmente gli annunci Adsterra.',
+    tr:'Gizlilik ayarlarınız şu anda Adsterra reklamlarını engelliyor.',
+    ru:'Текущие настройки конфиденциальности запрещают рекламу Adsterra.',
+    ar:'تمنع إعدادات الخصوصية الحالية إعلانات Adsterra.',
+    hi:'आपकी गोपनीयता सेटिंग अभी Adsterra विज्ञापनों को रोकती हैं।',
+    id:'Pengaturan privasi Anda saat ini mencegah iklan Adsterra.',
+    ja:'現在のプライバシー設定によりAdsterra広告は無効になっています。',
+    ko:'현재 개인정보 설정으로 Adsterra 광고가 차단됩니다.',
+    zh:'当前隐私设置阻止 Adsterra 广告。',
+    'zh-TW':'目前隱私設定阻止 Adsterra 廣告。'
   };
   function stored(name) {
     try { return localStorage.getItem(name); } catch { return null; }
@@ -138,7 +129,7 @@
         button.textContent = label;
         button.setAttribute('aria-pressed', String(choice === value));
         button.addEventListener('click', () => {
-          try { localStorage.setItem(key, value); } catch { showHouse('storage-unavailable'); return; }
+          try { localStorage.setItem(key, value); } catch { return; }
           refreshAll();
         });
         panel.append(button);
@@ -150,43 +141,27 @@
         panel.append(link);
       }
     }
-    function houseAd() {
-      const box = document.createElement('div');
-      box.className = 'banner-house';
-      const label = document.createElement('small');
-      label.textContent = copy[3];
-      const link = document.createElement('a');
-      link.href = '/sponsor/';
-      const logo = document.createElement('img');
-      logo.src = '/assets/brand/matchapp-icon-approved.png';
-      logo.alt = '';
-      logo.width = 44;
-      logo.height = 44;
-      const text = document.createElement('span');
-      text.textContent = sponsors[lang] || sponsors.en;
-      link.append(logo, text);
-      box.append(label, link);
-      return box;
-    }
     function availableUnit() {
+      const wasHidden = panel.hidden;
+      if (wasHidden) panel.hidden = false;
       const width = Math.floor(panel.getBoundingClientRect().width);
+      if (wasHidden) panel.hidden = true;
       return fittingUnits.find(item => item.width <= width &&
         (!claimedUnits.has(item.key) || claimedUnits.get(item.key) === index));
     }
-    function showHouse(reason = 'house') {
+    function showUnavailable(reason) {
       hide();
-      state = 'house:' + reason;
+      state = 'unavailable:' + reason;
       panel.dataset.stage = 'fallback';
       panel.dataset.providerState = reason;
-      panel.append(houseAd());
-      panel.hidden = false;
       if (!['unfilled','request-failed','frame-error','too-narrow'].includes(reason) || !paidConsent()) return;
-      const note = document.createElement('p');
-      note.className = 'banner-support-note';
-      note.textContent = supportMessages[lang] || supportMessages.en;
-      panel.append(note);
       // A visitor may explicitly retry once; no timed refresh or repeated impressions.
       if (attempts < 2 && availableUnit()) {
+        const note = document.createElement('p');
+        note.className = 'banner-support-note';
+        note.textContent = supportMessages[lang] || supportMessages.en;
+        panel.append(note);
+        panel.hidden = false;
         const retry = document.createElement('button');
         retry.type = 'button';
         retry.dataset.bannerRetry = '1';
@@ -278,12 +253,10 @@
       renderState = 'requested';
       claimedUnits.set(unit.key, index);
       panel.dataset.providerState = renderState;
-      const pendingHouse = houseAd();
-      pendingHouse.classList.add('banner-awaiting');
-      panel.append(label, frame, pendingHouse);
+      panel.append(label, frame);
       // Slow responses retain their full opportunity to render; a confirmed outer
       // frame is retained but remains explicitly unverified, never counted as revenue.
-      expiry = setTimeout(() => showHouse('unfilled'), 45000);
+      expiry = setTimeout(() => showUnavailable('unfilled'), 45000);
     }
     function refresh() {
       if (!eligible()) { hide(); return; }
@@ -305,13 +278,13 @@
         return;
       }
       if (!preferences && (choice === 'deny' || (secondary || footer) && choice !== 'allow')) {
-        if (state !== 'house:privacy' || changedLanguage) showHouse('privacy');
+        if (state !== 'unavailable:privacy' || changedLanguage) showUnavailable('privacy');
         return;
       }
       if (!preferences && choice === 'allow' && attempts > 0 &&
-          ['house:unfilled','house:request-failed','house:frame-error','house:too-narrow'].includes(state)) {
+          ['unavailable:unfilled','unavailable:request-failed','unavailable:frame-error','unavailable:too-narrow'].includes(state)) {
         const canRetry = attempts < 2 && Boolean(availableUnit());
-        if (changedLanguage || Boolean(panel.querySelector('[data-banner-retry]')) !== canRetry) showHouse(state.slice(6));
+        if (changedLanguage || Boolean(panel.querySelector('[data-banner-retry]')) !== canRetry) showUnavailable(state.slice(12));
         return;
       }
       const next = preferences || choice !== 'allow' ? 'choice:' + choice : 'banner';
@@ -321,7 +294,6 @@
         panel.dataset.stage = next === 'banner' ? 'banner' : 'consent';
         if (next !== 'banner') {
           choices(choice);
-          if (!preferences) panel.append(houseAd());
         }
       }
       panel.hidden = false;
@@ -331,35 +303,31 @@
       if (creative) {
         creative.title = copy[3];
         panel.querySelector('small').textContent = copy[3];
-        const pendingText = panel.querySelector('.banner-awaiting span');
-        if (pendingText) pendingText.textContent = sponsors[lang] || sponsors.en;
-        if (width < Number(creative.width)) showHouse('too-narrow');
+        if (width < Number(creative.width)) showUnavailable('too-narrow');
         return;
       }
       if (!near || document.visibilityState === 'hidden') return;
       // The desktop footer uses the distinct mobile code. On a narrow page that
       // code belongs to the primary banner; duplicate tags do not add paid inventory.
-      if (footer && (hosts[0]?.getBoundingClientRect().width || width) < 728) { showHouse('distinct-unit-unavailable'); return; }
+      if (footer && (hosts[0]?.getBoundingClientRect().width || width) < 728) { showUnavailable('distinct-unit-unavailable'); return; }
       const unit = availableUnit();
       if (unit && attempts === 0) showBanner(unit);
-      else showHouse(attempts > 0 ? 'unfilled' : 'distinct-unit-unavailable');
+      else showUnavailable(attempts > 0 ? 'unfilled' : 'distinct-unit-unavailable');
     }
     window.addEventListener('message', event => {
       if (!creative || event.source !== creative.contentWindow || event.origin !== 'null' ||
           !event.data || event.data.type !== 'ma-banner-status') return;
       const status = event.data.state;
-      if (status === 'request-failed') { showHouse(status); return; }
+      if (status === 'request-failed') { showUnavailable(status); return; }
       if (!['script-loaded','frame-loaded-unverified','creative-visible'].includes(status)) return;
       const rank = {'requested':0,'script-loaded':1,'frame-loaded-unverified':2,'creative-visible':3};
       if (rank[status] < rank[renderState]) return;
       renderState = status;
       panel.dataset.providerState = status;
-      if (status !== 'script-loaded') {
-        clearTimeout(expiry);
-        // A cross-origin load can be a blank/error page; keep the independent
-        // house creative visible until renderable content is actually detected.
-        if (status === 'creative-visible') panel.querySelector('.banner-awaiting')?.remove();
-      }
+      if (status === 'creative-visible') clearTimeout(expiry);
+      // An opaque cross-origin frame may render a genuine paid ad without
+      // exposing its DOM. Keep it rather than treating its load as a no-fill.
+      if (status === 'frame-loaded-unverified') clearTimeout(expiry);
     });
     if (!preferences && 'IntersectionObserver' in window) {
       new IntersectionObserver(entries => {near = entries.some(entry => entry.isIntersecting); refresh();},
