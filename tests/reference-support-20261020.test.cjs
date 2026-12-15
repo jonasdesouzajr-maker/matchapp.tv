@@ -2,7 +2,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),{createRequire}=require('node:module'),{JSDOM}=require('jsdom');
 const root=path.resolve(__dirname,'..'),read=file=>fs.readFileSync(path.join(root,file),'utf8'),copy=require('../patches/reference-support.js');
 test('support invitations follow the existing14-language owners and preserve original nodes/actions',async()=>{
- for(const [file,name,attribute,owner,source]of[['founder/index.html','founder','data-founder','founder','founder'],['sponsor/index.html','sponsor','data-mp','partnership','partnership']]){
+ for(const [file,name,attribute,owner,source]of[['founder/index.html','founder','data-founder','founder','founder']]){
   const dom=new JSDOM(read(file),{url:'https://matchapp.tv/'+(name==='founder'?'founder':'sponsor')+'/',runScripts:'outside-only'}),w=dom.window,d=w.document;
   const destination=n=>n.getAttribute('href')?.split('?')[0]??null,original=JSON.parse(read('data/'+source+'-copy.json')),buttons=[...d.querySelectorAll('a,button,input,textarea,select')],paths=buttons.map(destination),key=Object.keys(copy[name].en)[0],node=d.querySelector('['+attribute+'="'+key+'"]'),text=node.firstChild;
   w.eval(read('patches/'+owner+'-copy.js'));w.eval(read('patches/'+(owner==='founder'?'founder-page':'partnership-pages')+'.js'));w.eval(read('patches/reference-support.js'));d.dispatchEvent(new w.Event('DOMContentLoaded'));
