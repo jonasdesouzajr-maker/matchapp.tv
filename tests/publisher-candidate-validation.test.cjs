@@ -22,10 +22,10 @@ const baseJob = goodJobs.at(-1);
 const verifier = {id: 54, event: 'workflow_dispatch', path: '.github/workflows/publisher-status.yml', head_branch: 'main',
   repository: {full_name: repo}, status: 'completed', conclusion: 'success', display_title: 'Attest publisher 12 attempt 1'};
 
-function fixture({run = {}, jobs = goodJobs, verifierRun = {}, attested = statuses, lostVerifierReceipt = false, target = 'main', verifierMatches = [verifier], stale = false, delayedStatuses = false, noReceipt = false, found = [baseRun], queue = false,
+function fixture({run = {}, jobs = goodJobs, verifierRun = {}, attested = statuses, lostVerifierReceipt = false, verifierTitleSettles = false, target = 'main', verifierMatches = [verifier], stale = false, delayedStatuses = false, noReceipt = false, found = [baseRun], queue = false,
   pushAcknowledged = true, creationConflict = false, dispatchStatus = 200} = {}) {
   const calls = [], commands = [];
-  let clock = 0, validatorReads = 0, statusReads = 0;
+  let clock = 0, validatorReads = 0, statusReads = 0, verifierReads = 0;
   const api = async (path, options) => {
     calls.push(path);
     if (path === descriptor + '/dispatches') {
@@ -45,7 +45,7 @@ function fixture({run = {}, jobs = goodJobs, verifierRun = {}, attested = status
       return result({workflow_run_id: 54});
     }
     if (path.startsWith('actions/workflows/publisher-status.yml/runs?')) return result({workflow_runs: verifierMatches});
-    if (path === 'actions/runs/54') return result({...verifier, ...verifierRun});
+    if (path === 'actions/runs/54') return result(verifierTitleSettles && !verifierReads++ ? {...verifier, ...verifierRun, display_title: 'Attest publisher validation', status: 'in_progress', conclusion: null} : {...verifier, ...verifierRun});
     if (path === 'commits/' + sha + '/statuses?per_page=100') return result(delayedStatuses && !statusReads++ ? [] : attested);
     if (path === 'actions/runs/12') {
       if (stale && validatorReads++ > 0) return result({...baseRun, run_attempt: 2});
@@ -85,7 +85,7 @@ test('lost stage-push or dispatch acknowledgement reconciles the same candidate 
   assert.equal(f.commands[1][0], 'ls-remote');
 });
 
-test('delayed status readback reuses the existing successful verifier', async () => {
+test('verifier title settling after dispatch is not an identity failure', async () => { const f = fixture({verifierTitleSettles: true}); await f.execute(); assert.equal(f.calls.filter(x => x === 'actions/runs/54').length, 2); }); test('delayed status readback reuses the existing successful verifier', async () => {
   const f = fixture({delayedStatuses:true});
   await f.execute();
   assert.equal(f.calls.filter(x => x === 'actions/workflows/publisher-status.yml/dispatches').length,1);
