@@ -137,18 +137,17 @@ async function confirmPublisherStatuses({repo, run, required, request, retryable
       continue;
     }
     if (found?.length > 1) throw new Error('Ambiguous publisher verifier requests.');
-    if (verifier) {
+    // GitHub can still be populating run metadata while the verifier is queued.
+    if (verifier?.status === 'completed') {
       if (verifier.id !== verifierId || verifier.repository?.full_name !== repo ||
           verifier.event !== 'workflow_dispatch' || verifier.head_branch !== 'main' ||
           verifier.path !== '.github/workflows/publisher-status.yml' || verifier.display_title !== title) {
         throw new Error('Unexpected publisher verifier identity.');
       }
-      if (verifier.status === 'completed') {
-        if (verifier.conclusion !== 'success') throw new Error('GitHub did not confirm publisher verification. See ' + verifier.html_url);
-        if (existingReceipts(statuses, required).size === required.length) return;
-        readbackDeadline ??= now() + 60000;
-        if (now() >= readbackDeadline) throw new Error('GitHub did not confirm all six job-linked commit statuses. See ' + verifier.html_url);
-      }
+      if (verifier.conclusion !== 'success') throw new Error('GitHub did not confirm publisher verification. See ' + verifier.html_url);
+      if (existingReceipts(statuses, required).size === required.length) return;
+      readbackDeadline ??= now() + 60000;
+      if (now() >= readbackDeadline) throw new Error('GitHub did not confirm all six job-linked commit statuses. See ' + verifier.html_url);
     }
     await pause(15000, undefined, {signal});
   }

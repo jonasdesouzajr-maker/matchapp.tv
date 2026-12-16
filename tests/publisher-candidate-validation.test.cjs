@@ -22,7 +22,7 @@ const baseJob = goodJobs.at(-1);
 const verifier = {id: 54, event: 'workflow_dispatch', path: '.github/workflows/publisher-status.yml', head_branch: 'main',
   repository: {full_name: repo}, status: 'completed', conclusion: 'success', display_title: 'Attest publisher 12 attempt 1'};
 
-function fixture({run = {}, jobs = goodJobs, verifierRun = {}, attested = statuses, lostVerifierReceipt = false, target = 'main', verifierMatches = [verifier], stale = false, delayedStatuses = false, noReceipt = false, found = [baseRun], queue = false,
+function fixture({run = {}, jobs = goodJobs, verifierRun = {}, queuedVerifier = false, attested = statuses, lostVerifierReceipt = false, target = 'main', verifierMatches = [verifier], stale = false, delayedStatuses = false, noReceipt = false, found = [baseRun], queue = false,
   pushAcknowledged = true, creationConflict = false, dispatchStatus = 200} = {}) {
   const calls = [], commands = [];
   let clock = 0, validatorReads = 0, statusReads = 0;
@@ -45,6 +45,7 @@ function fixture({run = {}, jobs = goodJobs, verifierRun = {}, attested = status
       return result({workflow_run_id: 54});
     }
     if (path.startsWith('actions/workflows/publisher-status.yml/runs?')) return result({workflow_runs: verifierMatches});
+    if (path === 'actions/runs/54' && queuedVerifier && !clock) return result({id: 54, status: 'queued'});
     if (path === 'actions/runs/54') return result({...verifier, ...verifierRun});
     if (path === 'commits/' + sha + '/statuses?per_page=100') return result(delayedStatuses && !statusReads++ ? [] : attested);
     if (path === 'actions/runs/12') {
@@ -83,6 +84,15 @@ test('lost stage-push or dispatch acknowledgement reconciles the same candidate 
   assert.equal(f.calls.filter(x => x.endsWith('/dispatches')).length, 2);
   assert.equal(new Set(f.calls.filter(x => x.endsWith('/dispatches'))).size, 2);
   assert.equal(f.commands[1][0], 'ls-remote');
+});
+
+test('an incomplete queued verifier remains bound to its single dispatch', async () => {
+  const f = fixture({queuedVerifier: true});
+  await f.execute();
+  assert.equal(f.calls.filter(path => path === 'actions/runs/54').length, 2);
+  assert.equal(f.calls.filter(path => path === 'actions/workflows/publisher-status.yml/dispatches').length, 1);
+  const wrong = fixture({queuedVerifier: true, verifierRun: {display_title: 'another request'}});
+  await assert.rejects(wrong.execute, /verifier identity/);
 });
 
 test('delayed status readback reuses the existing successful verifier', async () => {
