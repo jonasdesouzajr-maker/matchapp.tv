@@ -140,8 +140,8 @@ async function confirmPublisherStatuses({repo, run, required, request, retryable
     if (verifier) {
       if (verifier.id !== verifierId || verifier.repository?.full_name !== repo ||
           verifier.event !== 'workflow_dispatch' || verifier.head_branch !== 'main' ||
-          verifier.path !== '.github/workflows/publisher-status.yml' || verifier.display_title !== title) {
-        throw new Error('Unexpected publisher verifier identity.');
+          verifier.path !== '.github/workflows/publisher-status.yml' || (verifier.display_title !== title && verifier.status === 'completed')) { // GitHub can briefly report the workflow name instead of the run-name after dispatch; keep polling until the title settles, but never accept a completed verifier with the wrong title.
+        throw new Error('Unexpected publisher verifier identity: ' + JSON.stringify({id: verifier.id, repository: verifier.repository?.full_name, head_branch: verifier.head_branch, event: verifier.event, path: verifier.path, display_title: verifier.display_title, expected_title: title, status: verifier.status}));
       }
       if (verifier.status === 'completed') {
         if (verifier.conclusion !== 'success') throw new Error('GitHub did not confirm publisher verification. See ' + verifier.html_url);
