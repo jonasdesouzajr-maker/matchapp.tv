@@ -22,6 +22,23 @@ test('Billboard official video links require exact song, artist and edition with
  const result=bb.attachVideos(chart,[video]);assert.equal(result.entries[0].videoId,video.id);assert.equal(result.entries[1].videoId,undefined);
  const ld=bb.chartSchema(chart,[video]);assert.equal(ld.itemListElement[0].item.subjectOf.url,video.url);assert.equal(ld.itemListElement[1].item.subjectOf,undefined);
 });
+test('a complete verified chart with no matching official videos remains usable without false links or VideoObject markup',()=>{
+ const rotated={...chart,entries:chart.entries.map(e=>({...e,title:'Rotated '+e.title,videoId:video.id}))};
+ const verified=bb.attachVideos(rotated,[video]);
+ assert.equal(verified.entries.length,10);
+ assert.deepEqual(verified.entries,rotated.entries.map(({videoId,...e})=>e));
+ const doc=new JSDOM(bb.renderBillboard(verified,[video]));
+ try{
+  const d=doc.window.document;
+  assert.equal(d.querySelectorAll('.billboard-song').length,10);
+  assert.equal(d.querySelectorAll('.billboard-unavailable').length,10);
+  assert.equal(d.querySelectorAll('.billboard-watch,.billboard-art').length,0);
+  const ld=JSON.parse(d.querySelector('#billboard-music-schema').textContent);
+  assert.equal(ld.numberOfItems,10);
+  assert.ok(ld.itemListElement.every(row=>row.item.subjectOf===undefined));
+  assert.equal(d.querySelector('.billboard-sources a').href,chart.sourceUrl);
+ }finally{doc.window.close();}
+});
 const source='https://newsroom.spotify.com/2026-09-16/taylor-swift-music-videos-catalog-spotify/';
 function announcement(body,title='Official Music Videos on Spotify'){return `<title>${title} — Spotify</title><meta property="article:published_time" content="2026-09-16T12:00:00Z"><article><h1>${title}</h1>${body}</article>`;}
 test('Spotify only accepts official music-video evidence, not arbitrary audio/artist/album/podcast links',()=>{
@@ -42,7 +59,25 @@ test('new music regions remain in the adult music area and translate immediately
  const home=fs.readFileSync('index.html','utf8'),d=new JSDOM(home,{url:'https://matchapp.tv/',runScripts:'outside-only'});
  try{
   const doc=d.window.document;assert.equal(doc.querySelectorAll('#billboard').length,1);assert.equal(doc.querySelectorAll('#spotify-videos').length,1);assert.ok(doc.getElementById('billboard').compareDocumentPosition(doc.getElementById('swifties-spotify'))&d.window.Node.DOCUMENT_POSITION_FOLLOWING);
-  assert.ok(inventory.billboard.entries.filter(e=>e.videoId).length>=1);
+  // A genuine chart rotation can yield zero exact official-video matches.
+  // Preserve every verified rank and validate any video that is shown instead
+  // of requiring an arbitrary match count from changing external sources.
+  const chart=bb.validateChart(inventory.billboard);
+  const expected=bb.attachVideos(chart,inventory.items);
+  assert.deepEqual(chart.entries,expected.entries);
+  const rows=[...doc.querySelectorAll('#billboard .billboard-song')];
+  assert.equal(rows.length,chart.entries.length);
+  const ld=JSON.parse(doc.querySelector('#billboard-music-schema').textContent);
+  assert.deepEqual(ld,bb.chartSchema(chart,inventory.items));
+  for(const [i,entry] of chart.entries.entries()){
+   const row=rows[i],match=bb.matchVideo(entry,inventory.items);
+   assert.equal(row.querySelector('.billboard-rank').textContent,'#'+entry.rank);
+   assert.equal(row.querySelector('h3').textContent,entry.title);
+   assert.equal(row.querySelector('p').textContent,entry.artist);
+   assert.equal(row.querySelector('.billboard-watch')?.href,match?.url);
+   assert.equal(row.querySelector('.billboard-art img')?.getAttribute('src'),match?.poster);
+   assert.equal(Boolean(row.querySelector('.billboard-unavailable')),!match);
+  }
   assert.ok(inventory.spotifyVideos.length>=1);
   const links=[...doc.querySelectorAll('#billboard a,#spotify-videos a')].map(a=>a.href);
   d.window.MATCH_LANG='pt-BR';d.window.eval(fs.readFileSync('billboard-music.js','utf8'));doc.dispatchEvent(new d.window.Event('DOMContentLoaded'));assert.match(doc.querySelector('#billboard summary').textContent,/Videoclipes oficiais/);assert.match(doc.querySelector('#spotify-videos summary').textContent,/Videoclipes/);assert.match(doc.querySelector('#spotify-videos .billboard-note').textContent,/conta e do país/);
