@@ -1,0 +1,46 @@
+name: Attest publisher validation
+run-name: Attest publisher ${{ inputs.validation_run }} attempt ${{ inputs.validation_attempt }}
+on:
+  workflow_dispatch:
+    inputs:
+      validation_run:
+        required: true
+        type: string
+      validation_attempt:
+        required: true
+        type: string
+permissions: {}
+concurrency:
+  group: publisher-status-${{ inputs.validation_run }}-${{ inputs.validation_attempt }}
+  cancel-in-progress: false
+jobs:
+  attest:
+    if: github.ref == 'refs/heads/main' && github.actor == 'github-actions[bot]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+      statuses: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: tools/publisher-status.cjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/github-script@v8
+        env:
+          VALIDATION_RUN: ${{ inputs.validation_run }}
+          VALIDATION_ATTEMPT: ${{ inputs.validation_attempt }}
+        with:
+          script: |
+            const {attestPublisher} = require('./tools/publisher-status.cjs');
+            const {owner, repo} = context.repo;
+            const prefix = '/repos/{owner}/{repo}/';
+            await attestPublisher({
+              repo: owner + '/' + repo, runId: Number(process.env.VALIDATION_RUN),
+              attempt: Number(process.env.VALIDATION_ATTEMPT),
+              get: async path => (await github.request('GET ' + prefix + path, {owner, repo})).data,
+              post: async (path, fields) => (await github.request('POST ' + prefix + path, {owner, repo, ...fields})).data
+            });

@@ -84,7 +84,7 @@ if [ "$entry" = "$FAIL_GATE" ]; then exit 9; fi
    run(failGate=''){
     return spawnSync(bashExecutable(),['-c','export PATH="$MATCHAPP_FIXTURE_BIN:$PATH"\n'+script],{
      cwd:work,encoding:'utf8',env:{...process.env,MATCHAPP_FIXTURE_BIN:bashPath(binary),TRACE:bashPath(trace),
-      FAIL_GATE:failGate,MATCHAPP_FIXTURE_REAL_NODE:process.execPath,GITHUB_OUTPUT:bashPath(output),GITHUB_REF_NAME:'main',GIT_TERMINAL_PROMPT:'0'}
+      FAIL_GATE:failGate,MATCHAPP_FIXTURE_REAL_NODE:process.execPath,GITHUB_RUN_ID:'42',GITHUB_RUN_ATTEMPT:'1',GITHUB_OUTPUT:bashPath(output),GITHUB_REF_NAME:'main',GIT_TERMINAL_PROMPT:'0'}
     });
    },
    trace(){return fs.existsSync(trace)?fs.readFileSync(trace,'utf8').trim().split(/\r?\n/):[];},

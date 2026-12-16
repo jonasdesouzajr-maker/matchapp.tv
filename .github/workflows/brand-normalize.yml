@@ -16,6 +16,7 @@ on:
 permissions:
   contents: write
   actions: write
+  statuses: read
 concurrency:
   group: matchapp-content-publish
   cancel-in-progress: false
@@ -97,7 +98,7 @@ jobs:
               exit 1
             fi
             git add --update -- '*.html'
-            git commit -m 'Normalize public MatchApp branding [brand-normalized]'
+            git commit -m 'Normalize public MatchApp branding [brand-normalized]' --trailer "MatchApp-Publisher: $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT/$attempt"
             published="$(git rev-parse HEAD)"
             node tools/validate-publisher-commit.cjs
             if git push origin HEAD:main; then
