@@ -106,7 +106,21 @@ async function main(){
     assert.equal(state.encodedWidth,1080);assert.equal(state.encodedHeight,1920);
     assert.equal(state.fit,'cover');assert.equal(state.muted,true);
     assert.ok(Number.isFinite(state.duration)&&state.duration>0,'intro metadata must include a finite duration');
-    await page.screenshot({path:path.join(dir,name+'.png'),timeout:1000}).catch(error=>console.warn('Intro screenshot unavailable: '+error.message));
+    // Capture Chromium's current viewport directly. Waiting for unrelated
+    // document fonts can outlast the entire video or suppress the screenshot.
+    const session=await context.newCDPSession(page);
+    let screenshotDeadline;
+    try{
+     const shot=await Promise.race([
+      session.send('Page.captureScreenshot',{format:'png',optimizeForSpeed:true}),
+      new Promise((_,reject)=>{screenshotDeadline=setTimeout(()=>reject(Error('intro screenshot timed out')),2000);})
+     ]);
+     const png=Buffer.from(shot.data,'base64');
+     assert.ok(png.length>32&&png.subarray(0,8).equals(Buffer.from('89504e470d0a1a0a','hex'))&&
+      png.toString('ascii',png.length-8,png.length-4)==='IEND','expected a complete intro PNG screenshot');
+     assert.equal(png.readUInt32BE(16),width);assert.equal(png.readUInt32BE(20),height);
+     fs.writeFileSync(path.join(dir,name+'.png'),png);
+    }finally{clearTimeout(screenshotDeadline);await session.detach();}
     if(name==='phone'){
      // Retain the WebM budget and allow the 10s MP4 to finish naturally.
      const completionTimeout=Math.min(20000,Math.max(7500,Math.ceil(state.duration*1000)+3000));
