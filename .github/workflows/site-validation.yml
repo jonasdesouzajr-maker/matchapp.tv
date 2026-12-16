@@ -7,17 +7,54 @@ on:
       - "reports/**"
       - "*.md"
   pull_request:
-    paths-ignore:
-      - "docs/**"
-      - "reports/**"
-      - "*.md"
+  merge_group:
+  workflow_dispatch:
 permissions:
   contents: read
 concurrency:
   group: validate-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  validate:
+  scope:
+    if: github.event_name == 'pull_request' || github.event_name == 'merge_group'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    outputs:
+      matching: ${{ steps.paths.outputs.matching }}
+      android: ${{ steps.paths.outputs.android }}
+      codeql: ${{ steps.paths.outputs.codeql }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - id: paths
+        run: node tools/release-check-scope.cjs plan
+
+  matching:
+    needs: scope
+    if: needs.scope.outputs.matching == 'true'
+    uses: ./.github/workflows/matching-ai-triple-audit.yml
+
+  android:
+    needs: scope
+    if: needs.scope.outputs.android == 'true'
+    uses: ./.github/workflows/android-validation.yml
+
+  codeql:
+    needs: scope
+    if: needs.scope.outputs.codeql == 'true'
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
+    uses: ./.github/workflows/codeql.yml
+
+  adsense:
+    if: github.event_name == 'pull_request' || github.event_name == 'merge_group'
+    uses: ./.github/workflows/adsense-lock.yml
+
+  website:
+    name: Website tests and build
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
@@ -41,3 +78,17 @@ jobs:
         run: node tools/check-content-rotation.js
       - run: npm test
       - run: npm run audit:site
+      - run: npm run build
+
+  validate:
+    name: MatchApp website release checks
+    if: always()
+    needs: [website, scope, matching, android, codeql, adsense]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Require success from every applicable check
+        env:
+          CHECK_RESULTS: ${{ toJSON(needs) }}
+        run: node tools/release-check-scope.cjs verify

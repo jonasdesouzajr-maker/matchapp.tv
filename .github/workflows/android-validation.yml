@@ -6,11 +6,7 @@ on:
     paths:
       - 'android-studio/**'
       - '.github/workflows/android-validation.yml'
-  pull_request:
-    branches: [main]
-    paths:
-      - 'android-studio/**'
-      - '.github/workflows/android-validation.yml'
+  workflow_call:
   workflow_dispatch:
 
 permissions:
@@ -39,7 +35,7 @@ jobs:
           chmod +x gradlew
           ./gradlew :app:testDebugUnitTest :app:assembleDebug :app:bundleRelease :kidsapp:assembleDebug --no-daemon --stacktrace
       - name: Export adult debug APK for owner-only device QA
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || github.event_name == 'merge_group'
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0 (Node.js 24)
         with:
           name: MatchApp-Ai-Android-Jonas-Ambient-DEBUG-APK
@@ -47,7 +43,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
       - name: Build isolated adult QA APK without changing release identity
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || github.event_name == 'merge_group'
         working-directory: android-studio
         run: |
           MATCHAPP_QA_INIT=$(mktemp --tmpdir="$RUNNER_TEMP" --suffix=.gradle matchapp-qa-package-XXXXXX)
@@ -69,7 +65,7 @@ jobs:
           ./gradlew :app:assembleDebug --no-daemon --stacktrace --init-script "$MATCHAPP_QA_INIT"
           sha256sum --check "$MATCHAPP_QA_RELEASE_CHECK"
       - name: Export isolated adult QA APK for existing QA app data
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || github.event_name == 'merge_group'
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0 (Node.js 24)
         with:
           name: MatchApp-Ai-Android-Content-Placements-Isolated-QA-DEBUG-APK

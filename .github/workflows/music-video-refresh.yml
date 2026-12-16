@@ -11,7 +11,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 145
     steps:
       - uses: actions/checkout@v7
         with:
@@ -24,6 +24,8 @@ jobs:
       - run: npm ci --ignore-scripts
       - name: Refresh and validate official releases before publication
         id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
@@ -45,6 +47,7 @@ jobs:
             fi
             git commit -m 'Refresh verified official music video releases and SEO'
             published="$(git rev-parse HEAD)"
+            node tools/validate-publisher-commit.cjs
             if git push origin HEAD:main; then
               echo 'changed=1' >> "$GITHUB_OUTPUT"
               exit 0

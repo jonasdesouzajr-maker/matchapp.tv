@@ -15,21 +15,7 @@ on:
       - '**/package.json'
       - '**/package-lock.json'
       - '.github/workflows/codeql.yml'
-  pull_request:
-    branches: [main]
-    paths:
-      - '**/*.js'
-      - '**/*.jsx'
-      - '**/*.ts'
-      - '**/*.tsx'
-      - '**/*.mjs'
-      - '**/*.cjs'
-      - '**/*.mts'
-      - '**/*.cts'
-      - '**/*.html'
-      - '**/package.json'
-      - '**/package-lock.json'
-      - '.github/workflows/codeql.yml'
+  workflow_call:
   workflow_dispatch:
 permissions:
   actions: read

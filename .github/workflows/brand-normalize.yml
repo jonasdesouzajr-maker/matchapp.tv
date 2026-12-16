@@ -24,7 +24,7 @@ jobs:
   normalize:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[brand-normalized]'))
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v7
         with:
@@ -36,6 +36,8 @@ jobs:
           cache: npm
       - name: Normalize, validate and publish from a fresh main snapshot
         id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
@@ -97,6 +99,7 @@ jobs:
             git add --update -- '*.html'
             git commit -m 'Normalize public MatchApp branding [brand-normalized]'
             published="$(git rev-parse HEAD)"
+            node tools/validate-publisher-commit.cjs
             if git push origin HEAD:main; then
               echo 'changed=1' >> "$GITHUB_OUTPUT"
               echo "commit_sha=$published" >> "$GITHUB_OUTPUT"
