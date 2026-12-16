@@ -2,22 +2,34 @@ name: Validate website
 on:
   push:
     branches: [main, fix/stability-premium-ui, fix/content-bot-retry]
-    paths-ignore:
-      - "docs/**"
-      - "reports/**"
-      - "*.md"
   pull_request:
-    paths-ignore:
-      - "docs/**"
-      - "reports/**"
-      - "*.md"
+  merge_group:
+  workflow_dispatch:
 permissions:
   contents: read
-concurrency:
-  group: validate-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
 jobs:
-  validate:
+  matching:
+    uses: ./.github/workflows/matching-ai-triple-audit.yml
+    with:
+      release_candidate: ${{ github.event_name != 'push' || github.ref != 'refs/heads/main' }}
+
+  android:
+    uses: ./.github/workflows/android-validation.yml
+    with:
+      release_candidate: true
+
+  codeql:
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
+    uses: ./.github/workflows/codeql.yml
+
+  adsense:
+    uses: ./.github/workflows/adsense-lock.yml
+
+  website:
+    name: Website tests and build
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
@@ -26,8 +38,6 @@ jobs:
         with:
           node-version: '24'
           cache: npm
-      - name: Verify immutable AdSense contract
-        run: node --test --test-isolation=none tests/adsense-lock.test.cjs
       - name: Check dependencies for high and critical advisories
         run: npm audit --package-lock-only --include=dev --ignore-scripts --audit-level=high
       - run: npm ci --ignore-scripts
@@ -41,3 +51,17 @@ jobs:
         run: node tools/check-content-rotation.js
       - run: npm test
       - run: npm run audit:site
+      - run: npm run build
+
+  validate:
+    name: MatchApp website release checks
+    if: always()
+    needs: [website, matching, android, codeql, adsense]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Require success from all five checks
+        env:
+          CHECK_RESULTS: ${{ toJSON(needs) }}
+        run: node tools/verify-release-checks.cjs

@@ -20,7 +20,7 @@ jobs:
   refresh:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 185
     steps:
       - uses: actions/checkout@v7
         with:
@@ -32,6 +32,8 @@ jobs:
       - run: node tools/update-sitemap.js
       - name: Commit refreshed sitemap with retry
         id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
@@ -57,6 +59,7 @@ jobs:
             git diff --staged --check
             git commit -m "Refresh sitemap for current release"
             published="$(git rev-parse HEAD)"
+            node tools/validate-publisher-commit.cjs
             if git push origin "HEAD:${GITHUB_REF_NAME}"; then
               echo "changed=1" >> "$GITHUB_OUTPUT"
               exit 0

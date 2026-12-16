@@ -35,6 +35,7 @@ const ownedFiles=[
  ...['moods','collections','platforms','languages','decades'].map(root=>root+'/fixture/index.html')
 ];
 const gates=['node --test tests/release-audit.test.cjs','node tools/check-content-rotation.js','npm test','npm run audit:site','npm run build'];
+const proof='node tools/validate-publisher-commit.cjs';
 const runnerFile=path.join(__dirname,'../tools/unified-refresh.cjs');
 function fixture(){
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'availability-publish-'));
@@ -68,7 +69,7 @@ name="\${0##*/}"
 entry="$name $*"
 printf '%s\\n' "$entry" >> "$TRACE"
 case "$entry" in
- 'node --test tests/release-audit.test.cjs'|'node tools/check-content-rotation.js'|'npm test'|'npm run audit:site'|'npm run build') ;;
+ 'node --test tests/release-audit.test.cjs'|'node tools/check-content-rotation.js'|'npm test'|'npm run audit:site'|'npm run build'|'${proof}') ;;
  'node tools/unified-refresh.cjs stage') exec \"$MATCHAPP_FIXTURE_REAL_NODE\" \"$@\" ;;
  *) echo 'Unexpected validator or generator command' >&2; exit 2 ;;
 esac
@@ -109,7 +110,7 @@ test('unified refresh publishes all owned regional outputs and leaves unrelated 
   assert.ok(!f.remoteGit(['ls-tree','-r','--name-only','main']).split(/\r?\n/).includes('.env.fixture'));
   assert.equal(f.read('app.js'),'Unrelated UI change must stay local\n');
   assert.equal(f.read('.env.fixture'),'UNRELATED_FIXTURE=must-not-publish\n');
-  assert.deepEqual(f.trace(),[...gates,'node tools/unified-refresh.cjs stage','commit','push refs/heads/main'],'every gate must precede the real commit and push');
+  assert.deepEqual(f.trace(),[...gates,'node tools/unified-refresh.cjs stage','commit',proof,'push refs/heads/main'],'every gate must precede the real commit and push');
  }finally{f.close();}
 });
 
@@ -120,5 +121,15 @@ for(const [index,gate] of gates.entries())test('unified refresh '+gate+' failure
   assert.equal(f.remoteGit(['rev-parse','main']),f.initial);
   assert.equal(f.git(['diff','--cached','--name-only']),'');
   assert.deepEqual(f.trace(),gates.slice(0,index+1),'a failed validation must stop before real Git publishing');
+ }finally{f.close();}
+});
+
+test('failed remote proof keeps the scoped candidate local and leaves the published branch untouched',()=>{
+ const f=fixture();try{
+  const run=f.run(proof);assert.equal(run.status,9);
+  assert.equal(f.output(),'');
+  assert.notEqual(f.git(['rev-parse','HEAD']),f.initial);
+  assert.equal(f.remoteGit(['rev-parse','main']),f.initial);
+  assert.deepEqual(f.trace(),[...gates,'node tools/unified-refresh.cjs stage','commit',proof]);
  }finally{f.close();}
 });

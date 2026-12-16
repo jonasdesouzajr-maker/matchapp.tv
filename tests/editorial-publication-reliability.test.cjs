@@ -36,6 +36,13 @@ function fixture(){
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'editorial-real-publish-')),work=path.join(dir,'work'),remote=path.join(dir,'remote.git');
  git(dir,'init','--bare','--initial-branch=main',remote);git(dir,'clone',remote,work);
  git(work,'config','user.name','Publication Fixture');git(work,'config','user.email','fixture@example.invalid');
+ // Stub only the external proof step. Commits, fast-forward pushes and the
+ // remote branch are real in this fixture; the transport is tested separately.
+ fs.mkdirSync(path.join(work,'tools'));
+ fs.writeFileSync(path.join(work,'tools','validate-publisher-commit.cjs'),[
+  "require('node:fs').appendFileSync(process.env.MATCHAPP_FIXTURE_NATIVE_TRACE,'candidate proof\\n');",
+  "if(process.env.MATCHAPP_FIXTURE_CASE==='proof-failed')process.exitCode=9;"
+ ].join('\n'));
  fs.writeFileSync(path.join(work,'content.txt'),'base');git(work,'add','.');git(work,'commit','-m','base');git(work,'push','origin','HEAD:main');
  const base=git(work,'rev-parse','HEAD'),binary=path.join(dir,'bin');fs.mkdirSync(binary);
  const output=path.join(dir,'output'),trace=path.join(dir,'trace');
@@ -50,7 +57,7 @@ fi
 if [ "$1" = fetch ] && [ "$MATCHAPP_FIXTURE_CASE" = unknown-after-push ]; then exit 1; fi
 exec "$MATCHAPP_FIXTURE_REAL_GIT" "$@"
 `,{mode:0o755});
- const env={...process.env,MATCHAPP_FIXTURE_BINARY:bashPath(binary),MATCHAPP_FIXTURE_REAL_GIT:realGit.stdout.trim(),MATCHAPP_FIXTURE_TRACE:bashPath(trace),MATCHAPP_FIXTURE_CASE:'normal',GITHUB_REF_NAME:'main',GITHUB_OUTPUT:bashPath(output)};
+ const env={...process.env,MATCHAPP_FIXTURE_NATIVE_TRACE:trace,MATCHAPP_FIXTURE_BINARY:bashPath(binary),MATCHAPP_FIXTURE_REAL_GIT:realGit.stdout.trim(),MATCHAPP_FIXTURE_TRACE:bashPath(trace),MATCHAPP_FIXTURE_CASE:'normal',GITHUB_REF_NAME:'main',GITHUB_OUTPUT:bashPath(output)};
  return {dir,work,remote,base,binary,env,output,trace,
   // Keep Git's installed helper executables available while the fixture commands take precedence.
   execute(script,scenario='normal'){return run(BASH,['-c','export PATH="$MATCHAPP_FIXTURE_BINARY:$PATH"\nset -euo pipefail\n'+script],work,{...env,MATCHAPP_FIXTURE_CASE:scenario});},
@@ -58,7 +65,7 @@ exec "$MATCHAPP_FIXTURE_REAL_GIT" "$@"
   close(){fs.rmSync(dir,{recursive:true,force:true});}};
 }
 const owners=['unified-refresh','kids-seo-refresh','sitemap-refresh','music-video-refresh','seo-hardening','archive-international-day'];
-for(const owner of owners)for(const scenario of ['normal','lost-ack','rejected-unchanged','remote-advance','unknown-after-push'])test(owner+' reconciles actual Git publication: '+scenario,()=>{
+for(const owner of owners)for(const scenario of ['normal','lost-ack','rejected-unchanged','remote-advance','unknown-after-push','proof-failed'])test(owner+' reconciles actual Git publication: '+scenario,()=>{
  const f=fixture();try{
   if(scenario==='remote-advance'){
    fs.writeFileSync(path.join(f.work,'independent.txt'),'independent main writer');git(f.work,'add','.');git(f.work,'commit','-m','independent');git(f.work,'push','origin','HEAD:main');git(f.work,'reset','--hard',f.base);
@@ -71,7 +78,13 @@ for(const owner of owners)for(const scenario of ['normal','lost-ack','rejected-u
   assert.equal(git(f.work,'rev-parse','HEAD'),candidate,'acknowledgement must not rewrite the candidate');
   const delivered=git(f.work,'ls-remote','origin','refs/heads/main').split(/\s/)[0]===candidate;
   assert.equal(delivered,['normal','lost-ack','unknown-after-push'].includes(scenario));
-  if(['rejected-unchanged','unknown-after-push'].includes(scenario))assert.notEqual(result.status,0,'unknown outcome must stop');
+  const trace=fs.readFileSync(f.trace,'utf8').trim().split(/\r?\n/);
+  assert.equal(trace.filter(line=>line==='candidate proof').length,1);
+  if(scenario==='proof-failed'){
+   assert.equal(result.status,9);
+   assert.ok(!trace.some(line=>line.startsWith('git push')));
+  }else assert.ok(trace.indexOf('candidate proof')<trace.findIndex(line=>line.startsWith('git push')));
+  if(['rejected-unchanged','unknown-after-push','proof-failed'].includes(scenario))assert.notEqual(result.status,0,'unknown outcome must stop');
   else assert.equal(result.status,0,result.stderr);
  }finally{f.close();}
 });

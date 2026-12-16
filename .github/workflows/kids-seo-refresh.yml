@@ -21,7 +21,7 @@ concurrency:
 jobs:
   rebuild:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 182
     steps:
       - uses: actions/checkout@v7
         with:
@@ -41,6 +41,8 @@ jobs:
           npm run audit:search
       - name: Commit generated Kids SEO pages with retry
         id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
@@ -65,6 +67,7 @@ jobs:
             fi
             git commit -m "Refresh Kids SEO guides"
             published="$(git rev-parse HEAD)"
+            node tools/validate-publisher-commit.cjs
             if git push origin "HEAD:${GITHUB_REF_NAME}"; then
               echo "changed=1" >> "$GITHUB_OUTPUT"
               exit 0

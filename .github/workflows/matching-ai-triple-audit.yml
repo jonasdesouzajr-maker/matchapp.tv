@@ -1,73 +1,21 @@
 name: Matching and AI Audit
 on:
-  pull_request:
-    paths:
-      - 'latest-news.js'
-      - 'news-ui.js'
-      - 'news-ui.css'
-      - 'news/**'
-      - 'tools/refresh-news-rss.js'
-      - 'tools/news-discovery-browser-check.cjs'
-      - 'supabase/functions/regional-news-rss/**'
-      - 'kids/kids.js'
-      - 'kids/index.html'
-      - 'tests/**'
-      - 'tools/live-production-deep-matching.cjs'
-      - 'tools/live-production-smoke.cjs'
-      - 'tools/deployment-marker.cjs'
-      - 'tools/sync-catalog-media.js'
-      - 'tools/fetch-availability.js'
-      - 'discover.js'
-      - 'discover.html'
-      - 'index.html'
-      - 'app-updates.js'
-      - 'tools/mobile-runtime-smoke.cjs'
-      - 'supabase/functions/gemini-proxy/index.ts'
-      - 'supabase/functions/gemini-proxy/openai-primary.ts'
-      - 'supabase/functions/gemini-proxy/openrouter-backup.ts'
-      - 'supabase/functions/gemini-proxy/groq-backup.ts'
-      - '.github/workflows/matching-ai-triple-audit.yml'
-  push:
-    branches: [main]
-    paths:
-      - 'latest-news.js'
-      - 'news-ui.js'
-      - 'news-ui.css'
-      - 'news/**'
-      - 'tools/refresh-news-rss.js'
-      - 'tools/news-discovery-browser-check.cjs'
-      - 'supabase/functions/regional-news-rss/**'
-      - 'kids/kids.js'
-      - 'kids/index.html'
-      - 'tests/**'
-      - 'tools/live-production-deep-matching.cjs'
-      - 'tools/live-production-smoke.cjs'
-      - 'tools/deployment-marker.cjs'
-      - 'tools/sync-catalog-media.js'
-      - 'tools/fetch-availability.js'
-      - 'discover.js'
-      - 'discover.html'
-      - 'index.html'
-      - 'app-updates.js'
-      - 'tools/mobile-runtime-smoke.cjs'
-      - 'supabase/functions/gemini-proxy/index.ts'
-      - 'supabase/functions/gemini-proxy/openai-primary.ts'
-      - 'supabase/functions/gemini-proxy/openrouter-backup.ts'
-      - 'supabase/functions/gemini-proxy/groq-backup.ts'
-      - '.github/workflows/matching-ai-triple-audit.yml'
+  workflow_call:
+    inputs:
+      release_candidate:
+        type: boolean
+        required: true
   workflow_dispatch:
 permissions:
   contents: read
-concurrency:
-  # Keep audits of separate commits independent. GitHub can cancel a pending run
-  # when several revisions share a group, even with cancel-in-progress disabled.
-  group: matching-ai-audit-${{ github.ref }}-${{ github.sha }}
-  cancel-in-progress: false
 jobs:
   one-complete-pass:
     name: Complete matching and AI audit
     runs-on: ubuntu-24.04
     timeout-minutes: 28
+    env:
+      CANDIDATE_SITE: ${{ inputs.release_candidate || startsWith(github.ref, 'refs/heads/ci/publisher/') }}
+      PRODUCTION_SITE: ${{ !inputs.release_candidate && github.ref == 'refs/heads/main' }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -75,7 +23,7 @@ jobs:
           node-version: '24'
           cache: npm
       - name: Diagnose live DNS, Cloudflare cache, and GitHub Pages origin
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: env.PRODUCTION_SITE == 'true'
         shell: bash
         run: |
           set -u
@@ -112,12 +60,12 @@ jobs:
       - name: Full site audit
         run: npm run audit:site
       - name: Install browser runtime for deployed production checks
-        if: (github.event_name != 'pull_request' && github.ref == 'refs/heads/main') || github.event_name == 'pull_request'
+        if: env.CANDIDATE_SITE == 'true' || env.PRODUCTION_SITE == 'true'
         run: |
           npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
           npx playwright install --with-deps chromium
       - name: Confirm this commit or a descendant containing it is deployed
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: env.PRODUCTION_SITE == 'true'
         shell: bash
         env:
           EXPECTED_SHA: ${{ github.sha }}
@@ -140,8 +88,8 @@ jobs:
           done
           echo "::error::Live site did not confirm this SHA or a deployed descendant containing it."
           exit 1
-      - name: Serve the checked-out PR candidate with real backend services
-        if: github.event_name == 'pull_request'
+      - name: Serve the checked-out merge candidate with real backend services
+        if: env.CANDIDATE_SITE == 'true'
         env:
           CANDIDATE_SHA: ${{ github.sha }}
         run: |
@@ -151,21 +99,22 @@ jobs:
             if curl -fsS http://127.0.0.1:8899/deployment-sha.txt; then break; fi
             sleep 1
           done
+          test "$(curl -fsS http://127.0.0.1:8899/deployment-sha.txt)" = "$CANDIDATE_SHA"
           echo 'MATCHAPP_TEST_BASE=http://127.0.0.1:8899' >> "$GITHUB_ENV"
       - name: Verify installed intro decode, fullscreen fill, Skip and completion
-        if: (github.event_name != 'pull_request' && github.ref == 'refs/heads/main') || github.event_name == 'pull_request'
+        if: env.CANDIDATE_SITE == 'true' || env.PRODUCTION_SITE == 'true'
         run: node tools/installed-intro-browser-smoke.cjs
       - name: Verify actual touch and mobile-browser Match and Ask AI flows without spending provider quota
-        if: (github.event_name != 'pull_request' && github.ref == 'refs/heads/main') || github.event_name == 'pull_request'
+        if: env.CANDIDATE_SITE == 'true' || env.PRODUCTION_SITE == 'true'
         run: node tools/mobile-runtime-smoke.cjs
       - name: Verify sourced news discovery on phone, tablet and desktop
-        if: (github.event_name != 'pull_request' && github.ref == 'refs/heads/main') || github.event_name == 'pull_request'
+        if: env.CANDIDATE_SITE == 'true' || env.PRODUCTION_SITE == 'true'
         run: node tools/news-discovery-browser-check.cjs
       - name: Live adult movie, e-book, magazine and Ask AI across four viewports
-        if: (github.event_name != 'pull_request' && github.ref == 'refs/heads/main') || github.event_name == 'pull_request'
+        if: env.CANDIDATE_SITE == 'true' || env.PRODUCTION_SITE == 'true'
         run: node tools/live-production-smoke.cjs
       - name: Live Spotify, exact audiobook, Kids matching and Kids AI
-        if: (github.event_name != 'pull_request' && github.ref == 'refs/heads/main') || github.event_name == 'pull_request'
+        if: env.CANDIDATE_SITE == 'true' || env.PRODUCTION_SITE == 'true'
         run: node tools/live-production-deep-matching.cjs
       - name: Archive audit evidence
         if: always()
@@ -177,5 +126,5 @@ jobs:
             artifacts/mobile-runtime-smoke/
             artifacts/deep-match-smoke/
             artifacts/installed-intro-smoke/
-          if-no-files-found: ignore
+          if-no-files-found: ${{ (env.CANDIDATE_SITE == 'true' || env.PRODUCTION_SITE == 'true') && 'error' || 'ignore' }}
           retention-days: 14

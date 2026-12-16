@@ -17,7 +17,7 @@ concurrency:
 jobs:
   archive:
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 178
     steps:
       - uses: actions/checkout@v7
         with:
@@ -31,6 +31,8 @@ jobs:
         run: node tools/archive-international-day.cjs
       - name: Publish retained event history
         id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
@@ -54,6 +56,7 @@ jobs:
             fi
             git commit -m "Events: retain ended International Day"
             published="$(git rev-parse HEAD)"
+            node tools/validate-publisher-commit.cjs
             if git push origin HEAD:main; then
               echo 'changed=1' >> "$GITHUB_OUTPUT"
               exit 0

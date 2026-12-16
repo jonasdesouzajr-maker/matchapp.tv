@@ -2,15 +2,13 @@ name: AdSense Immutable Lock
 
 on:
   push:
-  pull_request:
+    branches-ignore: [main, fix/stability-premium-ui, fix/content-bot-retry]
+    tags: ['**']
+  workflow_call:
   workflow_dispatch:
 
 permissions:
   contents: read
-
-concurrency:
-  group: adsense-lock-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
 
 jobs:
   verify-adsense-lock:
