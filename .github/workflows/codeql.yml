@@ -18,14 +18,32 @@ jobs:
           languages: javascript-typescript
           queries: security-extended
       - name: Run independent JS/TS source analysis
+        id: scan
         uses: github/codeql-action/analyze@v4
         with:
           category: /language:javascript-typescript
+          output: ${{ runner.temp }}/matchapp-codeql
+      - name: Verify generated CodeQL SARIF
+        shell: bash
+        env:
+          SARIF_DIR: ${{ steps.scan.outputs.sarif-output }}
+        run: |
+          test -n "$SARIF_DIR"
+          shopt -s nullglob
+          reports=("$SARIF_DIR"/*.sarif)
+          if (( ${#reports[@]} == 0 )); then
+            echo "::error::CodeQL produced no SARIF reports."
+            exit 1
+          fi
+          for report in "${reports[@]}"; do
+            jq -es 'length == 1 and .[0].version == "2.1.0" and
+              (.[0].runs | type == "array" and length > 0 and all(.[]; .tool.driver.name == "CodeQL"))' "$report" >/dev/null
+          done
       - name: Preserve SARIF for full alert audit
         if: success()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0 (Node.js 24)
         with:
           name: codeql-sarif-${{ github.sha }}
-          path: results/*.sarif
-          if-no-files-found: warn
+          path: ${{ steps.scan.outputs.sarif-output }}/*.sarif
+          if-no-files-found: error
           retention-days: 7

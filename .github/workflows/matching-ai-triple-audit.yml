@@ -126,5 +126,5 @@ jobs:
             artifacts/mobile-runtime-smoke/
             artifacts/deep-match-smoke/
             artifacts/installed-intro-smoke/
-          if-no-files-found: ignore
+          if-no-files-found: ${{ (env.CANDIDATE_SITE == 'true' || env.PRODUCTION_SITE == 'true') && 'error' || 'ignore' }}
           retention-days: 14

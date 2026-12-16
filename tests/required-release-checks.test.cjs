@@ -88,3 +88,16 @@ test('new independent PR and merge-queue checks must be wired into the required 
   assert.deepEqual(owners, ['site-validation.yml'],
     'Call each candidate check from site-validation.yml and include its outcome in the required gate');
 });
+
+test('release evidence archives the verified CodeQL output and requires the matching report', () => {
+  const codeql = readWorkflow('codeql');
+  assert.match(codeql, /id: scan\n        uses: github\/codeql-action\/analyze@v4/);
+  assert.ok(codeql.includes('output: ${{ runner.temp }}/matchapp-codeql'));
+  assert.ok(codeql.includes('SARIF_DIR: ${{ steps.scan.outputs.sarif-output }}'));
+  assert.ok(codeql.includes('path: ${{ steps.scan.outputs.sarif-output }}/*.sarif'));
+  assert.match(codeql, /Verify generated CodeQL SARIF[\s\S]*Preserve SARIF/);
+  assert.match(codeql, /if-no-files-found: error/);
+  assert.match(codeql, /actions\/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f/);
+  assert.ok(readWorkflow('matching-ai-triple-audit').includes(
+    "if-no-files-found: ${{ (env.CANDIDATE_SITE == 'true' || env.PRODUCTION_SITE == 'true') && 'error' || 'ignore' }}"));
+});
