@@ -57,7 +57,7 @@ fi
 if [ "$1" = fetch ] && [ "$MATCHAPP_FIXTURE_CASE" = unknown-after-push ]; then exit 1; fi
 exec "$MATCHAPP_FIXTURE_REAL_GIT" "$@"
 `,{mode:0o755});
- const env={...process.env,MATCHAPP_FIXTURE_NATIVE_TRACE:trace,MATCHAPP_FIXTURE_BINARY:bashPath(binary),MATCHAPP_FIXTURE_REAL_GIT:realGit.stdout.trim(),MATCHAPP_FIXTURE_TRACE:bashPath(trace),MATCHAPP_FIXTURE_CASE:'normal',GITHUB_REF_NAME:'main',GITHUB_OUTPUT:bashPath(output)};
+ const env={...process.env,MATCHAPP_FIXTURE_NATIVE_TRACE:trace,MATCHAPP_FIXTURE_BINARY:bashPath(binary),MATCHAPP_FIXTURE_REAL_GIT:realGit.stdout.trim(),MATCHAPP_FIXTURE_TRACE:bashPath(trace),MATCHAPP_FIXTURE_CASE:'normal',GITHUB_REF_NAME:'main',GITHUB_RUN_ID:'42',GITHUB_RUN_ATTEMPT:'1',GITHUB_OUTPUT:bashPath(output)};
  return {dir,work,remote,base,binary,env,output,trace,
   // Keep Git's installed helper executables available while the fixture commands take precedence.
   execute(script,scenario='normal'){return run(BASH,['-c','export PATH="$MATCHAPP_FIXTURE_BINARY:$PATH"\nset -euo pipefail\n'+script],work,{...env,MATCHAPP_FIXTURE_CASE:scenario});},
