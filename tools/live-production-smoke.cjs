@@ -200,7 +200,10 @@ async function aiQuestion(page,question,expected,label){
     // plus the locale-aware Lumina, Tech Studio and Catalog Trails destinations.
     try{
       await page.locator('nav.ma-cinema-dock a[data-cinema-route="explore"][href="/explore.html"]').click();
-      await page.waitForURL(/\/explore\.html(?:\?|$)/,{timeout:15000});
+      // Explore's links are ready before slow images or embedded media finish.
+      // Verify the exact destination and its content without waiting for window.load.
+      await page.waitForURL(url=>url.origin===new URL(base).origin&&url.pathname==='/explore.html',
+        {waitUntil:'domcontentloaded',timeout:15000});
       await page.locator('#explore-topics a.ref-topic[href]').first().waitFor({state:'visible',timeout:12000});
       const destinations=await page.evaluate(()=>({
         primary:[...document.querySelectorAll('#explore-topics a.ref-topic[href]')].map(a=>a.getAttribute('href')),

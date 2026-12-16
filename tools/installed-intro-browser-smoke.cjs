@@ -7,17 +7,16 @@ const base=process.env.MATCHAPP_TEST_BASE||'https://matchapp.tv';
 const dir=path.resolve('artifacts/installed-intro-smoke');
 const screens=[['phone',390,844],['tablet',820,1180],['landscape',1180,820],['wide-screen',1920,1080]];
 async function waitForIntroFrame(page){
- // A navigation commit can precede deferred script delivery by more than ten
- // seconds. Bound document startup separately; retained evidence still proves
- // decoding even if playback finished before DOMContentLoaded.
- await page.waitForLoadState('domcontentloaded',{timeout:30000});
+ // Unrelated deferred scripts can hold DOMContentLoaded after the intro has
+ // already played. Allow the former 30s navigation + 10s startup budget for
+ // the intro owner's own evidence, then give media its separate prep window.
  // Navigation commit precedes the startup script. First wait for its owner,
  // retained playback, or an early terminal result; none is playback proof.
  await page.waitForFunction(()=>{
   let started=false;try{started=sessionStorage.getItem('matchapp-launch-intro')==='played';}catch{}
   return !!window.introPlaybackEvidence?.frame||!!window.introPlaybackEvidence?.errors?.length||
    !!document.querySelector('#matchapp-launch-intro[data-matchapp-intro-managed="1"]')||started;
- },null,{timeout:10000});
+ },null,{timeout:40000});
  // The owner allows 8s to prepare media. One extra second lets the first
  // positive-time media event reach the retained evidence before polling ends.
  await page.waitForFunction(()=>{
@@ -29,6 +28,37 @@ async function waitForIntroFrame(page){
  assert.deepEqual(evidence.errors,[],'intro media errors must fail the first-frame audit');
  assert.ok(evidence.frame,'intro ended or failed without a decoded positive-time frame');
  return evidence.frame;
+}
+// The current owner is a synchronous external script. Record its actual load
+// and any intro inserted on this new document, even one removed before polling.
+function installReloadEvidence(){
+ const evidence=window.introReloadEvidence={loaded:false,error:false,replayed:false};
+ const ownerUrl=src=>src&&new URL(src,location.href).href.split(/[?#]/)[0]===location.origin+'/installed-app-intro.js';
+ const isOwner=el=>el instanceof HTMLScriptElement&&ownerUrl(el.src);
+ const observer=new MutationObserver(records=>{
+  for(const record of records)for(const node of record.addedNodes){
+   if(node.nodeType===1&&(node.id==='matchapp-launch-intro'||node.querySelector('#matchapp-launch-intro')))evidence.replayed=true;
+  }
+ });
+ observer.observe(document,{childList:true,subtree:true});
+ document.addEventListener('load',event=>{
+  if(event.isTrusted&&isOwner(event.target))evidence.loaded=true;
+ },true);
+ window.addEventListener('error',event=>{
+  if(isOwner(event.target)||ownerUrl(event.filename))evidence.error=true;
+ },true);
+}
+async function verifyNoIntroReplay(page){
+ await page.addInitScript(installReloadEvidence);
+ await page.reload({waitUntil:'commit'});
+ await page.waitForFunction(()=>window.introReloadEvidence?.loaded||window.introReloadEvidence?.error,null,{timeout:40000});
+ const actual=await page.evaluate(()=>({
+  ...window.introReloadEvidence,
+  played:sessionStorage.getItem('matchapp-launch-intro'),
+  overlay:!!document.getElementById('matchapp-launch-intro')
+ }));
+ assert.deepEqual(actual,{loaded:true,error:false,replayed:false,played:'played',overlay:false},
+  'same-session reload must run the intro owner successfully without replay');
 }
 function introDiagnosticState(){
  const video=document.querySelector('#matchapp-launch-intro video');
@@ -76,7 +106,21 @@ async function main(){
     assert.equal(state.encodedWidth,1080);assert.equal(state.encodedHeight,1920);
     assert.equal(state.fit,'cover');assert.equal(state.muted,true);
     assert.ok(Number.isFinite(state.duration)&&state.duration>0,'intro metadata must include a finite duration');
-    await page.screenshot({path:path.join(dir,name+'.png'),timeout:1000}).catch(error=>console.warn('Intro screenshot unavailable: '+error.message));
+    // Capture Chromium's current viewport directly. Waiting for unrelated
+    // document fonts can outlast the entire video or suppress the screenshot.
+    const session=await context.newCDPSession(page);
+    let screenshotDeadline;
+    try{
+     const shot=await Promise.race([
+      session.send('Page.captureScreenshot',{format:'png',optimizeForSpeed:true}),
+      new Promise((_,reject)=>{screenshotDeadline=setTimeout(()=>reject(Error('intro screenshot timed out')),2000);})
+     ]);
+     const png=Buffer.from(shot.data,'base64');
+     assert.ok(png.length>32&&png.subarray(0,8).equals(Buffer.from('89504e470d0a1a0a','hex'))&&
+      png.toString('ascii',png.length-8,png.length-4)==='IEND','expected a complete intro PNG screenshot');
+     assert.equal(png.readUInt32BE(16),width);assert.equal(png.readUInt32BE(20),height);
+     fs.writeFileSync(path.join(dir,name+'.png'),png);
+    }finally{clearTimeout(screenshotDeadline);await session.detach();}
     if(name==='phone'){
      // Retain the WebM budget and allow the 10s MP4 to finish naturally.
      const completionTimeout=Math.min(20000,Math.max(7500,Math.ceil(state.duration*1000)+3000));
@@ -101,11 +145,10 @@ async function main(){
     assert.ok(evidence.skip?.trusted||natural,'dismissal must have a real Skip click or full natural playback');
     fs.writeFileSync(path.join(dir,name+'.json'),JSON.stringify({requests,media,requestFailures,...evidence},null,2)+'\n');
     console.log('PASS real intro decode, viewport fill and '+(evidence.skip?.trusted?'Skip':'completion')+' '+name+' '+JSON.stringify(state));
-    await page.reload({waitUntil:'domcontentloaded'});
-    assert.equal(await page.locator('#matchapp-launch-intro').count(),0,'same-session navigation must not replay');
+    await verifyNoIntroReplay(page);
    }finally{await context.close();}
   }
  }finally{await browser.close();}
 }
-module.exports={waitForIntroFrame};
+module.exports={waitForIntroFrame,verifyNoIntroReplay};
 if(require.main===module)main().catch(error=>{console.error(error);process.exitCode=1});

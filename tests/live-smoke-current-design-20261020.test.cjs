@@ -32,3 +32,31 @@ test('the actual History smoke opens the current controls menu and closes it aft
   if(!state.tools)await assert.rejects(run(),/unreachable history/);else{await run();assert.deepEqual(calls,state.open?['history','close']:['open','history','close']);assert.equal(open,false)}
  }
 });
+
+test('Explore checks the requested site and visible topics while other resources are loading',async()=>{
+ const start=source.indexOf('await page.waitForURL('),end=source.indexOf('const destinations=',start);
+ assert.ok(start>0&&end>start);
+ const run=new vm.Script('(async()=>{'+source.slice(start,end)+'})()');
+ for(const base of ['https://matchapp.tv','http://127.0.0.1:8899']){
+  let topicsChecked=false;
+  const page={
+   async waitForURL(matches,options){
+    assert.equal(options.waitUntil,'domcontentloaded');
+    assert.equal(options.timeout,15000);
+    assert.ok(matches(new URL('/explore.html',base)));
+    assert.ok(matches(new URL('/explore.html?lang=pt',base)));
+    for(const wrong of ['/discover.html','/other/explore.html','https://example.org/explore.html']){
+     assert.equal(matches(new URL(wrong,base)),false);
+    }
+   },
+   locator(selector){
+    assert.equal(selector,'#explore-topics a.ref-topic[href]');
+    return {first:()=>({waitFor:async opts=>{
+     assert.equal(opts.state,'visible');assert.equal(opts.timeout,12000);topicsChecked=true;
+    }})};
+   }
+  };
+  await run.runInNewContext({page,base,URL});
+  assert.ok(topicsChecked);
+ }
+});
