@@ -26,7 +26,7 @@ jobs:
   refresh:
     runs-on: ubuntu-24.04
     # Original 180-minute delivery budget plus candidate verification across at most three publication attempts.
-    timeout-minutes: 305
+    timeout-minutes: 350
     env:
       # Catalog enrichment obtains the existing short-lived GitHub OIDC token.
       # Regional availability retains its existing server-side TMDB secrets.

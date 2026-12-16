@@ -17,7 +17,7 @@ concurrency:
 jobs:
   archive:
     runs-on: ubuntu-24.04
-    timeout-minutes: 133
+    timeout-minutes: 178
     steps:
       - uses: actions/checkout@v7
         with:

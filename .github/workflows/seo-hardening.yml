@@ -22,7 +22,7 @@ concurrency:
 jobs:
   harden:
     runs-on: ubuntu-24.04
-    timeout-minutes: 140
+    timeout-minutes: 185
     steps:
       - uses: actions/checkout@v7
         with:

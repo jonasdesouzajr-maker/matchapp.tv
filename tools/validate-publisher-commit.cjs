@@ -6,7 +6,9 @@ const {setTimeout: delay} = require('node:timers/promises');
 
 const workflow = 'site-validation.yml';
 const jobName = 'MatchApp website release checks';
-const waitMs = 40 * 60 * 1000;
+// The longest parallel checks have 30-minute execution budgets. Allow queueing
+// plus the final required job before refusing to publish.
+const waitMs = 55 * 60 * 1000;
 
 async function validateCandidate({repo, sha, branch, api, git, signal, pause = delay, now = Date.now}) {
   const ref = 'refs/heads/' + branch;
