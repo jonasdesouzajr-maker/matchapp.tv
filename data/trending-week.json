@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "weekOf": "2026-12-14",
-  "updated": "2026-12-16T15:35:50.157Z",
+  "updated": "2026-12-17T11:13:02.485Z",
   "label": "Latest titles trending right now",
   "sourceNote": "Movie and TV positions refresh from MatchApp’s current TMDB daily trend metadata; verified official music-video releases from monitored top-artist channels refresh daily with release dates, YouTube view counts, direct links, keywords and structured metadata. Availability can vary by country.",
   "titles": [
@@ -30,7 +30,7 @@
       ],
       "runtimeMinutes": 152,
       "contentRating": "PG-13",
-      "voteAverage": 7.07,
+      "voteAverage": 6.8,
       "previewUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
       "availability": {
         "BR": {
@@ -119,7 +119,7 @@
       ],
       "runtimeMinutes": 151,
       "contentRating": "PG-13",
-      "voteAverage": 6.76,
+      "voteAverage": 7.1,
       "previewUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
       "availability": {
         "BR": {
@@ -198,11 +198,10 @@
       "platform": "",
       "platforms": [],
       "tmdbId": "337372",
-      "poster": "https://image.tmdb.org/t/p/w780/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
       "description": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "genre": [
-        "Action & Adventure",
-        "Crime"
+        "Drama"
       ],
       "inLanguage": "tr",
       "cast": [
@@ -212,8 +211,8 @@
         "Kübra Balcan"
       ],
       "runtimeMinutes": null,
-      "contentRating": "",
-      "voteAverage": 9.2,
+      "contentRating": "TV-MA",
+      "voteAverage": 8.9,
       "previewUrl": "https://www.youtube.com/watch?v=McbQb0OTFLI",
       "availability": {
         "source": "tmdb-watch-providers",
@@ -225,8 +224,7 @@
         "Eshref Tek",
         "Eshref Tek 2026",
         "where to watch Eshref Tek",
-        "Action & Adventure series",
-        "Crime series",
+        "Drama series",
         "Çağatay Ulusoy",
         "Aybüke Pusat"
       ],
@@ -234,7 +232,7 @@
         "where to watch Eshref Tek 2026",
         "Eshref Tek streaming in Brazil and United States",
         "Eshref Tek cast synopsis trailer and where to watch",
-        "what Action & Adventure to watch this week"
+        "what Drama to watch this week"
       ],
       "seo": {
         "title": "Where to watch Eshref Tek (2026) | MatchApp Ai",
@@ -243,14 +241,13 @@
           "Eshref Tek",
           "Eshref Tek 2026",
           "where to watch Eshref Tek",
-          "Action & Adventure series",
-          "Crime series",
+          "Drama series",
           "Çağatay Ulusoy",
           "Aybüke Pusat",
           "where to watch Eshref Tek 2026",
           "Eshref Tek streaming in Brazil and United States",
           "Eshref Tek cast synopsis trailer and where to watch",
-          "what Action & Adventure to watch this week"
+          "what Drama to watch this week"
         ],
         "canonicalQuery": "Eshref Tek"
       }
@@ -336,9 +333,9 @@
         "P.J. Byrne",
         "Toby Kebbell"
       ],
-      "runtimeMinutes": 129,
+      "runtimeMinutes": 128,
       "contentRating": "PG-13",
-      "voteAverage": 8.28,
+      "voteAverage": 8.2,
       "previewUrl": "https://www.youtube.com/watch?v=jq5oCjhQtIc",
       "availability": {
         "BR": {
@@ -372,6 +369,7 @@
           "rent": [
             "Amazon Video",
             "Apple TV Store",
+            "Fandango At Home",
             "Plex"
           ],
           "stream": [],
@@ -417,254 +415,67 @@
       }
     },
     {
-      "title": "Paper Tiger",
+      "title": "Avengers: Doomsday World Premiere",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
-      "platform": "Cinemas",
+      "platform": "",
       "platforms": [],
-      "tmdbId": "1381273",
-      "poster": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "tmdbId": "1870711",
+      "poster": "https://image.tmdb.org/t/p/w780/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+      "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
       "genre": [
-        "Crime",
-        "Drama",
-        "Thriller"
+        "Documentary"
       ],
       "inLanguage": "en",
       "cast": [
-        "Adam Driver",
-        "Miles Teller",
-        "Scarlett Johansson",
-        "Gavin Goudey"
+        "Reece Feldman",
+        "Tamara Krinsky",
+        "Anthony Carboni",
+        "Drew Afualo"
       ],
-      "runtimeMinutes": 115,
-      "contentRating": "R",
-      "voteAverage": 7.01,
-      "previewUrl": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
+      "runtimeMinutes": 82,
+      "contentRating": "NR",
+      "voteAverage": 6.36,
+      "previewUrl": "https://www.youtube.com/watch?v=B-sp-lHZJ2U",
       "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2027-01-07"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2027-01-01"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2027-01-14"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store"
-          ],
-          "link": "https://www.themoviedb.org/movie/1381273-paper-tiger/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Plex"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-11-13"
-        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1381273"
+        "source_page_url": "https://www.themoviedb.org/movie/1870711"
       },
       "sourceRank": 5,
       "keywords": [
-        "Paper Tiger",
-        "Paper Tiger 2026",
-        "where to watch Paper Tiger",
-        "Crime movie",
-        "Drama movie",
-        "Thriller movie",
-        "Adam Driver",
-        "Miles Teller"
+        "Avengers: Doomsday World Premiere",
+        "Avengers: Doomsday World Premiere 2026",
+        "where to watch Avengers: Doomsday World Premiere",
+        "Documentary movie",
+        "Reece Feldman",
+        "Tamara Krinsky"
       ],
       "longTailKeywords": [
-        "where to watch Paper Tiger 2026",
-        "Paper Tiger streaming in Brazil and United States",
-        "Paper Tiger cast synopsis trailer and where to watch",
-        "what Crime to watch this week"
+        "where to watch Avengers: Doomsday World Premiere 2026",
+        "Avengers: Doomsday World Premiere streaming in Brazil and United States",
+        "Avengers: Doomsday World Premiere cast synopsis trailer and where to watch",
+        "what Documentary to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Paper Tiger (2026) | MatchApp Ai",
-        "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russi",
+        "title": "Where to watch Avengers: Doomsday World Premiere (2026) | MatchApp Ai",
+        "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans",
         "keywords": [
-          "Paper Tiger",
-          "Paper Tiger 2026",
-          "where to watch Paper Tiger",
-          "Crime movie",
-          "Drama movie",
-          "Thriller movie",
-          "Adam Driver",
-          "Miles Teller",
-          "where to watch Paper Tiger 2026",
-          "Paper Tiger streaming in Brazil and United States",
-          "Paper Tiger cast synopsis trailer and where to watch",
-          "what Crime to watch this week"
+          "Avengers: Doomsday World Premiere",
+          "Avengers: Doomsday World Premiere 2026",
+          "where to watch Avengers: Doomsday World Premiere",
+          "Documentary movie",
+          "Reece Feldman",
+          "Tamara Krinsky",
+          "where to watch Avengers: Doomsday World Premiere 2026",
+          "Avengers: Doomsday World Premiere streaming in Brazil and United States",
+          "Avengers: Doomsday World Premiere cast synopsis trailer and where to watch",
+          "what Documentary to watch this week"
         ],
-        "canonicalQuery": "Paper Tiger"
+        "canonicalQuery": "Avengers: Doomsday World Premiere"
       }
-    },
-    {
-      "title": "The Only Living Pickpocket in New York",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1458099",
-      "poster": "https://image.tmdb.org/t/p/w780/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
-      "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
-      "genre": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "John Turturro",
-        "Will Price",
-        "Steve Buscemi",
-        "Giancarlo Esposito"
-      ],
-      "runtimeMinutes": 89,
-      "contentRating": "R",
-      "voteAverage": 7.47,
-      "previewUrl": "https://www.youtube.com/watch?v=iXA7BmrBBxs",
-      "availability": {
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2027-02-05"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1458099-the-only-living-pickpocket-in-new-york/watch?locale=US",
-          "rent": [
-            "Amazon Video"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-16"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1458099"
-      },
-      "sourceRank": 6,
-      "keywords": [
-        "The Only Living Pickpocket in New York",
-        "The Only Living Pickpocket in New York 2026",
-        "where to watch The Only Living Pickpocket in New York",
-        "Crime movie",
-        "Drama movie",
-        "Thriller movie",
-        "John Turturro",
-        "Will Price"
-      ],
-      "longTailKeywords": [
-        "where to watch The Only Living Pickpocket in New York 2026",
-        "The Only Living Pickpocket in New York streaming in Brazil and United States",
-        "The Only Living Pickpocket in New York cast synopsis trailer and where to watch",
-        "what Crime to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Only Living Pickpocket in New York (2026) | MatchApp Ai",
-        "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been r",
-        "keywords": [
-          "The Only Living Pickpocket in New York",
-          "The Only Living Pickpocket in New York 2026",
-          "where to watch The Only Living Pickpocket in New York",
-          "Crime movie",
-          "Drama movie",
-          "Thriller movie",
-          "John Turturro",
-          "Will Price",
-          "where to watch The Only Living Pickpocket in New York 2026",
-          "The Only Living Pickpocket in New York streaming in Brazil and United States",
-          "The Only Living Pickpocket in New York cast synopsis trailer and where to watch",
-          "what Crime to watch this week"
-        ],
-        "canonicalQuery": "The Only Living Pickpocket in New York"
-      }
-    },
-    {
-      "title": "Olivia Rodrigo — expectations (feat. Chappell Roan)",
-      "kind": "music-video",
-      "year": 2026,
-      "origin": "",
-      "platform": "YouTube",
-      "tmdbId": null,
-      "poster": "/assets/music-videos/gsZauX8gwxo.jpg",
-      "url": "https://www.youtube.com/watch?v=gsZauX8gwxo",
-      "artist": "Olivia Rodrigo",
-      "songTitle": "expectations (feat. Chappell Roan)",
-      "publishedAt": "2026-10-16T00:00:10+00:00",
-      "viewCount": 32378493,
-      "viewCountCheckedAt": "2026-12-16",
-      "channel": "OliviaRodrigoVEVO",
-      "channelUrl": "https://www.youtube.com/@OliviaRodrigoVEVO",
-      "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 32,378,493 verified views at the latest daily check.",
-      "genre": [
-        "Music video"
-      ],
-      "inLanguage": "en",
-      "keywords": [
-        "Olivia Rodrigo",
-        "expectations (feat. Chappell Roan)",
-        "official music video",
-        "latest official music videos",
-        "YouTube music video",
-        "2026 music releases",
-        "Olivia Rodrigo new music video",
-        "Olivia Rodrigo expectations (feat. Chappell Roan) official music video",
-        "Olivia Rodrigo music videos",
-        "2026 music video releases"
-      ],
-      "longTailKeywords": [
-        "Olivia Rodrigo expectations (feat. Chappell Roan) official music video YouTube",
-        "where to watch Olivia Rodrigo expectations (feat. Chappell Roan) music video",
-        "new Olivia Rodrigo music video 2026",
-        "Olivia Rodrigo expectations (feat. Chappell Roan) release date",
-        "Olivia Rodrigo expectations (feat. Chappell Roan) YouTube views"
-      ],
-      "seo": {
-        "title": "Olivia Rodrigo — expectations (feat. Chappell Roan) official music video | MatchApp Ai",
-        "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 32,378,493 verified views at the latest daily check.",
-        "keywords": [
-          "Olivia Rodrigo",
-          "expectations (feat. Chappell Roan)",
-          "official music video",
-          "YouTube music video",
-          "2026 music releases",
-          "Olivia Rodrigo expectations (feat. Chappell Roan) official music video",
-          "Olivia Rodrigo music videos",
-          "2026 music video releases",
-          "latest official music videos"
-        ],
-        "canonicalQuery": "Olivia Rodrigo expectations (feat. Chappell Roan) official music video"
-      },
-      "source": "verified-official-music-video",
-      "sourceRank": 2
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -770,7 +581,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/969681"
       },
-      "sourceRank": 7,
+      "sourceRank": 6,
       "keywords": [
         "Spider-Man: Brand New Day",
         "Spider-Man: Brand New Day 2026",
@@ -812,178 +623,316 @@
       }
     },
     {
-      "title": "The Champs",
-      "kind": "movie",
+      "title": "Olivia Rodrigo — expectations (feat. Chappell Roan)",
+      "kind": "music-video",
       "year": 2026,
-      "origin": "IT",
-      "originName": "Italy",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1620662",
-      "poster": "https://image.tmdb.org/t/p/w780/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
-      "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+      "origin": "",
+      "platform": "YouTube",
+      "tmdbId": null,
+      "poster": "/assets/music-videos/gsZauX8gwxo.jpg",
+      "url": "https://www.youtube.com/watch?v=gsZauX8gwxo",
+      "artist": "Olivia Rodrigo",
+      "songTitle": "expectations (feat. Chappell Roan)",
+      "publishedAt": "2026-10-16T00:00:10+00:00",
+      "viewCount": 32378493,
+      "viewCountCheckedAt": "2026-12-16",
+      "channel": "OliviaRodrigoVEVO",
+      "channelUrl": "https://www.youtube.com/@OliviaRodrigoVEVO",
+      "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 32,378,493 verified views at the latest daily check.",
       "genre": [
-        "Comedy",
-        "Drama"
+        "Music video"
       ],
-      "inLanguage": "it",
-      "cast": [
-        "Alessandro Gassmann",
-        "Anna Ferzetti",
-        "Giuseppe Gandini",
-        "Francesco Brandi"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "14",
-      "voteAverage": 6.5,
-      "previewUrl": "",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1620662"
-      },
-      "sourceRank": 8,
+      "inLanguage": "en",
       "keywords": [
-        "The Champs",
-        "The Champs 2026",
-        "where to watch The Champs",
-        "Comedy movie",
-        "Drama movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Alessandro Gassmann",
-        "Anna Ferzetti"
+        "Olivia Rodrigo",
+        "expectations (feat. Chappell Roan)",
+        "official music video",
+        "latest official music videos",
+        "YouTube music video",
+        "2026 music releases",
+        "Olivia Rodrigo new music video",
+        "Olivia Rodrigo expectations (feat. Chappell Roan) official music video",
+        "Olivia Rodrigo music videos",
+        "2026 music video releases"
       ],
       "longTailKeywords": [
-        "where to watch The Champs 2026",
-        "The Champs streaming in Brazil and United States",
-        "The Champs cast synopsis trailer and where to watch",
-        "what Comedy to watch this week"
+        "Olivia Rodrigo expectations (feat. Chappell Roan) official music video YouTube",
+        "where to watch Olivia Rodrigo expectations (feat. Chappell Roan) music video",
+        "new Olivia Rodrigo music video 2026",
+        "Olivia Rodrigo expectations (feat. Chappell Roan) release date",
+        "Olivia Rodrigo expectations (feat. Chappell Roan) YouTube views"
       ],
       "seo": {
-        "title": "Where to watch The Champs (2026) | MatchApp Ai",
-        "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+        "title": "Olivia Rodrigo — expectations (feat. Chappell Roan) official music video | MatchApp Ai",
+        "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 32,378,493 verified views at the latest daily check.",
         "keywords": [
-          "The Champs",
-          "The Champs 2026",
-          "where to watch The Champs",
-          "Comedy movie",
-          "Drama movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Alessandro Gassmann",
-          "Anna Ferzetti",
-          "where to watch The Champs 2026",
-          "The Champs streaming in Brazil and United States",
-          "The Champs cast synopsis trailer and where to watch",
-          "what Comedy to watch this week"
+          "Olivia Rodrigo",
+          "expectations (feat. Chappell Roan)",
+          "official music video",
+          "YouTube music video",
+          "2026 music releases",
+          "Olivia Rodrigo expectations (feat. Chappell Roan) official music video",
+          "Olivia Rodrigo music videos",
+          "2026 music video releases",
+          "latest official music videos"
         ],
-        "canonicalQuery": "The Champs"
-      }
+        "canonicalQuery": "Olivia Rodrigo expectations (feat. Chappell Roan) official music video"
+      },
+      "source": "verified-official-music-video",
+      "sourceRank": 2
     },
     {
-      "title": "Avengers: Doomsday World Premiere",
+      "title": "Give Me Some Sugah",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
       "platform": "",
       "platforms": [],
-      "tmdbId": "1870711",
-      "poster": "https://image.tmdb.org/t/p/w780/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
-      "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
+      "tmdbId": "1559982",
+      "poster": "https://image.tmdb.org/t/p/w780/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "genre": [
-        "Documentary"
+        "Drama"
       ],
       "inLanguage": "en",
       "cast": [
-        "Reece Feldman",
-        "Tamara Krinsky",
-        "Anthony Carboni",
-        "Drew Afualo"
+        "Taraji P. Henson",
+        "Joey Bada$$",
+        "Aunjanue Ellis-Taylor",
+        "Russell Hornsby"
       ],
-      "runtimeMinutes": 82,
-      "contentRating": "NR",
-      "voteAverage": 6.2,
-      "previewUrl": "https://www.youtube.com/watch?v=B-sp-lHZJ2U",
+      "runtimeMinutes": 99,
+      "contentRating": "PG-13",
+      "voteAverage": 8.67,
+      "previewUrl": "https://www.youtube.com/watch?v=tLdpJLVaVRQ",
       "availability": {
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1870711"
+        "source_page_url": "https://www.themoviedb.org/movie/1559982"
+      },
+      "sourceRank": 7,
+      "keywords": [
+        "Give Me Some Sugah",
+        "Give Me Some Sugah 2026",
+        "where to watch Give Me Some Sugah",
+        "Drama movie",
+        "Taraji P. Henson",
+        "Joey Bada$$"
+      ],
+      "longTailKeywords": [
+        "where to watch Give Me Some Sugah 2026",
+        "Give Me Some Sugah streaming in Brazil and United States",
+        "Give Me Some Sugah cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Give Me Some Sugah (2026) | MatchApp Ai",
+        "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+        "keywords": [
+          "Give Me Some Sugah",
+          "Give Me Some Sugah 2026",
+          "where to watch Give Me Some Sugah",
+          "Drama movie",
+          "Taraji P. Henson",
+          "Joey Bada$$",
+          "where to watch Give Me Some Sugah 2026",
+          "Give Me Some Sugah streaming in Brazil and United States",
+          "Give Me Some Sugah cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
+        ],
+        "canonicalQuery": "Give Me Some Sugah"
+      }
+    },
+    {
+      "title": "The Only Living Pickpocket in New York",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1458099",
+      "poster": "https://image.tmdb.org/t/p/w780/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+      "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+      "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "John Turturro",
+        "Will Price",
+        "Steve Buscemi",
+        "Giancarlo Esposito"
+      ],
+      "runtimeMinutes": 89,
+      "contentRating": "R",
+      "voteAverage": 7.3,
+      "previewUrl": "https://www.youtube.com/watch?v=iXA7BmrBBxs",
+      "availability": {
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-02-05"
+        },
+        "US": {
+          "buy": [
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/movie/1458099-the-only-living-pickpocket-in-new-york/watch?locale=US",
+          "rent": [
+            "Amazon Video"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-10-16"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1458099"
+      },
+      "sourceRank": 8,
+      "keywords": [
+        "The Only Living Pickpocket in New York",
+        "The Only Living Pickpocket in New York 2026",
+        "where to watch The Only Living Pickpocket in New York",
+        "Crime movie",
+        "Drama movie",
+        "Thriller movie",
+        "John Turturro",
+        "Will Price"
+      ],
+      "longTailKeywords": [
+        "where to watch The Only Living Pickpocket in New York 2026",
+        "The Only Living Pickpocket in New York streaming in Brazil and United States",
+        "The Only Living Pickpocket in New York cast synopsis trailer and where to watch",
+        "what Crime to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Only Living Pickpocket in New York (2026) | MatchApp Ai",
+        "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been r",
+        "keywords": [
+          "The Only Living Pickpocket in New York",
+          "The Only Living Pickpocket in New York 2026",
+          "where to watch The Only Living Pickpocket in New York",
+          "Crime movie",
+          "Drama movie",
+          "Thriller movie",
+          "John Turturro",
+          "Will Price",
+          "where to watch The Only Living Pickpocket in New York 2026",
+          "The Only Living Pickpocket in New York streaming in Brazil and United States",
+          "The Only Living Pickpocket in New York cast synopsis trailer and where to watch",
+          "what Crime to watch this week"
+        ],
+        "canonicalQuery": "The Only Living Pickpocket in New York"
+      }
+    },
+    {
+      "title": "Paper Tiger",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1381273",
+      "poster": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Adam Driver",
+        "Miles Teller",
+        "Scarlett Johansson",
+        "Gavin Goudey"
+      ],
+      "runtimeMinutes": 115,
+      "contentRating": "R",
+      "voteAverage": 7.04,
+      "previewUrl": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-01-07"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-01-01"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-01-14"
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store"
+          ],
+          "link": "https://www.themoviedb.org/movie/1381273-paper-tiger/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Plex"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-11-13"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1381273"
       },
       "sourceRank": 9,
       "keywords": [
-        "Avengers: Doomsday World Premiere",
-        "Avengers: Doomsday World Premiere 2026",
-        "where to watch Avengers: Doomsday World Premiere",
-        "Documentary movie",
-        "Reece Feldman",
-        "Tamara Krinsky"
+        "Paper Tiger",
+        "Paper Tiger 2026",
+        "where to watch Paper Tiger",
+        "Crime movie",
+        "Drama movie",
+        "Thriller movie",
+        "Adam Driver",
+        "Miles Teller"
       ],
       "longTailKeywords": [
-        "where to watch Avengers: Doomsday World Premiere 2026",
-        "Avengers: Doomsday World Premiere streaming in Brazil and United States",
-        "Avengers: Doomsday World Premiere cast synopsis trailer and where to watch",
-        "what Documentary to watch this week"
+        "where to watch Paper Tiger 2026",
+        "Paper Tiger streaming in Brazil and United States",
+        "Paper Tiger cast synopsis trailer and where to watch",
+        "what Crime to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Avengers: Doomsday World Premiere (2026) | MatchApp Ai",
-        "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans",
+        "title": "Where to watch Paper Tiger (2026) | MatchApp Ai",
+        "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russi",
         "keywords": [
-          "Avengers: Doomsday World Premiere",
-          "Avengers: Doomsday World Premiere 2026",
-          "where to watch Avengers: Doomsday World Premiere",
-          "Documentary movie",
-          "Reece Feldman",
-          "Tamara Krinsky",
-          "where to watch Avengers: Doomsday World Premiere 2026",
-          "Avengers: Doomsday World Premiere streaming in Brazil and United States",
-          "Avengers: Doomsday World Premiere cast synopsis trailer and where to watch",
-          "what Documentary to watch this week"
+          "Paper Tiger",
+          "Paper Tiger 2026",
+          "where to watch Paper Tiger",
+          "Crime movie",
+          "Drama movie",
+          "Thriller movie",
+          "Adam Driver",
+          "Miles Teller",
+          "where to watch Paper Tiger 2026",
+          "Paper Tiger streaming in Brazil and United States",
+          "Paper Tiger cast synopsis trailer and where to watch",
+          "what Crime to watch this week"
         ],
-        "canonicalQuery": "Avengers: Doomsday World Premiere"
+        "canonicalQuery": "Paper Tiger"
       }
     },
     {
@@ -1046,83 +995,100 @@
       "sourceRank": 3
     },
     {
-      "title": "Victorian Psycho",
+      "title": "Ramayana: Rise of a Legend",
       "kind": "movie",
       "year": 2026,
-      "origin": "US",
-      "originName": "United States",
+      "origin": "IN",
+      "originName": "India",
       "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "1379486",
-      "poster": "https://image.tmdb.org/t/p/w780/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-      "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
+      "tmdbId": "656908",
+      "poster": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
       "genre": [
-        "Horror",
-        "Thriller"
+        "Action",
+        "Adventure",
+        "Fantasy"
       ],
-      "inLanguage": "en",
+      "inLanguage": "hi",
       "cast": [
-        "Maika Monroe",
-        "Thomasin McKenzie",
-        "Ruth Wilson",
-        "Jason Isaacs"
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Ravi Dubey"
       ],
-      "runtimeMinutes": 102,
-      "contentRating": "R",
-      "voteAverage": 6.6,
-      "previewUrl": "https://www.youtube.com/watch?v=sDiFol_2j2I",
+      "runtimeMinutes": 195,
+      "contentRating": "PG-13",
+      "voteAverage": 7.39,
+      "previewUrl": "https://www.youtube.com/watch?v=AYkPRN874m8",
       "availability": {
         "BR": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-12-03"
+          "cinema_release_date": "2026-11-19"
         },
-        "US": {
+        "GB": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
           "cinema_release_date": "2026-11-13"
         },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-05"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-05"
+        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1379486"
+        "source_page_url": "https://www.themoviedb.org/movie/656908"
       },
       "sourceRank": 10,
       "keywords": [
-        "Victorian Psycho",
-        "Victorian Psycho 2026",
-        "where to watch Victorian Psycho",
-        "Horror movie",
-        "Thriller movie",
-        "Maika Monroe",
-        "Thomasin McKenzie"
+        "Ramayana: Rise of a Legend",
+        "Ramayana: Rise of a Legend 2026",
+        "where to watch Ramayana: Rise of a Legend",
+        "Action movie",
+        "Adventure movie",
+        "Fantasy movie",
+        "Ranbir Kapoor",
+        "Yash"
       ],
       "longTailKeywords": [
-        "where to watch Victorian Psycho 2026",
-        "Victorian Psycho streaming in Brazil and United States",
-        "Victorian Psycho cast synopsis trailer and where to watch",
-        "what Horror to watch this week"
+        "where to watch Ramayana: Rise of a Legend 2026",
+        "Ramayana: Rise of a Legend streaming in Brazil and United States",
+        "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
+        "what Action to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Victorian Psycho (2026) | MatchApp Ai",
-        "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she",
+        "title": "Where to watch Ramayana: Rise of a Legend (2026) | MatchApp Ai",
+        "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty a",
         "keywords": [
-          "Victorian Psycho",
-          "Victorian Psycho 2026",
-          "where to watch Victorian Psycho",
-          "Horror movie",
-          "Thriller movie",
-          "Maika Monroe",
-          "Thomasin McKenzie",
-          "where to watch Victorian Psycho 2026",
-          "Victorian Psycho streaming in Brazil and United States",
-          "Victorian Psycho cast synopsis trailer and where to watch",
-          "what Horror to watch this week"
+          "Ramayana: Rise of a Legend",
+          "Ramayana: Rise of a Legend 2026",
+          "where to watch Ramayana: Rise of a Legend",
+          "Action movie",
+          "Adventure movie",
+          "Fantasy movie",
+          "Ranbir Kapoor",
+          "Yash",
+          "where to watch Ramayana: Rise of a Legend 2026",
+          "Ramayana: Rise of a Legend streaming in Brazil and United States",
+          "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
+          "what Action to watch this week"
         ],
-        "canonicalQuery": "Victorian Psycho"
+        "canonicalQuery": "Ramayana: Rise of a Legend"
       }
     },
     {
@@ -1153,7 +1119,7 @@
       ],
       "runtimeMinutes": 126,
       "contentRating": "R",
-      "voteAverage": 7.92,
+      "voteAverage": 7.94,
       "previewUrl": "https://www.youtube.com/watch?v=drVqSxPSa6w",
       "availability": {
         "BR": {
@@ -1241,98 +1207,115 @@
       }
     },
     {
-      "title": "Hershey",
+      "title": "The Champs",
       "kind": "movie",
       "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Angel Studios",
+      "origin": "IT",
+      "originName": "Italy",
+      "platform": "Netflix",
       "platforms": [
-        "Angel Studios"
+        "Netflix",
+        "Netflix Standard with Ads"
       ],
-      "tmdbId": "1461490",
-      "poster": "https://image.tmdb.org/t/p/w780/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
-      "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
+      "tmdbId": "1620662",
+      "poster": "https://image.tmdb.org/t/p/w780/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+      "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
       "genre": [
-        "Drama",
-        "History",
-        "Romance"
+        "Comedy",
+        "Drama"
       ],
-      "inLanguage": "en",
+      "inLanguage": "it",
       "cast": [
-        "Finn Wittrock",
-        "Alexandra Daddario",
-        "Alan Ruck",
-        "Richard Kind"
+        "Alessandro Gassmann",
+        "Anna Ferzetti",
+        "Giuseppe Gandini",
+        "Francesco Brandi"
       ],
-      "runtimeMinutes": 108,
-      "contentRating": "PG",
-      "voteAverage": 8.8,
-      "previewUrl": "https://www.youtube.com/watch?v=NsHJw58wWRg",
+      "runtimeMinutes": null,
+      "contentRating": "14",
+      "voteAverage": 7.14,
+      "previewUrl": "",
       "availability": {
         "BR": {
           "buy": [],
-          "link": null,
+          "link": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=BR",
           "rent": [],
-          "stream": [],
-          "cinema_release_date": "2027-01-21"
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
         },
         "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store"
-          ],
-          "link": "https://www.themoviedb.org/movie/1461490-hershey/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store"
-          ],
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=US",
+          "rent": [],
           "stream": [
-            "Angel Studios"
+            "Netflix",
+            "Netflix Standard with Ads"
           ],
-          "cinema_release_date": "2026-11-25"
+          "cinema_release_date": null
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1461490"
+        "source_page_url": "https://www.themoviedb.org/movie/1620662"
       },
       "sourceRank": 12,
       "keywords": [
-        "Hershey",
-        "Hershey 2026",
-        "where to watch Hershey",
+        "The Champs",
+        "The Champs 2026",
+        "where to watch The Champs",
+        "Comedy movie",
         "Drama movie",
-        "History movie",
-        "Romance movie",
-        "Angel Studios trending movie",
-        "Finn Wittrock",
-        "Alexandra Daddario"
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Alessandro Gassmann",
+        "Anna Ferzetti"
       ],
       "longTailKeywords": [
-        "where to watch Hershey 2026",
-        "Hershey streaming in Brazil and United States",
-        "Hershey cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
+        "where to watch The Champs 2026",
+        "The Champs streaming in Brazil and United States",
+        "The Champs cast synopsis trailer and where to watch",
+        "what Comedy to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Hershey (2026) | MatchApp Ai",
-        "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making pro",
+        "title": "Where to watch The Champs (2026) | MatchApp Ai",
+        "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
         "keywords": [
-          "Hershey",
-          "Hershey 2026",
-          "where to watch Hershey",
+          "The Champs",
+          "The Champs 2026",
+          "where to watch The Champs",
+          "Comedy movie",
           "Drama movie",
-          "History movie",
-          "Romance movie",
-          "Angel Studios trending movie",
-          "Finn Wittrock",
-          "Alexandra Daddario",
-          "where to watch Hershey 2026",
-          "Hershey streaming in Brazil and United States",
-          "Hershey cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Alessandro Gassmann",
+          "Anna Ferzetti",
+          "where to watch The Champs 2026",
+          "The Champs streaming in Brazil and United States",
+          "The Champs cast synopsis trailer and where to watch",
+          "what Comedy to watch this week"
         ],
-        "canonicalQuery": "Hershey"
+        "canonicalQuery": "The Champs"
       }
     },
     {
@@ -1397,178 +1380,6 @@
       "sourceRank": 4
     },
     {
-      "title": "Give Me Some Sugah",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "1559982",
-      "poster": "https://image.tmdb.org/t/p/w780/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
-      "genre": [
-        "Drama"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Taraji P. Henson",
-        "Joey Bada$$",
-        "Aunjanue Ellis-Taylor",
-        "Russell Hornsby"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "PG-13",
-      "voteAverage": 0,
-      "previewUrl": "https://www.youtube.com/watch?v=tLdpJLVaVRQ",
-      "availability": {
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1559982"
-      },
-      "sourceRank": 13,
-      "keywords": [
-        "Give Me Some Sugah",
-        "Give Me Some Sugah 2026",
-        "where to watch Give Me Some Sugah",
-        "Drama movie",
-        "Taraji P. Henson",
-        "Joey Bada$$"
-      ],
-      "longTailKeywords": [
-        "where to watch Give Me Some Sugah 2026",
-        "Give Me Some Sugah streaming in Brazil and United States",
-        "Give Me Some Sugah cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Give Me Some Sugah (2026) | MatchApp Ai",
-        "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
-        "keywords": [
-          "Give Me Some Sugah",
-          "Give Me Some Sugah 2026",
-          "where to watch Give Me Some Sugah",
-          "Drama movie",
-          "Taraji P. Henson",
-          "Joey Bada$$",
-          "where to watch Give Me Some Sugah 2026",
-          "Give Me Some Sugah streaming in Brazil and United States",
-          "Give Me Some Sugah cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
-        ],
-        "canonicalQuery": "Give Me Some Sugah"
-      }
-    },
-    {
-      "title": "Bad Day",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1515392",
-      "poster": "https://image.tmdb.org/t/p/w780/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "genre": [
-        "Comedy"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Cameron Diaz",
-        "Rhenzy Feliz",
-        "Danielle Brooks",
-        "Jessica Belkin"
-      ],
-      "runtimeMinutes": 103,
-      "contentRating": "PG-13",
-      "voteAverage": 6.1,
-      "previewUrl": "https://www.youtube.com/watch?v=zHSYXDLH4io",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1515392"
-      },
-      "sourceRank": 14,
-      "keywords": [
-        "Bad Day",
-        "Bad Day 2026",
-        "where to watch Bad Day",
-        "Comedy movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Cameron Diaz",
-        "Rhenzy Feliz"
-      ],
-      "longTailKeywords": [
-        "where to watch Bad Day 2026",
-        "Bad Day streaming in Brazil and United States",
-        "Bad Day cast synopsis trailer and where to watch",
-        "what Comedy to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Bad Day (2026) | MatchApp Ai",
-        "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-        "keywords": [
-          "Bad Day",
-          "Bad Day 2026",
-          "where to watch Bad Day",
-          "Comedy movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Cameron Diaz",
-          "Rhenzy Feliz",
-          "where to watch Bad Day 2026",
-          "Bad Day streaming in Brazil and United States",
-          "Bad Day cast synopsis trailer and where to watch",
-          "what Comedy to watch this week"
-        ],
-        "canonicalQuery": "Bad Day"
-      }
-    },
-    {
       "title": "Liao Zhai",
       "kind": "tv",
       "year": 2026,
@@ -1580,30 +1391,30 @@
       "poster": "https://image.tmdb.org/t/p/w780/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
       "description": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
       "genre": [
-        "Drama"
+        "Drama",
+        "Sci-Fi & Fantasy"
       ],
       "inLanguage": "zh",
       "cast": [
         "Zhang Miaoyi",
-        "Chang Huasen",
-        "Su Qi",
-        "Leslie Ma"
+        "Chang Huasen"
       ],
       "runtimeMinutes": null,
       "contentRating": "",
-      "voteAverage": 9,
+      "voteAverage": 9.3,
       "previewUrl": "https://www.youtube.com/watch?v=MV5opBO-RCI",
       "availability": {
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/tv/284200"
       },
-      "sourceRank": 15,
+      "sourceRank": 13,
       "keywords": [
         "Liao Zhai",
         "Liao Zhai 2026",
         "where to watch Liao Zhai",
         "Drama series",
+        "Sci-Fi & Fantasy series",
         "Zhang Miaoyi",
         "Chang Huasen"
       ],
@@ -1621,6 +1432,7 @@
           "Liao Zhai 2026",
           "where to watch Liao Zhai",
           "Drama series",
+          "Sci-Fi & Fantasy series",
           "Zhang Miaoyi",
           "Chang Huasen",
           "where to watch Liao Zhai 2026",
@@ -1632,106 +1444,279 @@
       }
     },
     {
-      "title": "The Cage",
+      "title": "Beast Games",
       "kind": "tv",
       "year": 2024,
-      "origin": "FR",
-      "originName": "France",
-      "platform": "Netflix",
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Amazon Prime Video",
       "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads",
+        "Amazon Prime Video Free with Ads",
+        "Amazon MX Player"
       ],
-      "tmdbId": "230003",
-      "poster": "https://image.tmdb.org/t/p/w780/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
-      "description": "Dreaming of going pro, a young fighter struggles to be seen until an unexpected face-off lands him a shot at the big time — and a ruthless rivalry.",
+      "tmdbId": "249522",
+      "poster": "https://image.tmdb.org/t/p/w780/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+      "description": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
       "genre": [
-        "Action & Adventure",
-        "Drama"
+        "Reality"
       ],
-      "inLanguage": "fr",
-      "cast": [],
+      "inLanguage": "en",
+      "cast": [
+        "Jimmy Donaldson",
+        "Chandler Hallow",
+        "Karl Jacobs",
+        "Nolan Hansen"
+      ],
       "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 6.7,
-      "previewUrl": "",
+      "contentRating": "TV-PG",
+      "voteAverage": 7.31,
+      "previewUrl": "https://www.youtube.com/watch?v=37ZG9lddxto",
       "availability": {
         "BR": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/230003-la-cage/watch?locale=BR",
+          "link": "https://www.themoviedb.org/tv/249522-beast-games/watch?locale=BR",
           "rent": [],
           "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
           ],
           "cinema_release_date": null
         },
         "GB": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/230003-la-cage/watch?locale=GB",
+          "link": "https://www.themoviedb.org/tv/249522-beast-games/watch?locale=GB",
           "rent": [],
           "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads",
+            "Amazon Prime Video Free with Ads",
+            "Amazon MX Player"
           ],
           "cinema_release_date": null
         },
         "PT": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/230003-la-cage/watch?locale=PT",
+          "link": "https://www.themoviedb.org/tv/249522-beast-games/watch?locale=PT",
           "rent": [],
           "stream": [
-            "Netflix"
+            "Amazon Prime Video"
           ],
           "cinema_release_date": null
         },
         "US": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/230003-la-cage/watch?locale=US",
+          "link": "https://www.themoviedb.org/tv/249522-beast-games/watch?locale=US",
           "rent": [],
           "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads",
+            "Amazon Prime Video Free with Ads",
+            "Amazon MX Player"
           ],
           "cinema_release_date": null
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/230003"
+        "source_page_url": "https://www.themoviedb.org/tv/249522"
+      },
+      "sourceRank": 14,
+      "keywords": [
+        "Beast Games",
+        "Beast Games 2024",
+        "where to watch Beast Games",
+        "Reality series",
+        "Amazon Prime Video trending series",
+        "Amazon Prime Video with Ads trending series",
+        "Jimmy Donaldson",
+        "Chandler Hallow"
+      ],
+      "longTailKeywords": [
+        "where to watch Beast Games 2024",
+        "Beast Games streaming in Brazil and United States",
+        "Beast Games cast synopsis trailer and where to watch",
+        "what Reality to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Beast Games (2024) | MatchApp Ai",
+        "description": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions mor",
+        "keywords": [
+          "Beast Games",
+          "Beast Games 2024",
+          "where to watch Beast Games",
+          "Reality series",
+          "Amazon Prime Video trending series",
+          "Amazon Prime Video with Ads trending series",
+          "Jimmy Donaldson",
+          "Chandler Hallow",
+          "where to watch Beast Games 2024",
+          "Beast Games streaming in Brazil and United States",
+          "Beast Games cast synopsis trailer and where to watch",
+          "what Reality to watch this week"
+        ],
+        "canonicalQuery": "Beast Games"
+      }
+    },
+    {
+      "title": "Warriors Brisk in Snow",
+      "kind": "tv",
+      "year": 2026,
+      "origin": "CN",
+      "originName": "China",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "297921",
+      "poster": "https://image.tmdb.org/t/p/w780/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
+      "description": "",
+      "genre": [
+        "Animation",
+        "Action & Adventure"
+      ],
+      "inLanguage": "zh",
+      "cast": [
+        "Chen Zhenghua",
+        "余昌宇",
+        "He Wenxiao",
+        "Bai Xuecen"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "",
+      "voteAverage": 0,
+      "previewUrl": "",
+      "availability": {
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/297921"
+      },
+      "sourceRank": 15,
+      "keywords": [
+        "Warriors Brisk in Snow",
+        "Warriors Brisk in Snow 2026",
+        "where to watch Warriors Brisk in Snow",
+        "Animation series",
+        "Action & Adventure series",
+        "Chen Zhenghua",
+        "余昌宇"
+      ],
+      "longTailKeywords": [
+        "where to watch Warriors Brisk in Snow 2026",
+        "Warriors Brisk in Snow streaming in Brazil and United States",
+        "Warriors Brisk in Snow cast synopsis trailer and where to watch",
+        "what Animation to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Warriors Brisk in Snow (2026) | MatchApp Ai",
+        "description": "Discover Warriors Brisk in Snow, current viewing options and title details with MatchApp Ai.",
+        "keywords": [
+          "Warriors Brisk in Snow",
+          "Warriors Brisk in Snow 2026",
+          "where to watch Warriors Brisk in Snow",
+          "Animation series",
+          "Action & Adventure series",
+          "Chen Zhenghua",
+          "余昌宇",
+          "where to watch Warriors Brisk in Snow 2026",
+          "Warriors Brisk in Snow streaming in Brazil and United States",
+          "Warriors Brisk in Snow cast synopsis trailer and where to watch",
+          "what Animation to watch this week"
+        ],
+        "canonicalQuery": "Warriors Brisk in Snow"
+      }
+    },
+    {
+      "title": "Hershey",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Angel Studios",
+      "platforms": [
+        "Angel Studios"
+      ],
+      "tmdbId": "1461490",
+      "poster": "https://image.tmdb.org/t/p/w780/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
+      "genre": [
+        "Drama",
+        "History",
+        "Romance"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Finn Wittrock",
+        "Alexandra Daddario",
+        "Alan Ruck",
+        "Richard Kind"
+      ],
+      "runtimeMinutes": 108,
+      "contentRating": "PG",
+      "voteAverage": 8.81,
+      "previewUrl": "https://www.youtube.com/watch?v=NsHJw58wWRg",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-01-21"
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store"
+          ],
+          "link": "https://www.themoviedb.org/movie/1461490-hershey/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store"
+          ],
+          "stream": [
+            "Angel Studios"
+          ],
+          "cinema_release_date": "2026-11-25"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1461490"
       },
       "sourceRank": 16,
       "keywords": [
-        "The Cage",
-        "The Cage 2024",
-        "where to watch The Cage",
-        "Action & Adventure series",
-        "Drama series",
-        "Netflix trending series",
-        "Netflix Standard with Ads trending series"
+        "Hershey",
+        "Hershey 2026",
+        "where to watch Hershey",
+        "Drama movie",
+        "History movie",
+        "Romance movie",
+        "Angel Studios trending movie",
+        "Finn Wittrock",
+        "Alexandra Daddario"
       ],
       "longTailKeywords": [
-        "where to watch The Cage 2024",
-        "The Cage streaming in Brazil and United States",
-        "The Cage cast synopsis trailer and where to watch",
-        "what Action & Adventure to watch this week"
+        "where to watch Hershey 2026",
+        "Hershey streaming in Brazil and United States",
+        "Hershey cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
       ],
       "seo": {
-        "title": "Where to watch The Cage (2024) | MatchApp Ai",
-        "description": "Dreaming of going pro, a young fighter struggles to be seen until an unexpected face-off lands him a shot at the big time — and a ruthless rivalry.",
+        "title": "Where to watch Hershey (2026) | MatchApp Ai",
+        "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making pro",
         "keywords": [
-          "The Cage",
-          "The Cage 2024",
-          "where to watch The Cage",
-          "Action & Adventure series",
-          "Drama series",
-          "Netflix trending series",
-          "Netflix Standard with Ads trending series",
-          "where to watch The Cage 2024",
-          "The Cage streaming in Brazil and United States",
-          "The Cage cast synopsis trailer and where to watch",
-          "what Action & Adventure to watch this week"
+          "Hershey",
+          "Hershey 2026",
+          "where to watch Hershey",
+          "Drama movie",
+          "History movie",
+          "Romance movie",
+          "Angel Studios trending movie",
+          "Finn Wittrock",
+          "Alexandra Daddario",
+          "where to watch Hershey 2026",
+          "Hershey streaming in Brazil and United States",
+          "Hershey cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
         ],
-        "canonicalQuery": "The Cage"
+        "canonicalQuery": "Hershey"
       }
     }
   ]
