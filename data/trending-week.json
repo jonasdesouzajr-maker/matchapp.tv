@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "weekOf": "2026-12-14",
-  "updated": "2026-12-17T11:13:02.485Z",
+  "updated": "2026-12-18T10:45:34.976Z",
   "label": "Latest titles trending right now",
   "sourceNote": "Movie and TV positions refresh from MatchApp’s current TMDB daily trend metadata; verified official music-video releases from monitored top-artist channels refresh daily with release dates, YouTube view counts, direct links, keywords and structured metadata. Availability can vary by country.",
   "titles": [
@@ -30,7 +30,7 @@
       ],
       "runtimeMinutes": 152,
       "contentRating": "PG-13",
-      "voteAverage": 6.8,
+      "voteAverage": 6.75,
       "previewUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
       "availability": {
         "BR": {
@@ -119,7 +119,7 @@
       ],
       "runtimeMinutes": 151,
       "contentRating": "PG-13",
-      "voteAverage": 7.1,
+      "voteAverage": 7.24,
       "previewUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
       "availability": {
         "BR": {
@@ -190,66 +190,100 @@
       }
     },
     {
-      "title": "Eshref Tek",
-      "kind": "tv",
+      "title": "Ramayana: Rise of a Legend",
+      "kind": "movie",
       "year": 2026,
-      "origin": "TR",
-      "originName": "Turkey",
-      "platform": "",
+      "origin": "IN",
+      "originName": "India",
+      "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "337372",
-      "poster": "https://image.tmdb.org/t/p/w780/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "description": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+      "tmdbId": "656908",
+      "poster": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
       "genre": [
-        "Drama"
+        "Action",
+        "Adventure",
+        "Fantasy"
       ],
-      "inLanguage": "tr",
+      "inLanguage": "hi",
       "cast": [
-        "Çağatay Ulusoy",
-        "Aybüke Pusat",
-        "Görkem Sevindik",
-        "Kübra Balcan"
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Ravi Dubey"
       ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 8.9,
-      "previewUrl": "https://www.youtube.com/watch?v=McbQb0OTFLI",
+      "runtimeMinutes": 195,
+      "contentRating": "PG-13",
+      "voteAverage": 7.36,
+      "previewUrl": "https://www.youtube.com/watch?v=AYkPRN874m8",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-19"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-13"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-05"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-05"
+        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/337372"
+        "source_page_url": "https://www.themoviedb.org/movie/656908"
       },
       "sourceRank": 3,
       "keywords": [
-        "Eshref Tek",
-        "Eshref Tek 2026",
-        "where to watch Eshref Tek",
-        "Drama series",
-        "Çağatay Ulusoy",
-        "Aybüke Pusat"
+        "Ramayana: Rise of a Legend",
+        "Ramayana: Rise of a Legend 2026",
+        "where to watch Ramayana: Rise of a Legend",
+        "Action movie",
+        "Adventure movie",
+        "Fantasy movie",
+        "Ranbir Kapoor",
+        "Yash"
       ],
       "longTailKeywords": [
-        "where to watch Eshref Tek 2026",
-        "Eshref Tek streaming in Brazil and United States",
-        "Eshref Tek cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
+        "where to watch Ramayana: Rise of a Legend 2026",
+        "Ramayana: Rise of a Legend streaming in Brazil and United States",
+        "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
+        "what Action to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Eshref Tek (2026) | MatchApp Ai",
-        "description": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory o",
+        "title": "Where to watch Ramayana: Rise of a Legend (2026) | MatchApp Ai",
+        "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty a",
         "keywords": [
-          "Eshref Tek",
-          "Eshref Tek 2026",
-          "where to watch Eshref Tek",
-          "Drama series",
-          "Çağatay Ulusoy",
-          "Aybüke Pusat",
-          "where to watch Eshref Tek 2026",
-          "Eshref Tek streaming in Brazil and United States",
-          "Eshref Tek cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
+          "Ramayana: Rise of a Legend",
+          "Ramayana: Rise of a Legend 2026",
+          "where to watch Ramayana: Rise of a Legend",
+          "Action movie",
+          "Adventure movie",
+          "Fantasy movie",
+          "Ranbir Kapoor",
+          "Yash",
+          "where to watch Ramayana: Rise of a Legend 2026",
+          "Ramayana: Rise of a Legend streaming in Brazil and United States",
+          "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
+          "what Action to watch this week"
         ],
-        "canonicalQuery": "Eshref Tek"
+        "canonicalQuery": "Ramayana: Rise of a Legend"
       }
     },
     {
@@ -312,169 +346,69 @@
       "sourceRank": 1
     },
     {
-      "title": "I Play Rocky",
+      "title": "Chor Nikal Ke Bhaga 2",
       "kind": "movie",
       "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
+      "origin": "IN",
+      "originName": "India",
+      "platform": "",
       "platforms": [],
-      "tmdbId": "1286656",
-      "poster": "https://image.tmdb.org/t/p/w780/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "tmdbId": "1417487",
+      "poster": "https://image.tmdb.org/t/p/w780/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
       "genre": [
-        "Drama",
-        "History"
+        "Action",
+        "Drama"
       ],
-      "inLanguage": "en",
+      "inLanguage": "hi",
       "cast": [
-        "Anthony Ippolito",
-        "AnnaSophia Robb",
-        "P.J. Byrne",
-        "Toby Kebbell"
+        "Yami Gautam Dhar",
+        "Sunny Kaushal",
+        "Shreyaa Chaudhry",
+        "Sharad Kelkar"
       ],
-      "runtimeMinutes": 128,
-      "contentRating": "PG-13",
-      "voteAverage": 8.2,
-      "previewUrl": "https://www.youtube.com/watch?v=jq5oCjhQtIc",
+      "runtimeMinutes": null,
+      "contentRating": "R",
+      "voteAverage": 1,
+      "previewUrl": "",
       "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-19"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-06"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-03"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/1286656-i-play-rocky/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home",
-            "Plex"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-11-06"
-        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1286656"
+        "source_page_url": "https://www.themoviedb.org/movie/1417487"
       },
       "sourceRank": 4,
       "keywords": [
-        "I Play Rocky",
-        "I Play Rocky 2026",
-        "where to watch I Play Rocky",
+        "Chor Nikal Ke Bhaga 2",
+        "Chor Nikal Ke Bhaga 2 2026",
+        "where to watch Chor Nikal Ke Bhaga 2",
+        "Action movie",
         "Drama movie",
-        "History movie",
-        "Anthony Ippolito",
-        "AnnaSophia Robb"
+        "Yami Gautam Dhar",
+        "Sunny Kaushal"
       ],
       "longTailKeywords": [
-        "where to watch I Play Rocky 2026",
-        "I Play Rocky streaming in Brazil and United States",
-        "I Play Rocky cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
+        "where to watch Chor Nikal Ke Bhaga 2 2026",
+        "Chor Nikal Ke Bhaga 2 streaming in Brazil and United States",
+        "Chor Nikal Ke Bhaga 2 cast synopsis trailer and where to watch",
+        "what Action to watch this week"
       ],
       "seo": {
-        "title": "Where to watch I Play Rocky (2026) | MatchApp Ai",
-        "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unl",
+        "title": "Where to watch Chor Nikal Ke Bhaga 2 (2026) | MatchApp Ai",
+        "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
         "keywords": [
-          "I Play Rocky",
-          "I Play Rocky 2026",
-          "where to watch I Play Rocky",
+          "Chor Nikal Ke Bhaga 2",
+          "Chor Nikal Ke Bhaga 2 2026",
+          "where to watch Chor Nikal Ke Bhaga 2",
+          "Action movie",
           "Drama movie",
-          "History movie",
-          "Anthony Ippolito",
-          "AnnaSophia Robb",
-          "where to watch I Play Rocky 2026",
-          "I Play Rocky streaming in Brazil and United States",
-          "I Play Rocky cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
+          "Yami Gautam Dhar",
+          "Sunny Kaushal",
+          "where to watch Chor Nikal Ke Bhaga 2 2026",
+          "Chor Nikal Ke Bhaga 2 streaming in Brazil and United States",
+          "Chor Nikal Ke Bhaga 2 cast synopsis trailer and where to watch",
+          "what Action to watch this week"
         ],
-        "canonicalQuery": "I Play Rocky"
-      }
-    },
-    {
-      "title": "Avengers: Doomsday World Premiere",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "1870711",
-      "poster": "https://image.tmdb.org/t/p/w780/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
-      "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
-      "genre": [
-        "Documentary"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Reece Feldman",
-        "Tamara Krinsky",
-        "Anthony Carboni",
-        "Drew Afualo"
-      ],
-      "runtimeMinutes": 82,
-      "contentRating": "NR",
-      "voteAverage": 6.36,
-      "previewUrl": "https://www.youtube.com/watch?v=B-sp-lHZJ2U",
-      "availability": {
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1870711"
-      },
-      "sourceRank": 5,
-      "keywords": [
-        "Avengers: Doomsday World Premiere",
-        "Avengers: Doomsday World Premiere 2026",
-        "where to watch Avengers: Doomsday World Premiere",
-        "Documentary movie",
-        "Reece Feldman",
-        "Tamara Krinsky"
-      ],
-      "longTailKeywords": [
-        "where to watch Avengers: Doomsday World Premiere 2026",
-        "Avengers: Doomsday World Premiere streaming in Brazil and United States",
-        "Avengers: Doomsday World Premiere cast synopsis trailer and where to watch",
-        "what Documentary to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Avengers: Doomsday World Premiere (2026) | MatchApp Ai",
-        "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans",
-        "keywords": [
-          "Avengers: Doomsday World Premiere",
-          "Avengers: Doomsday World Premiere 2026",
-          "where to watch Avengers: Doomsday World Premiere",
-          "Documentary movie",
-          "Reece Feldman",
-          "Tamara Krinsky",
-          "where to watch Avengers: Doomsday World Premiere 2026",
-          "Avengers: Doomsday World Premiere streaming in Brazil and United States",
-          "Avengers: Doomsday World Premiere cast synopsis trailer and where to watch",
-          "what Documentary to watch this week"
-        ],
-        "canonicalQuery": "Avengers: Doomsday World Premiere"
+        "canonicalQuery": "Chor Nikal Ke Bhaga 2"
       }
     },
     {
@@ -507,7 +441,7 @@
       ],
       "runtimeMinutes": 145,
       "contentRating": "PG-13",
-      "voteAverage": 8.42,
+      "voteAverage": 8.41,
       "previewUrl": "https://www.youtube.com/watch?v=P3uI5sLosKU",
       "availability": {
         "BR": {
@@ -581,7 +515,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/969681"
       },
-      "sourceRank": 6,
+      "sourceRank": 5,
       "keywords": [
         "Spider-Man: Brand New Day",
         "Spider-Man: Brand New Day 2026",
@@ -620,6 +554,65 @@
           "what Science Fiction to watch this week"
         ],
         "canonicalQuery": "Spider-Man: Brand New Day"
+      }
+    },
+    {
+      "title": "Avengers: Doomsday World Premiere",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "1870711",
+      "poster": "https://image.tmdb.org/t/p/w780/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+      "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
+      "genre": [],
+      "inLanguage": "en",
+      "cast": [
+        "Reece Feldman",
+        "Tamara Krinsky",
+        "Anthony Carboni",
+        "Drew Afualo"
+      ],
+      "runtimeMinutes": 82,
+      "contentRating": "NR",
+      "voteAverage": 5.7,
+      "previewUrl": "https://www.youtube.com/watch?v=B-sp-lHZJ2U",
+      "availability": {
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1870711"
+      },
+      "sourceRank": 6,
+      "keywords": [
+        "Avengers: Doomsday World Premiere",
+        "Avengers: Doomsday World Premiere 2026",
+        "where to watch Avengers: Doomsday World Premiere",
+        "Reece Feldman",
+        "Tamara Krinsky"
+      ],
+      "longTailKeywords": [
+        "where to watch Avengers: Doomsday World Premiere 2026",
+        "Avengers: Doomsday World Premiere streaming in Brazil and United States",
+        "Avengers: Doomsday World Premiere cast synopsis trailer and where to watch",
+        "what movie to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Avengers: Doomsday World Premiere (2026) | MatchApp Ai",
+        "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans",
+        "keywords": [
+          "Avengers: Doomsday World Premiere",
+          "Avengers: Doomsday World Premiere 2026",
+          "where to watch Avengers: Doomsday World Premiere",
+          "Reece Feldman",
+          "Tamara Krinsky",
+          "where to watch Avengers: Doomsday World Premiere 2026",
+          "Avengers: Doomsday World Premiere streaming in Brazil and United States",
+          "Avengers: Doomsday World Premiere cast synopsis trailer and where to watch",
+          "what movie to watch this week"
+        ],
+        "canonicalQuery": "Avengers: Doomsday World Premiere"
       }
     },
     {
@@ -682,257 +675,260 @@
       "sourceRank": 2
     },
     {
-      "title": "Give Me Some Sugah",
+      "title": "I Play Rocky",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
-      "platform": "",
+      "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "1559982",
-      "poster": "https://image.tmdb.org/t/p/w780/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "tmdbId": "1286656",
+      "poster": "https://image.tmdb.org/t/p/w780/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "genre": [
-        "Drama"
+        "Drama",
+        "History"
       ],
       "inLanguage": "en",
       "cast": [
-        "Taraji P. Henson",
-        "Joey Bada$$",
-        "Aunjanue Ellis-Taylor",
-        "Russell Hornsby"
+        "Anthony Ippolito",
+        "AnnaSophia Robb",
+        "P.J. Byrne",
+        "Toby Kebbell"
       ],
-      "runtimeMinutes": 99,
+      "runtimeMinutes": 128,
       "contentRating": "PG-13",
-      "voteAverage": 8.67,
-      "previewUrl": "https://www.youtube.com/watch?v=tLdpJLVaVRQ",
-      "availability": {
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1559982"
-      },
-      "sourceRank": 7,
-      "keywords": [
-        "Give Me Some Sugah",
-        "Give Me Some Sugah 2026",
-        "where to watch Give Me Some Sugah",
-        "Drama movie",
-        "Taraji P. Henson",
-        "Joey Bada$$"
-      ],
-      "longTailKeywords": [
-        "where to watch Give Me Some Sugah 2026",
-        "Give Me Some Sugah streaming in Brazil and United States",
-        "Give Me Some Sugah cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Give Me Some Sugah (2026) | MatchApp Ai",
-        "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
-        "keywords": [
-          "Give Me Some Sugah",
-          "Give Me Some Sugah 2026",
-          "where to watch Give Me Some Sugah",
-          "Drama movie",
-          "Taraji P. Henson",
-          "Joey Bada$$",
-          "where to watch Give Me Some Sugah 2026",
-          "Give Me Some Sugah streaming in Brazil and United States",
-          "Give Me Some Sugah cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
-        ],
-        "canonicalQuery": "Give Me Some Sugah"
-      }
-    },
-    {
-      "title": "The Only Living Pickpocket in New York",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1458099",
-      "poster": "https://image.tmdb.org/t/p/w780/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
-      "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
-      "genre": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "John Turturro",
-        "Will Price",
-        "Steve Buscemi",
-        "Giancarlo Esposito"
-      ],
-      "runtimeMinutes": 89,
-      "contentRating": "R",
-      "voteAverage": 7.3,
-      "previewUrl": "https://www.youtube.com/watch?v=iXA7BmrBBxs",
-      "availability": {
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2027-02-05"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1458099-the-only-living-pickpocket-in-new-york/watch?locale=US",
-          "rent": [
-            "Amazon Video"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-16"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1458099"
-      },
-      "sourceRank": 8,
-      "keywords": [
-        "The Only Living Pickpocket in New York",
-        "The Only Living Pickpocket in New York 2026",
-        "where to watch The Only Living Pickpocket in New York",
-        "Crime movie",
-        "Drama movie",
-        "Thriller movie",
-        "John Turturro",
-        "Will Price"
-      ],
-      "longTailKeywords": [
-        "where to watch The Only Living Pickpocket in New York 2026",
-        "The Only Living Pickpocket in New York streaming in Brazil and United States",
-        "The Only Living Pickpocket in New York cast synopsis trailer and where to watch",
-        "what Crime to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Only Living Pickpocket in New York (2026) | MatchApp Ai",
-        "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been r",
-        "keywords": [
-          "The Only Living Pickpocket in New York",
-          "The Only Living Pickpocket in New York 2026",
-          "where to watch The Only Living Pickpocket in New York",
-          "Crime movie",
-          "Drama movie",
-          "Thriller movie",
-          "John Turturro",
-          "Will Price",
-          "where to watch The Only Living Pickpocket in New York 2026",
-          "The Only Living Pickpocket in New York streaming in Brazil and United States",
-          "The Only Living Pickpocket in New York cast synopsis trailer and where to watch",
-          "what Crime to watch this week"
-        ],
-        "canonicalQuery": "The Only Living Pickpocket in New York"
-      }
-    },
-    {
-      "title": "Paper Tiger",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1381273",
-      "poster": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-      "genre": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Adam Driver",
-        "Miles Teller",
-        "Scarlett Johansson",
-        "Gavin Goudey"
-      ],
-      "runtimeMinutes": 115,
-      "contentRating": "R",
-      "voteAverage": 7.04,
-      "previewUrl": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
+      "voteAverage": 8.1,
+      "previewUrl": "https://www.youtube.com/watch?v=jq5oCjhQtIc",
       "availability": {
         "BR": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2027-01-07"
+          "cinema_release_date": "2026-11-19"
         },
         "GB": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2027-01-01"
+          "cinema_release_date": "2026-11-06"
         },
         "PT": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2027-01-14"
+          "cinema_release_date": "2026-12-03"
         },
         "US": {
           "buy": [
             "Amazon Video",
-            "Apple TV Store"
+            "Apple TV Store",
+            "Fandango At Home"
           ],
-          "link": "https://www.themoviedb.org/movie/1381273-paper-tiger/watch?locale=US",
+          "link": "https://www.themoviedb.org/movie/1286656-i-play-rocky/watch?locale=US",
           "rent": [
             "Amazon Video",
             "Apple TV Store",
+            "Fandango At Home",
             "Plex"
           ],
           "stream": [],
-          "cinema_release_date": "2026-11-13"
+          "cinema_release_date": "2026-11-06"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1381273"
+        "source_page_url": "https://www.themoviedb.org/movie/1286656"
+      },
+      "sourceRank": 7,
+      "keywords": [
+        "I Play Rocky",
+        "I Play Rocky 2026",
+        "where to watch I Play Rocky",
+        "Drama movie",
+        "History movie",
+        "Anthony Ippolito",
+        "AnnaSophia Robb"
+      ],
+      "longTailKeywords": [
+        "where to watch I Play Rocky 2026",
+        "I Play Rocky streaming in Brazil and United States",
+        "I Play Rocky cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch I Play Rocky (2026) | MatchApp Ai",
+        "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unl",
+        "keywords": [
+          "I Play Rocky",
+          "I Play Rocky 2026",
+          "where to watch I Play Rocky",
+          "Drama movie",
+          "History movie",
+          "Anthony Ippolito",
+          "AnnaSophia Robb",
+          "where to watch I Play Rocky 2026",
+          "I Play Rocky streaming in Brazil and United States",
+          "I Play Rocky cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
+        ],
+        "canonicalQuery": "I Play Rocky"
+      }
+    },
+    {
+      "title": "Quiztopia",
+      "kind": "tv",
+      "year": 2026,
+      "origin": "JP",
+      "originName": "Japan",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "283220",
+      "poster": "https://image.tmdb.org/t/p/w780/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+      "description": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
+      "genre": [
+        "Drama"
+      ],
+      "inLanguage": "ja",
+      "cast": [
+        "Takayuki Yamada",
+        "Kana Kurashina",
+        "Riko Ishida",
+        "Koji Seto"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "",
+      "voteAverage": 5.2,
+      "previewUrl": "",
+      "availability": {
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/283220"
+      },
+      "sourceRank": 8,
+      "keywords": [
+        "Quiztopia",
+        "Quiztopia 2026",
+        "where to watch Quiztopia",
+        "Drama series",
+        "Takayuki Yamada",
+        "Kana Kurashina"
+      ],
+      "longTailKeywords": [
+        "where to watch Quiztopia 2026",
+        "Quiztopia streaming in Brazil and United States",
+        "Quiztopia cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Quiztopia (2026) | MatchApp Ai",
+        "description": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
+        "keywords": [
+          "Quiztopia",
+          "Quiztopia 2026",
+          "where to watch Quiztopia",
+          "Drama series",
+          "Takayuki Yamada",
+          "Kana Kurashina",
+          "where to watch Quiztopia 2026",
+          "Quiztopia streaming in Brazil and United States",
+          "Quiztopia cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
+        ],
+        "canonicalQuery": "Quiztopia"
+      }
+    },
+    {
+      "title": "Ray Gunn",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "940009",
+      "poster": "https://image.tmdb.org/t/p/w780/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "genre": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits",
+        "Bobby Cannavale"
+      ],
+      "runtimeMinutes": 120,
+      "contentRating": "PG",
+      "voteAverage": 8,
+      "previewUrl": "https://www.youtube.com/watch?v=oAmCTknTA6I",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-03"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-04"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-04"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/940009"
       },
       "sourceRank": 9,
       "keywords": [
-        "Paper Tiger",
-        "Paper Tiger 2026",
-        "where to watch Paper Tiger",
+        "Ray Gunn",
+        "Ray Gunn 2026",
+        "where to watch Ray Gunn",
+        "Animation movie",
+        "Science Fiction movie",
         "Crime movie",
-        "Drama movie",
-        "Thriller movie",
-        "Adam Driver",
-        "Miles Teller"
+        "Sam Rockwell",
+        "Scarlett Johansson"
       ],
       "longTailKeywords": [
-        "where to watch Paper Tiger 2026",
-        "Paper Tiger streaming in Brazil and United States",
-        "Paper Tiger cast synopsis trailer and where to watch",
-        "what Crime to watch this week"
+        "where to watch Ray Gunn 2026",
+        "Ray Gunn streaming in Brazil and United States",
+        "Ray Gunn cast synopsis trailer and where to watch",
+        "what Animation to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Paper Tiger (2026) | MatchApp Ai",
-        "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russi",
+        "title": "Where to watch Ray Gunn (2026) | MatchApp Ai",
+        "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia",
         "keywords": [
-          "Paper Tiger",
-          "Paper Tiger 2026",
-          "where to watch Paper Tiger",
+          "Ray Gunn",
+          "Ray Gunn 2026",
+          "where to watch Ray Gunn",
+          "Animation movie",
+          "Science Fiction movie",
           "Crime movie",
-          "Drama movie",
-          "Thriller movie",
-          "Adam Driver",
-          "Miles Teller",
-          "where to watch Paper Tiger 2026",
-          "Paper Tiger streaming in Brazil and United States",
-          "Paper Tiger cast synopsis trailer and where to watch",
-          "what Crime to watch this week"
+          "Sam Rockwell",
+          "Scarlett Johansson",
+          "where to watch Ray Gunn 2026",
+          "Ray Gunn streaming in Brazil and United States",
+          "Ray Gunn cast synopsis trailer and where to watch",
+          "what Animation to watch this week"
         ],
-        "canonicalQuery": "Paper Tiger"
+        "canonicalQuery": "Ray Gunn"
       }
     },
     {
@@ -995,327 +991,201 @@
       "sourceRank": 3
     },
     {
-      "title": "Ramayana: Rise of a Legend",
-      "kind": "movie",
+      "title": "Unaccustomed Earth",
+      "kind": "tv",
       "year": 2026,
-      "origin": "IN",
-      "originName": "India",
-      "platform": "Cinemas",
+      "origin": "US",
+      "originName": "United States",
+      "platform": "",
       "platforms": [],
-      "tmdbId": "656908",
-      "poster": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "tmdbId": "289729",
+      "poster": "https://image.tmdb.org/t/p/w780/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+      "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
       "genre": [
-        "Action",
-        "Adventure",
-        "Fantasy"
+        "Drama"
       ],
-      "inLanguage": "hi",
+      "inLanguage": "en",
       "cast": [
-        "Ranbir Kapoor",
-        "Yash",
-        "Sai Pallavi",
-        "Ravi Dubey"
+        "Freida Pinto",
+        "Siddharth",
+        "Indraneil Sengupta",
+        "Parveen Kaur"
       ],
-      "runtimeMinutes": 195,
-      "contentRating": "PG-13",
-      "voteAverage": 7.39,
-      "previewUrl": "https://www.youtube.com/watch?v=AYkPRN874m8",
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 5.8,
+      "previewUrl": "https://www.youtube.com/watch?v=2UUB54kGsKM",
       "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-19"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-13"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-05"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-05"
-        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/656908"
+        "source_page_url": "https://www.themoviedb.org/tv/289729"
       },
       "sourceRank": 10,
       "keywords": [
-        "Ramayana: Rise of a Legend",
-        "Ramayana: Rise of a Legend 2026",
-        "where to watch Ramayana: Rise of a Legend",
-        "Action movie",
-        "Adventure movie",
-        "Fantasy movie",
-        "Ranbir Kapoor",
-        "Yash"
+        "Unaccustomed Earth",
+        "Unaccustomed Earth 2026",
+        "where to watch Unaccustomed Earth",
+        "Drama series",
+        "Freida Pinto",
+        "Siddharth"
       ],
       "longTailKeywords": [
-        "where to watch Ramayana: Rise of a Legend 2026",
-        "Ramayana: Rise of a Legend streaming in Brazil and United States",
-        "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
-        "what Action to watch this week"
+        "where to watch Unaccustomed Earth 2026",
+        "Unaccustomed Earth streaming in Brazil and United States",
+        "Unaccustomed Earth cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Ramayana: Rise of a Legend (2026) | MatchApp Ai",
-        "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty a",
+        "title": "Where to watch Unaccustomed Earth (2026) | MatchApp Ai",
+        "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
         "keywords": [
-          "Ramayana: Rise of a Legend",
-          "Ramayana: Rise of a Legend 2026",
-          "where to watch Ramayana: Rise of a Legend",
-          "Action movie",
-          "Adventure movie",
-          "Fantasy movie",
-          "Ranbir Kapoor",
-          "Yash",
-          "where to watch Ramayana: Rise of a Legend 2026",
-          "Ramayana: Rise of a Legend streaming in Brazil and United States",
-          "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
-          "what Action to watch this week"
+          "Unaccustomed Earth",
+          "Unaccustomed Earth 2026",
+          "where to watch Unaccustomed Earth",
+          "Drama series",
+          "Freida Pinto",
+          "Siddharth",
+          "where to watch Unaccustomed Earth 2026",
+          "Unaccustomed Earth streaming in Brazil and United States",
+          "Unaccustomed Earth cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
         ],
-        "canonicalQuery": "Ramayana: Rise of a Legend"
+        "canonicalQuery": "Unaccustomed Earth"
       }
     },
     {
-      "title": "Proxies",
-      "kind": "movie",
+      "title": "Hide and See!",
+      "kind": "tv",
       "year": 2026,
-      "origin": "ES",
-      "originName": "Spain",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1623160",
-      "poster": "https://image.tmdb.org/t/p/w780/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "origin": "TR",
+      "originName": "Turkey",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "320759",
+      "poster": "https://image.tmdb.org/t/p/w780/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+      "description": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
       "genre": [
+        "Drama",
         "Mystery",
-        "Thriller",
         "Crime"
       ],
-      "inLanguage": "es",
+      "inLanguage": "tr",
       "cast": [
-        "Eduard Fernández",
-        "Mario Casas",
-        "Blanca Suárez",
-        "Nicolás Francella"
+        "Şevval Sam",
+        "Okan Yalabık",
+        "Fırat Çelik",
+        "Cem Yiğit Üzümoğlu"
       ],
-      "runtimeMinutes": 126,
-      "contentRating": "R",
-      "voteAverage": 7.94,
-      "previewUrl": "https://www.youtube.com/watch?v=drVqSxPSa6w",
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 6,
+      "previewUrl": "",
       "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1623160"
+        "source_page_url": "https://www.themoviedb.org/tv/320759"
       },
       "sourceRank": 11,
       "keywords": [
-        "Proxies",
-        "Proxies 2026",
-        "where to watch Proxies",
-        "Mystery movie",
-        "Thriller movie",
-        "Crime movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Eduard Fernández",
-        "Mario Casas"
+        "Hide and See!",
+        "Hide and See! 2026",
+        "where to watch Hide and See!",
+        "Drama series",
+        "Mystery series",
+        "Crime series",
+        "Şevval Sam",
+        "Okan Yalabık"
       ],
       "longTailKeywords": [
-        "where to watch Proxies 2026",
-        "Proxies streaming in Brazil and United States",
-        "Proxies cast synopsis trailer and where to watch",
-        "what Mystery to watch this week"
+        "where to watch Hide and See! 2026",
+        "Hide and See! streaming in Brazil and United States",
+        "Hide and See! cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Proxies (2026) | MatchApp Ai",
-        "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+        "title": "Where to watch Hide and See! (2026) | MatchApp Ai",
+        "description": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
         "keywords": [
-          "Proxies",
-          "Proxies 2026",
-          "where to watch Proxies",
-          "Mystery movie",
-          "Thriller movie",
-          "Crime movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Eduard Fernández",
-          "Mario Casas",
-          "where to watch Proxies 2026",
-          "Proxies streaming in Brazil and United States",
-          "Proxies cast synopsis trailer and where to watch",
-          "what Mystery to watch this week"
+          "Hide and See!",
+          "Hide and See! 2026",
+          "where to watch Hide and See!",
+          "Drama series",
+          "Mystery series",
+          "Crime series",
+          "Şevval Sam",
+          "Okan Yalabık",
+          "where to watch Hide and See! 2026",
+          "Hide and See! streaming in Brazil and United States",
+          "Hide and See! cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
         ],
-        "canonicalQuery": "Proxies"
+        "canonicalQuery": "Hide and See!"
       }
     },
     {
-      "title": "The Champs",
-      "kind": "movie",
+      "title": "ted: the animated series",
+      "kind": "tv",
       "year": 2026,
-      "origin": "IT",
-      "originName": "Italy",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1620662",
-      "poster": "https://image.tmdb.org/t/p/w780/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
-      "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+      "origin": "US",
+      "originName": "United States",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "291074",
+      "poster": "https://image.tmdb.org/t/p/w780/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+      "description": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
       "genre": [
-        "Comedy",
-        "Drama"
+        "Animation",
+        "Comedy"
       ],
-      "inLanguage": "it",
+      "inLanguage": "en",
       "cast": [
-        "Alessandro Gassmann",
-        "Anna Ferzetti",
-        "Giuseppe Gandini",
-        "Francesco Brandi"
+        "Seth MacFarlane",
+        "Mark Wahlberg",
+        "Amanda Seyfried",
+        "Jessica Barth"
       ],
       "runtimeMinutes": null,
-      "contentRating": "14",
-      "voteAverage": 7.14,
-      "previewUrl": "",
+      "contentRating": "TV-MA",
+      "voteAverage": 10,
+      "previewUrl": "https://www.youtube.com/watch?v=5cK2fXepkoU",
       "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1620662"
+        "source_page_url": "https://www.themoviedb.org/tv/291074"
       },
       "sourceRank": 12,
       "keywords": [
-        "The Champs",
-        "The Champs 2026",
-        "where to watch The Champs",
-        "Comedy movie",
-        "Drama movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Alessandro Gassmann",
-        "Anna Ferzetti"
+        "ted: the animated series",
+        "ted: the animated series 2026",
+        "where to watch ted: the animated series",
+        "Animation series",
+        "Comedy series",
+        "Seth MacFarlane",
+        "Mark Wahlberg"
       ],
       "longTailKeywords": [
-        "where to watch The Champs 2026",
-        "The Champs streaming in Brazil and United States",
-        "The Champs cast synopsis trailer and where to watch",
-        "what Comedy to watch this week"
+        "where to watch ted: the animated series 2026",
+        "ted: the animated series streaming in Brazil and United States",
+        "ted: the animated series cast synopsis trailer and where to watch",
+        "what Animation to watch this week"
       ],
       "seo": {
-        "title": "Where to watch The Champs (2026) | MatchApp Ai",
-        "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+        "title": "Where to watch ted: the animated series (2026) | MatchApp Ai",
+        "description": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
         "keywords": [
-          "The Champs",
-          "The Champs 2026",
-          "where to watch The Champs",
-          "Comedy movie",
-          "Drama movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Alessandro Gassmann",
-          "Anna Ferzetti",
-          "where to watch The Champs 2026",
-          "The Champs streaming in Brazil and United States",
-          "The Champs cast synopsis trailer and where to watch",
-          "what Comedy to watch this week"
+          "ted: the animated series",
+          "ted: the animated series 2026",
+          "where to watch ted: the animated series",
+          "Animation series",
+          "Comedy series",
+          "Seth MacFarlane",
+          "Mark Wahlberg",
+          "where to watch ted: the animated series 2026",
+          "ted: the animated series streaming in Brazil and United States",
+          "ted: the animated series cast synopsis trailer and where to watch",
+          "what Animation to watch this week"
         ],
-        "canonicalQuery": "The Champs"
+        "canonicalQuery": "ted: the animated series"
       }
     },
     {
@@ -1380,343 +1250,356 @@
       "sourceRank": 4
     },
     {
-      "title": "Liao Zhai",
-      "kind": "tv",
-      "year": 2026,
-      "origin": "CN",
-      "originName": "China",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "284200",
-      "poster": "https://image.tmdb.org/t/p/w780/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
-      "description": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
-      "genre": [
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "inLanguage": "zh",
-      "cast": [
-        "Zhang Miaoyi",
-        "Chang Huasen"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "",
-      "voteAverage": 9.3,
-      "previewUrl": "https://www.youtube.com/watch?v=MV5opBO-RCI",
-      "availability": {
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/284200"
-      },
-      "sourceRank": 13,
-      "keywords": [
-        "Liao Zhai",
-        "Liao Zhai 2026",
-        "where to watch Liao Zhai",
-        "Drama series",
-        "Sci-Fi & Fantasy series",
-        "Zhang Miaoyi",
-        "Chang Huasen"
-      ],
-      "longTailKeywords": [
-        "where to watch Liao Zhai 2026",
-        "Liao Zhai streaming in Brazil and United States",
-        "Liao Zhai cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Liao Zhai (2026) | MatchApp Ai",
-        "description": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape h",
-        "keywords": [
-          "Liao Zhai",
-          "Liao Zhai 2026",
-          "where to watch Liao Zhai",
-          "Drama series",
-          "Sci-Fi & Fantasy series",
-          "Zhang Miaoyi",
-          "Chang Huasen",
-          "where to watch Liao Zhai 2026",
-          "Liao Zhai streaming in Brazil and United States",
-          "Liao Zhai cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
-        ],
-        "canonicalQuery": "Liao Zhai"
-      }
-    },
-    {
-      "title": "Beast Games",
-      "kind": "tv",
-      "year": 2024,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Amazon Prime Video",
-      "platforms": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads",
-        "Amazon Prime Video Free with Ads",
-        "Amazon MX Player"
-      ],
-      "tmdbId": "249522",
-      "poster": "https://image.tmdb.org/t/p/w780/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
-      "description": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
-      "genre": [
-        "Reality"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Jimmy Donaldson",
-        "Chandler Hallow",
-        "Karl Jacobs",
-        "Nolan Hansen"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-PG",
-      "voteAverage": 7.31,
-      "previewUrl": "https://www.youtube.com/watch?v=37ZG9lddxto",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/249522-beast-games/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/249522-beast-games/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads",
-            "Amazon Prime Video Free with Ads",
-            "Amazon MX Player"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/249522-beast-games/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/249522-beast-games/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads",
-            "Amazon Prime Video Free with Ads",
-            "Amazon MX Player"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/249522"
-      },
-      "sourceRank": 14,
-      "keywords": [
-        "Beast Games",
-        "Beast Games 2024",
-        "where to watch Beast Games",
-        "Reality series",
-        "Amazon Prime Video trending series",
-        "Amazon Prime Video with Ads trending series",
-        "Jimmy Donaldson",
-        "Chandler Hallow"
-      ],
-      "longTailKeywords": [
-        "where to watch Beast Games 2024",
-        "Beast Games streaming in Brazil and United States",
-        "Beast Games cast synopsis trailer and where to watch",
-        "what Reality to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Beast Games (2024) | MatchApp Ai",
-        "description": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions mor",
-        "keywords": [
-          "Beast Games",
-          "Beast Games 2024",
-          "where to watch Beast Games",
-          "Reality series",
-          "Amazon Prime Video trending series",
-          "Amazon Prime Video with Ads trending series",
-          "Jimmy Donaldson",
-          "Chandler Hallow",
-          "where to watch Beast Games 2024",
-          "Beast Games streaming in Brazil and United States",
-          "Beast Games cast synopsis trailer and where to watch",
-          "what Reality to watch this week"
-        ],
-        "canonicalQuery": "Beast Games"
-      }
-    },
-    {
-      "title": "Warriors Brisk in Snow",
-      "kind": "tv",
-      "year": 2026,
-      "origin": "CN",
-      "originName": "China",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "297921",
-      "poster": "https://image.tmdb.org/t/p/w780/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
-      "description": "",
-      "genre": [
-        "Animation",
-        "Action & Adventure"
-      ],
-      "inLanguage": "zh",
-      "cast": [
-        "Chen Zhenghua",
-        "余昌宇",
-        "He Wenxiao",
-        "Bai Xuecen"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "",
-      "voteAverage": 0,
-      "previewUrl": "",
-      "availability": {
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/297921"
-      },
-      "sourceRank": 15,
-      "keywords": [
-        "Warriors Brisk in Snow",
-        "Warriors Brisk in Snow 2026",
-        "where to watch Warriors Brisk in Snow",
-        "Animation series",
-        "Action & Adventure series",
-        "Chen Zhenghua",
-        "余昌宇"
-      ],
-      "longTailKeywords": [
-        "where to watch Warriors Brisk in Snow 2026",
-        "Warriors Brisk in Snow streaming in Brazil and United States",
-        "Warriors Brisk in Snow cast synopsis trailer and where to watch",
-        "what Animation to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Warriors Brisk in Snow (2026) | MatchApp Ai",
-        "description": "Discover Warriors Brisk in Snow, current viewing options and title details with MatchApp Ai.",
-        "keywords": [
-          "Warriors Brisk in Snow",
-          "Warriors Brisk in Snow 2026",
-          "where to watch Warriors Brisk in Snow",
-          "Animation series",
-          "Action & Adventure series",
-          "Chen Zhenghua",
-          "余昌宇",
-          "where to watch Warriors Brisk in Snow 2026",
-          "Warriors Brisk in Snow streaming in Brazil and United States",
-          "Warriors Brisk in Snow cast synopsis trailer and where to watch",
-          "what Animation to watch this week"
-        ],
-        "canonicalQuery": "Warriors Brisk in Snow"
-      }
-    },
-    {
-      "title": "Hershey",
+      "title": "Paper Tiger",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
-      "platform": "Angel Studios",
-      "platforms": [
-        "Angel Studios"
-      ],
-      "tmdbId": "1461490",
-      "poster": "https://image.tmdb.org/t/p/w780/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
-      "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1381273",
+      "poster": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "genre": [
+        "Crime",
         "Drama",
-        "History",
-        "Romance"
+        "Thriller"
       ],
       "inLanguage": "en",
       "cast": [
-        "Finn Wittrock",
-        "Alexandra Daddario",
-        "Alan Ruck",
-        "Richard Kind"
+        "Adam Driver",
+        "Miles Teller",
+        "Scarlett Johansson",
+        "Gavin Goudey"
       ],
-      "runtimeMinutes": 108,
-      "contentRating": "PG",
-      "voteAverage": 8.81,
-      "previewUrl": "https://www.youtube.com/watch?v=NsHJw58wWRg",
+      "runtimeMinutes": 115,
+      "contentRating": "R",
+      "voteAverage": 7.07,
+      "previewUrl": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
       "availability": {
         "BR": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2027-01-21"
+          "cinema_release_date": "2027-01-07"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-01-01"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-01-14"
         },
         "US": {
           "buy": [
             "Amazon Video",
-            "Apple TV Store"
+            "Apple TV Store",
+            "Fandango At Home"
           ],
-          "link": "https://www.themoviedb.org/movie/1461490-hershey/watch?locale=US",
+          "link": "https://www.themoviedb.org/movie/1381273-paper-tiger/watch?locale=US",
           "rent": [
             "Amazon Video",
-            "Apple TV Store"
+            "Apple TV Store",
+            "Fandango At Home",
+            "Plex"
           ],
-          "stream": [
-            "Angel Studios"
-          ],
-          "cinema_release_date": "2026-11-25"
+          "stream": [],
+          "cinema_release_date": "2026-11-13"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1461490"
+        "source_page_url": "https://www.themoviedb.org/movie/1381273"
       },
-      "sourceRank": 16,
+      "sourceRank": 13,
       "keywords": [
-        "Hershey",
-        "Hershey 2026",
-        "where to watch Hershey",
+        "Paper Tiger",
+        "Paper Tiger 2026",
+        "where to watch Paper Tiger",
+        "Crime movie",
         "Drama movie",
-        "History movie",
-        "Romance movie",
-        "Angel Studios trending movie",
-        "Finn Wittrock",
-        "Alexandra Daddario"
+        "Thriller movie",
+        "Adam Driver",
+        "Miles Teller"
       ],
       "longTailKeywords": [
-        "where to watch Hershey 2026",
-        "Hershey streaming in Brazil and United States",
-        "Hershey cast synopsis trailer and where to watch",
+        "where to watch Paper Tiger 2026",
+        "Paper Tiger streaming in Brazil and United States",
+        "Paper Tiger cast synopsis trailer and where to watch",
+        "what Crime to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Paper Tiger (2026) | MatchApp Ai",
+        "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russi",
+        "keywords": [
+          "Paper Tiger",
+          "Paper Tiger 2026",
+          "where to watch Paper Tiger",
+          "Crime movie",
+          "Drama movie",
+          "Thriller movie",
+          "Adam Driver",
+          "Miles Teller",
+          "where to watch Paper Tiger 2026",
+          "Paper Tiger streaming in Brazil and United States",
+          "Paper Tiger cast synopsis trailer and where to watch",
+          "what Crime to watch this week"
+        ],
+        "canonicalQuery": "Paper Tiger"
+      }
+    },
+    {
+      "title": "Proxies",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "ES",
+      "originName": "Spain",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "1623160",
+      "poster": "https://image.tmdb.org/t/p/w780/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "genre": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "inLanguage": "es",
+      "cast": [
+        "Eduard Fernández",
+        "Mario Casas",
+        "Blanca Suárez",
+        "Nicolás Francella"
+      ],
+      "runtimeMinutes": 126,
+      "contentRating": "R",
+      "voteAverage": 7.93,
+      "previewUrl": "https://www.youtube.com/watch?v=drVqSxPSa6w",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1623160"
+      },
+      "sourceRank": 14,
+      "keywords": [
+        "Proxies",
+        "Proxies 2026",
+        "where to watch Proxies",
+        "Mystery movie",
+        "Thriller movie",
+        "Crime movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Eduard Fernández",
+        "Mario Casas"
+      ],
+      "longTailKeywords": [
+        "where to watch Proxies 2026",
+        "Proxies streaming in Brazil and United States",
+        "Proxies cast synopsis trailer and where to watch",
+        "what Mystery to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Proxies (2026) | MatchApp Ai",
+        "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+        "keywords": [
+          "Proxies",
+          "Proxies 2026",
+          "where to watch Proxies",
+          "Mystery movie",
+          "Thriller movie",
+          "Crime movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Eduard Fernández",
+          "Mario Casas",
+          "where to watch Proxies 2026",
+          "Proxies streaming in Brazil and United States",
+          "Proxies cast synopsis trailer and where to watch",
+          "what Mystery to watch this week"
+        ],
+        "canonicalQuery": "Proxies"
+      }
+    },
+    {
+      "title": "Eshref Tek",
+      "kind": "tv",
+      "year": 2026,
+      "origin": "TR",
+      "originName": "Turkey",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "337372",
+      "poster": "https://image.tmdb.org/t/p/w780/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+      "description": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+      "genre": [
+        "Drama"
+      ],
+      "inLanguage": "tr",
+      "cast": [
+        "Çağatay Ulusoy",
+        "Aybüke Pusat",
+        "Görkem Sevindik",
+        "Kübra Balcan"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 8.7,
+      "previewUrl": "https://www.youtube.com/watch?v=McbQb0OTFLI",
+      "availability": {
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/337372"
+      },
+      "sourceRank": 15,
+      "keywords": [
+        "Eshref Tek",
+        "Eshref Tek 2026",
+        "where to watch Eshref Tek",
+        "Drama series",
+        "Çağatay Ulusoy",
+        "Aybüke Pusat"
+      ],
+      "longTailKeywords": [
+        "where to watch Eshref Tek 2026",
+        "Eshref Tek streaming in Brazil and United States",
+        "Eshref Tek cast synopsis trailer and where to watch",
         "what Drama to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Hershey (2026) | MatchApp Ai",
-        "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making pro",
+        "title": "Where to watch Eshref Tek (2026) | MatchApp Ai",
+        "description": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory o",
         "keywords": [
-          "Hershey",
-          "Hershey 2026",
-          "where to watch Hershey",
-          "Drama movie",
-          "History movie",
-          "Romance movie",
-          "Angel Studios trending movie",
-          "Finn Wittrock",
-          "Alexandra Daddario",
-          "where to watch Hershey 2026",
-          "Hershey streaming in Brazil and United States",
-          "Hershey cast synopsis trailer and where to watch",
+          "Eshref Tek",
+          "Eshref Tek 2026",
+          "where to watch Eshref Tek",
+          "Drama series",
+          "Çağatay Ulusoy",
+          "Aybüke Pusat",
+          "where to watch Eshref Tek 2026",
+          "Eshref Tek streaming in Brazil and United States",
+          "Eshref Tek cast synopsis trailer and where to watch",
           "what Drama to watch this week"
         ],
-        "canonicalQuery": "Hershey"
+        "canonicalQuery": "Eshref Tek"
+      }
+    },
+    {
+      "title": "Frisco King",
+      "kind": "tv",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "",
+      "platforms": [],
+      "tmdbId": "296244",
+      "poster": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "genre": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Samuel L. Jackson",
+        "Asa Germann",
+        "Kai Caster",
+        "Lilah Pate"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 10,
+      "previewUrl": "https://www.youtube.com/watch?v=s3EPaBCzwXM",
+      "availability": {
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/296244"
+      },
+      "sourceRank": 16,
+      "keywords": [
+        "Frisco King",
+        "Frisco King 2026",
+        "where to watch Frisco King",
+        "Crime series",
+        "Drama series",
+        "Comedy series",
+        "Samuel L. Jackson",
+        "Asa Germann"
+      ],
+      "longTailKeywords": [
+        "where to watch Frisco King 2026",
+        "Frisco King streaming in Brazil and United States",
+        "Frisco King cast synopsis trailer and where to watch",
+        "what Crime to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Frisco King (2026) | MatchApp Ai",
+        "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious pro",
+        "keywords": [
+          "Frisco King",
+          "Frisco King 2026",
+          "where to watch Frisco King",
+          "Crime series",
+          "Drama series",
+          "Comedy series",
+          "Samuel L. Jackson",
+          "Asa Germann",
+          "where to watch Frisco King 2026",
+          "Frisco King streaming in Brazil and United States",
+          "Frisco King cast synopsis trailer and where to watch",
+          "what Crime to watch this week"
+        ],
+        "canonicalQuery": "Frisco King"
       }
     }
   ]
