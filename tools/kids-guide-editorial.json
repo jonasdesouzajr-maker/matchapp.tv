@@ -108,5 +108,67 @@
     ],
     "searchTitle": "Sarah & Duck Age Range and Episode Length",
     "searchDescription": "What age is Sarah & Duck for? Compare the 3–5 and 6–8 MatchApp Ai age bands and see how a seven-minute episode fits into a bedtime routine."
+  },
+  "peppa-pig": {
+    "updatedAt": "2026-12-19",
+    "source": {
+      "label": "official Peppa Pig site and character guide",
+      "url": "https://www.peppapig.com/en-us/characters"
+    },
+    "sections": [
+      {
+        "heading": "What age is Peppa Pig for?",
+        "paragraphs": [
+          "Peppa Pig is a preschool series, and MatchApp Ai KIDS places it in the 3–5 discovery band. Peppa herself is four, which helps explain the scale of the stories: playgroup, grandparents, puddles, birthdays and small disagreements with friends or her younger brother George. The band is a browsing aid, not an official rating, so check the classification on the exact episode and service in your country.",
+          "For a first watch together, notice how your child responds to the family teasing and to Peppa sometimes being bossy or impatient. Those moments are part of the comedy, and a grown-up can turn them into a short conversation about waiting, apologising and letting a younger sibling join in. If that tone is not a good fit today, choose a gentler title instead of pushing through an episode."
+        ]
+      },
+      {
+        "heading": "Five-minute stories, longer compilations",
+        "paragraphs": [
+          "A regular Peppa Pig story runs about five minutes, so one episode can fit before school, dinner or bedtime without committing to a long programme. Streaming pages often bundle several stories into a 20- or 25-minute compilation, however. Look at the episode list and running time before pressing play, and agree in advance whether you are watching one story or the whole bundle.",
+          "Afterward, ask which everyday place felt familiar — home, playgroup, the park or a grandparent's house — and what Peppa and George did differently there. That simple retelling is often more useful than adding another episode immediately."
+        ]
+      },
+      {
+        "heading": "Para famílias no Brasil",
+        "paragraphs": [
+          "No Brasil, procure pelo título Peppa Pig e confirme se o episódio é da série de televisão iniciada em 2004, e não um especial, uma coletânea ou um vídeo curto com arte parecida. Verifique também dublagem, legendas e classificação indicativa no serviço escolhido, porque catálogos e versões mudam por país. Os links regionais acima servem para conferir a opção atual; eles não garantem que todos os episódios estejam incluídos em uma assinatura."
+        ]
+      }
+    ],
+    "searchTitle": "Peppa Pig Age Range and Episode Length",
+    "searchDescription": "Peppa Pig is a preschool series in the 3–5 band. See why five-minute stories differ from compilations and how to check local viewing options."
+  },
+  "dora-the-explorer": {
+    "updatedAt": "2026-12-19",
+    "source": {
+      "label": "Paramount+ guide to classic Dora the Explorer and the newer DORA",
+      "url": "https://www.paramountplus.com/sneak-peak/how-to-watch-dora"
+    },
+    "sections": [
+      {
+        "heading": "What age is Dora the Explorer for?",
+        "paragraphs": [
+          "The original Dora the Explorer is an interactive preschool adventure. MatchApp Ai KIDS lists it in both the 3–5 and 6–8 discovery bands: a younger child may enjoy answering Dora, following Map and spotting Swiper, while an older sibling may follow the route, counting and problem-solving more independently. Dora is seven in the story, but that is the character's age, not a minimum viewing age. Check the local classification for the exact episode and service.",
+          "Because Dora pauses and invites answers, this is a series that works best when a child is allowed to talk back to the screen. If you need a quiet wind-down instead, a calmer story may fit better than a participatory quest."
+        ]
+      },
+      {
+        "heading": "A full adventure, not a five-minute short",
+        "paragraphs": [
+          "A regular episode of the original series runs roughly 22–24 minutes, and specials can be about twice as long. That makes Dora a different choice from a five-minute preschool short: check the running time when you only have a short window, and do not assume every listing labelled as one episode has the same length.",
+          "Along the way, Dora and Boots use Map and Backpack, repeat useful words and ask viewers to help choose a path or find an object. In the original English version the second language is Spanish; dubbed versions can change that language pair, so confirm the audio track if language practice is part of your reason for choosing it."
+        ]
+      },
+      {
+        "heading": "Original 2000 series or the newer DORA?",
+        "paragraphs": [
+          "This guide covers Dora the Explorer, the classic animated series that began in 2000, also known in Brazil as Dora, a Exploradora. It is not the newer CG-animated DORA, a live-action film or a short compilation using similar artwork. Confirm the title, year, season and episode at the viewing destination before starting, especially when a service groups several Dora programmes together. Availability, dubbing and subtitles vary by country."
+        ]
+      }
+    ],
+    "searchTitle": "Dora the Explorer Age and Episode Guide",
+    "searchDescription": "Classic Dora the Explorer is an interactive preschool series in the 3–5 and 6–8 bands. Compare its 22–24 minute episodes with specials and the newer DORA."
   }
 }
