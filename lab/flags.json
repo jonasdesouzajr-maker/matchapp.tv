@@ -1,0 +1,12 @@
+{
+  "version": "2026-12-19.1",
+  "flags": {
+    "seo_tools": true,
+    "spoiler_shield": true,
+    "scene_passport": true
+  },
+  "app_flags_default_off": {
+    "mvp_a_enabled": false,
+    "scene_passport_enabled": false
+  }
+}
