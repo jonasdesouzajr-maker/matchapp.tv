@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "weekOf": "2026-12-14",
-  "updated": "2026-12-18T10:45:34.976Z",
+  "updated": "2026-12-19T10:16:24.800Z",
   "label": "Latest titles trending right now",
   "sourceNote": "Movie and TV positions refresh from MatchApp’s current TMDB daily trend metadata; verified official music-video releases from monitored top-artist channels refresh daily with release dates, YouTube view counts, direct links, keywords and structured metadata. Availability can vary by country.",
   "titles": [
@@ -30,7 +30,7 @@
       ],
       "runtimeMinutes": 152,
       "contentRating": "PG-13",
-      "voteAverage": 6.75,
+      "voteAverage": 6.73,
       "previewUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
       "availability": {
         "BR": {
@@ -96,6 +96,97 @@
       }
     },
     {
+      "title": "Ray Gunn",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "940009",
+      "poster": "https://image.tmdb.org/t/p/w780/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "genre": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits",
+        "Bobby Cannavale"
+      ],
+      "runtimeMinutes": 120,
+      "contentRating": "PG",
+      "voteAverage": 7.7,
+      "previewUrl": "https://www.youtube.com/watch?v=oAmCTknTA6I",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-03"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-04"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-04"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/940009"
+      },
+      "sourceRank": 2,
+      "keywords": [
+        "Ray Gunn",
+        "Ray Gunn 2026",
+        "where to watch Ray Gunn",
+        "Animation movie",
+        "Science Fiction movie",
+        "Crime movie",
+        "Sam Rockwell",
+        "Scarlett Johansson"
+      ],
+      "longTailKeywords": [
+        "where to watch Ray Gunn 2026",
+        "Ray Gunn streaming in Brazil and United States",
+        "Ray Gunn cast synopsis trailer and where to watch",
+        "what Animation to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Ray Gunn (2026) | MatchApp Ai",
+        "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia",
+        "keywords": [
+          "Ray Gunn",
+          "Ray Gunn 2026",
+          "where to watch Ray Gunn",
+          "Animation movie",
+          "Science Fiction movie",
+          "Crime movie",
+          "Sam Rockwell",
+          "Scarlett Johansson",
+          "where to watch Ray Gunn 2026",
+          "Ray Gunn streaming in Brazil and United States",
+          "Ray Gunn cast synopsis trailer and where to watch",
+          "what Animation to watch this week"
+        ],
+        "canonicalQuery": "Ray Gunn"
+      }
+    },
+    {
       "title": "Dune: Part Three",
       "kind": "movie",
       "year": 2026,
@@ -104,7 +195,7 @@
       "platform": "Cinemas",
       "platforms": [],
       "tmdbId": "1170608",
-      "poster": "https://image.tmdb.org/t/p/w780/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "genre": [
         "Science Fiction",
@@ -119,7 +210,7 @@
       ],
       "runtimeMinutes": 151,
       "contentRating": "PG-13",
-      "voteAverage": 7.24,
+      "voteAverage": 7.32,
       "previewUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
       "availability": {
         "BR": {
@@ -134,7 +225,7 @@
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-12-15"
+          "cinema_release_date": "2026-12-18"
         },
         "PT": {
           "buy": [],
@@ -154,7 +245,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1170608"
       },
-      "sourceRank": 2,
+      "sourceRank": 3,
       "keywords": [
         "Dune: Part Three",
         "Dune: Part Three 2026",
@@ -190,103 +281,6 @@
       }
     },
     {
-      "title": "Ramayana: Rise of a Legend",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "IN",
-      "originName": "India",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "656908",
-      "poster": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-      "genre": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "inLanguage": "hi",
-      "cast": [
-        "Ranbir Kapoor",
-        "Yash",
-        "Sai Pallavi",
-        "Ravi Dubey"
-      ],
-      "runtimeMinutes": 195,
-      "contentRating": "PG-13",
-      "voteAverage": 7.36,
-      "previewUrl": "https://www.youtube.com/watch?v=AYkPRN874m8",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-19"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-13"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-05"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-05"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/656908"
-      },
-      "sourceRank": 3,
-      "keywords": [
-        "Ramayana: Rise of a Legend",
-        "Ramayana: Rise of a Legend 2026",
-        "where to watch Ramayana: Rise of a Legend",
-        "Action movie",
-        "Adventure movie",
-        "Fantasy movie",
-        "Ranbir Kapoor",
-        "Yash"
-      ],
-      "longTailKeywords": [
-        "where to watch Ramayana: Rise of a Legend 2026",
-        "Ramayana: Rise of a Legend streaming in Brazil and United States",
-        "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
-        "what Action to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Ramayana: Rise of a Legend (2026) | MatchApp Ai",
-        "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty a",
-        "keywords": [
-          "Ramayana: Rise of a Legend",
-          "Ramayana: Rise of a Legend 2026",
-          "where to watch Ramayana: Rise of a Legend",
-          "Action movie",
-          "Adventure movie",
-          "Fantasy movie",
-          "Ranbir Kapoor",
-          "Yash",
-          "where to watch Ramayana: Rise of a Legend 2026",
-          "Ramayana: Rise of a Legend streaming in Brazil and United States",
-          "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
-          "what Action to watch this week"
-        ],
-        "canonicalQuery": "Ramayana: Rise of a Legend"
-      }
-    },
-    {
       "title": "The Weeknd — Hong Kong (feat. 王菲季候風)",
       "kind": "music-video",
       "year": 2026,
@@ -298,11 +292,11 @@
       "artist": "The Weeknd",
       "songTitle": "Hong Kong (feat. 王菲季候風)",
       "publishedAt": "2026-11-12T16:00:33+00:00",
-      "viewCount": 44213716,
-      "viewCountCheckedAt": "2026-12-16",
+      "viewCount": 46117079,
+      "viewCountCheckedAt": "2026-12-19",
       "channel": "The Weeknd",
       "channelUrl": "https://www.youtube.com/@TheWeeknd",
-      "description": "Official The Weeknd music video for “Hong Kong (feat. 王菲季候風)”, released on YouTube 2026-11-12 with 44,213,716 verified views at the latest daily check.",
+      "description": "Official The Weeknd music video for “Hong Kong (feat. 王菲季候風)”, released on YouTube 2026-11-12 with 46,117,079 verified views at the latest daily check.",
       "genre": [
         "Music video"
       ],
@@ -328,7 +322,7 @@
       ],
       "seo": {
         "title": "The Weeknd — Hong Kong (feat. 王菲季候風) official music video | MatchApp Ai",
-        "description": "Official The Weeknd music video for “Hong Kong (feat. 王菲季候風)”, released on YouTube 2026-11-12 with 44,213,716 verified views at the latest daily check.",
+        "description": "Official The Weeknd music video for “Hong Kong (feat. 王菲季候風)”, released on YouTube 2026-11-12 with 46,117,079 verified views at the latest daily check.",
         "keywords": [
           "The Weeknd",
           "Hong Kong (feat. 王菲季候風)",
@@ -346,69 +340,72 @@
       "sourceRank": 1
     },
     {
-      "title": "Chor Nikal Ke Bhaga 2",
-      "kind": "movie",
+      "title": "Frisco King",
+      "kind": "tv",
       "year": 2026,
-      "origin": "IN",
-      "originName": "India",
+      "origin": "US",
+      "originName": "United States",
       "platform": "",
       "platforms": [],
-      "tmdbId": "1417487",
-      "poster": "https://image.tmdb.org/t/p/w780/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-      "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+      "tmdbId": "296244",
+      "poster": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
       "genre": [
-        "Action",
-        "Drama"
+        "Crime",
+        "Drama",
+        "Comedy"
       ],
-      "inLanguage": "hi",
+      "inLanguage": "en",
       "cast": [
-        "Yami Gautam Dhar",
-        "Sunny Kaushal",
-        "Shreyaa Chaudhry",
-        "Sharad Kelkar"
+        "Samuel L. Jackson",
+        "Asa Germann",
+        "Kai Caster",
+        "Savanna Gann"
       ],
       "runtimeMinutes": null,
-      "contentRating": "R",
-      "voteAverage": 1,
-      "previewUrl": "",
+      "contentRating": "TV-MA",
+      "voteAverage": 8.8,
+      "previewUrl": "https://www.youtube.com/watch?v=s3EPaBCzwXM",
       "availability": {
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1417487"
+        "source_page_url": "https://www.themoviedb.org/tv/296244"
       },
       "sourceRank": 4,
       "keywords": [
-        "Chor Nikal Ke Bhaga 2",
-        "Chor Nikal Ke Bhaga 2 2026",
-        "where to watch Chor Nikal Ke Bhaga 2",
-        "Action movie",
-        "Drama movie",
-        "Yami Gautam Dhar",
-        "Sunny Kaushal"
+        "Frisco King",
+        "Frisco King 2026",
+        "where to watch Frisco King",
+        "Crime series",
+        "Drama series",
+        "Comedy series",
+        "Samuel L. Jackson",
+        "Asa Germann"
       ],
       "longTailKeywords": [
-        "where to watch Chor Nikal Ke Bhaga 2 2026",
-        "Chor Nikal Ke Bhaga 2 streaming in Brazil and United States",
-        "Chor Nikal Ke Bhaga 2 cast synopsis trailer and where to watch",
-        "what Action to watch this week"
+        "where to watch Frisco King 2026",
+        "Frisco King streaming in Brazil and United States",
+        "Frisco King cast synopsis trailer and where to watch",
+        "what Crime to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Chor Nikal Ke Bhaga 2 (2026) | MatchApp Ai",
-        "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+        "title": "Where to watch Frisco King (2026) | MatchApp Ai",
+        "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious pro",
         "keywords": [
-          "Chor Nikal Ke Bhaga 2",
-          "Chor Nikal Ke Bhaga 2 2026",
-          "where to watch Chor Nikal Ke Bhaga 2",
-          "Action movie",
-          "Drama movie",
-          "Yami Gautam Dhar",
-          "Sunny Kaushal",
-          "where to watch Chor Nikal Ke Bhaga 2 2026",
-          "Chor Nikal Ke Bhaga 2 streaming in Brazil and United States",
-          "Chor Nikal Ke Bhaga 2 cast synopsis trailer and where to watch",
-          "what Action to watch this week"
+          "Frisco King",
+          "Frisco King 2026",
+          "where to watch Frisco King",
+          "Crime series",
+          "Drama series",
+          "Comedy series",
+          "Samuel L. Jackson",
+          "Asa Germann",
+          "where to watch Frisco King 2026",
+          "Frisco King streaming in Brazil and United States",
+          "Frisco King cast synopsis trailer and where to watch",
+          "what Crime to watch this week"
         ],
-        "canonicalQuery": "Chor Nikal Ke Bhaga 2"
+        "canonicalQuery": "Frisco King"
       }
     },
     {
@@ -441,7 +438,7 @@
       ],
       "runtimeMinutes": 145,
       "contentRating": "PG-13",
-      "voteAverage": 8.41,
+      "voteAverage": 8.4,
       "previewUrl": "https://www.youtube.com/watch?v=P3uI5sLosKU",
       "availability": {
         "BR": {
@@ -557,62 +554,112 @@
       }
     },
     {
-      "title": "Avengers: Doomsday World Premiere",
+      "title": "Crappy Birthday to You",
       "kind": "movie",
       "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "1870711",
-      "poster": "https://image.tmdb.org/t/p/w780/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
-      "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
-      "genre": [],
-      "inLanguage": "en",
-      "cast": [
-        "Reece Feldman",
-        "Tamara Krinsky",
-        "Anthony Carboni",
-        "Drew Afualo"
+      "origin": "AR",
+      "originName": "AR",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
       ],
-      "runtimeMinutes": 82,
-      "contentRating": "NR",
-      "voteAverage": 5.7,
-      "previewUrl": "https://www.youtube.com/watch?v=B-sp-lHZJ2U",
+      "tmdbId": "1619544",
+      "poster": "https://image.tmdb.org/t/p/w780/m7AgRea50I6AAtDuX0trrx6fxWs.jpg",
+      "description": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
+      "genre": [
+        "Comedy"
+      ],
+      "inLanguage": "es",
+      "cast": [
+        "Adrián Suar",
+        "Griselda Siciliani",
+        "Benjamín Vicuña",
+        "Violeta Urtizberea"
+      ],
+      "runtimeMinutes": 86,
+      "contentRating": "14",
+      "voteAverage": 7.3,
+      "previewUrl": "",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1619544-felicidades/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1619544-felicidades/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1619544-felicidades/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1619544-felicidades/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1870711"
+        "source_page_url": "https://www.themoviedb.org/movie/1619544"
       },
       "sourceRank": 6,
       "keywords": [
-        "Avengers: Doomsday World Premiere",
-        "Avengers: Doomsday World Premiere 2026",
-        "where to watch Avengers: Doomsday World Premiere",
-        "Reece Feldman",
-        "Tamara Krinsky"
+        "Crappy Birthday to You",
+        "Crappy Birthday to You 2026",
+        "where to watch Crappy Birthday to You",
+        "Comedy movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Adrián Suar",
+        "Griselda Siciliani"
       ],
       "longTailKeywords": [
-        "where to watch Avengers: Doomsday World Premiere 2026",
-        "Avengers: Doomsday World Premiere streaming in Brazil and United States",
-        "Avengers: Doomsday World Premiere cast synopsis trailer and where to watch",
-        "what movie to watch this week"
+        "where to watch Crappy Birthday to You 2026",
+        "Crappy Birthday to You streaming in Brazil and United States",
+        "Crappy Birthday to You cast synopsis trailer and where to watch",
+        "what Comedy to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Avengers: Doomsday World Premiere (2026) | MatchApp Ai",
-        "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans",
+        "title": "Where to watch Crappy Birthday to You (2026) | MatchApp Ai",
+        "description": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos w",
         "keywords": [
-          "Avengers: Doomsday World Premiere",
-          "Avengers: Doomsday World Premiere 2026",
-          "where to watch Avengers: Doomsday World Premiere",
-          "Reece Feldman",
-          "Tamara Krinsky",
-          "where to watch Avengers: Doomsday World Premiere 2026",
-          "Avengers: Doomsday World Premiere streaming in Brazil and United States",
-          "Avengers: Doomsday World Premiere cast synopsis trailer and where to watch",
-          "what movie to watch this week"
+          "Crappy Birthday to You",
+          "Crappy Birthday to You 2026",
+          "where to watch Crappy Birthday to You",
+          "Comedy movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Adrián Suar",
+          "Griselda Siciliani",
+          "where to watch Crappy Birthday to You 2026",
+          "Crappy Birthday to You streaming in Brazil and United States",
+          "Crappy Birthday to You cast synopsis trailer and where to watch",
+          "what Comedy to watch this week"
         ],
-        "canonicalQuery": "Avengers: Doomsday World Premiere"
+        "canonicalQuery": "Crappy Birthday to You"
       }
     },
     {
@@ -627,11 +674,11 @@
       "artist": "Olivia Rodrigo",
       "songTitle": "expectations (feat. Chappell Roan)",
       "publishedAt": "2026-10-16T00:00:10+00:00",
-      "viewCount": 32378493,
-      "viewCountCheckedAt": "2026-12-16",
+      "viewCount": 32707707,
+      "viewCountCheckedAt": "2026-12-19",
       "channel": "OliviaRodrigoVEVO",
       "channelUrl": "https://www.youtube.com/@OliviaRodrigoVEVO",
-      "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 32,378,493 verified views at the latest daily check.",
+      "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 32,707,707 verified views at the latest daily check.",
       "genre": [
         "Music video"
       ],
@@ -657,7 +704,7 @@
       ],
       "seo": {
         "title": "Olivia Rodrigo — expectations (feat. Chappell Roan) official music video | MatchApp Ai",
-        "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 32,378,493 verified views at the latest daily check.",
+        "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 32,707,707 verified views at the latest daily check.",
         "keywords": [
           "Olivia Rodrigo",
           "expectations (feat. Chappell Roan)",
@@ -673,6 +720,292 @@
       },
       "source": "verified-official-music-video",
       "sourceRank": 2
+    },
+    {
+      "title": "Tulsa King",
+      "kind": "tv",
+      "year": 2022,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Paramount Plus",
+      "platforms": [
+        "Paramount Plus",
+        "Claro tv+",
+        "Paramount+ Amazon Channel",
+        "Paramount Plus Apple TV channel",
+        "Paramount Plus Premium",
+        "Paramount Plus Essential",
+        "Paramount+ Roku Premium Channel",
+        "Paramount Plus Basic with Ads",
+        "SkyShowtime",
+        "Sky Showtime Amazon Channel"
+      ],
+      "tmdbId": "153312",
+      "poster": "https://image.tmdb.org/t/p/w780/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "genre": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Sylvester Stallone",
+        "Martin Starr",
+        "Jay Will",
+        "Vincent Piazza"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 8.32,
+      "previewUrl": "https://www.youtube.com/watch?v=aaQSScwZPbA",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/153312-tulsa-king/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Paramount Plus",
+            "Claro tv+",
+            "Paramount+ Amazon Channel",
+            "Paramount Plus Apple TV channel",
+            "Paramount Plus Premium"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [
+            "Apple TV Store",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "link": "https://www.themoviedb.org/tv/153312-tulsa-king/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Paramount Plus",
+            "Paramount+ Amazon Channel",
+            "Paramount Plus Apple TV channel",
+            "Paramount Plus Premium",
+            "Paramount Plus Basic with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/tv/153312-tulsa-king/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "SkyShowtime",
+            "Sky Showtime Amazon Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/tv/153312-tulsa-king/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Paramount Plus Premium",
+            "Paramount Plus Essential",
+            "Paramount Plus Apple TV channel",
+            "Paramount+ Amazon Channel",
+            "Paramount+ Roku Premium Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/153312"
+      },
+      "sourceRank": 7,
+      "keywords": [
+        "Tulsa King",
+        "Tulsa King 2022",
+        "where to watch Tulsa King",
+        "Crime series",
+        "Drama series",
+        "Comedy series",
+        "Paramount Plus trending series",
+        "Claro tv+ trending series",
+        "Sylvester Stallone",
+        "Martin Starr"
+      ],
+      "longTailKeywords": [
+        "where to watch Tulsa King 2022",
+        "Tulsa King streaming in Brazil and United States",
+        "Tulsa King cast synopsis trailer and where to watch",
+        "what Crime to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Tulsa King (2022) | MatchApp Ai",
+        "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing t",
+        "keywords": [
+          "Tulsa King",
+          "Tulsa King 2022",
+          "where to watch Tulsa King",
+          "Crime series",
+          "Drama series",
+          "Comedy series",
+          "Paramount Plus trending series",
+          "Claro tv+ trending series",
+          "Sylvester Stallone",
+          "Martin Starr",
+          "where to watch Tulsa King 2022",
+          "Tulsa King streaming in Brazil and United States",
+          "Tulsa King cast synopsis trailer and where to watch",
+          "what Crime to watch this week"
+        ],
+        "canonicalQuery": "Tulsa King"
+      }
+    },
+    {
+      "title": "Dexter: Resurrection",
+      "kind": "tv",
+      "year": 2025,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Paramount Plus",
+      "platforms": [
+        "Paramount Plus",
+        "Claro tv+",
+        "Paramount+ Amazon Channel",
+        "Paramount Plus Apple TV channel",
+        "Paramount Plus Premium",
+        "fuboTV",
+        "Paramount+ Roku Premium Channel",
+        "Paramount Plus Basic with Ads",
+        "SkyShowtime",
+        "Sky Showtime Amazon Channel"
+      ],
+      "tmdbId": "259909",
+      "poster": "https://image.tmdb.org/t/p/w780/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "genre": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Michael C. Hall",
+        "Uma Thurman",
+        "Jack Alcott",
+        "Dan Stevens"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 8.5,
+      "previewUrl": "https://www.youtube.com/watch?v=84o1Q6fB20k",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Paramount Plus",
+            "Claro tv+",
+            "Paramount+ Amazon Channel",
+            "Paramount Plus Apple TV channel",
+            "Paramount Plus Premium"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [
+            "Apple TV Store",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Paramount Plus",
+            "Paramount+ Amazon Channel",
+            "Paramount Plus Apple TV channel",
+            "Paramount Plus Premium",
+            "Paramount Plus Basic with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "SkyShowtime",
+            "Sky Showtime Amazon Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "fuboTV",
+            "Paramount Plus Premium",
+            "Paramount Plus Apple TV channel",
+            "Paramount+ Amazon Channel",
+            "Paramount+ Roku Premium Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/259909"
+      },
+      "sourceRank": 8,
+      "keywords": [
+        "Dexter: Resurrection",
+        "Dexter: Resurrection 2025",
+        "where to watch Dexter: Resurrection",
+        "Crime series",
+        "Drama series",
+        "Mystery series",
+        "Paramount Plus trending series",
+        "Claro tv+ trending series",
+        "Michael C. Hall",
+        "Uma Thurman"
+      ],
+      "longTailKeywords": [
+        "where to watch Dexter: Resurrection 2025",
+        "Dexter: Resurrection streaming in Brazil and United States",
+        "Dexter: Resurrection cast synopsis trailer and where to watch",
+        "what Crime to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Dexter: Resurrection (2025) | MatchApp Ai",
+        "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way dow",
+        "keywords": [
+          "Dexter: Resurrection",
+          "Dexter: Resurrection 2025",
+          "where to watch Dexter: Resurrection",
+          "Crime series",
+          "Drama series",
+          "Mystery series",
+          "Paramount Plus trending series",
+          "Claro tv+ trending series",
+          "Michael C. Hall",
+          "Uma Thurman",
+          "where to watch Dexter: Resurrection 2025",
+          "Dexter: Resurrection streaming in Brazil and United States",
+          "Dexter: Resurrection cast synopsis trailer and where to watch",
+          "what Crime to watch this week"
+        ],
+        "canonicalQuery": "Dexter: Resurrection"
+      }
     },
     {
       "title": "I Play Rocky",
@@ -742,7 +1075,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1286656"
       },
-      "sourceRank": 7,
+      "sourceRank": 9,
       "keywords": [
         "I Play Rocky",
         "I Play Rocky 2026",
@@ -778,160 +1111,6 @@
       }
     },
     {
-      "title": "Quiztopia",
-      "kind": "tv",
-      "year": 2026,
-      "origin": "JP",
-      "originName": "Japan",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "283220",
-      "poster": "https://image.tmdb.org/t/p/w780/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
-      "description": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
-      "genre": [
-        "Drama"
-      ],
-      "inLanguage": "ja",
-      "cast": [
-        "Takayuki Yamada",
-        "Kana Kurashina",
-        "Riko Ishida",
-        "Koji Seto"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "",
-      "voteAverage": 5.2,
-      "previewUrl": "",
-      "availability": {
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/283220"
-      },
-      "sourceRank": 8,
-      "keywords": [
-        "Quiztopia",
-        "Quiztopia 2026",
-        "where to watch Quiztopia",
-        "Drama series",
-        "Takayuki Yamada",
-        "Kana Kurashina"
-      ],
-      "longTailKeywords": [
-        "where to watch Quiztopia 2026",
-        "Quiztopia streaming in Brazil and United States",
-        "Quiztopia cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Quiztopia (2026) | MatchApp Ai",
-        "description": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
-        "keywords": [
-          "Quiztopia",
-          "Quiztopia 2026",
-          "where to watch Quiztopia",
-          "Drama series",
-          "Takayuki Yamada",
-          "Kana Kurashina",
-          "where to watch Quiztopia 2026",
-          "Quiztopia streaming in Brazil and United States",
-          "Quiztopia cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
-        ],
-        "canonicalQuery": "Quiztopia"
-      }
-    },
-    {
-      "title": "Ray Gunn",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "940009",
-      "poster": "https://image.tmdb.org/t/p/w780/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "genre": [
-        "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Sam Rockwell",
-        "Scarlett Johansson",
-        "Tom Waits",
-        "Bobby Cannavale"
-      ],
-      "runtimeMinutes": 120,
-      "contentRating": "PG",
-      "voteAverage": 8,
-      "previewUrl": "https://www.youtube.com/watch?v=oAmCTknTA6I",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-03"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-04"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-04"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/940009"
-      },
-      "sourceRank": 9,
-      "keywords": [
-        "Ray Gunn",
-        "Ray Gunn 2026",
-        "where to watch Ray Gunn",
-        "Animation movie",
-        "Science Fiction movie",
-        "Crime movie",
-        "Sam Rockwell",
-        "Scarlett Johansson"
-      ],
-      "longTailKeywords": [
-        "where to watch Ray Gunn 2026",
-        "Ray Gunn streaming in Brazil and United States",
-        "Ray Gunn cast synopsis trailer and where to watch",
-        "what Animation to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Ray Gunn (2026) | MatchApp Ai",
-        "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia",
-        "keywords": [
-          "Ray Gunn",
-          "Ray Gunn 2026",
-          "where to watch Ray Gunn",
-          "Animation movie",
-          "Science Fiction movie",
-          "Crime movie",
-          "Sam Rockwell",
-          "Scarlett Johansson",
-          "where to watch Ray Gunn 2026",
-          "Ray Gunn streaming in Brazil and United States",
-          "Ray Gunn cast synopsis trailer and where to watch",
-          "what Animation to watch this week"
-        ],
-        "canonicalQuery": "Ray Gunn"
-      }
-    },
-    {
       "title": "Bruno Mars — Dance With Me",
       "kind": "music-video",
       "year": 2026,
@@ -943,11 +1122,11 @@
       "artist": "Bruno Mars",
       "songTitle": "Dance With Me",
       "publishedAt": "2026-10-01T16:00:04+00:00",
-      "viewCount": 25079491,
-      "viewCountCheckedAt": "2026-12-16",
+      "viewCount": 25346761,
+      "viewCountCheckedAt": "2026-12-19",
       "channel": "Bruno Mars",
       "channelUrl": "https://www.youtube.com/@brunomars",
-      "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 25,079,491 verified views at the latest daily check.",
+      "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 25,346,761 verified views at the latest daily check.",
       "genre": [
         "Music video"
       ],
@@ -973,7 +1152,7 @@
       ],
       "seo": {
         "title": "Bruno Mars — Dance With Me official music video | MatchApp Ai",
-        "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 25,079,491 verified views at the latest daily check.",
+        "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 25,346,761 verified views at the latest daily check.",
         "keywords": [
           "Bruno Mars",
           "Dance With Me",
@@ -991,263 +1170,175 @@
       "sourceRank": 3
     },
     {
-      "title": "Unaccustomed Earth",
-      "kind": "tv",
+      "title": "Avengers: Doomsday World Premiere",
+      "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
       "platform": "",
       "platforms": [],
-      "tmdbId": "289729",
-      "poster": "https://image.tmdb.org/t/p/w780/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-      "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
-      "genre": [
-        "Drama"
-      ],
+      "tmdbId": "1870711",
+      "poster": "https://image.tmdb.org/t/p/w780/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+      "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
+      "genre": [],
       "inLanguage": "en",
       "cast": [
-        "Freida Pinto",
-        "Siddharth",
-        "Indraneil Sengupta",
-        "Parveen Kaur"
+        "Reece Feldman",
+        "Tamara Krinsky",
+        "Anthony Carboni",
+        "Drew Afualo"
       ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 5.8,
-      "previewUrl": "https://www.youtube.com/watch?v=2UUB54kGsKM",
+      "runtimeMinutes": 82,
+      "contentRating": "NR",
+      "voteAverage": 6.4,
+      "previewUrl": "https://www.youtube.com/watch?v=B-sp-lHZJ2U",
       "availability": {
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/289729"
+        "source_page_url": "https://www.themoviedb.org/movie/1870711"
       },
       "sourceRank": 10,
       "keywords": [
-        "Unaccustomed Earth",
-        "Unaccustomed Earth 2026",
-        "where to watch Unaccustomed Earth",
-        "Drama series",
-        "Freida Pinto",
-        "Siddharth"
+        "Avengers: Doomsday World Premiere",
+        "Avengers: Doomsday World Premiere 2026",
+        "where to watch Avengers: Doomsday World Premiere",
+        "Reece Feldman",
+        "Tamara Krinsky"
       ],
       "longTailKeywords": [
-        "where to watch Unaccustomed Earth 2026",
-        "Unaccustomed Earth streaming in Brazil and United States",
-        "Unaccustomed Earth cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
+        "where to watch Avengers: Doomsday World Premiere 2026",
+        "Avengers: Doomsday World Premiere streaming in Brazil and United States",
+        "Avengers: Doomsday World Premiere cast synopsis trailer and where to watch",
+        "what movie to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Unaccustomed Earth (2026) | MatchApp Ai",
-        "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
+        "title": "Where to watch Avengers: Doomsday World Premiere (2026) | MatchApp Ai",
+        "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans",
         "keywords": [
-          "Unaccustomed Earth",
-          "Unaccustomed Earth 2026",
-          "where to watch Unaccustomed Earth",
-          "Drama series",
-          "Freida Pinto",
-          "Siddharth",
-          "where to watch Unaccustomed Earth 2026",
-          "Unaccustomed Earth streaming in Brazil and United States",
-          "Unaccustomed Earth cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
+          "Avengers: Doomsday World Premiere",
+          "Avengers: Doomsday World Premiere 2026",
+          "where to watch Avengers: Doomsday World Premiere",
+          "Reece Feldman",
+          "Tamara Krinsky",
+          "where to watch Avengers: Doomsday World Premiere 2026",
+          "Avengers: Doomsday World Premiere streaming in Brazil and United States",
+          "Avengers: Doomsday World Premiere cast synopsis trailer and where to watch",
+          "what movie to watch this week"
         ],
-        "canonicalQuery": "Unaccustomed Earth"
+        "canonicalQuery": "Avengers: Doomsday World Premiere"
       }
     },
     {
-      "title": "Hide and See!",
-      "kind": "tv",
+      "title": "Chor Nikal Ke Bhaga 2",
+      "kind": "movie",
       "year": 2026,
-      "origin": "TR",
-      "originName": "Turkey",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "320759",
-      "poster": "https://image.tmdb.org/t/p/w780/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-      "description": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
+      "origin": "IN",
+      "originName": "India",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "1417487",
+      "poster": "https://image.tmdb.org/t/p/w780/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
       "genre": [
-        "Drama",
-        "Mystery",
-        "Crime"
+        "Action",
+        "Drama"
       ],
-      "inLanguage": "tr",
+      "inLanguage": "hi",
       "cast": [
-        "Şevval Sam",
-        "Okan Yalabık",
-        "Fırat Çelik",
-        "Cem Yiğit Üzümoğlu"
+        "Yami Gautam Dhar",
+        "Sunny Kaushal",
+        "Shreyaa Chaudhry",
+        "Sharad Kelkar"
       ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 6,
+      "runtimeMinutes": 112,
+      "contentRating": "R",
+      "voteAverage": 3.2,
       "previewUrl": "",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1417487-cor-nikl-ke-bhaga/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1417487-cor-nikl-ke-bhaga/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1417487-cor-nikl-ke-bhaga/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1417487-cor-nikl-ke-bhaga/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/320759"
+        "source_page_url": "https://www.themoviedb.org/movie/1417487"
       },
       "sourceRank": 11,
       "keywords": [
-        "Hide and See!",
-        "Hide and See! 2026",
-        "where to watch Hide and See!",
-        "Drama series",
-        "Mystery series",
-        "Crime series",
-        "Şevval Sam",
-        "Okan Yalabık"
+        "Chor Nikal Ke Bhaga 2",
+        "Chor Nikal Ke Bhaga 2 2026",
+        "where to watch Chor Nikal Ke Bhaga 2",
+        "Action movie",
+        "Drama movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Yami Gautam Dhar",
+        "Sunny Kaushal"
       ],
       "longTailKeywords": [
-        "where to watch Hide and See! 2026",
-        "Hide and See! streaming in Brazil and United States",
-        "Hide and See! cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
+        "where to watch Chor Nikal Ke Bhaga 2 2026",
+        "Chor Nikal Ke Bhaga 2 streaming in Brazil and United States",
+        "Chor Nikal Ke Bhaga 2 cast synopsis trailer and where to watch",
+        "what Action to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Hide and See! (2026) | MatchApp Ai",
-        "description": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
+        "title": "Where to watch Chor Nikal Ke Bhaga 2 (2026) | MatchApp Ai",
+        "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
         "keywords": [
-          "Hide and See!",
-          "Hide and See! 2026",
-          "where to watch Hide and See!",
-          "Drama series",
-          "Mystery series",
-          "Crime series",
-          "Şevval Sam",
-          "Okan Yalabık",
-          "where to watch Hide and See! 2026",
-          "Hide and See! streaming in Brazil and United States",
-          "Hide and See! cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
+          "Chor Nikal Ke Bhaga 2",
+          "Chor Nikal Ke Bhaga 2 2026",
+          "where to watch Chor Nikal Ke Bhaga 2",
+          "Action movie",
+          "Drama movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Yami Gautam Dhar",
+          "Sunny Kaushal",
+          "where to watch Chor Nikal Ke Bhaga 2 2026",
+          "Chor Nikal Ke Bhaga 2 streaming in Brazil and United States",
+          "Chor Nikal Ke Bhaga 2 cast synopsis trailer and where to watch",
+          "what Action to watch this week"
         ],
-        "canonicalQuery": "Hide and See!"
+        "canonicalQuery": "Chor Nikal Ke Bhaga 2"
       }
-    },
-    {
-      "title": "ted: the animated series",
-      "kind": "tv",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "291074",
-      "poster": "https://image.tmdb.org/t/p/w780/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
-      "description": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
-      "genre": [
-        "Animation",
-        "Comedy"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Seth MacFarlane",
-        "Mark Wahlberg",
-        "Amanda Seyfried",
-        "Jessica Barth"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 10,
-      "previewUrl": "https://www.youtube.com/watch?v=5cK2fXepkoU",
-      "availability": {
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/291074"
-      },
-      "sourceRank": 12,
-      "keywords": [
-        "ted: the animated series",
-        "ted: the animated series 2026",
-        "where to watch ted: the animated series",
-        "Animation series",
-        "Comedy series",
-        "Seth MacFarlane",
-        "Mark Wahlberg"
-      ],
-      "longTailKeywords": [
-        "where to watch ted: the animated series 2026",
-        "ted: the animated series streaming in Brazil and United States",
-        "ted: the animated series cast synopsis trailer and where to watch",
-        "what Animation to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch ted: the animated series (2026) | MatchApp Ai",
-        "description": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
-        "keywords": [
-          "ted: the animated series",
-          "ted: the animated series 2026",
-          "where to watch ted: the animated series",
-          "Animation series",
-          "Comedy series",
-          "Seth MacFarlane",
-          "Mark Wahlberg",
-          "where to watch ted: the animated series 2026",
-          "ted: the animated series streaming in Brazil and United States",
-          "ted: the animated series cast synopsis trailer and where to watch",
-          "what Animation to watch this week"
-        ],
-        "canonicalQuery": "ted: the animated series"
-      }
-    },
-    {
-      "title": "Taylor Swift — Patient Zero",
-      "kind": "music-video",
-      "year": 2026,
-      "origin": "",
-      "platform": "YouTube",
-      "tmdbId": null,
-      "poster": "/assets/music-videos/mw3kSNIxjqo.jpg",
-      "url": "https://www.youtube.com/watch?v=mw3kSNIxjqo",
-      "artist": "Taylor Swift",
-      "songTitle": "Patient Zero",
-      "publishedAt": "2026-09-29T22:00:19+00:00",
-      "viewCount": 35868079,
-      "viewCountCheckedAt": "2026-12-16",
-      "channel": "Taylor Swift",
-      "channelUrl": "https://www.youtube.com/@TaylorSwift",
-      "description": "Official Taylor Swift music video for “Patient Zero”, released on YouTube 2026-09-29 with 35,868,079 verified views at the latest daily check.",
-      "genre": [
-        "Music video"
-      ],
-      "inLanguage": "en",
-      "keywords": [
-        "Taylor Swift",
-        "Patient Zero",
-        "official music video",
-        "latest official music videos",
-        "YouTube music video",
-        "2026 music releases",
-        "Taylor Swift new music video",
-        "The Life of a Showgirl: The Encore",
-        "Taylor Swift Patient Zero official music video",
-        "Taylor Swift music videos",
-        "2026 music video releases"
-      ],
-      "longTailKeywords": [
-        "Taylor Swift Patient Zero official music video YouTube",
-        "where to watch Taylor Swift Patient Zero music video",
-        "new Taylor Swift music video 2026",
-        "Taylor Swift Patient Zero release date",
-        "Taylor Swift Patient Zero YouTube views"
-      ],
-      "seo": {
-        "title": "Taylor Swift — Patient Zero official music video | MatchApp Ai",
-        "description": "Official Taylor Swift music video for “Patient Zero”, released on YouTube 2026-09-29 with 35,868,079 verified views at the latest daily check.",
-        "keywords": [
-          "Taylor Swift",
-          "Patient Zero",
-          "official music video",
-          "YouTube music video",
-          "2026 music releases",
-          "The Life of a Showgirl: The Encore",
-          "Taylor Swift Patient Zero official music video",
-          "Taylor Swift music videos",
-          "2026 music video releases",
-          "latest official music videos"
-        ],
-        "canonicalQuery": "Taylor Swift Patient Zero official music video"
-      },
-      "source": "verified-official-music-video",
-      "sourceRank": 4
     },
     {
       "title": "Paper Tiger",
@@ -1274,7 +1365,7 @@
       ],
       "runtimeMinutes": 115,
       "contentRating": "R",
-      "voteAverage": 7.07,
+      "voteAverage": 7,
       "previewUrl": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
       "availability": {
         "BR": {
@@ -1318,7 +1409,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1381273"
       },
-      "sourceRank": 13,
+      "sourceRank": 12,
       "keywords": [
         "Paper Tiger",
         "Paper Tiger 2026",
@@ -1356,6 +1447,67 @@
       }
     },
     {
+      "title": "Taylor Swift — Patient Zero",
+      "kind": "music-video",
+      "year": 2026,
+      "origin": "",
+      "platform": "YouTube",
+      "tmdbId": null,
+      "poster": "/assets/music-videos/mw3kSNIxjqo.jpg",
+      "url": "https://www.youtube.com/watch?v=mw3kSNIxjqo",
+      "artist": "Taylor Swift",
+      "songTitle": "Patient Zero",
+      "publishedAt": "2026-09-29T22:00:19+00:00",
+      "viewCount": 36341906,
+      "viewCountCheckedAt": "2026-12-19",
+      "channel": "Taylor Swift",
+      "channelUrl": "https://www.youtube.com/@TaylorSwift",
+      "description": "Official Taylor Swift music video for “Patient Zero”, released on YouTube 2026-09-29 with 36,341,906 verified views at the latest daily check.",
+      "genre": [
+        "Music video"
+      ],
+      "inLanguage": "en",
+      "keywords": [
+        "Taylor Swift",
+        "Patient Zero",
+        "official music video",
+        "latest official music videos",
+        "YouTube music video",
+        "2026 music releases",
+        "Taylor Swift new music video",
+        "The Life of a Showgirl: The Encore",
+        "Taylor Swift Patient Zero official music video",
+        "Taylor Swift music videos",
+        "2026 music video releases"
+      ],
+      "longTailKeywords": [
+        "Taylor Swift Patient Zero official music video YouTube",
+        "where to watch Taylor Swift Patient Zero music video",
+        "new Taylor Swift music video 2026",
+        "Taylor Swift Patient Zero release date",
+        "Taylor Swift Patient Zero YouTube views"
+      ],
+      "seo": {
+        "title": "Taylor Swift — Patient Zero official music video | MatchApp Ai",
+        "description": "Official Taylor Swift music video for “Patient Zero”, released on YouTube 2026-09-29 with 36,341,906 verified views at the latest daily check.",
+        "keywords": [
+          "Taylor Swift",
+          "Patient Zero",
+          "official music video",
+          "YouTube music video",
+          "2026 music releases",
+          "The Life of a Showgirl: The Encore",
+          "Taylor Swift Patient Zero official music video",
+          "Taylor Swift music videos",
+          "2026 music video releases",
+          "latest official music videos"
+        ],
+        "canonicalQuery": "Taylor Swift Patient Zero official music video"
+      },
+      "source": "verified-official-music-video",
+      "sourceRank": 4
+    },
+    {
       "title": "Proxies",
       "kind": "movie",
       "year": 2026,
@@ -1383,7 +1535,7 @@
       ],
       "runtimeMinutes": 126,
       "contentRating": "R",
-      "voteAverage": 7.93,
+      "voteAverage": 7.94,
       "previewUrl": "https://www.youtube.com/watch?v=drVqSxPSa6w",
       "availability": {
         "BR": {
@@ -1429,7 +1581,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1623160"
       },
-      "sourceRank": 14,
+      "sourceRank": 13,
       "keywords": [
         "Proxies",
         "Proxies 2026",
@@ -1471,135 +1623,339 @@
       }
     },
     {
-      "title": "Eshref Tek",
-      "kind": "tv",
+      "title": "The Odyssey",
+      "kind": "movie",
       "year": 2026,
-      "origin": "TR",
-      "originName": "Turkey",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "337372",
-      "poster": "https://image.tmdb.org/t/p/w780/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "description": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+      "origin": "GB",
+      "originName": "United Kingdom",
+      "platform": "Claro tv+",
+      "platforms": [
+        "Claro tv+"
+      ],
+      "tmdbId": "1368337",
+      "poster": "https://image.tmdb.org/t/p/w780/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "genre": [
-        "Drama"
-      ],
-      "inLanguage": "tr",
-      "cast": [
-        "Çağatay Ulusoy",
-        "Aybüke Pusat",
-        "Görkem Sevindik",
-        "Kübra Balcan"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 8.7,
-      "previewUrl": "https://www.youtube.com/watch?v=McbQb0OTFLI",
-      "availability": {
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/337372"
-      },
-      "sourceRank": 15,
-      "keywords": [
-        "Eshref Tek",
-        "Eshref Tek 2026",
-        "where to watch Eshref Tek",
-        "Drama series",
-        "Çağatay Ulusoy",
-        "Aybüke Pusat"
-      ],
-      "longTailKeywords": [
-        "where to watch Eshref Tek 2026",
-        "Eshref Tek streaming in Brazil and United States",
-        "Eshref Tek cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Eshref Tek (2026) | MatchApp Ai",
-        "description": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory o",
-        "keywords": [
-          "Eshref Tek",
-          "Eshref Tek 2026",
-          "where to watch Eshref Tek",
-          "Drama series",
-          "Çağatay Ulusoy",
-          "Aybüke Pusat",
-          "where to watch Eshref Tek 2026",
-          "Eshref Tek streaming in Brazil and United States",
-          "Eshref Tek cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
-        ],
-        "canonicalQuery": "Eshref Tek"
-      }
-    },
-    {
-      "title": "Frisco King",
-      "kind": "tv",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "296244",
-      "poster": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "genre": [
-        "Crime",
-        "Drama",
-        "Comedy"
+        "Adventure",
+        "Action",
+        "Fantasy"
       ],
       "inLanguage": "en",
       "cast": [
-        "Samuel L. Jackson",
-        "Asa Germann",
-        "Kai Caster",
-        "Lilah Pate"
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway",
+        "Robert Pattinson"
+      ],
+      "runtimeMinutes": 173,
+      "contentRating": "R",
+      "voteAverage": 8.04,
+      "previewUrl": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
+      "availability": {
+        "BR": {
+          "buy": [
+            "Apple TV Store",
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Claro tv+"
+          ],
+          "cinema_release_date": "2026-07-16"
+        },
+        "GB": {
+          "buy": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=GB",
+          "rent": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-07-17"
+        },
+        "PT": {
+          "buy": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=PT",
+          "rent": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-07-16"
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=US",
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-07-17"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1368337"
+      },
+      "sourceRank": 14,
+      "keywords": [
+        "The Odyssey",
+        "The Odyssey 2026",
+        "where to watch The Odyssey",
+        "Adventure movie",
+        "Action movie",
+        "Fantasy movie",
+        "Claro tv+ trending movie",
+        "Matt Damon",
+        "Tom Holland"
+      ],
+      "longTailKeywords": [
+        "where to watch The Odyssey 2026",
+        "The Odyssey streaming in Brazil and United States",
+        "The Odyssey cast synopsis trailer and where to watch",
+        "what Adventure to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Odyssey (2026) | MatchApp Ai",
+        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront ",
+        "keywords": [
+          "The Odyssey",
+          "The Odyssey 2026",
+          "where to watch The Odyssey",
+          "Adventure movie",
+          "Action movie",
+          "Fantasy movie",
+          "Claro tv+ trending movie",
+          "Matt Damon",
+          "Tom Holland",
+          "where to watch The Odyssey 2026",
+          "The Odyssey streaming in Brazil and United States",
+          "The Odyssey cast synopsis trailer and where to watch",
+          "what Adventure to watch this week"
+        ],
+        "canonicalQuery": "The Odyssey"
+      }
+    },
+    {
+      "title": "Ramayana: Rise of a Legend",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "IN",
+      "originName": "India",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "656908",
+      "poster": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "genre": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "inLanguage": "hi",
+      "cast": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Ravi Dubey"
+      ],
+      "runtimeMinutes": 195,
+      "contentRating": "PG-13",
+      "voteAverage": 7.4,
+      "previewUrl": "https://www.youtube.com/watch?v=AYkPRN874m8",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-19"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-13"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-05"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-05"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/656908"
+      },
+      "sourceRank": 15,
+      "keywords": [
+        "Ramayana: Rise of a Legend",
+        "Ramayana: Rise of a Legend 2026",
+        "where to watch Ramayana: Rise of a Legend",
+        "Action movie",
+        "Adventure movie",
+        "Fantasy movie",
+        "Ranbir Kapoor",
+        "Yash"
+      ],
+      "longTailKeywords": [
+        "where to watch Ramayana: Rise of a Legend 2026",
+        "Ramayana: Rise of a Legend streaming in Brazil and United States",
+        "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
+        "what Action to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Ramayana: Rise of a Legend (2026) | MatchApp Ai",
+        "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty a",
+        "keywords": [
+          "Ramayana: Rise of a Legend",
+          "Ramayana: Rise of a Legend 2026",
+          "where to watch Ramayana: Rise of a Legend",
+          "Action movie",
+          "Adventure movie",
+          "Fantasy movie",
+          "Ranbir Kapoor",
+          "Yash",
+          "where to watch Ramayana: Rise of a Legend 2026",
+          "Ramayana: Rise of a Legend streaming in Brazil and United States",
+          "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
+          "what Action to watch this week"
+        ],
+        "canonicalQuery": "Ramayana: Rise of a Legend"
+      }
+    },
+    {
+      "title": "Tantara",
+      "kind": "tv",
+      "year": 2026,
+      "origin": "KR",
+      "originName": "South Korea",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "256726",
+      "poster": "https://image.tmdb.org/t/p/w780/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "genre": [
+        "Drama"
+      ],
+      "inLanguage": "ko",
+      "cast": [
+        "Song Hye-kyo",
+        "Gong Yoo",
+        "Kim Seol-hyun",
+        "Cha Seung-won"
       ],
       "runtimeMinutes": null,
       "contentRating": "TV-MA",
-      "voteAverage": 10,
-      "previewUrl": "https://www.youtube.com/watch?v=s3EPaBCzwXM",
+      "voteAverage": 7.8,
+      "previewUrl": "https://www.youtube.com/watch?v=jotnnMcKTBU",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/296244"
+        "source_page_url": "https://www.themoviedb.org/tv/256726"
       },
       "sourceRank": 16,
       "keywords": [
-        "Frisco King",
-        "Frisco King 2026",
-        "where to watch Frisco King",
-        "Crime series",
+        "Tantara",
+        "Tantara 2026",
+        "where to watch Tantara",
         "Drama series",
-        "Comedy series",
-        "Samuel L. Jackson",
-        "Asa Germann"
+        "Netflix trending series",
+        "Netflix Standard with Ads trending series",
+        "Song Hye-kyo",
+        "Gong Yoo"
       ],
       "longTailKeywords": [
-        "where to watch Frisco King 2026",
-        "Frisco King streaming in Brazil and United States",
-        "Frisco King cast synopsis trailer and where to watch",
-        "what Crime to watch this week"
+        "where to watch Tantara 2026",
+        "Tantara streaming in Brazil and United States",
+        "Tantara cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Frisco King (2026) | MatchApp Ai",
-        "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious pro",
+        "title": "Where to watch Tantara (2026) | MatchApp Ai",
+        "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
         "keywords": [
-          "Frisco King",
-          "Frisco King 2026",
-          "where to watch Frisco King",
-          "Crime series",
+          "Tantara",
+          "Tantara 2026",
+          "where to watch Tantara",
           "Drama series",
-          "Comedy series",
-          "Samuel L. Jackson",
-          "Asa Germann",
-          "where to watch Frisco King 2026",
-          "Frisco King streaming in Brazil and United States",
-          "Frisco King cast synopsis trailer and where to watch",
-          "what Crime to watch this week"
+          "Netflix trending series",
+          "Netflix Standard with Ads trending series",
+          "Song Hye-kyo",
+          "Gong Yoo",
+          "where to watch Tantara 2026",
+          "Tantara streaming in Brazil and United States",
+          "Tantara cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
         ],
-        "canonicalQuery": "Frisco King"
+        "canonicalQuery": "Tantara"
       }
     }
   ]
