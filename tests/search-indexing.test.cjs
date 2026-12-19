@@ -32,7 +32,7 @@ test('sitemaps list real public documents on matchapp.tv and never ads.txt',()=>
   assert.doesNotMatch(doc,/matchapp\.cc/);
   assert.doesNotMatch(doc,/ads\.txt/);
  }
- for(const page of ['about.html','cookies.html','copyright.html','privacy.html','terms.html']){
+ for(const page of ['about.html','cookies.html','copyright.html','privacy.html','terms.html','links/']){
   assert.match(sm,new RegExp('/'+page.replace('.','\\.')+'</loc>'));
  }
  assert.match(read('robots.txt'),/Disallow:\s*\/oauth\//);
@@ -45,6 +45,20 @@ test('sitemaps list real public documents on matchapp.tv and never ads.txt',()=>
  assert.equal((index.match(/<sitemap>/g)||[]).length,1,'canonical sitemap index must not duplicate URL inventory');
  assert.doesNotMatch(robots,/Disallow:\s*\/register\.html/);
  assert.doesNotMatch(robots,/Disallow:\s*\/profile\//);
+});
+test('each registered tools sitemap entry declares its public canonical',()=>{
+ const {JSDOM}=require('jsdom');
+ const xml=new JSDOM(read('sitemap-tools.xml'),{contentType:'text/xml'});
+ for(const loc of xml.window.document.querySelectorAll('loc')){
+  const url=new URL(loc.textContent);
+  const pathname=url.pathname.slice(1);
+  const file=pathname.endsWith('/')?pathname+'index.html':pathname;
+  const page=new JSDOM(read(file));
+  const canonicals=[...page.window.document.querySelectorAll('link[rel~="canonical"]')];
+  assert.deepEqual(canonicals.map(link=>link.getAttribute('href')),[url.href],file);
+  page.window.close();
+ }
+ xml.window.close();
 });
 test('directory stubs stop /pricing/ and /profile/ from 404ing',()=>{
  const pricing=read('pricing/index.html'),profile=read('profile/index.html');
