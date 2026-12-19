@@ -523,6 +523,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://matchapp.tv/links/</loc>
+        <lastmod>2026-12-19T09:40:30+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
         <loc>https://matchapp.tv/pt-br/noite-de-filme/</loc>
         <lastmod>2026-11-04T22:19:38+00:00</lastmod>
         <changefreq>monthly</changefreq>
