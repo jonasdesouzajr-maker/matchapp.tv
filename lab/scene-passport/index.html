@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scene-to-Stream Passport — demo offline · MatchApp Ai</title>
+<style>
+  :root{--bg:#0d0f1a;--card:#171a2e;--ink:#f2f0ff;--muted:#a7a3c7;--acc:#ffb347;--acc2:#7c5cff;--ok:#3ddc97}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#2a2160,var(--bg));color:var(--ink)}
+  main{max-width:860px;margin:0 auto;padding:28px 18px 60px}
+  h1{font-size:clamp(26px,5vw,40px);margin:.2em 0} .sub{color:var(--muted);line-height:1.5}
+  .panel{background:var(--card);border:1px solid #2b2f52;border-radius:16px;padding:18px;margin-top:18px}
+  textarea{width:100%;min-height:84px;border-radius:12px;border:1px solid #343963;background:#10132a;color:var(--ink);padding:12px;font-size:16px}
+  select,button{font-size:15px;border-radius:10px;padding:10px 14px;border:1px solid #343963;background:#10132a;color:var(--ink)}
+  button.primary{background:linear-gradient(90deg,var(--acc2),#b04dff);border:0;font-weight:700;cursor:pointer}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+  .chip{cursor:pointer;border:1px dashed #4a4f85;background:transparent;color:var(--muted)}
+  .chip:hover{color:var(--ink)}
+  .cand{border:1px solid #2b2f52;border-radius:14px;padding:14px;margin-top:12px;background:#12152a}
+  .cand h3{margin:0 0 4px} .meta{color:var(--muted);font-size:14px}
+  .bar{height:10px;background:#23264a;border-radius:99px;overflow:hidden;margin:10px 0 6px}
+  .fill{height:100%;background:linear-gradient(90deg,var(--acc),var(--ok))}
+  .band{font-weight:700;color:var(--acc)} .expl{line-height:1.5;color:#e6e3ff}
+  .passport{border:2px solid var(--acc);border-radius:16px;padding:16px;margin-top:16px;background:linear-gradient(160deg,#1c1f3d,#12152a)}
+  pre{white-space:pre-wrap;word-break:break-word;background:#0a0c1c;border-radius:12px;padding:12px;font-size:12.5px;color:#cfd2ff;max-height:320px;overflow:auto}
+  .note{color:var(--muted);font-size:13.5px;line-height:1.55} label.consent{display:flex;gap:8px;align-items:flex-start;color:var(--muted);font-size:14px;line-height:1.45}
+  .saved{color:var(--ok);font-weight:600}
+</style>
+<meta property="og:image" content="https://matchapp.tv/share-preview-2026.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="description" content="Descreva uma cena e receba candidatos com confiança explicada no Scene-to-Stream Passport."><link rel="canonical" href="https://matchapp.tv/lab/scene-passport/"></head>
+<body>
+<main>
+  <p class="meta">🎬 MatchApp Ai · protótipo offline (MVP B)</p>
+  <h1>Scene-to-Stream Passport</h1>
+  <p class="sub">Viu uma cena num Reel e não sabe de que filme/série é? Descreva o que lembra —
+  lugar, objetos, clima — e receba candidatos com <b>confiança explicada</b>, onde assistir no seu
+  país e um cartão para <b>salvar/compartilhar</b>. Nesta demo o catálogo tem 10 títulos e nada sai do seu navegador.</p>
+
+  <section class="panel">
+    <label for="q"><b>Descreva a cena</b></label>
+    <textarea id="q" placeholder="Ex.: mansão moderna, chuva à noite, gente de máscara…"></textarea>
+    <div class="row">
+      <button class="chip" data-ex="mansão moderna, chuva à noite, máscaras">exemplo 1</button>
+      <button class="chip" data-ex="luzes de natal piscando, bicicleta e um laboratório secreto">exemplo 2</button>
+      <button class="chip" data-ex="uma menina, um fauno e um labirinto em tempos de guerra">exemplo 3</button>
+    </div>
+    <div class="row">
+      <label>País <select id="country"><option>BR</option><option>PT</option><option>US</option><option>DE</option></select></label>
+      <button class="primary" id="go">Identificar cena</button>
+    </div>
+    <p class="note">📷 <b>Foto (produção):</b> com seu consentimento explícito, a imagem é usada só para extrair
+    pistas visuais e é <b>apagada logo após a inferência</b> — nunca vira treino nem fica salva. Nesta demo offline, só texto.</p>
+    <label class="consent"><input type="checkbox" id="consent"> Entendi: em produção, foto só com consentimento e exclusão após a inferência.</label>
+  </section>
+
+  <section id="results" aria-live="polite"></section>
+  <section id="passport"></section>
+
+  <p class="note">Identificação por pistas pode errar — confirme antes de assinar qualquer serviço.
+  “Onde assistir” em produção vem do TMDB com fonte e horário da checagem (<i>checked_at</i>);
+  nesta demo offline ele é exibido como <b>não confirmado</b>, nunca inventado.</p>
+</main>
+<script>
+const TITLES = [{"title": "Parasita", "year": 2019, "type": "Filme", "minutes": 132, "moods": ["ambicioso", "social", "tenso"], "energy": 4, "pace": 3, "darkness": 5, "comfort": 2, "groupFit": 4, "spoilerSafeSynopsis": "Uma família pobre planeja infiltrar-se na casa de um rico.", "contentNotes": ["Temas de classe", "Violência"], "sceneClues": ["Mansão moderna", "Chuva noturna", "Máscaras"], "dna": {"heart": 80, "thrill": 85, "wonder": 30, "humor": 60, "mind": 90}}, {"title": "Stranger Things", "year": 2016, "type": "Série", "minutes": 51, "moods": ["nostálgico", "misterioso", "aventura"], "energy": 5, "pace": 4, "darkness": 4, "comfort": 3, "groupFit": 5, "spoilerSafeSynopsis": "Crianças enfrentam forças sobrenaturais em uma cidade pequena.", "contentNotes": ["Suspense", "Referências anos 80"], "sceneClues": ["Luzes de natal", "Bicicleta", "Laboratório"], "dna": {"heart": 70, "thrill": 80, "wonder": 75, "humor": 55, "mind": 65}}, {"title": "O Poderoso Chefão", "year": 1972, "type": "Filme", "minutes": 175, "moods": ["poder", "família", "trágico"], "energy": 3, "pace": 2, "darkness": 5, "comfort": 2, "groupFit": 4, "spoilerSafeSynopsis": "Um filho se envolve no mundo do crime organizado.", "contentNotes": ["Violência", "Língua"], "sceneClues": ["Sala de conferências", "Fumaça de cigarro", "Corte de bolo"], "dna": {"heart": 75, "thrill": 70, "wonder": 20, "humor": 15, "mind": 85}}, {"title": "O Labirinto do Fauno", "year": 2006, "type": "Filme", "minutes": 118, "moods": ["fantasia", "guerra", "misterioso"], "energy": 3, "pace": 2, "darkness": 4, "comfort": 3, "groupFit": 4, "spoilerSafeSynopsis": "Menina encontra um fauno em um mundo de guerra.", "contentNotes": ["Violência gráfica", "Temas sombrios"], "sceneClues": ["Labirinto", "Fauno", "Livro antigo"], "dna": {"heart": 70, "thrill": 50, "wonder": 85, "humor": 20, "mind": 60}}, {"title": "Amélie", "year": 2001, "type": "Filme", "minutes": 122, "moods": ["encantador", "quieto", "esperançoso"], "energy": 2, "pace": 2, "darkness": 2, "comfort": 5, "groupFit": 4, "spoilerSafeSynopsis": "Mulher melhora a vida das pessoas ao seu redor.", "contentNotes": ["Temas leves", "Paris"], "sceneClues": ["Pássaro de papel", "Sacola de feijão", "Quartos coloridos"], "dna": {"heart": 85, "thrill": 15, "wonder": 90, "humor": 70, "mind": 55}}, {"title": "O Grande Lebowski", "year": 1998, "type": "Filme", "minutes": 117, "moods": ["descontraído", "absurdo", "misterioso"], "energy": 3, "pace": 3, "darkness": 3, "comfort": 4, "groupFit": 5, "spoilerSafeSynopsis": "Um homem é confundido com outro e envolto em um sequestro.", "contentNotes": ["Linguagem", "Violência leve"], "sceneClues": ["Tapete persa", "Copo russo", "Bigode falso"], "dna": {"heart": 70, "thrill": 40, "wonder": 25, "humor": 85, "mind": 70}}, {"title": "Black Mirror", "year": 2011, "type": "Série", "minutes": 60, "moods": ["futurista", "ansioso", "cético"], "energy": 4, "pace": 5, "darkness": 5, "comfort": 1, "groupFit": 3, "spoilerSafeSynopsis": "Tecnologia afeta relações humanas de forma inesperada.", "contentNotes": ["Tecnologia", "Ficção científica"], "sceneClues": ["Telas escuras", "Dispositivos futuristas", "Ambientes isolados"], "dna": {"heart": 30, "thrill": 80, "wonder": 40, "humor": 20, "mind": 95}}, {"title": "O Senhor dos Anéis: A Sociedade do Anel", "year": 2001, "type": "Filme", "minutes": 178, "moods": ["épico", "aventura", "místico"], "energy": 4, "pace": 3, "darkness": 3, "comfort": 4, "groupFit": 5, "spoilerSafeSynopsis": "Um hobbit parte destruir um anel poderoso.", "contentNotes": ["Violência de batalha", "Ficção"], "sceneClues": ["Montanhas", "Anel", "Fogo"], "dna": {"heart": 80, "thrill": 75, "wonder": 90, "humor": 30, "mind": 70}}, {"title": "O Interstelar", "year": 2014, "type": "Filme", "minutes": 169, "moods": ["cósmico", "emocionante", "sombrio"], "energy": 3, "pace": 3, "darkness": 4, "comfort": 3, "groupFit": 4, "spoilerSafeSynopsis": "Astronautas buscam novo lar para a humanidade.", "contentNotes": ["Viagem espacial", "Tempo"], "sceneClues": ["Nave espacial", "Planeta alienígena", "Telescópio"], "dna": {"heart": 80, "thrill": 70, "wonder": 95, "humor": 10, "mind": 85}}, {"title": "O Diário de Bridget Jones", "year": 2001, "type": "Filme", "minutes": 97, "moods": ["romântico", "comédia", "humilde"], "energy": 2, "pace": 2, "darkness": 1, "comfort": 5, "groupFit": 5, "spoilerSafeSynopsis": "Mulher navega por relacionamentos e carreira na casa dos 30.", "contentNotes": ["Comédia romântica", "Beber"], "sceneClues": ["Diário", "Cigarro", "Comida britânica"], "dna": {"heart": 80, "thrill": 10, "wonder": 20, "humor": 85, "mind": 50}}];
+const SYNONYMS = {"mansion": "mansao", "chuva": "chuva", "rain": "chuva", "noite": "noturna", "noturno": "noturna", "night": "noturna", "mascara": "mascaras", "mask": "mascaras", "masks": "mascaras", "luz": "luzes", "lights": "luzes", "pisca": "luzes", "bike": "bicicleta", "bicycle": "bicicleta", "lab": "laboratorio", "laboratory": "laboratorio", "fumaca": "fumaca", "smoke": "fumaca", "cigarro": "cigarro", "cigarette": "cigarro", "bolo": "bolo", "cake": "bolo", "labirinto": "labirinto", "maze": "labirinto", "fauno": "fauno", "faun": "fauno", "livro": "livro", "book": "livro", "passaro": "passaro", "bird": "passaro", "feijao": "feijao", "beans": "feijao", "colorido": "coloridos", "coloridos": "coloridos", "colorful": "coloridos", "tapete": "tapete", "rug": "tapete", "carpet": "tapete", "bigode": "bigode", "mustache": "bigode", "tela": "telas", "telas": "telas", "screen": "telas", "screens": "telas", "dispositivo": "dispositivos", "device": "dispositivos", "montanha": "montanhas", "mountain": "montanhas", "mountains": "montanhas", "anel": "anel", "ring": "anel", "fogo": "fogo", "fire": "fogo", "nave": "nave", "spaceship": "nave", "planeta": "planeta", "planet": "planeta", "telescopio": "telescopio", "telescope": "telescopio", "diario": "diario", "diary": "diario", "journal": "diario", "natal": "natal", "christmas": "natal", "espacial": "espacial", "space": "espacial", "alienigena": "alienigena", "alien": "alienigena", "moderna": "moderna", "modern": "moderna", "crianca": "criancas", "criancas": "criancas", "kids": "criancas", "children": "criancas", "familia": "familia", "family": "familia", "pobre": "pobre", "rico": "rico", "rich": "rico", "poor": "pobre", "guerra": "guerra", "war": "guerra", "menina": "menina", "girl": "menina", "mulher": "mulher", "woman": "mulher", "paris": "paris", "tecnologia": "tecnologia", "technology": "tecnologia", "futurista": "futuristas", "futuristas": "futuristas", "hobbit": "hobbit", "astronauta": "astronautas", "astronautas": "astronautas", "astronauts": "astronautas", "crime": "crime", "mafia": "crime", "poder": "poder", "sobrenatural": "sobrenaturais", "sobrenaturais": "sobrenaturais", "supernatural": "sobrenaturais"};
+const STOP = new Set("a o as os um uma de do da dos das em no na nos nas e ou com sem por para que se ao é foi tem cena filme serie reel video foto imagem lembro acho parece onde quando muito mais ele ela seu sua isso esse essa the of in on at and or with scene movie film show where was were is".split(" "));
+const WEIGHTS = {sceneClues:3, title:2, moods:1.2, contentNotes:1, spoilerSafeSynopsis:0.8};
+const norm = s => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"");
+const stem = t => (t.length>4 && t.endsWith("s")) ? t.slice(0,-1) : t;
+function tokenize(text){
+  return (norm(text).match(/[a-z0-9]+/g)||[])
+    .filter(t=>t.length>=3 && !STOP.has(t))
+    .map(t=>stem(SYNONYMS[t]||t));
+}
+function fieldTokens(t){
+  const flat = arr => (arr||[]).flatMap(x=>tokenize(x));
+  return {sceneClues:flat(t.sceneClues), title:tokenize(t.title), moods:flat(t.moods),
+          contentNotes:flat(t.contentNotes), spoilerSafeSynopsis:tokenize(t.spoilerSafeSynopsis||"")};
+}
+const FIELDS = TITLES.map(fieldTokens);
+const DF = {};
+FIELDS.forEach(f=>{ new Set(Object.values(f).flat()).forEach(t=>DF[t]=(DF[t]||0)+1); });
+const idf = t => Math.log(1 + TITLES.length/(1+(DF[t]||0))) + 0.5;
+const band = c => c>=0.75 ? "alta" : c>=0.45 ? "média" : "baixa";
+
+function match(description, top=3){
+  const q = new Set(tokenize(description));
+  if(!q.size) return [];
+  const scored = TITLES.map((t,i)=>{
+    let score=0; const terms=new Set(), clues=[];
+    for(const [field,w] of Object.entries(WEIGHTS))
+      for(const tok of new Set(FIELDS[i][field]))
+        if(q.has(tok)){ score += w*idf(tok); terms.add(tok); }
+    for(const clue of t.sceneClues||[]){
+      const ct = new Set(tokenize(clue));
+      if(ct.size && [...ct].every(x=>q.has(x))){ score+=2; clues.push(clue); }
+      else if([...ct].some(x=>q.has(x))) clues.push(clue);
+    }
+    return {t, score, terms:[...terms].sort(), clues};
+  }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score || a.t.title.localeCompare(b.t.title));
+  if(!scored.length) return [];
+  const topScore=scored[0].score, second=scored[1]?.score||0;
+  return scored.slice(0,top).map((x,i)=>{
+    const strength=1-Math.exp(-x.score/18);
+    const margin=i===0 && topScore>0 ? (topScore-second)/topScore : 0;
+    const confidence=Math.round(Math.min(0.97, strength*(0.75+0.25*margin)*(i>0?x.score/topScore:1))*1000)/1000;
+    const expl = (x.clues.length?`Pistas da sua descrição batem com: ${x.clues.map(c=>"“"+c+"”").join("; ")}. `
+      :`Termos em comum: ${x.terms.join(", ")}. `)
+      + (confidence<0.45?"Confiança baixa — adicione mais detalhes da cena (lugar, objetos, época, clima)."
+        :confidence<0.75?"Confiança média — confira os outros candidatos."
+        :"Confiança alta para este catálogo de demonstração.");
+    return {rank:i+1,title:x.t.title,year:x.t.year,type:x.t.type,minutes:x.t.minutes,
+            confidence,confidence_band:band(confidence),matched_clues:x.clues,explanation_pt_br:expl};
+  });
+}
+
+function passportCard(c, country){
+  return {schema_version:"passport/1.0-prototype", generated_at:new Date().toISOString(),
+    input:{source:"texto",consent_required_for_image:true,image_deleted_after_inference:true},
+    candidate:{title:c.title,year:c.year,type:c.type,minutes:c.minutes,confidence:c.confidence,
+               confidence_band:c.confidence_band,matched_clues:c.matched_clues,explanation_pt_br:c.explanation_pt_br},
+    streaming:{country,status:"unknown_offline_demo",providers:[],source:"TMDB watch/providers (produção)",
+               checked_at:null,note_pt_br:"Demo offline: onde assistir só é exibido em produção, com fonte e horário da checagem."},
+    actions:["salvar_na_lista","compartilhar_passport","nao_e_esse_ver_outros"],
+    disclaimer_pt_br:"Identificação por pistas pode errar; confirme antes de assinar qualquer serviço."};
+}
+
+const $ = id => document.getElementById(id);
+document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{$("q").value=b.dataset.ex; run();});
+$("go").onclick = run;
+$("q").addEventListener("keydown", e=>{ if(e.key==="Enter" && (e.metaKey||e.ctrlKey)) run(); });
+
+function run(){
+  const cands = match($("q").value);
+  const country = $("country").value;
+  if(!cands.length){
+    $("results").innerHTML = `<div class="panel">Nenhum candidato neste catálogo demo. Tente objetos/lugar/clima da cena — ex.: “tapete persa e bigode falso”.</div>`;
+    $("passport").innerHTML = ""; return;
+  }
+  $("results").innerHTML = `<h2>Candidatos</h2>` + cands.map(c=>`
+    <article class="cand">
+      <h3>${c.rank}. ${c.title} <span class="meta">(${c.year} · ${c.type} · ${c.minutes} min)</span></h3>
+      <div class="bar"><div class="fill" style="width:${Math.round(c.confidence*100)}%"></div></div>
+      <div>Confiança <span class="band">${c.confidence_band}</span> · ${Math.round(c.confidence*100)}%</div>
+      <p class="expl">${c.explanation_pt_br}</p>
+    </article>`).join("");
+  const card = passportCard(cands[0], country);
+  $("passport").innerHTML = `
+    <div class="passport">
+      <h2 style="margin-top:0">🛂 Passport — ${card.candidate.title} (${card.candidate.year})</h2>
+      <p class="expl">${card.candidate.explanation_pt_br}</p>
+      <p>📺 Onde assistir em <b>${country}</b>: <b>não confirmado nesta demo offline</b>
+         <span class="meta">(produção: TMDB + horário da checagem)</span></p>
+      <div class="row">
+        <button id="save">💾 Salvar na lista</button>
+        <button id="share">🔗 Compartilhar passport</button>
+        <span id="savedMsg" class="saved"></span>
+      </div>
+      <details><summary class="meta">Ver JSON do passport</summary><pre>${JSON.stringify(card,null,2)}</pre></details>
+    </div>`;
+  $("save").onclick = ()=>{
+    const list = JSON.parse(localStorage.getItem("passport-list")||"[]");
+    if(!list.includes(card.candidate.title)) list.push(card.candidate.title);
+    localStorage.setItem("passport-list", JSON.stringify(list));
+    $("savedMsg").textContent = "Salvo ✓ ("+list.length+" na lista demo)";
+  };
+  $("share").onclick = async ()=>{
+    const text = `🛂 Scene-to-Stream Passport: a cena que vi provavelmente é “${card.candidate.title}” (${card.candidate.year}) — confiança ${card.candidate.confidence_band}. ${card.candidate.explanation_pt_br}`;
+    try{ await navigator.clipboard.writeText(text); $("savedMsg").textContent="Texto copiado ✓"; }
+    catch{ $("savedMsg").textContent=text; }
+  };
+}
+run0();
+function run0(){ $("q").value="mansão moderna, chuva à noite, máscaras"; run(); }
+</script>
+<script>window.MATCHAPP_FLAG="scene_passport"</script><script src="/lab/flags.js" defer></script></body>
+</html>
