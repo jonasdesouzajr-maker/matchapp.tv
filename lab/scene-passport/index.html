@@ -125,6 +125,7 @@ function passportCard(c, country){
 }
 
 const $ = id => document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{$("q").value=b.dataset.ex; run();});
 $("go").onclick = run;
 $("q").addEventListener("keydown", e=>{ if(e.key==="Enter" && (e.metaKey||e.ctrlKey)) run(); });
@@ -138,24 +139,24 @@ function run(){
   }
   $("results").innerHTML = `<h2>Candidatos</h2>` + cands.map(c=>`
     <article class="cand">
-      <h3>${c.rank}. ${c.title} <span class="meta">(${c.year} · ${c.type} · ${c.minutes} min)</span></h3>
+      <h3>${c.rank}. ${esc(c.title)} <span class="meta">(${c.year} · ${esc(c.type)} · ${c.minutes} min)</span></h3>
       <div class="bar"><div class="fill" style="width:${Math.round(c.confidence*100)}%"></div></div>
-      <div>Confiança <span class="band">${c.confidence_band}</span> · ${Math.round(c.confidence*100)}%</div>
-      <p class="expl">${c.explanation_pt_br}</p>
+      <div>Confiança <span class="band">${esc(c.confidence_band)}</span> · ${Math.round(c.confidence*100)}%</div>
+      <p class="expl">${esc(c.explanation_pt_br)}</p>
     </article>`).join("");
   const card = passportCard(cands[0], country);
   $("passport").innerHTML = `
     <div class="passport">
-      <h2 style="margin-top:0">🛂 Passport — ${card.candidate.title} (${card.candidate.year})</h2>
-      <p class="expl">${card.candidate.explanation_pt_br}</p>
-      <p>📺 Onde assistir em <b>${country}</b>: <b>não confirmado nesta demo offline</b>
+      <h2 style="margin-top:0">🛂 Passport — ${esc(card.candidate.title)} (${card.candidate.year})</h2>
+      <p class="expl">${esc(card.candidate.explanation_pt_br)}</p>
+      <p>📺 Onde assistir em <b>${esc(country)}</b>: <b>não confirmado nesta demo offline</b>
          <span class="meta">(produção: TMDB + horário da checagem)</span></p>
       <div class="row">
         <button id="save">💾 Salvar na lista</button>
         <button id="share">🔗 Compartilhar passport</button>
         <span id="savedMsg" class="saved"></span>
       </div>
-      <details><summary class="meta">Ver JSON do passport</summary><pre>${JSON.stringify(card,null,2)}</pre></details>
+      <details><summary class="meta">Ver JSON do passport</summary><pre>${esc(JSON.stringify(card,null,2))}</pre></details>
     </div>`;
   $("save").onclick = ()=>{
     const list = JSON.parse(localStorage.getItem("passport-list")||"[]");
@@ -164,7 +165,7 @@ function run(){
     $("savedMsg").textContent = "Salvo ✓ ("+list.length+" na lista demo)";
   };
   $("share").onclick = async ()=>{
-    const text = `🛂 Scene-to-Stream Passport: a cena que vi provavelmente é “${card.candidate.title}” (${card.candidate.year}) — confiança ${card.candidate.confidence_band}. ${card.candidate.explanation_pt_br}`;
+    const text = `🛂 Scene-to-Stream Passport: a cena que vi provavelmente é “${esc(card.candidate.title)}” (${card.candidate.year}) — confiança ${card.candidate.confidence_band}. ${esc(card.candidate.explanation_pt_br)}`;
     try{ await navigator.clipboard.writeText(text); $("savedMsg").textContent="Texto copiado ✓"; }
     catch{ $("savedMsg").textContent=text; }
   };
