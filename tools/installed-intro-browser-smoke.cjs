@@ -75,6 +75,9 @@ function introDiagnosticState(){
 }
 async function main(){
  fs.mkdirSync(dir,{recursive:true});
+ // Guarantee archive evidence exists even if the first screen fails before
+ // any screenshot/JSON is written (Validate #4719 archive step).
+ fs.writeFileSync(path.join(dir,'run-started.json'),JSON.stringify({base,screens:screens.map(s=>s[0]),startedAt:new Date().toISOString()},null,2)+'\n');
  const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
  try{
   for(const [name,width,height] of screens){
@@ -130,7 +133,7 @@ async function main(){
      finally{clearTimeout(screenshotDeadline);await session.detach().catch(()=>{});}
      if(!png)await page.waitForTimeout(500);
     }
-    if(!png)throw lastShotError||Error('intro screenshot timed out');
+    if(!png){fs.writeFileSync(path.join(dir,name+'-screenshot-failure.json'),JSON.stringify({error:lastShotError?.message||'intro screenshot timed out',attempts:3},null,2)+'\n');throw lastShotError||Error('intro screenshot timed out');}
     fs.writeFileSync(path.join(dir,name+'.png'),png);
     if(name==='phone'){
      // Retain the WebM budget and allow the 10s MP4 to finish naturally.
