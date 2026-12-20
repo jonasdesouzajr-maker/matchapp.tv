@@ -33,8 +33,12 @@ test('links and ferramentas hubs point to the news site, not the retired blog', 
   ]) {
     const html = read(path);
     const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((match) => match[1]);
-    assert.ok(hrefs.includes(NEWS), path);
-    assert.ok(!hrefs.some((href) => href === retiredBlog), path);
+    const hosts = hrefs.flatMap((href) => {
+      try { const url = new URL(href); return [url.protocol + '//' + url.hostname + url.pathname]; }
+      catch { return []; }
+    });
+    assert.ok(hosts.some((href) => href === NEWS), path);
+    assert.ok(!hosts.some((href) => href === retiredBlog), path);
   }
 });
 
