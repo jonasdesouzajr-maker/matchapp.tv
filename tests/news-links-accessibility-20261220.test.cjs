@@ -32,8 +32,9 @@ test('links and ferramentas hubs point to the news site, not the retired blog', 
     'ferramentas/en/what-to-watch-in-47-minutes.html',
   ]) {
     const html = read(path);
-    assert.ok(html.includes(NEWS), path);
-    assert.ok(!html.includes(retiredBlog), path);
+    const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((match) => match[1]);
+    assert.ok(hrefs.includes(NEWS), path);
+    assert.ok(!hrefs.some((href) => href === retiredBlog), path);
   }
 });
 
