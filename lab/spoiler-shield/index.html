@@ -1,0 +1,350 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://matchapp.tv/lab/spoiler-shield/">
+<title>MatchApp Ai — Cinema DNA Lab</title><style>
+body{font-family:Inter,system-ui;background:#080914;color:#fff;margin:0}main{max-width:1100px;margin:auto;padding:28px}h1{font-size:44px} .grad{background:linear-gradient(90deg,#ffcf5c,#ff5ca8,#7c6cff);-webkit-background-clip:text;color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}.card{background:#15162b;border:1px solid #2b2d55;border-radius:20px;padding:18px}input,select{width:100%;padding:12px;border-radius:12px;border:1px solid #444;background:#0d0e20;color:#fff}button{background:#ffcf5c;border:0;padding:12px 18px;border-radius:99px;font-weight:800;cursor:pointer}.bar{height:8px;background:#292b4d;border-radius:99px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#ffcf5c,#ff5ca8);border-radius:99px}small{color:#b9bad6}.pill{display:inline-block;background:#24264a;padding:4px 9px;border-radius:99px;margin:2px}
+</style><main><p>🎬 MATCHAPP AI LAB • protótipo offline, não publicado</p><h1>Seu <span class="grad">Cinema DNA</span>, sem spoiler e sem briga pelo controle.</h1>
+<section class="grid"><div class="card"><h2>1. Tonight Contract</h2><p>Energia do grupo <b id="ev">3</b></p><input id="energy" type=range min=1 max=5 value=3><p>Tempo máximo (min)</p><input id="mins" type=number value=140><p>Escuridão máxima</p><input id="dark" type=range min=1 max=5 value=3><p><button onclick="rank()">Fechar o contrato de hoje</button></p><small>Justiça: ninguém ganha tudo; veto suave, tempo e energia são regras.</small></div>
+<div class="card"><h2>2. Spoiler Shield</h2><p>Sinopses seguras + notas de conteúdo sem revelar viradas.</p><label><input id="shield" type=checkbox checked style="width:auto"> Escudo ligado</label><p><button onclick="rank()">Aplicar</button></p></div>
+<div class="card"><h2>3. Scene-to-Stream</h2><p>Descreva uma cena que viu num Reel:</p><input id="scene" placeholder="ex.: nave, deserto, chuva, restaurante"><p><button onclick="sceneSearch()">Encontrar candidatos</button></p><small>Confiança explicada pelas pistas; produção ligaria TMDB + streaming por país.</small></div></section>
+<h2>Resultado</h2><section id="out" class="grid"></section></main><script>
+const DATA={
+ "titles": [
+  {
+   "title": "Parasita",
+   "year": 2019,
+   "type": "Filme",
+   "minutes": 132,
+   "moods": [
+    "ambicioso",
+    "social",
+    "tenso"
+   ],
+   "energy": 4,
+   "pace": 3,
+   "darkness": 5,
+   "comfort": 2,
+   "groupFit": 4,
+   "spoilerSafeSynopsis": "Uma família pobre planeja infiltrar-se na casa de um rico.",
+   "contentNotes": [
+    "Temas de classe",
+    "Violência"
+   ],
+   "sceneClues": [
+    "Mansão moderna",
+    "Chuva noturna",
+    "Máscaras"
+   ],
+   "dna": {
+    "heart": 80,
+    "thrill": 85,
+    "wonder": 30,
+    "humor": 60,
+    "mind": 90
+   }
+  },
+  {
+   "title": "Stranger Things",
+   "year": 2016,
+   "type": "Série",
+   "minutes": 51,
+   "moods": [
+    "nostálgico",
+    "misterioso",
+    "aventura"
+   ],
+   "energy": 5,
+   "pace": 4,
+   "darkness": 4,
+   "comfort": 3,
+   "groupFit": 5,
+   "spoilerSafeSynopsis": "Crianças enfrentam forças sobrenaturais em uma cidade pequena.",
+   "contentNotes": [
+    "Suspense",
+    "Referências anos 80"
+   ],
+   "sceneClues": [
+    "Luzes de natal",
+    "Bicicleta",
+    "Laboratório"
+   ],
+   "dna": {
+    "heart": 70,
+    "thrill": 80,
+    "wonder": 75,
+    "humor": 55,
+    "mind": 65
+   }
+  },
+  {
+   "title": "O Poderoso Chefão",
+   "year": 1972,
+   "type": "Filme",
+   "minutes": 175,
+   "moods": [
+    "poder",
+    "família",
+    "trágico"
+   ],
+   "energy": 3,
+   "pace": 2,
+   "darkness": 5,
+   "comfort": 2,
+   "groupFit": 4,
+   "spoilerSafeSynopsis": "Um filho se envolve no mundo do crime organizado.",
+   "contentNotes": [
+    "Violência",
+    "Língua"
+   ],
+   "sceneClues": [
+    "Sala de conferências",
+    "Fumaça de cigarro",
+    "Corte de bolo"
+   ],
+   "dna": {
+    "heart": 75,
+    "thrill": 70,
+    "wonder": 20,
+    "humor": 15,
+    "mind": 85
+   }
+  },
+  {
+   "title": "O Labirinto do Fauno",
+   "year": 2006,
+   "type": "Filme",
+   "minutes": 118,
+   "moods": [
+    "fantasia",
+    "guerra",
+    "misterioso"
+   ],
+   "energy": 3,
+   "pace": 2,
+   "darkness": 4,
+   "comfort": 3,
+   "groupFit": 4,
+   "spoilerSafeSynopsis": "Menina encontra um fauno em um mundo de guerra.",
+   "contentNotes": [
+    "Violência gráfica",
+    "Temas sombrios"
+   ],
+   "sceneClues": [
+    "Labirinto",
+    "Fauno",
+    "Livro antigo"
+   ],
+   "dna": {
+    "heart": 70,
+    "thrill": 50,
+    "wonder": 85,
+    "humor": 20,
+    "mind": 60
+   }
+  },
+  {
+   "title": "Amélie",
+   "year": 2001,
+   "type": "Filme",
+   "minutes": 122,
+   "moods": [
+    "encantador",
+    "quieto",
+    "esperançoso"
+   ],
+   "energy": 2,
+   "pace": 2,
+   "darkness": 2,
+   "comfort": 5,
+   "groupFit": 4,
+   "spoilerSafeSynopsis": "Mulher melhora a vida das pessoas ao seu redor.",
+   "contentNotes": [
+    "Temas leves",
+    "Paris"
+   ],
+   "sceneClues": [
+    "Pássaro de papel",
+    "Sacola de feijão",
+    "Quartos coloridos"
+   ],
+   "dna": {
+    "heart": 85,
+    "thrill": 15,
+    "wonder": 90,
+    "humor": 70,
+    "mind": 55
+   }
+  },
+  {
+   "title": "O Grande Lebowski",
+   "year": 1998,
+   "type": "Filme",
+   "minutes": 117,
+   "moods": [
+    "descontraído",
+    "absurdo",
+    "misterioso"
+   ],
+   "energy": 3,
+   "pace": 3,
+   "darkness": 3,
+   "comfort": 4,
+   "groupFit": 5,
+   "spoilerSafeSynopsis": "Um homem é confundido com outro e envolto em um sequestro.",
+   "contentNotes": [
+    "Linguagem",
+    "Violência leve"
+   ],
+   "sceneClues": [
+    "Tapete persa",
+    "Copo russo",
+    "Bigode falso"
+   ],
+   "dna": {
+    "heart": 70,
+    "thrill": 40,
+    "wonder": 25,
+    "humor": 85,
+    "mind": 70
+   }
+  },
+  {
+   "title": "Black Mirror",
+   "year": 2011,
+   "type": "Série",
+   "minutes": 60,
+   "moods": [
+    "futurista",
+    "ansioso",
+    "cético"
+   ],
+   "energy": 4,
+   "pace": 5,
+   "darkness": 5,
+   "comfort": 1,
+   "groupFit": 3,
+   "spoilerSafeSynopsis": "Tecnologia afeta relações humanas de forma inesperada.",
+   "contentNotes": [
+    "Tecnologia",
+    "Ficção científica"
+   ],
+   "sceneClues": [
+    "Telas escuras",
+    "Dispositivos futuristas",
+    "Ambientes isolados"
+   ],
+   "dna": {
+    "heart": 30,
+    "thrill": 80,
+    "wonder": 40,
+    "humor": 20,
+    "mind": 95
+   }
+  },
+  {
+   "title": "O Senhor dos Anéis: A Sociedade do Anel",
+   "year": 2001,
+   "type": "Filme",
+   "minutes": 178,
+   "moods": [
+    "épico",
+    "aventura",
+    "místico"
+   ],
+   "energy": 4,
+   "pace": 3,
+   "darkness": 3,
+   "comfort": 4,
+   "groupFit": 5,
+   "spoilerSafeSynopsis": "Um hobbit parte destruir um anel poderoso.",
+   "contentNotes": [
+    "Violência de batalha",
+    "Ficção"
+   ],
+   "sceneClues": [
+    "Montanhas",
+    "Anel",
+    "Fogo"
+   ],
+   "dna": {
+    "heart": 80,
+    "thrill": 75,
+    "wonder": 90,
+    "humor": 30,
+    "mind": 70
+   }
+  },
+  {
+   "title": "O Interstelar",
+   "year": 2014,
+   "type": "Filme",
+   "minutes": 169,
+   "moods": [
+    "cósmico",
+    "emocionante",
+    "sombrio"
+   ],
+   "energy": 3,
+   "pace": 3,
+   "darkness": 4,
+   "comfort": 3,
+   "groupFit": 4,
+   "spoilerSafeSynopsis": "Astronautas buscam novo lar para a humanidade.",
+   "contentNotes": [
+    "Viagem espacial",
+    "Tempo"
+   ],
+   "sceneClues": [
+    "Nave espacial",
+    "Planeta alienígena",
+    "Telescópio"
+   ],
+   "dna": {
+    "heart": 80,
+    "thrill": 70,
+    "wonder": 95,
+    "humor": 10,
+    "mind": 85
+   }
+  },
+  {
+   "title": "O Diário de Bridget Jones",
+   "year": 2001,
+   "type": "Filme",
+   "minutes": 97,
+   "moods": [
+    "romântico",
+    "comédia",
+    "humilde"
+   ],
+   "energy": 2,
+   "pace": 2,
+   "darkness": 1,
+   "comfort": 5,
+   "groupFit": 5,
+   "spoilerSafeSynopsis": "Mulher navega por relacionamentos e carreira na casa dos 30.",
+   "contentNotes": [
+    "Comédia romântica",
+    "Beber"
+   ],
+   "sceneClues": [
+    "Diário",
+    "Cigarro",
+    "Comida britânica"
+   ],
+   "dna": {
+    "heart": 80,
+    "thrill": 10,
+    "wonder": 20,
+    "humor": 85,
+    "mind": 50
+   }
+  }
+ ]
+}.titles;
+function dna(t){return Object.entries(t.dna).map(([k,v])=>`<small>${k} ${v}</small><div class=bar><i style="width:${v}%"></i></div>`).join('')}
+function card(t,score,why){return `<article class=card><h3>${t.title} <small>(${t.year})</small></h3><b>${score}% match</b><p>${why}</p><p>${shield.checked?t.spoilerSafeSynopsis:'Sinopse completa ficaria oculta no protótipo.'}</p><p>${t.moods.map(m=>`<span class=pill>${m}</span>`).join('')}</p><p><small>${t.minutes} min • grupo ${t.groupFit}/5 • ${t.contentNotes.join(' • ')}</small></p>${dna(t)}</article>`}
+function rank(){let e=+energy.value,m=+mins.value,d=+dark.value;ev.textContent=e;let r=DATA.map(t=>{let s=100-Math.abs(t.energy-e)*12-Math.abs(t.darkness-d)*8+(t.groupFit-3)*5-(t.minutes>m?35:0);return[t,Math.max(35,Math.min(99,Math.round(s)))]}).sort((a,b)=>b[1]-a[1]).slice(0,6);out.innerHTML=r.map(([t,s])=>card(t,s,'Cabe no tempo, energia e limite de escuridão do grupo.')).join('')}
+function sceneSearch(){let q=scene.value.toLowerCase().split(/[^a-zà-ÿ0-9]+/).filter(x=>x.length>2);let r=DATA.map(t=>{let hits=t.sceneClues.filter(c=>q.some(w=>c.toLowerCase().includes(w)));return[t,hits]}).filter(x=>x[1].length).sort((a,b)=>b[1].length-a[1].length);out.innerHTML=r.length?r.map(([t,h])=>card(t,55+h.length*15,'Pistas: '+h.join('; '))).join(''):'<p>Nenhum candidato no dataset protótipo. Tente outras pistas.</p>'}
+rank();
+</script></html>
