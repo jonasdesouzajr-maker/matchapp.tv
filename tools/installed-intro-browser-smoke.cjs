@@ -108,19 +108,30 @@ async function main(){
     assert.ok(Number.isFinite(state.duration)&&state.duration>0,'intro metadata must include a finite duration');
     // Capture Chromium's current viewport directly. Waiting for unrelated
     // document fonts can outlast the entire video or suppress the screenshot.
-    const session=await context.newCDPSession(page);
-    let screenshotDeadline;
-    try{
-     const shot=await Promise.race([
-      session.send('Page.captureScreenshot',{format:'png',optimizeForSpeed:true}),
-      new Promise((_,reject)=>{screenshotDeadline=setTimeout(()=>reject(Error('intro screenshot timed out')),2000);})
-     ]);
-     const png=Buffer.from(shot.data,'base64');
-     assert.ok(png.length>32&&png.subarray(0,8).equals(Buffer.from('89504e470d0a1a0a','hex'))&&
-      png.toString('ascii',png.length-8,png.length-4)==='IEND','expected a complete intro PNG screenshot');
-     assert.equal(png.readUInt32BE(16),width);assert.equal(png.readUInt32BE(20),height);
-     fs.writeFileSync(path.join(dir,name+'.png'),png);
-    }finally{clearTimeout(screenshotDeadline);await session.detach();}
+    // CI runners can stall CDP capture well past 2s (Validate #4719).
+    // Wait for a painted frame, then retry on a fresh CDP session with a
+    // generous per-attempt budget; dimensions/content asserts stay strict.
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))).catch(()=>{});
+    let png,lastShotError;
+    for(let attempt=1;attempt<=3&&!png;attempt++){
+     const session=await context.newCDPSession(page);
+     let screenshotDeadline;
+     try{
+      const shot=await Promise.race([
+       session.send('Page.captureScreenshot',{format:'png',optimizeForSpeed:true}),
+       new Promise((_,reject)=>{screenshotDeadline=setTimeout(()=>reject(Error('intro screenshot timed out')),10000);})
+      ]);
+      const candidate=Buffer.from(shot.data,'base64');
+      assert.ok(candidate.length>32&&candidate.subarray(0,8).equals(Buffer.from('89504e470d0a1a0a','hex'))&&
+       candidate.toString('ascii',candidate.length-8,candidate.length-4)==='IEND','expected a complete intro PNG screenshot');
+      assert.equal(candidate.readUInt32BE(16),width);assert.equal(candidate.readUInt32BE(20),height);
+      png=candidate;
+     }catch(error){lastShotError=error;console.error('Intro screenshot attempt',attempt,name,error.message);}
+     finally{clearTimeout(screenshotDeadline);await session.detach().catch(()=>{});}
+     if(!png)await page.waitForTimeout(500);
+    }
+    if(!png)throw lastShotError||Error('intro screenshot timed out');
+    fs.writeFileSync(path.join(dir,name+'.png'),png);
     if(name==='phone'){
      // Retain the WebM budget and allow the 10s MP4 to finish naturally.
      const completionTimeout=Math.min(20000,Math.max(7500,Math.ceil(state.duration*1000)+3000));
