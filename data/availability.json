@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "generated": "2026-12-19T10:15:54.716Z",
+  "generated": "2026-12-20T10:20:29.103Z",
   "source": "TMDB / JustWatch",
   "titles": {
     "The Bear": {
       "tmdbId": 136315,
       "kind": "tv",
       "year": 2022,
-      "checkedAt": "2026-12-19T10:15:15.682Z",
+      "checkedAt": "2026-12-20T10:20:02.953Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:15.682Z",
+          "checkedAt": "2026-12-20T10:20:02.953Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -19,7 +19,7 @@
           "link": "https://www.themoviedb.org/tv/136315-the-bear/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:15.682Z",
+          "checkedAt": "2026-12-20T10:20:02.953Z",
           "status": "available",
           "stream": [
             "Disney Plus",
@@ -29,7 +29,7 @@
           "link": "https://www.themoviedb.org/tv/136315-the-bear/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:15.682Z",
+          "checkedAt": "2026-12-20T10:20:02.953Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -37,7 +37,7 @@
           "link": "https://www.themoviedb.org/tv/136315-the-bear/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:15.682Z",
+          "checkedAt": "2026-12-20T10:20:02.953Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -50,11 +50,11 @@
       "tmdbId": 126308,
       "kind": "tv",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:16.083Z",
+      "checkedAt": "2026-12-20T10:20:03.220Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:16.083Z",
+          "checkedAt": "2026-12-20T10:20:03.220Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -62,7 +62,7 @@
           "link": "https://www.themoviedb.org/tv/126308-shogun/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:16.083Z",
+          "checkedAt": "2026-12-20T10:20:03.220Z",
           "status": "available",
           "stream": [
             "Disney Plus",
@@ -71,7 +71,7 @@
           "link": "https://www.themoviedb.org/tv/126308-shogun/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:16.083Z",
+          "checkedAt": "2026-12-20T10:20:03.220Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -79,7 +79,7 @@
           "link": "https://www.themoviedb.org/tv/126308-shogun/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:16.083Z",
+          "checkedAt": "2026-12-20T10:20:03.220Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -92,11 +92,11 @@
       "tmdbId": 693134,
       "kind": "movie",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:16.473Z",
+      "checkedAt": "2026-12-20T10:20:03.487Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:16.473Z",
+          "checkedAt": "2026-12-20T10:20:03.487Z",
           "status": "available",
           "stream": [
             "HBO Max",
@@ -114,7 +114,7 @@
           "link": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:16.473Z",
+          "checkedAt": "2026-12-20T10:20:03.487Z",
           "status": "available",
           "stream": [
             "HBO Max Amazon Channel",
@@ -143,7 +143,7 @@
           "link": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:16.473Z",
+          "checkedAt": "2026-12-20T10:20:03.487Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -164,7 +164,7 @@
           "link": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:16.473Z",
+          "checkedAt": "2026-12-20T10:20:03.487Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -190,11 +190,11 @@
       "tmdbId": 533535,
       "kind": "movie",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:16.873Z",
+      "checkedAt": "2026-12-20T10:20:03.755Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:16.873Z",
+          "checkedAt": "2026-12-20T10:20:03.755Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -202,7 +202,7 @@
           "link": "https://www.themoviedb.org/movie/533535-deadpool-wolverine/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:16.873Z",
+          "checkedAt": "2026-12-20T10:20:03.755Z",
           "status": "available",
           "stream": [
             "Disney Plus",
@@ -225,7 +225,7 @@
           "link": "https://www.themoviedb.org/movie/533535-deadpool-wolverine/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:16.873Z",
+          "checkedAt": "2026-12-20T10:20:03.755Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -246,7 +246,7 @@
           "link": "https://www.themoviedb.org/movie/533535-deadpool-wolverine/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:16.873Z",
+          "checkedAt": "2026-12-20T10:20:03.755Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -271,11 +271,11 @@
       "tmdbId": 94997,
       "kind": "tv",
       "year": 2022,
-      "checkedAt": "2026-12-19T10:15:17.262Z",
+      "checkedAt": "2026-12-20T10:20:04.018Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:17.262Z",
+          "checkedAt": "2026-12-20T10:20:04.018Z",
           "status": "available",
           "stream": [
             "HBO Max",
@@ -284,7 +284,7 @@
           "link": "https://www.themoviedb.org/tv/94997-house-of-the-dragon/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:17.262Z",
+          "checkedAt": "2026-12-20T10:20:04.018Z",
           "status": "available",
           "stream": [
             "HBO Max Amazon Channel",
@@ -299,7 +299,7 @@
           "link": "https://www.themoviedb.org/tv/94997-house-of-the-dragon/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:17.262Z",
+          "checkedAt": "2026-12-20T10:20:04.018Z",
           "status": "available",
           "stream": [
             "HBO Max Amazon Channel",
@@ -314,7 +314,7 @@
           "link": "https://www.themoviedb.org/tv/94997-house-of-the-dragon/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:17.262Z",
+          "checkedAt": "2026-12-20T10:20:04.018Z",
           "status": "available",
           "stream": [
             "HBO Max"
@@ -327,11 +327,11 @@
       "tmdbId": 215720,
       "kind": "tv",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:17.658Z",
+      "checkedAt": "2026-12-20T10:20:04.291Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:17.658Z",
+          "checkedAt": "2026-12-20T10:20:04.291Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -340,7 +340,7 @@
           "link": "https://www.themoviedb.org/tv/215720-nunmului-yeowang/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:17.658Z",
+          "checkedAt": "2026-12-20T10:20:04.291Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -349,7 +349,7 @@
           "link": "https://www.themoviedb.org/tv/215720-nunmului-yeowang/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:17.658Z",
+          "checkedAt": "2026-12-20T10:20:04.291Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -358,7 +358,7 @@
           "link": "https://www.themoviedb.org/tv/215720-nunmului-yeowang/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:17.658Z",
+          "checkedAt": "2026-12-20T10:20:04.291Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -371,11 +371,11 @@
       "tmdbId": 94796,
       "kind": "tv",
       "year": 2019,
-      "checkedAt": "2026-12-19T10:15:18.049Z",
+      "checkedAt": "2026-12-20T10:20:04.559Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:18.049Z",
+          "checkedAt": "2026-12-20T10:20:04.559Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -384,7 +384,7 @@
           "link": "https://www.themoviedb.org/tv/94796-salangui-bulsichag/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:18.049Z",
+          "checkedAt": "2026-12-20T10:20:04.559Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -393,7 +393,7 @@
           "link": "https://www.themoviedb.org/tv/94796-salangui-bulsichag/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:18.049Z",
+          "checkedAt": "2026-12-20T10:20:04.559Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -402,7 +402,7 @@
           "link": "https://www.themoviedb.org/tv/94796-salangui-bulsichag/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:18.049Z",
+          "checkedAt": "2026-12-20T10:20:04.559Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -415,11 +415,11 @@
       "tmdbId": 95479,
       "kind": "tv",
       "year": 2020,
-      "checkedAt": "2026-12-19T10:15:18.450Z",
+      "checkedAt": "2026-12-20T10:20:04.822Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:18.450Z",
+          "checkedAt": "2026-12-20T10:20:04.822Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -439,7 +439,7 @@
           "link": "https://www.themoviedb.org/tv/95479-zhou-shu-hui-zhan/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:18.450Z",
+          "checkedAt": "2026-12-20T10:20:04.822Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -458,7 +458,7 @@
           "link": "https://www.themoviedb.org/tv/95479-zhou-shu-hui-zhan/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:18.450Z",
+          "checkedAt": "2026-12-20T10:20:04.822Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -476,7 +476,7 @@
           "link": "https://www.themoviedb.org/tv/95479-zhou-shu-hui-zhan/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:18.450Z",
+          "checkedAt": "2026-12-20T10:20:04.822Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -492,11 +492,11 @@
       "tmdbId": 209867,
       "kind": "tv",
       "year": 2023,
-      "checkedAt": "2026-12-19T10:15:18.839Z",
+      "checkedAt": "2026-12-20T10:20:05.138Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:18.839Z",
+          "checkedAt": "2026-12-20T10:20:05.138Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -509,7 +509,7 @@
           "link": "https://www.themoviedb.org/tv/209867-zang-song-nofuriren/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:18.839Z",
+          "checkedAt": "2026-12-20T10:20:05.138Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -526,7 +526,7 @@
           "link": "https://www.themoviedb.org/tv/209867-zang-song-nofuriren/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:18.839Z",
+          "checkedAt": "2026-12-20T10:20:05.138Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -540,7 +540,7 @@
           "link": "https://www.themoviedb.org/tv/209867-zang-song-nofuriren/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:18.839Z",
+          "checkedAt": "2026-12-20T10:20:05.138Z",
           "status": "available",
           "stream": [
             "Crunchyroll",
@@ -554,11 +554,11 @@
       "tmdbId": 46161,
       "kind": "tv",
       "year": null,
-      "checkedAt": "2026-12-19T10:15:19.240Z",
+      "checkedAt": "2026-12-20T10:20:05.408Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:19.240Z",
+          "checkedAt": "2026-12-20T10:20:05.408Z",
           "status": "available",
           "stream": [
             "Globoplay"
@@ -566,7 +566,7 @@
           "link": "https://www.themoviedb.org/tv/46161-vale-tudo/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:19.240Z",
+          "checkedAt": "2026-12-20T10:20:05.408Z",
           "status": "available",
           "ads": [
             "Tubi TV"
@@ -576,11 +576,11 @@
       },
       "regionObservations": {
         "GB": {
-          "checkedAt": "2026-12-19T10:15:19.240Z",
+          "checkedAt": "2026-12-20T10:20:05.408Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:19.240Z",
+          "checkedAt": "2026-12-20T10:20:05.408Z",
           "status": "not_reported"
         }
       }
@@ -589,11 +589,11 @@
       "tmdbId": 241259,
       "kind": "tv",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:19.639Z",
+      "checkedAt": "2026-12-20T10:20:05.672Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:19.639Z",
+          "checkedAt": "2026-12-20T10:20:05.672Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -602,7 +602,7 @@
           "link": "https://www.themoviedb.org/tv/241259-baby-reindeer/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:19.639Z",
+          "checkedAt": "2026-12-20T10:20:05.672Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -611,7 +611,7 @@
           "link": "https://www.themoviedb.org/tv/241259-baby-reindeer/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:19.639Z",
+          "checkedAt": "2026-12-20T10:20:05.672Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -620,7 +620,7 @@
           "link": "https://www.themoviedb.org/tv/241259-baby-reindeer/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:19.639Z",
+          "checkedAt": "2026-12-20T10:20:05.672Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -633,11 +633,11 @@
       "tmdbId": 106379,
       "kind": "tv",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:20.039Z",
+      "checkedAt": "2026-12-20T10:20:05.941Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:20.039Z",
+          "checkedAt": "2026-12-20T10:20:05.941Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -646,7 +646,7 @@
           "link": "https://www.themoviedb.org/tv/106379-fallout/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:20.039Z",
+          "checkedAt": "2026-12-20T10:20:05.941Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -659,7 +659,7 @@
           "link": "https://www.themoviedb.org/tv/106379-fallout/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:20.039Z",
+          "checkedAt": "2026-12-20T10:20:05.941Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -672,7 +672,7 @@
           "link": "https://www.themoviedb.org/tv/106379-fallout/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:20.039Z",
+          "checkedAt": "2026-12-20T10:20:05.941Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video"
@@ -685,11 +685,11 @@
       "tmdbId": 82728,
       "kind": "tv",
       "year": 2018,
-      "checkedAt": "2026-12-19T10:15:20.443Z",
+      "checkedAt": "2026-12-20T10:20:06.204Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:20.443Z",
+          "checkedAt": "2026-12-20T10:20:06.204Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -697,7 +697,7 @@
           "link": "https://www.themoviedb.org/tv/82728-bluey/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:20.443Z",
+          "checkedAt": "2026-12-20T10:20:06.204Z",
           "status": "available",
           "stream": [
             "Disney Plus",
@@ -720,7 +720,7 @@
           "link": "https://www.themoviedb.org/tv/82728-bluey/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:20.443Z",
+          "checkedAt": "2026-12-20T10:20:06.204Z",
           "status": "available",
           "stream": [
             "Disney Plus",
@@ -734,7 +734,7 @@
           "link": "https://www.themoviedb.org/tv/82728-bluey/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:20.443Z",
+          "checkedAt": "2026-12-20T10:20:06.204Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -747,11 +747,11 @@
       "tmdbId": 1241982,
       "kind": "movie",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:20.830Z",
+      "checkedAt": "2026-12-20T10:20:06.465Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:20.830Z",
+          "checkedAt": "2026-12-20T10:20:06.465Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -759,7 +759,7 @@
           "link": "https://www.themoviedb.org/movie/1241982-moana-2/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:20.830Z",
+          "checkedAt": "2026-12-20T10:20:06.465Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -781,7 +781,7 @@
           "link": "https://www.themoviedb.org/movie/1241982-moana-2/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:20.830Z",
+          "checkedAt": "2026-12-20T10:20:06.465Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -803,7 +803,7 @@
           "link": "https://www.themoviedb.org/movie/1241982-moana-2/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:20.830Z",
+          "checkedAt": "2026-12-20T10:20:06.465Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -828,11 +828,11 @@
       "tmdbId": 961323,
       "kind": "movie",
       "year": 2023,
-      "checkedAt": "2026-12-19T10:15:21.232Z",
+      "checkedAt": "2026-12-20T10:20:06.731Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:21.232Z",
+          "checkedAt": "2026-12-20T10:20:06.731Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -841,7 +841,7 @@
           "link": "https://www.themoviedb.org/movie/961323-nimona/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:21.232Z",
+          "checkedAt": "2026-12-20T10:20:06.731Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -850,7 +850,7 @@
           "link": "https://www.themoviedb.org/movie/961323-nimona/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:21.232Z",
+          "checkedAt": "2026-12-20T10:20:06.731Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -859,7 +859,7 @@
           "link": "https://www.themoviedb.org/movie/961323-nimona/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:21.232Z",
+          "checkedAt": "2026-12-20T10:20:06.731Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -872,11 +872,11 @@
       "tmdbId": 62391,
       "kind": "tv",
       "year": 2015,
-      "checkedAt": "2026-12-19T10:15:21.862Z",
+      "checkedAt": "2026-12-20T10:20:07.125Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:21.862Z",
+          "checkedAt": "2026-12-20T10:20:07.125Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -885,7 +885,7 @@
           "link": "https://www.themoviedb.org/tv/62391-chef-s-table/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:21.862Z",
+          "checkedAt": "2026-12-20T10:20:07.125Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -894,7 +894,7 @@
           "link": "https://www.themoviedb.org/tv/62391-chef-s-table/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:21.862Z",
+          "checkedAt": "2026-12-20T10:20:07.125Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -903,7 +903,7 @@
           "link": "https://www.themoviedb.org/tv/62391-chef-s-table/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:21.862Z",
+          "checkedAt": "2026-12-20T10:20:07.125Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -916,11 +916,11 @@
       "tmdbId": 804251,
       "kind": "movie",
       "year": 2022,
-      "checkedAt": "2026-12-19T10:15:22.276Z",
+      "checkedAt": "2026-12-20T10:20:07.395Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:22.276Z",
+          "checkedAt": "2026-12-20T10:20:07.395Z",
           "status": "available",
           "stream": [
             "MUBI",
@@ -937,7 +937,7 @@
           "link": "https://www.themoviedb.org/movie/804251-alcarras/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:22.276Z",
+          "checkedAt": "2026-12-20T10:20:07.395Z",
           "status": "available",
           "stream": [
             "MUBI",
@@ -956,7 +956,7 @@
           "link": "https://www.themoviedb.org/movie/804251-alcarras/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:22.276Z",
+          "checkedAt": "2026-12-20T10:20:07.395Z",
           "status": "available",
           "stream": [
             "MUBI",
@@ -975,7 +975,7 @@
           "link": "https://www.themoviedb.org/movie/804251-alcarras/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:22.276Z",
+          "checkedAt": "2026-12-20T10:20:07.395Z",
           "status": "available",
           "stream": [
             "Filmin"
@@ -988,11 +988,11 @@
       "tmdbId": 579974,
       "kind": "movie",
       "year": 2022,
-      "checkedAt": "2026-12-19T10:15:22.680Z",
+      "checkedAt": "2026-12-20T10:20:07.658Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:22.680Z",
+          "checkedAt": "2026-12-20T10:20:07.658Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1001,7 +1001,7 @@
           "link": "https://www.themoviedb.org/movie/579974-raudrm-rnm-rudhirm/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:22.680Z",
+          "checkedAt": "2026-12-20T10:20:07.658Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1010,7 +1010,7 @@
           "link": "https://www.themoviedb.org/movie/579974-raudrm-rnm-rudhirm/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:22.680Z",
+          "checkedAt": "2026-12-20T10:20:07.658Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1019,7 +1019,7 @@
           "link": "https://www.themoviedb.org/movie/579974-raudrm-rnm-rudhirm/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:22.680Z",
+          "checkedAt": "2026-12-20T10:20:07.658Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1032,11 +1032,11 @@
       "tmdbId": 360814,
       "kind": "movie",
       "year": 2016,
-      "checkedAt": "2026-12-19T10:15:23.072Z",
+      "checkedAt": "2026-12-20T10:20:07.923Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:23.072Z",
+          "checkedAt": "2026-12-20T10:20:07.923Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1045,7 +1045,7 @@
           "link": "https://www.themoviedb.org/movie/360814-dmgl/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:23.072Z",
+          "checkedAt": "2026-12-20T10:20:07.923Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1063,7 +1063,7 @@
           "link": "https://www.themoviedb.org/movie/360814-dmgl/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:23.072Z",
+          "checkedAt": "2026-12-20T10:20:07.923Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1078,7 +1078,7 @@
           "link": "https://www.themoviedb.org/movie/360814-dmgl/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:23.072Z",
+          "checkedAt": "2026-12-20T10:20:07.923Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1097,11 +1097,11 @@
       "tmdbId": 1163194,
       "kind": "movie",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:23.391Z",
+      "checkedAt": "2026-12-20T10:20:08.175Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:23.391Z",
+          "checkedAt": "2026-12-20T10:20:08.175Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1110,7 +1110,7 @@
           "link": "https://www.themoviedb.org/movie/1163194-lapta-ledij/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:23.391Z",
+          "checkedAt": "2026-12-20T10:20:08.175Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1119,7 +1119,7 @@
           "link": "https://www.themoviedb.org/movie/1163194-lapta-ledij/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:23.391Z",
+          "checkedAt": "2026-12-20T10:20:08.175Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1128,7 +1128,7 @@
           "link": "https://www.themoviedb.org/movie/1163194-lapta-ledij/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:23.391Z",
+          "checkedAt": "2026-12-20T10:20:08.175Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1141,11 +1141,11 @@
       "tmdbId": 872906,
       "kind": "movie",
       "year": 2023,
-      "checkedAt": "2026-12-19T10:15:23.789Z",
+      "checkedAt": "2026-12-20T10:20:08.444Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:23.789Z",
+          "checkedAt": "2026-12-20T10:20:08.444Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1154,7 +1154,7 @@
           "link": "https://www.themoviedb.org/movie/872906-jvan/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:23.789Z",
+          "checkedAt": "2026-12-20T10:20:08.444Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1172,7 +1172,7 @@
           "link": "https://www.themoviedb.org/movie/872906-jvan/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:23.789Z",
+          "checkedAt": "2026-12-20T10:20:08.444Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1189,7 +1189,7 @@
           "link": "https://www.themoviedb.org/movie/872906-jvan/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:23.789Z",
+          "checkedAt": "2026-12-20T10:20:08.444Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1208,11 +1208,11 @@
       "tmdbId": 664332,
       "kind": "movie",
       "year": 2022,
-      "checkedAt": "2026-12-19T10:15:24.199Z",
+      "checkedAt": "2026-12-20T10:20:08.708Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:24.199Z",
+          "checkedAt": "2026-12-20T10:20:08.708Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1221,7 +1221,7 @@
           "link": "https://www.themoviedb.org/movie/664332-gmgubai-kathiyavad-i/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:24.199Z",
+          "checkedAt": "2026-12-20T10:20:08.708Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1230,7 +1230,7 @@
           "link": "https://www.themoviedb.org/movie/664332-gmgubai-kathiyavad-i/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:24.199Z",
+          "checkedAt": "2026-12-20T10:20:08.708Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1239,7 +1239,7 @@
           "link": "https://www.themoviedb.org/movie/664332-gmgubai-kathiyavad-i/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:24.199Z",
+          "checkedAt": "2026-12-20T10:20:08.708Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1252,11 +1252,11 @@
       "tmdbId": 589615,
       "kind": "movie",
       "year": 2020,
-      "checkedAt": "2026-12-19T10:15:24.610Z",
+      "checkedAt": "2026-12-20T10:20:08.996Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:24.610Z",
+          "checkedAt": "2026-12-20T10:20:08.996Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1265,7 +1265,7 @@
           "link": "https://www.themoviedb.org/movie/589615-rat-akeli-hai/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:24.610Z",
+          "checkedAt": "2026-12-20T10:20:08.996Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1274,7 +1274,7 @@
           "link": "https://www.themoviedb.org/movie/589615-rat-akeli-hai/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:24.610Z",
+          "checkedAt": "2026-12-20T10:20:08.996Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1283,7 +1283,7 @@
           "link": "https://www.themoviedb.org/movie/589615-rat-akeli-hai/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:24.610Z",
+          "checkedAt": "2026-12-20T10:20:08.996Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1296,11 +1296,11 @@
       "tmdbId": 801526,
       "kind": "movie",
       "year": 2022,
-      "checkedAt": "2026-12-19T10:15:25.007Z",
+      "checkedAt": "2026-12-20T10:20:09.259Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:25.007Z",
+          "checkedAt": "2026-12-20T10:20:09.259Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1309,7 +1309,7 @@
           "link": "https://www.themoviedb.org/movie/801526-darlimgs/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:25.007Z",
+          "checkedAt": "2026-12-20T10:20:09.259Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1318,7 +1318,7 @@
           "link": "https://www.themoviedb.org/movie/801526-darlimgs/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:25.007Z",
+          "checkedAt": "2026-12-20T10:20:09.259Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1327,7 +1327,7 @@
           "link": "https://www.themoviedb.org/movie/801526-darlimgs/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:25.007Z",
+          "checkedAt": "2026-12-20T10:20:09.259Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1340,11 +1340,11 @@
       "tmdbId": 156716,
       "kind": "tv",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:25.412Z",
+      "checkedAt": "2026-12-20T10:20:09.533Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:25.412Z",
+          "checkedAt": "2026-12-20T10:20:09.533Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1353,7 +1353,7 @@
           "link": "https://www.themoviedb.org/tv/156716-hirammdi-d-daymmd-bazar/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:25.412Z",
+          "checkedAt": "2026-12-20T10:20:09.533Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1362,7 +1362,7 @@
           "link": "https://www.themoviedb.org/tv/156716-hirammdi-d-daymmd-bazar/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:25.412Z",
+          "checkedAt": "2026-12-20T10:20:09.533Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1371,7 +1371,7 @@
           "link": "https://www.themoviedb.org/tv/156716-hirammdi-d-daymmd-bazar/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:25.412Z",
+          "checkedAt": "2026-12-20T10:20:09.533Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1384,11 +1384,11 @@
       "tmdbId": 79352,
       "kind": "tv",
       "year": 2018,
-      "checkedAt": "2026-12-19T10:15:25.814Z",
+      "checkedAt": "2026-12-20T10:20:09.793Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:25.814Z",
+          "checkedAt": "2026-12-20T10:20:09.793Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1397,7 +1397,7 @@
           "link": "https://www.themoviedb.org/tv/79352-sacred-games/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:25.814Z",
+          "checkedAt": "2026-12-20T10:20:09.793Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1406,7 +1406,7 @@
           "link": "https://www.themoviedb.org/tv/79352-sacred-games/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:25.814Z",
+          "checkedAt": "2026-12-20T10:20:09.793Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1415,7 +1415,7 @@
           "link": "https://www.themoviedb.org/tv/79352-sacred-games/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:25.814Z",
+          "checkedAt": "2026-12-20T10:20:09.793Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1428,11 +1428,11 @@
       "tmdbId": 87508,
       "kind": "tv",
       "year": 2019,
-      "checkedAt": "2026-12-19T10:15:26.226Z",
+      "checkedAt": "2026-12-20T10:20:10.055Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:26.226Z",
+          "checkedAt": "2026-12-20T10:20:10.055Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1441,7 +1441,7 @@
           "link": "https://www.themoviedb.org/tv/87508-dilli-kraim/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:26.226Z",
+          "checkedAt": "2026-12-20T10:20:10.055Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1450,7 +1450,7 @@
           "link": "https://www.themoviedb.org/tv/87508-dilli-kraim/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:26.226Z",
+          "checkedAt": "2026-12-20T10:20:10.055Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1459,7 +1459,7 @@
           "link": "https://www.themoviedb.org/tv/87508-dilli-kraim/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:26.226Z",
+          "checkedAt": "2026-12-20T10:20:10.055Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1472,11 +1472,11 @@
       "tmdbId": 89113,
       "kind": "tv",
       "year": 2019,
-      "checkedAt": "2026-12-19T10:15:26.616Z",
+      "checkedAt": "2026-12-20T10:20:10.322Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:26.616Z",
+          "checkedAt": "2026-12-20T10:20:10.322Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1485,7 +1485,7 @@
           "link": "https://www.themoviedb.org/tv/89113-kota-faiktri/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:26.616Z",
+          "checkedAt": "2026-12-20T10:20:10.322Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1494,7 +1494,7 @@
           "link": "https://www.themoviedb.org/tv/89113-kota-faiktri/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:26.616Z",
+          "checkedAt": "2026-12-20T10:20:10.322Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1503,7 +1503,7 @@
           "link": "https://www.themoviedb.org/tv/89113-kota-faiktri/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:26.616Z",
+          "checkedAt": "2026-12-20T10:20:10.322Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1516,11 +1516,11 @@
       "tmdbId": 20453,
       "kind": "movie",
       "year": 2009,
-      "checkedAt": "2026-12-19T10:15:27.025Z",
+      "checkedAt": "2026-12-20T10:20:10.587Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:27.025Z",
+          "checkedAt": "2026-12-20T10:20:10.587Z",
           "status": "available",
           "rent": [
             "Google Play Movies",
@@ -1533,7 +1533,7 @@
           "link": "https://www.themoviedb.org/movie/20453-3-idiots/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:27.025Z",
+          "checkedAt": "2026-12-20T10:20:10.587Z",
           "status": "available",
           "rent": [
             "YouTube"
@@ -1546,11 +1546,11 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:27.025Z",
+          "checkedAt": "2026-12-20T10:20:10.587Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:27.025Z",
+          "checkedAt": "2026-12-20T10:20:10.587Z",
           "status": "not_reported"
         }
       }
@@ -1559,11 +1559,11 @@
       "tmdbId": 61202,
       "kind": "movie",
       "year": 2011,
-      "checkedAt": "2026-12-19T10:15:27.429Z",
+      "checkedAt": "2026-12-20T10:20:10.852Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:27.429Z",
+          "checkedAt": "2026-12-20T10:20:10.852Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1572,7 +1572,7 @@
           "link": "https://www.themoviedb.org/movie/61202-j-indgi-na-milegi-dobara/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:27.429Z",
+          "checkedAt": "2026-12-20T10:20:10.852Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1591,7 +1591,7 @@
           "link": "https://www.themoviedb.org/movie/61202-j-indgi-na-milegi-dobara/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:27.429Z",
+          "checkedAt": "2026-12-20T10:20:10.852Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1610,7 +1610,7 @@
           "link": "https://www.themoviedb.org/movie/61202-j-indgi-na-milegi-dobara/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:27.429Z",
+          "checkedAt": "2026-12-20T10:20:10.852Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1626,11 +1626,11 @@
       "tmdbId": 534780,
       "kind": "movie",
       "year": 2018,
-      "checkedAt": "2026-12-19T10:15:27.831Z",
+      "checkedAt": "2026-12-20T10:20:11.116Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:27.831Z",
+          "checkedAt": "2026-12-20T10:20:11.116Z",
           "status": "available",
           "rent": [
             "Apple TV Store",
@@ -1645,7 +1645,7 @@
           "link": "https://www.themoviedb.org/movie/534780-amdhadhun/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:27.831Z",
+          "checkedAt": "2026-12-20T10:20:11.116Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -1662,7 +1662,7 @@
           "link": "https://www.themoviedb.org/movie/534780-amdhadhun/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:27.831Z",
+          "checkedAt": "2026-12-20T10:20:11.116Z",
           "status": "available",
           "rent": [
             "Apple TV Store"
@@ -1675,7 +1675,7 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:27.831Z",
+          "checkedAt": "2026-12-20T10:20:11.116Z",
           "status": "not_reported"
         }
       }
@@ -1684,11 +1684,11 @@
       "tmdbId": 247645,
       "kind": "movie",
       "year": 2014,
-      "checkedAt": "2026-12-19T10:15:28.248Z",
+      "checkedAt": "2026-12-20T10:20:11.412Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:28.248Z",
+          "checkedAt": "2026-12-20T10:20:11.412Z",
           "status": "available",
           "rent": [
             "Apple TV Store",
@@ -1703,7 +1703,7 @@
           "link": "https://www.themoviedb.org/movie/247645-queen/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:28.248Z",
+          "checkedAt": "2026-12-20T10:20:11.412Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -1719,7 +1719,7 @@
           "link": "https://www.themoviedb.org/movie/247645-queen/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:28.248Z",
+          "checkedAt": "2026-12-20T10:20:11.412Z",
           "status": "available",
           "buy": [
             "Apple TV Store"
@@ -1729,7 +1729,7 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:28.248Z",
+          "checkedAt": "2026-12-20T10:20:11.412Z",
           "status": "not_reported"
         }
       }
@@ -1738,11 +1738,11 @@
       "tmdbId": 63314,
       "kind": "tv",
       "year": 2015,
-      "checkedAt": "2026-12-19T10:15:28.870Z",
+      "checkedAt": "2026-12-20T10:20:11.815Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:28.870Z",
+          "checkedAt": "2026-12-20T10:20:11.815Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1751,7 +1751,7 @@
           "link": "https://www.themoviedb.org/tv/63314-club-de-cuervos/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:28.870Z",
+          "checkedAt": "2026-12-20T10:20:11.815Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1760,7 +1760,7 @@
           "link": "https://www.themoviedb.org/tv/63314-club-de-cuervos/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:28.870Z",
+          "checkedAt": "2026-12-20T10:20:11.815Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1769,7 +1769,7 @@
           "link": "https://www.themoviedb.org/tv/63314-club-de-cuervos/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:28.870Z",
+          "checkedAt": "2026-12-20T10:20:11.815Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1782,11 +1782,11 @@
       "tmdbId": 102903,
       "kind": "tv",
       "year": 2020,
-      "checkedAt": "2026-12-19T10:15:29.290Z",
+      "checkedAt": "2026-12-20T10:20:12.078Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:29.290Z",
+          "checkedAt": "2026-12-20T10:20:12.078Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1795,7 +1795,7 @@
           "link": "https://www.themoviedb.org/tv/102903-control-z/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:29.290Z",
+          "checkedAt": "2026-12-20T10:20:12.078Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1804,7 +1804,7 @@
           "link": "https://www.themoviedb.org/tv/102903-control-z/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:29.290Z",
+          "checkedAt": "2026-12-20T10:20:12.078Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1813,7 +1813,7 @@
           "link": "https://www.themoviedb.org/tv/102903-control-z/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:29.290Z",
+          "checkedAt": "2026-12-20T10:20:12.078Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1826,11 +1826,11 @@
       "tmdbId": 93297,
       "kind": "tv",
       "year": 2019,
-      "checkedAt": "2026-12-19T10:15:29.704Z",
+      "checkedAt": "2026-12-20T10:20:12.343Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:29.704Z",
+          "checkedAt": "2026-12-20T10:20:12.343Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1839,7 +1839,7 @@
           "link": "https://www.themoviedb.org/tv/93297-monarca/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:29.704Z",
+          "checkedAt": "2026-12-20T10:20:12.343Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1848,7 +1848,7 @@
           "link": "https://www.themoviedb.org/tv/93297-monarca/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:29.704Z",
+          "checkedAt": "2026-12-20T10:20:12.343Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1857,7 +1857,7 @@
           "link": "https://www.themoviedb.org/tv/93297-monarca/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:29.704Z",
+          "checkedAt": "2026-12-20T10:20:12.343Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1870,11 +1870,11 @@
       "tmdbId": 12961,
       "kind": "tv",
       "year": 2004,
-      "checkedAt": "2026-12-19T10:15:31.358Z",
+      "checkedAt": "2026-12-20T10:20:13.426Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:31.358Z",
+          "checkedAt": "2026-12-20T10:20:13.426Z",
           "status": "available",
           "stream": [
             "ViX Premium Amazon Channel"
@@ -1887,15 +1887,15 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:31.358Z",
+          "checkedAt": "2026-12-20T10:20:13.426Z",
           "status": "not_reported"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:31.358Z",
+          "checkedAt": "2026-12-20T10:20:13.426Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:31.358Z",
+          "checkedAt": "2026-12-20T10:20:13.426Z",
           "status": "not_reported"
         }
       }
@@ -1904,11 +1904,11 @@
       "tmdbId": 12926,
       "kind": "tv",
       "year": 2010,
-      "checkedAt": "2026-12-19T10:15:31.749Z",
+      "checkedAt": "2026-12-20T10:20:13.688Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:31.749Z",
+          "checkedAt": "2026-12-20T10:20:13.688Z",
           "status": "available",
           "stream": [
             "ViX Premium Amazon Channel"
@@ -1921,15 +1921,15 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:31.749Z",
+          "checkedAt": "2026-12-20T10:20:13.688Z",
           "status": "not_reported"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:31.749Z",
+          "checkedAt": "2026-12-20T10:20:13.688Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:31.749Z",
+          "checkedAt": "2026-12-20T10:20:13.688Z",
           "status": "not_reported"
         }
       }
@@ -1938,11 +1938,11 @@
       "tmdbId": 426426,
       "kind": "movie",
       "year": 2018,
-      "checkedAt": "2026-12-19T10:15:32.174Z",
+      "checkedAt": "2026-12-20T10:20:13.954Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:32.174Z",
+          "checkedAt": "2026-12-20T10:20:13.954Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1951,7 +1951,7 @@
           "link": "https://www.themoviedb.org/movie/426426-roma/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:32.174Z",
+          "checkedAt": "2026-12-20T10:20:13.954Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1960,7 +1960,7 @@
           "link": "https://www.themoviedb.org/movie/426426-roma/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:32.174Z",
+          "checkedAt": "2026-12-20T10:20:13.954Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1969,7 +1969,7 @@
           "link": "https://www.themoviedb.org/movie/426426-roma/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:32.174Z",
+          "checkedAt": "2026-12-20T10:20:13.954Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -1982,11 +1982,11 @@
       "tmdbId": 1069387,
       "kind": "movie",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:32.573Z",
+      "checkedAt": "2026-12-20T10:20:14.218Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:32.573Z",
+          "checkedAt": "2026-12-20T10:20:14.218Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -1995,7 +1995,7 @@
           "link": "https://www.themoviedb.org/movie/1069387-pedro-paramo/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:32.573Z",
+          "checkedAt": "2026-12-20T10:20:14.218Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2004,7 +2004,7 @@
           "link": "https://www.themoviedb.org/movie/1069387-pedro-paramo/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:32.573Z",
+          "checkedAt": "2026-12-20T10:20:14.218Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2013,7 +2013,7 @@
           "link": "https://www.themoviedb.org/movie/1069387-pedro-paramo/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:32.573Z",
+          "checkedAt": "2026-12-20T10:20:14.218Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2026,11 +2026,11 @@
       "tmdbId": 55,
       "kind": "movie",
       "year": 2000,
-      "checkedAt": "2026-12-19T10:15:32.964Z",
+      "checkedAt": "2026-12-20T10:20:14.483Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:32.964Z",
+          "checkedAt": "2026-12-20T10:20:14.483Z",
           "status": "available",
           "stream": [
             "MUBI",
@@ -2047,7 +2047,7 @@
           "link": "https://www.themoviedb.org/movie/55-amores-perros/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:32.964Z",
+          "checkedAt": "2026-12-20T10:20:14.483Z",
           "status": "available",
           "stream": [
             "MUBI",
@@ -2066,7 +2066,7 @@
           "link": "https://www.themoviedb.org/movie/55-amores-perros/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:32.964Z",
+          "checkedAt": "2026-12-20T10:20:14.483Z",
           "status": "available",
           "stream": [
             "MUBI",
@@ -2083,7 +2083,7 @@
           "link": "https://www.themoviedb.org/movie/55-amores-perros/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:32.964Z",
+          "checkedAt": "2026-12-20T10:20:14.483Z",
           "status": "available",
           "stream": [
             "MUBI Amazon Channel"
@@ -2096,11 +2096,11 @@
       "tmdbId": 154825,
       "kind": "tv",
       "year": 2022,
-      "checkedAt": "2026-12-19T10:15:33.576Z",
+      "checkedAt": "2026-12-20T10:20:14.896Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:33.576Z",
+          "checkedAt": "2026-12-20T10:20:14.896Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2109,7 +2109,7 @@
           "link": "https://www.themoviedb.org/tv/154825-sanaemajseon/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:33.576Z",
+          "checkedAt": "2026-12-20T10:20:14.896Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2118,7 +2118,7 @@
           "link": "https://www.themoviedb.org/tv/154825-sanaemajseon/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:33.576Z",
+          "checkedAt": "2026-12-20T10:20:14.896Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2127,7 +2127,7 @@
           "link": "https://www.themoviedb.org/tv/154825-sanaemajseon/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:33.576Z",
+          "checkedAt": "2026-12-20T10:20:14.896Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2140,11 +2140,11 @@
       "tmdbId": 70593,
       "kind": "tv",
       "year": 2019,
-      "checkedAt": "2026-12-19T10:15:34.603Z",
+      "checkedAt": "2026-12-20T10:20:15.571Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:34.603Z",
+          "checkedAt": "2026-12-20T10:20:15.571Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2153,7 +2153,7 @@
           "link": "https://www.themoviedb.org/tv/70593-kingdeom/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:34.603Z",
+          "checkedAt": "2026-12-20T10:20:15.571Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2162,7 +2162,7 @@
           "link": "https://www.themoviedb.org/tv/70593-kingdeom/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:34.603Z",
+          "checkedAt": "2026-12-20T10:20:15.571Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2171,7 +2171,7 @@
           "link": "https://www.themoviedb.org/tv/70593-kingdeom/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:34.603Z",
+          "checkedAt": "2026-12-20T10:20:15.571Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2184,11 +2184,11 @@
       "tmdbId": 974950,
       "kind": "movie",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:34.996Z",
+      "checkedAt": "2026-12-20T10:20:15.845Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:34.996Z",
+          "checkedAt": "2026-12-20T10:20:15.845Z",
           "status": "available",
           "stream": [
             "Telecine Amazon Channel"
@@ -2204,7 +2204,7 @@
           "link": "https://www.themoviedb.org/movie/974950-emilia-perez/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:34.996Z",
+          "checkedAt": "2026-12-20T10:20:15.845Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2213,7 +2213,7 @@
           "link": "https://www.themoviedb.org/movie/974950-emilia-perez/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:34.996Z",
+          "checkedAt": "2026-12-20T10:20:15.845Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2222,7 +2222,7 @@
           "link": "https://www.themoviedb.org/movie/974950-emilia-perez/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:34.996Z",
+          "checkedAt": "2026-12-20T10:20:15.845Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video"
@@ -2241,11 +2241,11 @@
       "tmdbId": 860508,
       "kind": "movie",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:35.389Z",
+      "checkedAt": "2026-12-20T10:20:16.111Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:35.389Z",
+          "checkedAt": "2026-12-20T10:20:16.111Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2254,7 +2254,7 @@
           "link": "https://www.themoviedb.org/movie/860508-the-whisper-man/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:35.389Z",
+          "checkedAt": "2026-12-20T10:20:16.111Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2263,7 +2263,7 @@
           "link": "https://www.themoviedb.org/movie/860508-the-whisper-man/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:35.389Z",
+          "checkedAt": "2026-12-20T10:20:16.111Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2272,7 +2272,7 @@
           "link": "https://www.themoviedb.org/movie/860508-the-whisper-man/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:35.389Z",
+          "checkedAt": "2026-12-20T10:20:16.111Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2285,11 +2285,11 @@
       "tmdbId": 1631807,
       "kind": "movie",
       "year": null,
-      "checkedAt": "2026-12-19T10:15:35.800Z",
+      "checkedAt": "2026-12-20T10:20:16.401Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:35.800Z",
+          "checkedAt": "2026-12-20T10:20:16.401Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2298,7 +2298,7 @@
           "link": "https://www.themoviedb.org/movie/1631807-den-hemmelige-kvinde/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:35.800Z",
+          "checkedAt": "2026-12-20T10:20:16.401Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2307,7 +2307,7 @@
           "link": "https://www.themoviedb.org/movie/1631807-den-hemmelige-kvinde/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:35.800Z",
+          "checkedAt": "2026-12-20T10:20:16.401Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2316,7 +2316,7 @@
           "link": "https://www.themoviedb.org/movie/1631807-den-hemmelige-kvinde/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:35.800Z",
+          "checkedAt": "2026-12-20T10:20:16.401Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2329,11 +2329,11 @@
       "tmdbId": 1122030,
       "kind": "movie",
       "year": null,
-      "checkedAt": "2026-12-19T10:15:36.427Z",
+      "checkedAt": "2026-12-20T10:20:16.795Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:36.427Z",
+          "checkedAt": "2026-12-20T10:20:16.795Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2342,7 +2342,7 @@
           "link": "https://www.themoviedb.org/movie/1122030-alpha/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:36.427Z",
+          "checkedAt": "2026-12-20T10:20:16.795Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2351,7 +2351,7 @@
           "link": "https://www.themoviedb.org/movie/1122030-alpha/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:36.427Z",
+          "checkedAt": "2026-12-20T10:20:16.795Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2360,7 +2360,7 @@
           "link": "https://www.themoviedb.org/movie/1122030-alpha/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:36.427Z",
+          "checkedAt": "2026-12-20T10:20:16.795Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2373,11 +2373,11 @@
       "tmdbId": 331616,
       "kind": "tv",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:36.842Z",
+      "checkedAt": "2026-12-20T10:20:17.058Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:36.842Z",
+          "checkedAt": "2026-12-20T10:20:17.058Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2386,7 +2386,7 @@
           "link": "https://www.themoviedb.org/tv/331616-death-of-the-pastor-s-wife/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:36.842Z",
+          "checkedAt": "2026-12-20T10:20:17.058Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2395,7 +2395,7 @@
           "link": "https://www.themoviedb.org/tv/331616-death-of-the-pastor-s-wife/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:36.842Z",
+          "checkedAt": "2026-12-20T10:20:17.058Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2404,7 +2404,7 @@
           "link": "https://www.themoviedb.org/tv/331616-death-of-the-pastor-s-wife/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:36.842Z",
+          "checkedAt": "2026-12-20T10:20:17.058Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2417,11 +2417,11 @@
       "tmdbId": 246246,
       "kind": "tv",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:37.236Z",
+      "checkedAt": "2026-12-20T10:20:17.321Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:37.236Z",
+          "checkedAt": "2026-12-20T10:20:17.321Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2430,7 +2430,7 @@
           "link": "https://www.themoviedb.org/tv/246246-beauty-in-black/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:37.236Z",
+          "checkedAt": "2026-12-20T10:20:17.321Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2439,7 +2439,7 @@
           "link": "https://www.themoviedb.org/tv/246246-beauty-in-black/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:37.236Z",
+          "checkedAt": "2026-12-20T10:20:17.321Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2448,7 +2448,7 @@
           "link": "https://www.themoviedb.org/tv/246246-beauty-in-black/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:37.236Z",
+          "checkedAt": "2026-12-20T10:20:17.321Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2461,11 +2461,11 @@
       "tmdbId": 100757,
       "kind": "tv",
       "year": 2020,
-      "checkedAt": "2026-12-19T10:15:37.639Z",
+      "checkedAt": "2026-12-20T10:20:17.587Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:37.639Z",
+          "checkedAt": "2026-12-20T10:20:17.587Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2474,7 +2474,7 @@
           "link": "https://www.themoviedb.org/tv/100757-outer-banks/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:37.639Z",
+          "checkedAt": "2026-12-20T10:20:17.587Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2483,7 +2483,7 @@
           "link": "https://www.themoviedb.org/tv/100757-outer-banks/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:37.639Z",
+          "checkedAt": "2026-12-20T10:20:17.587Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2492,7 +2492,7 @@
           "link": "https://www.themoviedb.org/tv/100757-outer-banks/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:37.639Z",
+          "checkedAt": "2026-12-20T10:20:17.587Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2505,11 +2505,11 @@
       "tmdbId": 303351,
       "kind": "tv",
       "year": null,
-      "checkedAt": "2026-12-19T10:15:38.045Z",
+      "checkedAt": "2026-12-20T10:20:17.849Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:38.045Z",
+          "checkedAt": "2026-12-20T10:20:17.849Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2518,7 +2518,7 @@
           "link": "https://www.themoviedb.org/tv/303351-blodsoffer/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:38.045Z",
+          "checkedAt": "2026-12-20T10:20:17.849Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2527,7 +2527,7 @@
           "link": "https://www.themoviedb.org/tv/303351-blodsoffer/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:38.045Z",
+          "checkedAt": "2026-12-20T10:20:17.849Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2536,7 +2536,7 @@
           "link": "https://www.themoviedb.org/tv/303351-blodsoffer/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:38.045Z",
+          "checkedAt": "2026-12-20T10:20:17.849Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2549,11 +2549,11 @@
       "tmdbId": 290193,
       "kind": "tv",
       "year": null,
-      "checkedAt": "2026-12-19T10:15:38.447Z",
+      "checkedAt": "2026-12-20T10:20:18.113Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:38.447Z",
+          "checkedAt": "2026-12-20T10:20:18.113Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2562,7 +2562,7 @@
           "link": "https://www.themoviedb.org/tv/290193-deuljwi/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:38.447Z",
+          "checkedAt": "2026-12-20T10:20:18.113Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2571,7 +2571,7 @@
           "link": "https://www.themoviedb.org/tv/290193-deuljwi/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:38.447Z",
+          "checkedAt": "2026-12-20T10:20:18.113Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2580,7 +2580,7 @@
           "link": "https://www.themoviedb.org/tv/290193-deuljwi/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:38.447Z",
+          "checkedAt": "2026-12-20T10:20:18.113Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2593,11 +2593,11 @@
       "tmdbId": 132057,
       "kind": "tv",
       "year": null,
-      "checkedAt": "2026-12-19T10:15:40.903Z",
+      "checkedAt": "2026-12-20T10:20:19.745Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:40.903Z",
+          "checkedAt": "2026-12-20T10:20:19.745Z",
           "status": "available",
           "ads": [
             "Tubi TV"
@@ -2605,7 +2605,7 @@
           "link": "https://www.themoviedb.org/tv/132057-kings-and-generals/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:40.903Z",
+          "checkedAt": "2026-12-20T10:20:19.745Z",
           "status": "available",
           "ads": [
             "Tubi TV"
@@ -2615,11 +2615,11 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:40.903Z",
+          "checkedAt": "2026-12-20T10:20:19.745Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:40.903Z",
+          "checkedAt": "2026-12-20T10:20:19.745Z",
           "status": "not_reported"
         }
       }
@@ -2628,11 +2628,11 @@
       "tmdbId": 285807,
       "kind": "tv",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:42.112Z",
+      "checkedAt": "2026-12-20T10:20:20.580Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:42.112Z",
+          "checkedAt": "2026-12-20T10:20:20.580Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2641,7 +2641,7 @@
           "link": "https://www.themoviedb.org/tv/285807-nemesis/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:42.112Z",
+          "checkedAt": "2026-12-20T10:20:20.580Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2650,7 +2650,7 @@
           "link": "https://www.themoviedb.org/tv/285807-nemesis/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:42.112Z",
+          "checkedAt": "2026-12-20T10:20:20.580Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2659,7 +2659,7 @@
           "link": "https://www.themoviedb.org/tv/285807-nemesis/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:42.112Z",
+          "checkedAt": "2026-12-20T10:20:20.580Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2672,11 +2672,11 @@
       "tmdbId": 236235,
       "kind": "tv",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:42.517Z",
+      "checkedAt": "2026-12-20T10:20:20.845Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:42.517Z",
+          "checkedAt": "2026-12-20T10:20:20.845Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2685,7 +2685,7 @@
           "link": "https://www.themoviedb.org/tv/236235-the-gentlemen/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:42.517Z",
+          "checkedAt": "2026-12-20T10:20:20.845Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2694,7 +2694,7 @@
           "link": "https://www.themoviedb.org/tv/236235-the-gentlemen/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:42.517Z",
+          "checkedAt": "2026-12-20T10:20:20.845Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2703,7 +2703,7 @@
           "link": "https://www.themoviedb.org/tv/236235-the-gentlemen/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:42.517Z",
+          "checkedAt": "2026-12-20T10:20:20.845Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2716,11 +2716,11 @@
       "tmdbId": 246473,
       "kind": "tv",
       "year": 2025,
-      "checkedAt": "2026-12-19T10:15:42.920Z",
+      "checkedAt": "2026-12-20T10:20:21.105Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:42.920Z",
+          "checkedAt": "2026-12-20T10:20:21.105Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -2728,7 +2728,7 @@
           "link": "https://www.themoviedb.org/tv/246473-meideu-in-kolia/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:42.920Z",
+          "checkedAt": "2026-12-20T10:20:21.105Z",
           "status": "available",
           "stream": [
             "Disney Plus",
@@ -2737,7 +2737,7 @@
           "link": "https://www.themoviedb.org/tv/246473-meideu-in-kolia/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:42.920Z",
+          "checkedAt": "2026-12-20T10:20:21.105Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -2745,7 +2745,7 @@
           "link": "https://www.themoviedb.org/tv/246473-meideu-in-kolia/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:42.920Z",
+          "checkedAt": "2026-12-20T10:20:21.105Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -2758,11 +2758,11 @@
       "tmdbId": 275102,
       "kind": "tv",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:43.310Z",
+      "checkedAt": "2026-12-20T10:20:21.369Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:43.310Z",
+          "checkedAt": "2026-12-20T10:20:21.369Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2771,7 +2771,7 @@
           "link": "https://www.themoviedb.org/tv/275102-seukaendeul/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:43.310Z",
+          "checkedAt": "2026-12-20T10:20:21.369Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2780,7 +2780,7 @@
           "link": "https://www.themoviedb.org/tv/275102-seukaendeul/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:43.310Z",
+          "checkedAt": "2026-12-20T10:20:21.369Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2789,7 +2789,7 @@
           "link": "https://www.themoviedb.org/tv/275102-seukaendeul/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:43.310Z",
+          "checkedAt": "2026-12-20T10:20:21.369Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2802,11 +2802,11 @@
       "tmdbId": 276161,
       "kind": "tv",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:43.717Z",
+      "checkedAt": "2026-12-20T10:20:21.635Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:43.717Z",
+          "checkedAt": "2026-12-20T10:20:21.635Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2815,7 +2815,7 @@
           "link": "https://www.themoviedb.org/tv/276161-chamgyoyug/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:43.717Z",
+          "checkedAt": "2026-12-20T10:20:21.635Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2824,7 +2824,7 @@
           "link": "https://www.themoviedb.org/tv/276161-chamgyoyug/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:43.717Z",
+          "checkedAt": "2026-12-20T10:20:21.635Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2833,7 +2833,7 @@
           "link": "https://www.themoviedb.org/tv/276161-chamgyoyug/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:43.717Z",
+          "checkedAt": "2026-12-20T10:20:21.635Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2846,11 +2846,11 @@
       "tmdbId": 117465,
       "kind": "tv",
       "year": 2023,
-      "checkedAt": "2026-12-19T10:15:44.110Z",
+      "checkedAt": "2026-12-20T10:20:21.947Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:44.110Z",
+          "checkedAt": "2026-12-20T10:20:21.947Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2861,7 +2861,7 @@
           "link": "https://www.themoviedb.org/tv/117465-de-yu-le/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:44.110Z",
+          "checkedAt": "2026-12-20T10:20:21.947Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2877,7 +2877,7 @@
           "link": "https://www.themoviedb.org/tv/117465-de-yu-le/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:44.110Z",
+          "checkedAt": "2026-12-20T10:20:21.947Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2891,7 +2891,7 @@
           "link": "https://www.themoviedb.org/tv/117465-de-yu-le/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:44.110Z",
+          "checkedAt": "2026-12-20T10:20:21.947Z",
           "status": "available",
           "stream": [
             "Crunchyroll",
@@ -2905,11 +2905,11 @@
       "tmdbId": 1284041,
       "kind": "movie",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:44.511Z",
+      "checkedAt": "2026-12-20T10:20:22.213Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:44.511Z",
+          "checkedAt": "2026-12-20T10:20:22.213Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2918,7 +2918,7 @@
           "link": "https://www.themoviedb.org/movie/1284041-the-last-house/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:44.511Z",
+          "checkedAt": "2026-12-20T10:20:22.213Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2927,7 +2927,7 @@
           "link": "https://www.themoviedb.org/movie/1284041-the-last-house/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:44.511Z",
+          "checkedAt": "2026-12-20T10:20:22.213Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2936,7 +2936,7 @@
           "link": "https://www.themoviedb.org/movie/1284041-the-last-house/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:44.511Z",
+          "checkedAt": "2026-12-20T10:20:22.213Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2949,11 +2949,11 @@
       "tmdbId": 224263,
       "kind": "tv",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:44.907Z",
+      "checkedAt": "2026-12-20T10:20:22.480Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:44.907Z",
+          "checkedAt": "2026-12-20T10:20:22.480Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2962,7 +2962,7 @@
           "link": "https://www.themoviedb.org/tv/224263-stranger-things-tales-from-85/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:44.907Z",
+          "checkedAt": "2026-12-20T10:20:22.480Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2971,7 +2971,7 @@
           "link": "https://www.themoviedb.org/tv/224263-stranger-things-tales-from-85/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:44.907Z",
+          "checkedAt": "2026-12-20T10:20:22.480Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -2980,7 +2980,7 @@
           "link": "https://www.themoviedb.org/tv/224263-stranger-things-tales-from-85/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:44.907Z",
+          "checkedAt": "2026-12-20T10:20:22.480Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -2993,11 +2993,11 @@
       "tmdbId": 299939,
       "kind": "tv",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:45.523Z",
+      "checkedAt": "2026-12-20T10:20:22.881Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:45.523Z",
+          "checkedAt": "2026-12-20T10:20:22.881Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3006,7 +3006,7 @@
           "link": "https://www.themoviedb.org/tv/299939-monster-the-lizzie-borden-story/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:45.523Z",
+          "checkedAt": "2026-12-20T10:20:22.881Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3015,7 +3015,7 @@
           "link": "https://www.themoviedb.org/tv/299939-monster-the-lizzie-borden-story/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:45.523Z",
+          "checkedAt": "2026-12-20T10:20:22.881Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3024,7 +3024,7 @@
           "link": "https://www.themoviedb.org/tv/299939-monster-the-lizzie-borden-story/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:45.523Z",
+          "checkedAt": "2026-12-20T10:20:22.881Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -3037,11 +3037,11 @@
       "tmdbId": 1522689,
       "kind": "movie",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:45.916Z",
+      "checkedAt": "2026-12-20T10:20:23.149Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:45.916Z",
+          "checkedAt": "2026-12-20T10:20:23.149Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3050,7 +3050,7 @@
           "link": "https://www.themoviedb.org/movie/1522689-why-did-i-get-married-again/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:45.916Z",
+          "checkedAt": "2026-12-20T10:20:23.149Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3059,7 +3059,7 @@
           "link": "https://www.themoviedb.org/movie/1522689-why-did-i-get-married-again/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:45.916Z",
+          "checkedAt": "2026-12-20T10:20:23.149Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3068,7 +3068,7 @@
           "link": "https://www.themoviedb.org/movie/1522689-why-did-i-get-married-again/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:45.916Z",
+          "checkedAt": "2026-12-20T10:20:23.149Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -3081,11 +3081,11 @@
       "tmdbId": 1558568,
       "kind": "movie",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:46.520Z",
+      "checkedAt": "2026-12-20T10:20:23.580Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:46.520Z",
+          "checkedAt": "2026-12-20T10:20:23.580Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3094,7 +3094,7 @@
           "link": "https://www.themoviedb.org/movie/1558568-gracias-equipo/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:46.520Z",
+          "checkedAt": "2026-12-20T10:20:23.580Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3103,7 +3103,7 @@
           "link": "https://www.themoviedb.org/movie/1558568-gracias-equipo/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:46.520Z",
+          "checkedAt": "2026-12-20T10:20:23.580Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3112,7 +3112,7 @@
           "link": "https://www.themoviedb.org/movie/1558568-gracias-equipo/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:46.520Z",
+          "checkedAt": "2026-12-20T10:20:23.580Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -3125,11 +3125,11 @@
       "tmdbId": 305357,
       "kind": "tv",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:46.915Z",
+      "checkedAt": "2026-12-20T10:20:23.843Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:46.915Z",
+          "checkedAt": "2026-12-20T10:20:23.843Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3138,7 +3138,7 @@
           "link": "https://www.themoviedb.org/tv/305357-a-different-world/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:46.915Z",
+          "checkedAt": "2026-12-20T10:20:23.843Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3147,7 +3147,7 @@
           "link": "https://www.themoviedb.org/tv/305357-a-different-world/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:46.915Z",
+          "checkedAt": "2026-12-20T10:20:23.843Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3156,7 +3156,7 @@
           "link": "https://www.themoviedb.org/tv/305357-a-different-world/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:46.915Z",
+          "checkedAt": "2026-12-20T10:20:23.843Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -3169,11 +3169,11 @@
       "tmdbId": 1514863,
       "kind": "movie",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:47.313Z",
+      "checkedAt": "2026-12-20T10:20:24.106Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:47.313Z",
+          "checkedAt": "2026-12-20T10:20:24.106Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3182,7 +3182,7 @@
           "link": "https://www.themoviedb.org/movie/1514863-best-of-the-best/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:47.313Z",
+          "checkedAt": "2026-12-20T10:20:24.106Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3191,7 +3191,7 @@
           "link": "https://www.themoviedb.org/movie/1514863-best-of-the-best/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:47.313Z",
+          "checkedAt": "2026-12-20T10:20:24.106Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3200,7 +3200,7 @@
           "link": "https://www.themoviedb.org/movie/1514863-best-of-the-best/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:47.313Z",
+          "checkedAt": "2026-12-20T10:20:24.106Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -3213,11 +3213,11 @@
       "tmdbId": 1365884,
       "kind": "movie",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:47.703Z",
+      "checkedAt": "2026-12-20T10:20:24.370Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:47.703Z",
+          "checkedAt": "2026-12-20T10:20:24.370Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3226,7 +3226,7 @@
           "link": "https://www.themoviedb.org/movie/1365884-dix-pour-cent-le-film/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:47.703Z",
+          "checkedAt": "2026-12-20T10:20:24.370Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3235,7 +3235,7 @@
           "link": "https://www.themoviedb.org/movie/1365884-dix-pour-cent-le-film/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:47.703Z",
+          "checkedAt": "2026-12-20T10:20:24.370Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3244,7 +3244,7 @@
           "link": "https://www.themoviedb.org/movie/1365884-dix-pour-cent-le-film/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:47.703Z",
+          "checkedAt": "2026-12-20T10:20:24.370Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -3257,11 +3257,11 @@
       "tmdbId": 273207,
       "kind": "tv",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:48.104Z",
+      "checkedAt": "2026-12-20T10:20:24.635Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:48.104Z",
+          "checkedAt": "2026-12-20T10:20:24.635Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -3270,7 +3270,7 @@
           "link": "https://www.themoviedb.org/tv/273207-neagley/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:48.104Z",
+          "checkedAt": "2026-12-20T10:20:24.635Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -3283,7 +3283,7 @@
           "link": "https://www.themoviedb.org/tv/273207-neagley/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:48.104Z",
+          "checkedAt": "2026-12-20T10:20:24.635Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -3292,7 +3292,7 @@
           "link": "https://www.themoviedb.org/tv/273207-neagley/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:48.104Z",
+          "checkedAt": "2026-12-20T10:20:24.635Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video"
@@ -3305,11 +3305,11 @@
       "tmdbId": 1032863,
       "kind": "movie",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:48.506Z",
+      "checkedAt": "2026-12-20T10:20:24.941Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:48.506Z",
+          "checkedAt": "2026-12-20T10:20:24.941Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -3318,7 +3318,7 @@
           "link": "https://www.themoviedb.org/movie/1032863-the-love-hypothesis/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:48.506Z",
+          "checkedAt": "2026-12-20T10:20:24.941Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -3327,7 +3327,7 @@
           "link": "https://www.themoviedb.org/movie/1032863-the-love-hypothesis/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:48.506Z",
+          "checkedAt": "2026-12-20T10:20:24.941Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -3336,7 +3336,7 @@
           "link": "https://www.themoviedb.org/movie/1032863-the-love-hypothesis/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:48.506Z",
+          "checkedAt": "2026-12-20T10:20:24.941Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video"
@@ -3349,11 +3349,11 @@
       "tmdbId": 304842,
       "kind": "tv",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:49.104Z",
+      "checkedAt": "2026-12-20T10:20:25.348Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:49.104Z",
+          "checkedAt": "2026-12-20T10:20:25.348Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -3361,7 +3361,7 @@
           "link": "https://www.themoviedb.org/tv/304842-the-drop-a-snowfall-saga/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:49.104Z",
+          "checkedAt": "2026-12-20T10:20:25.348Z",
           "status": "available",
           "stream": [
             "Hulu",
@@ -3371,7 +3371,7 @@
           "link": "https://www.themoviedb.org/tv/304842-the-drop-a-snowfall-saga/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:49.104Z",
+          "checkedAt": "2026-12-20T10:20:25.348Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -3379,7 +3379,7 @@
           "link": "https://www.themoviedb.org/tv/304842-the-drop-a-snowfall-saga/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:49.104Z",
+          "checkedAt": "2026-12-20T10:20:25.348Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -3392,11 +3392,11 @@
       "tmdbId": 1084244,
       "kind": "movie",
       "year": 2026,
-      "checkedAt": "2026-12-19T10:15:49.508Z",
+      "checkedAt": "2026-12-20T10:20:25.614Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:49.508Z",
+          "checkedAt": "2026-12-20T10:20:25.614Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -3404,7 +3404,7 @@
           "link": "https://www.themoviedb.org/movie/1084244-toy-story-5/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:49.508Z",
+          "checkedAt": "2026-12-20T10:20:25.614Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -3426,7 +3426,7 @@
           "link": "https://www.themoviedb.org/movie/1084244-toy-story-5/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:49.508Z",
+          "checkedAt": "2026-12-20T10:20:25.614Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -3446,7 +3446,7 @@
           "link": "https://www.themoviedb.org/movie/1084244-toy-story-5/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:49.508Z",
+          "checkedAt": "2026-12-20T10:20:25.614Z",
           "status": "available",
           "stream": [
             "Disney Plus"
@@ -3469,11 +3469,11 @@
       "tmdbId": 817758,
       "kind": "movie",
       "year": 2022,
-      "checkedAt": "2026-12-19T10:15:49.916Z",
+      "checkedAt": "2026-12-20T10:20:25.891Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:49.916Z",
+          "checkedAt": "2026-12-20T10:20:25.891Z",
           "status": "available",
           "rent": [
             "Claro video",
@@ -3487,7 +3487,7 @@
           "link": "https://www.themoviedb.org/movie/817758-tar/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:49.916Z",
+          "checkedAt": "2026-12-20T10:20:25.891Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3510,7 +3510,7 @@
           "link": "https://www.themoviedb.org/movie/817758-tar/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:49.916Z",
+          "checkedAt": "2026-12-20T10:20:25.891Z",
           "status": "available",
           "rent": [
             "Apple TV Store",
@@ -3529,7 +3529,7 @@
           "link": "https://www.themoviedb.org/movie/817758-tar/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:49.916Z",
+          "checkedAt": "2026-12-20T10:20:25.891Z",
           "status": "available",
           "rent": [
             "Apple TV Store",
@@ -3551,11 +3551,11 @@
       "tmdbId": 523607,
       "kind": "movie",
       "year": 2023,
-      "checkedAt": "2026-12-19T10:15:50.306Z",
+      "checkedAt": "2026-12-20T10:20:26.155Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:50.306Z",
+          "checkedAt": "2026-12-20T10:20:26.155Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3564,7 +3564,7 @@
           "link": "https://www.themoviedb.org/movie/523607-maestro/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:50.306Z",
+          "checkedAt": "2026-12-20T10:20:26.155Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3573,7 +3573,7 @@
           "link": "https://www.themoviedb.org/movie/523607-maestro/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:50.306Z",
+          "checkedAt": "2026-12-20T10:20:26.155Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3582,7 +3582,7 @@
           "link": "https://www.themoviedb.org/movie/523607-maestro/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:50.306Z",
+          "checkedAt": "2026-12-20T10:20:26.155Z",
           "status": "available",
           "stream": [
             "Netflix"
@@ -3595,15 +3595,12 @@
       "tmdbId": 279,
       "kind": "movie",
       "year": 1984,
-      "checkedAt": "2026-12-19T10:15:50.696Z",
+      "checkedAt": "2026-12-20T10:20:26.422Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:50.696Z",
+          "checkedAt": "2026-12-20T10:20:26.422Z",
           "status": "available",
-          "stream": [
-            "Claro tv+"
-          ],
           "rent": [
             "Apple TV Store"
           ],
@@ -3614,7 +3611,7 @@
           "link": "https://www.themoviedb.org/movie/279-amadeus/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:50.696Z",
+          "checkedAt": "2026-12-20T10:20:26.422Z",
           "status": "available",
           "rent": [
             "Amazon Video",
@@ -3634,7 +3631,7 @@
           "link": "https://www.themoviedb.org/movie/279-amadeus/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:50.696Z",
+          "checkedAt": "2026-12-20T10:20:26.422Z",
           "status": "available",
           "buy": [
             "Apple TV Store",
@@ -3646,7 +3643,7 @@
           "link": "https://www.themoviedb.org/movie/279-amadeus/watch?locale=GB"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:50.696Z",
+          "checkedAt": "2026-12-20T10:20:26.422Z",
           "status": "available",
           "stream": [
             "Filmin"
@@ -3664,11 +3661,11 @@
       "tmdbId": 928344,
       "kind": "movie",
       "year": 2022,
-      "checkedAt": "2026-12-19T10:15:51.110Z",
+      "checkedAt": "2026-12-20T10:20:26.686Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:51.110Z",
+          "checkedAt": "2026-12-20T10:20:26.686Z",
           "status": "available",
           "stream": [
             "Howdy Amazon Channel"
@@ -3697,7 +3694,7 @@
           "link": "https://www.themoviedb.org/movie/928344-weird-the-al-yankovic-story/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:51.110Z",
+          "checkedAt": "2026-12-20T10:20:26.686Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -3722,11 +3719,11 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:51.110Z",
+          "checkedAt": "2026-12-20T10:20:26.686Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:51.110Z",
+          "checkedAt": "2026-12-20T10:20:26.686Z",
           "status": "not_reported"
         }
       }
@@ -3735,11 +3732,11 @@
       "tmdbId": 99072,
       "kind": "tv",
       "year": 2020,
-      "checkedAt": "2026-12-19T10:15:51.496Z",
+      "checkedAt": "2026-12-20T10:20:26.951Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:51.496Z",
+          "checkedAt": "2026-12-20T10:20:26.951Z",
           "status": "available",
           "ads": [
             "The Roku Channel"
@@ -3749,15 +3746,15 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:51.496Z",
+          "checkedAt": "2026-12-20T10:20:26.951Z",
           "status": "not_reported"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:51.496Z",
+          "checkedAt": "2026-12-20T10:20:26.951Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:51.496Z",
+          "checkedAt": "2026-12-20T10:20:26.951Z",
           "status": "not_reported"
         }
       }
@@ -3766,11 +3763,11 @@
       "tmdbId": 214665,
       "kind": "tv",
       "year": 2023,
-      "checkedAt": "2026-12-19T10:15:51.922Z",
+      "checkedAt": "2026-12-20T10:20:27.221Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:51.922Z",
+          "checkedAt": "2026-12-20T10:20:27.221Z",
           "status": "available",
           "stream": [
             "Hulu",
@@ -3784,15 +3781,15 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:51.922Z",
+          "checkedAt": "2026-12-20T10:20:27.221Z",
           "status": "not_reported"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:51.922Z",
+          "checkedAt": "2026-12-20T10:20:27.221Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:51.922Z",
+          "checkedAt": "2026-12-20T10:20:27.221Z",
           "status": "not_reported"
         }
       }
@@ -3801,11 +3798,11 @@
       "tmdbId": 233010,
       "kind": "tv",
       "year": 2023,
-      "checkedAt": "2026-12-19T10:15:52.330Z",
+      "checkedAt": "2026-12-20T10:20:27.489Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:52.330Z",
+          "checkedAt": "2026-12-20T10:20:27.489Z",
           "status": "available",
           "stream": [
             "Howdy Amazon Channel"
@@ -3816,7 +3813,7 @@
           "link": "https://www.themoviedb.org/tv/233010-honest-renovations/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:52.330Z",
+          "checkedAt": "2026-12-20T10:20:27.489Z",
           "status": "available",
           "ads": [
             "Channel 4",
@@ -3827,11 +3824,11 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:52.330Z",
+          "checkedAt": "2026-12-20T10:20:27.489Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:52.330Z",
+          "checkedAt": "2026-12-20T10:20:27.489Z",
           "status": "not_reported"
         }
       }
@@ -3840,11 +3837,11 @@
       "tmdbId": 248782,
       "kind": "tv",
       "year": 2024,
-      "checkedAt": "2026-12-19T10:15:52.750Z",
+      "checkedAt": "2026-12-20T10:20:27.755Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:52.750Z",
+          "checkedAt": "2026-12-20T10:20:27.755Z",
           "status": "available",
           "stream": [
             "Howdy Amazon Channel"
@@ -3855,7 +3852,7 @@
           "link": "https://www.themoviedb.org/tv/248782-side-hustlers/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:52.750Z",
+          "checkedAt": "2026-12-20T10:20:27.755Z",
           "status": "available",
           "stream": [
             "Sky Go"
@@ -3869,11 +3866,11 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:52.750Z",
+          "checkedAt": "2026-12-20T10:20:27.755Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:52.750Z",
+          "checkedAt": "2026-12-20T10:20:27.755Z",
           "status": "not_reported"
         }
       }
@@ -3882,11 +3879,11 @@
       "tmdbId": 215916,
       "kind": "tv",
       "year": 2022,
-      "checkedAt": "2026-12-19T10:15:53.159Z",
+      "checkedAt": "2026-12-20T10:20:28.023Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:53.159Z",
+          "checkedAt": "2026-12-20T10:20:28.023Z",
           "status": "available",
           "stream": [
             "Netflix",
@@ -3903,15 +3900,15 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:53.159Z",
+          "checkedAt": "2026-12-20T10:20:28.023Z",
           "status": "not_reported"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:53.159Z",
+          "checkedAt": "2026-12-20T10:20:28.023Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:53.159Z",
+          "checkedAt": "2026-12-20T10:20:28.023Z",
           "status": "not_reported"
         }
       }
@@ -3920,11 +3917,11 @@
       "tmdbId": 2394,
       "kind": "tv",
       "year": 1979,
-      "checkedAt": "2026-12-19T10:15:53.560Z",
+      "checkedAt": "2026-12-20T10:20:28.290Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:53.560Z",
+          "checkedAt": "2026-12-20T10:20:28.290Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -3950,7 +3947,7 @@
           "link": "https://www.themoviedb.org/tv/2394-this-old-house/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:53.560Z",
+          "checkedAt": "2026-12-20T10:20:28.290Z",
           "status": "available",
           "buy": [
             "Apple TV Store",
@@ -3961,11 +3958,11 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:53.560Z",
+          "checkedAt": "2026-12-20T10:20:28.290Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:53.560Z",
+          "checkedAt": "2026-12-20T10:20:28.290Z",
           "status": "not_reported"
         }
       }
@@ -3974,11 +3971,11 @@
       "tmdbId": 23545,
       "kind": "tv",
       "year": 2002,
-      "checkedAt": "2026-12-19T10:15:53.952Z",
+      "checkedAt": "2026-12-20T10:20:28.567Z",
       "refreshStatus": "confirmed",
       "regions": {
         "US": {
-          "checkedAt": "2026-12-19T10:15:53.952Z",
+          "checkedAt": "2026-12-20T10:20:28.567Z",
           "status": "available",
           "stream": [
             "Amazon Prime Video",
@@ -3999,7 +3996,7 @@
           "link": "https://www.themoviedb.org/tv/23545-ask-this-old-house/watch?locale=US"
         },
         "GB": {
-          "checkedAt": "2026-12-19T10:15:53.952Z",
+          "checkedAt": "2026-12-20T10:20:28.567Z",
           "status": "available",
           "buy": [
             "Apple TV Store"
@@ -4009,11 +4006,11 @@
       },
       "regionObservations": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:53.952Z",
+          "checkedAt": "2026-12-20T10:20:28.567Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:53.952Z",
+          "checkedAt": "2026-12-20T10:20:28.567Z",
           "status": "not_reported"
         }
       }
@@ -4022,11 +4019,11 @@
       "tmdbId": 4184,
       "kind": "tv",
       "year": 1998,
-      "checkedAt": "2026-12-19T10:15:30.942Z",
+      "checkedAt": "2026-12-20T10:20:13.154Z",
       "refreshStatus": "confirmed",
       "regions": {
         "BR": {
-          "checkedAt": "2026-12-19T10:15:30.942Z",
+          "checkedAt": "2026-12-20T10:20:13.154Z",
           "status": "available",
           "stream": [
             "Globoplay"
@@ -4034,7 +4031,7 @@
           "link": "https://www.themoviedb.org/tv/4184-la-usurpadora/watch?locale=BR"
         },
         "US": {
-          "checkedAt": "2026-12-19T10:15:30.942Z",
+          "checkedAt": "2026-12-20T10:20:13.154Z",
           "status": "available",
           "stream": [
             "ViX Premium Amazon Channel"
@@ -4047,11 +4044,11 @@
       },
       "regionObservations": {
         "GB": {
-          "checkedAt": "2026-12-19T10:15:30.942Z",
+          "checkedAt": "2026-12-20T10:20:13.154Z",
           "status": "not_reported"
         },
         "PT": {
-          "checkedAt": "2026-12-19T10:15:30.942Z",
+          "checkedAt": "2026-12-20T10:20:13.154Z",
           "status": "not_reported"
         }
       }
