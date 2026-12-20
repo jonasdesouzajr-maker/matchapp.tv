@@ -109,7 +109,7 @@ jobs:
 
       - name: Validate and deploy the one completed refresh
         id: delivery
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         env:
           CONTENT_CHANGED: ${{ steps.publish.outputs.changed }}
         with:
@@ -213,7 +213,7 @@ jobs:
       - name: Resolve proof from the successful Pages attempt
         if: steps.delivery.outputs.pages_run_id != ''
         id: pages_proof
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             const fs = require('node:fs');
@@ -247,7 +247,7 @@ jobs:
       - name: Verify Pages ownership and resolve its smoke evidence
         if: steps.delivery.outputs.pages_run_id != ''
         id: smoke_proof
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             const fs = require('node:fs');
@@ -367,7 +367,7 @@ jobs:
 
       - name: Preserve generation, delivery and live-browser evidence
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0 (Node.js 24)
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v6.0.0 (Node.js 24)
         with:
           name: MatchApp-unified-refresh-${{ github.run_id }}
           path: |

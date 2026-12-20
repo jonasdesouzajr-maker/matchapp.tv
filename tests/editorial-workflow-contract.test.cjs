@@ -58,7 +58,7 @@ test('changed content uses Pages discovery; only unchanged verified production u
  assert.match(deploy,/node tools\/check-content-rotation\.js/);
  assert.match(flow('site-validation'),/node tools\/check-content-rotation\.js/);
  assert.doesNotMatch(deploy,/id!=='world-alzheimers-month-2026'/,'Deployment may never pin an expiring campaign');
- const upload=deploy.indexOf('uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9');
+ const upload=deploy.indexOf('uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf');
  const deployed=deploy.indexOf('uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346');
  const indexNow=deploy.indexOf('gh workflow run indexnow.yml --ref main');
  assert.ok(upload>=0&&deployed>upload&&indexNow>deployed,'Node 24 Pages actions must deploy before IndexNow');
