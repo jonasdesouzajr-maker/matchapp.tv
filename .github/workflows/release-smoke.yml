@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 24
     steps:
       - name: Verify deployment identity before checkout
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         env:
           EXPECTED_SHA: ${{ inputs.expected_sha }}
           PAGES_RUN_ID: ${{ inputs.pages_run_id }}
@@ -110,7 +110,7 @@ jobs:
           fi
       - name: Keep screenshots and machine-readable test report, even on failure
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0 (Node.js 24)
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v6.0.0 (Node.js 24)
         with:
           name: MatchApp-live-browser-screenshots
           path: artifacts/live-smoke/
@@ -157,7 +157,7 @@ jobs:
           script: MATCHAPP_ANDROID_SMOKE_TARGET="${{ matrix.target }}" bash tools/android-emulator-smoke.sh
       - name: Export Android emulator images, activity state and crash evidence
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0 (Node.js 24)
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v6.0.0 (Node.js 24)
         with:
           name: MatchApp-Android-emulator-evidence-${{ matrix.target }}
           path: artifacts/android-emulator/
