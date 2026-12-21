@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "weekOf": "2026-12-14",
-  "updated": "2026-12-20T10:20:57.521Z",
+  "weekOf": "2026-12-21",
+  "updated": "2026-12-21T12:13:42.256Z",
   "label": "Latest titles trending right now",
   "sourceNote": "Movie and TV positions refresh from MatchApp’s current TMDB daily trend metadata; verified official music-video releases from monitored top-artist channels refresh daily with release dates, YouTube view counts, direct links, keywords and structured metadata. Availability can vary by country.",
   "titles": [
@@ -30,7 +30,7 @@
       ],
       "runtimeMinutes": 152,
       "contentRating": "PG-13",
-      "voteAverage": 6.7,
+      "voteAverage": 6.66,
       "previewUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
       "availability": {
         "BR": {
@@ -108,7 +108,7 @@
       "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "genre": [
         "Science Fiction",
-        "Adventure"
+        "Drama"
       ],
       "inLanguage": "en",
       "cast": [
@@ -162,7 +162,7 @@
         "Dune: Part Three 2026",
         "where to watch Dune: Part Three",
         "Science Fiction movie",
-        "Adventure movie",
+        "Drama movie",
         "Timothée Chalamet",
         "Zendaya"
       ],
@@ -180,7 +180,7 @@
           "Dune: Part Three 2026",
           "where to watch Dune: Part Three",
           "Science Fiction movie",
-          "Adventure movie",
+          "Drama movie",
           "Timothée Chalamet",
           "Zendaya",
           "where to watch Dune: Part Three 2026",
@@ -220,7 +220,7 @@
       ],
       "runtimeMinutes": 120,
       "contentRating": "PG",
-      "voteAverage": 7.85,
+      "voteAverage": 7.86,
       "previewUrl": "https://www.youtube.com/watch?v=oAmCTknTA6I",
       "availability": {
         "BR": {
@@ -367,6 +367,438 @@
       "sourceRank": 1
     },
     {
+      "title": "The Cat in the Hat",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "GB",
+      "originName": "United Kingdom",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1117898",
+      "poster": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "genre": [
+        "Animation",
+        "Fantasy",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Bill Hader",
+        "Xochitl Gomez",
+        "Tiago Martinez",
+        "Matt Berry"
+      ],
+      "runtimeMinutes": 108,
+      "contentRating": "PG",
+      "voteAverage": 7,
+      "previewUrl": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-05"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-04"
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1117898-the-cat-in-the-hat/watch?locale=PT",
+          "rent": [
+            "Amazon Video"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-11-08"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-06"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1117898"
+      },
+      "sourceRank": 4,
+      "keywords": [
+        "The Cat in the Hat",
+        "The Cat in the Hat 2026",
+        "where to watch The Cat in the Hat",
+        "Animation movie",
+        "Fantasy movie",
+        "Adventure movie",
+        "Bill Hader",
+        "Xochitl Gomez"
+      ],
+      "longTailKeywords": [
+        "where to watch The Cat in the Hat 2026",
+        "The Cat in the Hat streaming in Brazil and United States",
+        "The Cat in the Hat cast synopsis trailer and where to watch",
+        "what Animation to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Cat in the Hat (2026) | MatchApp Ai",
+        "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this",
+        "keywords": [
+          "The Cat in the Hat",
+          "The Cat in the Hat 2026",
+          "where to watch The Cat in the Hat",
+          "Animation movie",
+          "Fantasy movie",
+          "Adventure movie",
+          "Bill Hader",
+          "Xochitl Gomez",
+          "where to watch The Cat in the Hat 2026",
+          "The Cat in the Hat streaming in Brazil and United States",
+          "The Cat in the Hat cast synopsis trailer and where to watch",
+          "what Animation to watch this week"
+        ],
+        "canonicalQuery": "The Cat in the Hat"
+      }
+    },
+    {
+      "title": "The Odyssey",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "GB",
+      "originName": "United Kingdom",
+      "platform": "Claro tv+",
+      "platforms": [
+        "Claro tv+"
+      ],
+      "tmdbId": "1368337",
+      "poster": "https://image.tmdb.org/t/p/w780/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "genre": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway",
+        "Robert Pattinson"
+      ],
+      "runtimeMinutes": 173,
+      "contentRating": "R",
+      "voteAverage": 8,
+      "previewUrl": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
+      "availability": {
+        "BR": {
+          "buy": [
+            "Apple TV Store",
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Claro tv+"
+          ],
+          "cinema_release_date": "2026-07-16"
+        },
+        "GB": {
+          "buy": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=GB",
+          "rent": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-07-17"
+        },
+        "PT": {
+          "buy": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video"
+          ],
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=PT",
+          "rent": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-07-16"
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=US",
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-07-17"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1368337"
+      },
+      "sourceRank": 5,
+      "keywords": [
+        "The Odyssey",
+        "The Odyssey 2026",
+        "where to watch The Odyssey",
+        "Adventure movie",
+        "Action movie",
+        "Fantasy movie",
+        "Claro tv+ trending movie",
+        "Matt Damon",
+        "Tom Holland"
+      ],
+      "longTailKeywords": [
+        "where to watch The Odyssey 2026",
+        "The Odyssey streaming in Brazil and United States",
+        "The Odyssey cast synopsis trailer and where to watch",
+        "what Adventure to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Odyssey (2026) | MatchApp Ai",
+        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront ",
+        "keywords": [
+          "The Odyssey",
+          "The Odyssey 2026",
+          "where to watch The Odyssey",
+          "Adventure movie",
+          "Action movie",
+          "Fantasy movie",
+          "Claro tv+ trending movie",
+          "Matt Damon",
+          "Tom Holland",
+          "where to watch The Odyssey 2026",
+          "The Odyssey streaming in Brazil and United States",
+          "The Odyssey cast synopsis trailer and where to watch",
+          "what Adventure to watch this week"
+        ],
+        "canonicalQuery": "The Odyssey"
+      }
+    },
+    {
+      "title": "Dexter: Resurrection",
+      "kind": "tv",
+      "year": 2025,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Paramount Plus",
+      "platforms": [
+        "Paramount Plus",
+        "Claro tv+",
+        "Paramount+ Amazon Channel",
+        "Paramount Plus Apple TV channel",
+        "Paramount Plus Premium",
+        "fuboTV",
+        "Paramount+ Roku Premium Channel",
+        "Paramount Plus Basic with Ads",
+        "SkyShowtime",
+        "Sky Showtime Amazon Channel"
+      ],
+      "tmdbId": "259909",
+      "poster": "https://image.tmdb.org/t/p/w780/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "genre": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Michael C. Hall",
+        "Uma Thurman",
+        "Jack Alcott",
+        "Dan Stevens"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 8.5,
+      "previewUrl": "https://www.youtube.com/watch?v=84o1Q6fB20k",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Paramount Plus",
+            "Claro tv+",
+            "Paramount+ Amazon Channel",
+            "Paramount Plus Apple TV channel",
+            "Paramount Plus Premium"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [
+            "Apple TV Store",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Paramount Plus",
+            "Paramount+ Amazon Channel",
+            "Paramount Plus Apple TV channel",
+            "Paramount Plus Premium",
+            "Paramount Plus Basic with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "SkyShowtime",
+            "Sky Showtime Amazon Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "fuboTV",
+            "Paramount Plus Premium",
+            "Paramount Plus Apple TV channel",
+            "Paramount+ Amazon Channel",
+            "Paramount+ Roku Premium Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/259909"
+      },
+      "sourceRank": 6,
+      "keywords": [
+        "Dexter: Resurrection",
+        "Dexter: Resurrection 2025",
+        "where to watch Dexter: Resurrection",
+        "Crime series",
+        "Drama series",
+        "Mystery series",
+        "Paramount Plus trending series",
+        "Claro tv+ trending series",
+        "Michael C. Hall",
+        "Uma Thurman"
+      ],
+      "longTailKeywords": [
+        "where to watch Dexter: Resurrection 2025",
+        "Dexter: Resurrection streaming in Brazil and United States",
+        "Dexter: Resurrection cast synopsis trailer and where to watch",
+        "what Crime to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Dexter: Resurrection (2025) | MatchApp Ai",
+        "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way dow",
+        "keywords": [
+          "Dexter: Resurrection",
+          "Dexter: Resurrection 2025",
+          "where to watch Dexter: Resurrection",
+          "Crime series",
+          "Drama series",
+          "Mystery series",
+          "Paramount Plus trending series",
+          "Claro tv+ trending series",
+          "Michael C. Hall",
+          "Uma Thurman",
+          "where to watch Dexter: Resurrection 2025",
+          "Dexter: Resurrection streaming in Brazil and United States",
+          "Dexter: Resurrection cast synopsis trailer and where to watch",
+          "what Crime to watch this week"
+        ],
+        "canonicalQuery": "Dexter: Resurrection"
+      }
+    },
+    {
+      "title": "Olivia Rodrigo — expectations (feat. Chappell Roan)",
+      "kind": "music-video",
+      "year": 2026,
+      "origin": "",
+      "platform": "YouTube",
+      "tmdbId": null,
+      "poster": "/assets/music-videos/gsZauX8gwxo.jpg",
+      "url": "https://www.youtube.com/watch?v=gsZauX8gwxo",
+      "artist": "Olivia Rodrigo",
+      "songTitle": "expectations (feat. Chappell Roan)",
+      "publishedAt": "2026-10-16T00:00:10+00:00",
+      "viewCount": 32707707,
+      "viewCountCheckedAt": "2026-12-19",
+      "channel": "OliviaRodrigoVEVO",
+      "channelUrl": "https://www.youtube.com/@OliviaRodrigoVEVO",
+      "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 32,707,707 verified views at the latest daily check.",
+      "genre": [
+        "Music video"
+      ],
+      "inLanguage": "en",
+      "keywords": [
+        "Olivia Rodrigo",
+        "expectations (feat. Chappell Roan)",
+        "official music video",
+        "latest official music videos",
+        "YouTube music video",
+        "2026 music releases",
+        "Olivia Rodrigo new music video",
+        "Olivia Rodrigo expectations (feat. Chappell Roan) official music video",
+        "Olivia Rodrigo music videos",
+        "2026 music video releases"
+      ],
+      "longTailKeywords": [
+        "Olivia Rodrigo expectations (feat. Chappell Roan) official music video YouTube",
+        "where to watch Olivia Rodrigo expectations (feat. Chappell Roan) music video",
+        "new Olivia Rodrigo music video 2026",
+        "Olivia Rodrigo expectations (feat. Chappell Roan) release date",
+        "Olivia Rodrigo expectations (feat. Chappell Roan) YouTube views"
+      ],
+      "seo": {
+        "title": "Olivia Rodrigo — expectations (feat. Chappell Roan) official music video | MatchApp Ai",
+        "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 32,707,707 verified views at the latest daily check.",
+        "keywords": [
+          "Olivia Rodrigo",
+          "expectations (feat. Chappell Roan)",
+          "official music video",
+          "YouTube music video",
+          "2026 music releases",
+          "Olivia Rodrigo expectations (feat. Chappell Roan) official music video",
+          "Olivia Rodrigo music videos",
+          "2026 music video releases",
+          "latest official music videos"
+        ],
+        "canonicalQuery": "Olivia Rodrigo expectations (feat. Chappell Roan) official music video"
+      },
+      "source": "verified-official-music-video",
+      "sourceRank": 2
+    },
+    {
       "title": "Spider-Man: Brand New Day",
       "kind": "movie",
       "year": 2026,
@@ -396,7 +828,7 @@
       ],
       "runtimeMinutes": 145,
       "contentRating": "PG-13",
-      "voteAverage": 8.4,
+      "voteAverage": 8.41,
       "previewUrl": "https://www.youtube.com/watch?v=P3uI5sLosKU",
       "availability": {
         "BR": {
@@ -470,7 +902,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/969681"
       },
-      "sourceRank": 4,
+      "sourceRank": 7,
       "keywords": [
         "Spider-Man: Brand New Day",
         "Spider-Man: Brand New Day 2026",
@@ -509,923 +941,6 @@
           "what Science Fiction to watch this week"
         ],
         "canonicalQuery": "Spider-Man: Brand New Day"
-      }
-    },
-    {
-      "title": "Frisco King",
-      "kind": "tv",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Paramount Plus",
-      "platforms": [
-        "Paramount Plus",
-        "Paramount+ Amazon Channel",
-        "Paramount Plus Apple TV channel",
-        "Paramount Plus Premium",
-        "Paramount Plus Essential",
-        "Paramount+ Roku Premium Channel",
-        "Paramount Plus Basic with Ads"
-      ],
-      "tmdbId": "296244",
-      "poster": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "genre": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Samuel L. Jackson",
-        "Asa Germann",
-        "Kai Caster",
-        "Savanna Gann"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 8.88,
-      "previewUrl": "https://www.youtube.com/watch?v=s3EPaBCzwXM",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/296244-frisco-king/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Paramount Plus",
-            "Paramount+ Amazon Channel",
-            "Paramount Plus Apple TV channel",
-            "Paramount Plus Premium"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/296244-frisco-king/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Paramount Plus",
-            "Paramount+ Amazon Channel",
-            "Paramount Plus Apple TV channel",
-            "Paramount Plus Premium",
-            "Paramount Plus Basic with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/296244-frisco-king/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Paramount Plus Premium",
-            "Paramount Plus Essential",
-            "Paramount Plus Apple TV channel",
-            "Paramount+ Amazon Channel",
-            "Paramount+ Roku Premium Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/296244"
-      },
-      "sourceRank": 5,
-      "keywords": [
-        "Frisco King",
-        "Frisco King 2026",
-        "where to watch Frisco King",
-        "Crime series",
-        "Drama series",
-        "Comedy series",
-        "Paramount Plus trending series",
-        "Paramount+ Amazon Channel trending series",
-        "Samuel L. Jackson",
-        "Asa Germann"
-      ],
-      "longTailKeywords": [
-        "where to watch Frisco King 2026",
-        "Frisco King streaming in Brazil and United States",
-        "Frisco King cast synopsis trailer and where to watch",
-        "what Crime to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Frisco King (2026) | MatchApp Ai",
-        "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious pro",
-        "keywords": [
-          "Frisco King",
-          "Frisco King 2026",
-          "where to watch Frisco King",
-          "Crime series",
-          "Drama series",
-          "Comedy series",
-          "Paramount Plus trending series",
-          "Paramount+ Amazon Channel trending series",
-          "Samuel L. Jackson",
-          "Asa Germann",
-          "where to watch Frisco King 2026",
-          "Frisco King streaming in Brazil and United States",
-          "Frisco King cast synopsis trailer and where to watch",
-          "what Crime to watch this week"
-        ],
-        "canonicalQuery": "Frisco King"
-      }
-    },
-    {
-      "title": "The Cat in the Hat",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "GB",
-      "originName": "United Kingdom",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1117898",
-      "poster": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-      "genre": [
-        "Animation",
-        "Fantasy",
-        "Adventure",
-        "Family",
-        "Comedy"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Bill Hader",
-        "Xochitl Gomez",
-        "Tiago Martinez",
-        "Matt Berry"
-      ],
-      "runtimeMinutes": 108,
-      "contentRating": "PG",
-      "voteAverage": 7.3,
-      "previewUrl": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-05"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-04"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-08"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-06"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1117898"
-      },
-      "sourceRank": 6,
-      "keywords": [
-        "The Cat in the Hat",
-        "The Cat in the Hat 2026",
-        "where to watch The Cat in the Hat",
-        "Animation movie",
-        "Fantasy movie",
-        "Adventure movie",
-        "Bill Hader",
-        "Xochitl Gomez"
-      ],
-      "longTailKeywords": [
-        "where to watch The Cat in the Hat 2026",
-        "The Cat in the Hat streaming in Brazil and United States",
-        "The Cat in the Hat cast synopsis trailer and where to watch",
-        "what Animation to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Cat in the Hat (2026) | MatchApp Ai",
-        "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this",
-        "keywords": [
-          "The Cat in the Hat",
-          "The Cat in the Hat 2026",
-          "where to watch The Cat in the Hat",
-          "Animation movie",
-          "Fantasy movie",
-          "Adventure movie",
-          "Bill Hader",
-          "Xochitl Gomez",
-          "where to watch The Cat in the Hat 2026",
-          "The Cat in the Hat streaming in Brazil and United States",
-          "The Cat in the Hat cast synopsis trailer and where to watch",
-          "what Animation to watch this week"
-        ],
-        "canonicalQuery": "The Cat in the Hat"
-      }
-    },
-    {
-      "title": "Olivia Rodrigo — expectations (feat. Chappell Roan)",
-      "kind": "music-video",
-      "year": 2026,
-      "origin": "",
-      "platform": "YouTube",
-      "tmdbId": null,
-      "poster": "/assets/music-videos/gsZauX8gwxo.jpg",
-      "url": "https://www.youtube.com/watch?v=gsZauX8gwxo",
-      "artist": "Olivia Rodrigo",
-      "songTitle": "expectations (feat. Chappell Roan)",
-      "publishedAt": "2026-10-16T00:00:10+00:00",
-      "viewCount": 32707707,
-      "viewCountCheckedAt": "2026-12-19",
-      "channel": "OliviaRodrigoVEVO",
-      "channelUrl": "https://www.youtube.com/@OliviaRodrigoVEVO",
-      "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 32,707,707 verified views at the latest daily check.",
-      "genre": [
-        "Music video"
-      ],
-      "inLanguage": "en",
-      "keywords": [
-        "Olivia Rodrigo",
-        "expectations (feat. Chappell Roan)",
-        "official music video",
-        "latest official music videos",
-        "YouTube music video",
-        "2026 music releases",
-        "Olivia Rodrigo new music video",
-        "Olivia Rodrigo expectations (feat. Chappell Roan) official music video",
-        "Olivia Rodrigo music videos",
-        "2026 music video releases"
-      ],
-      "longTailKeywords": [
-        "Olivia Rodrigo expectations (feat. Chappell Roan) official music video YouTube",
-        "where to watch Olivia Rodrigo expectations (feat. Chappell Roan) music video",
-        "new Olivia Rodrigo music video 2026",
-        "Olivia Rodrigo expectations (feat. Chappell Roan) release date",
-        "Olivia Rodrigo expectations (feat. Chappell Roan) YouTube views"
-      ],
-      "seo": {
-        "title": "Olivia Rodrigo — expectations (feat. Chappell Roan) official music video | MatchApp Ai",
-        "description": "Official Olivia Rodrigo music video for “expectations (feat. Chappell Roan)”, released on YouTube 2026-10-16 with 32,707,707 verified views at the latest daily check.",
-        "keywords": [
-          "Olivia Rodrigo",
-          "expectations (feat. Chappell Roan)",
-          "official music video",
-          "YouTube music video",
-          "2026 music releases",
-          "Olivia Rodrigo expectations (feat. Chappell Roan) official music video",
-          "Olivia Rodrigo music videos",
-          "2026 music video releases",
-          "latest official music videos"
-        ],
-        "canonicalQuery": "Olivia Rodrigo expectations (feat. Chappell Roan) official music video"
-      },
-      "source": "verified-official-music-video",
-      "sourceRank": 2
-    },
-    {
-      "title": "Dexter: Resurrection",
-      "kind": "tv",
-      "year": 2025,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Paramount Plus",
-      "platforms": [
-        "Paramount Plus",
-        "Claro tv+",
-        "Paramount+ Amazon Channel",
-        "Paramount Plus Apple TV channel",
-        "Paramount Plus Premium",
-        "fuboTV",
-        "Paramount+ Roku Premium Channel",
-        "Paramount Plus Basic with Ads",
-        "SkyShowtime",
-        "Sky Showtime Amazon Channel"
-      ],
-      "tmdbId": "259909",
-      "poster": "https://image.tmdb.org/t/p/w780/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "genre": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Michael C. Hall",
-        "Uma Thurman",
-        "Jack Alcott",
-        "Dan Stevens"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 8.55,
-      "previewUrl": "https://www.youtube.com/watch?v=84o1Q6fB20k",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Paramount Plus",
-            "Claro tv+",
-            "Paramount+ Amazon Channel",
-            "Paramount Plus Apple TV channel",
-            "Paramount Plus Premium"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [
-            "Apple TV Store",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Paramount Plus",
-            "Paramount+ Amazon Channel",
-            "Paramount Plus Apple TV channel",
-            "Paramount Plus Premium",
-            "Paramount Plus Basic with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "SkyShowtime",
-            "Sky Showtime Amazon Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "fuboTV",
-            "Paramount Plus Premium",
-            "Paramount Plus Apple TV channel",
-            "Paramount+ Amazon Channel",
-            "Paramount+ Roku Premium Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/259909"
-      },
-      "sourceRank": 7,
-      "keywords": [
-        "Dexter: Resurrection",
-        "Dexter: Resurrection 2025",
-        "where to watch Dexter: Resurrection",
-        "Crime series",
-        "Drama series",
-        "Mystery series",
-        "Paramount Plus trending series",
-        "Claro tv+ trending series",
-        "Michael C. Hall",
-        "Uma Thurman"
-      ],
-      "longTailKeywords": [
-        "where to watch Dexter: Resurrection 2025",
-        "Dexter: Resurrection streaming in Brazil and United States",
-        "Dexter: Resurrection cast synopsis trailer and where to watch",
-        "what Crime to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Dexter: Resurrection (2025) | MatchApp Ai",
-        "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way dow",
-        "keywords": [
-          "Dexter: Resurrection",
-          "Dexter: Resurrection 2025",
-          "where to watch Dexter: Resurrection",
-          "Crime series",
-          "Drama series",
-          "Mystery series",
-          "Paramount Plus trending series",
-          "Claro tv+ trending series",
-          "Michael C. Hall",
-          "Uma Thurman",
-          "where to watch Dexter: Resurrection 2025",
-          "Dexter: Resurrection streaming in Brazil and United States",
-          "Dexter: Resurrection cast synopsis trailer and where to watch",
-          "what Crime to watch this week"
-        ],
-        "canonicalQuery": "Dexter: Resurrection"
-      }
-    },
-    {
-      "title": "I Play Rocky",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1286656",
-      "poster": "https://image.tmdb.org/t/p/w780/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "genre": [
-        "Drama",
-        "History"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Anthony Ippolito",
-        "AnnaSophia Robb",
-        "P.J. Byrne",
-        "Toby Kebbell"
-      ],
-      "runtimeMinutes": 128,
-      "contentRating": "PG-13",
-      "voteAverage": 8.1,
-      "previewUrl": "https://www.youtube.com/watch?v=jq5oCjhQtIc",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-19"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-06"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-03"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/1286656-i-play-rocky/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home",
-            "Plex"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-11-06"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1286656"
-      },
-      "sourceRank": 8,
-      "keywords": [
-        "I Play Rocky",
-        "I Play Rocky 2026",
-        "where to watch I Play Rocky",
-        "Drama movie",
-        "History movie",
-        "Anthony Ippolito",
-        "AnnaSophia Robb"
-      ],
-      "longTailKeywords": [
-        "where to watch I Play Rocky 2026",
-        "I Play Rocky streaming in Brazil and United States",
-        "I Play Rocky cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch I Play Rocky (2026) | MatchApp Ai",
-        "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unl",
-        "keywords": [
-          "I Play Rocky",
-          "I Play Rocky 2026",
-          "where to watch I Play Rocky",
-          "Drama movie",
-          "History movie",
-          "Anthony Ippolito",
-          "AnnaSophia Robb",
-          "where to watch I Play Rocky 2026",
-          "I Play Rocky streaming in Brazil and United States",
-          "I Play Rocky cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
-        ],
-        "canonicalQuery": "I Play Rocky"
-      }
-    },
-    {
-      "title": "The Odyssey",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "GB",
-      "originName": "United Kingdom",
-      "platform": "Claro tv+",
-      "platforms": [
-        "Claro tv+"
-      ],
-      "tmdbId": "1368337",
-      "poster": "https://image.tmdb.org/t/p/w780/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "genre": [
-        "Adventure",
-        "Action",
-        "Fantasy"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Matt Damon",
-        "Tom Holland",
-        "Anne Hathaway",
-        "Robert Pattinson"
-      ],
-      "runtimeMinutes": 173,
-      "contentRating": "R",
-      "voteAverage": 8.05,
-      "previewUrl": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
-      "availability": {
-        "BR": {
-          "buy": [
-            "Apple TV Store",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Claro tv+"
-          ],
-          "cinema_release_date": "2026-07-16"
-        },
-        "GB": {
-          "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=GB",
-          "rent": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-07-17"
-        },
-        "PT": {
-          "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=PT",
-          "rent": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-07-16"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "YouTube",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=US",
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-07-17"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1368337"
-      },
-      "sourceRank": 9,
-      "keywords": [
-        "The Odyssey",
-        "The Odyssey 2026",
-        "where to watch The Odyssey",
-        "Adventure movie",
-        "Action movie",
-        "Fantasy movie",
-        "Claro tv+ trending movie",
-        "Matt Damon",
-        "Tom Holland"
-      ],
-      "longTailKeywords": [
-        "where to watch The Odyssey 2026",
-        "The Odyssey streaming in Brazil and United States",
-        "The Odyssey cast synopsis trailer and where to watch",
-        "what Adventure to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Odyssey (2026) | MatchApp Ai",
-        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront ",
-        "keywords": [
-          "The Odyssey",
-          "The Odyssey 2026",
-          "where to watch The Odyssey",
-          "Adventure movie",
-          "Action movie",
-          "Fantasy movie",
-          "Claro tv+ trending movie",
-          "Matt Damon",
-          "Tom Holland",
-          "where to watch The Odyssey 2026",
-          "The Odyssey streaming in Brazil and United States",
-          "The Odyssey cast synopsis trailer and where to watch",
-          "what Adventure to watch this week"
-        ],
-        "canonicalQuery": "The Odyssey"
-      }
-    },
-    {
-      "title": "Bruno Mars — Dance With Me",
-      "kind": "music-video",
-      "year": 2026,
-      "origin": "",
-      "platform": "YouTube",
-      "tmdbId": null,
-      "poster": "/assets/music-videos/1l7wbZmdtys.jpg",
-      "url": "https://www.youtube.com/watch?v=1l7wbZmdtys",
-      "artist": "Bruno Mars",
-      "songTitle": "Dance With Me",
-      "publishedAt": "2026-10-01T16:00:04+00:00",
-      "viewCount": 25346761,
-      "viewCountCheckedAt": "2026-12-19",
-      "channel": "Bruno Mars",
-      "channelUrl": "https://www.youtube.com/@brunomars",
-      "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 25,346,761 verified views at the latest daily check.",
-      "genre": [
-        "Music video"
-      ],
-      "inLanguage": "en",
-      "keywords": [
-        "Bruno Mars",
-        "Dance With Me",
-        "official music video",
-        "latest official music videos",
-        "YouTube music video",
-        "2026 music releases",
-        "Bruno Mars new music video",
-        "Bruno Mars Dance With Me official music video",
-        "Bruno Mars music videos",
-        "2026 music video releases"
-      ],
-      "longTailKeywords": [
-        "Bruno Mars Dance With Me official music video YouTube",
-        "where to watch Bruno Mars Dance With Me music video",
-        "new Bruno Mars music video 2026",
-        "Bruno Mars Dance With Me release date",
-        "Bruno Mars Dance With Me YouTube views"
-      ],
-      "seo": {
-        "title": "Bruno Mars — Dance With Me official music video | MatchApp Ai",
-        "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 25,346,761 verified views at the latest daily check.",
-        "keywords": [
-          "Bruno Mars",
-          "Dance With Me",
-          "official music video",
-          "YouTube music video",
-          "2026 music releases",
-          "Bruno Mars Dance With Me official music video",
-          "Bruno Mars music videos",
-          "2026 music video releases",
-          "latest official music videos"
-        ],
-        "canonicalQuery": "Bruno Mars Dance With Me official music video"
-      },
-      "source": "verified-official-music-video",
-      "sourceRank": 3
-    },
-    {
-      "title": "Crappy Birthday to You",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "AR",
-      "originName": "AR",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1619544",
-      "poster": "https://image.tmdb.org/t/p/w780/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
-      "description": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
-      "genre": [
-        "Comedy"
-      ],
-      "inLanguage": "es",
-      "cast": [
-        "Adrián Suar",
-        "Griselda Siciliani",
-        "Benjamín Vicuña",
-        "Violeta Urtizberea"
-      ],
-      "runtimeMinutes": 86,
-      "contentRating": "14",
-      "voteAverage": 5.23,
-      "previewUrl": "",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1619544-felicidades/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1619544-felicidades/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1619544-felicidades/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1619544-felicidades/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1619544"
-      },
-      "sourceRank": 10,
-      "keywords": [
-        "Crappy Birthday to You",
-        "Crappy Birthday to You 2026",
-        "where to watch Crappy Birthday to You",
-        "Comedy movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Adrián Suar",
-        "Griselda Siciliani"
-      ],
-      "longTailKeywords": [
-        "where to watch Crappy Birthday to You 2026",
-        "Crappy Birthday to You streaming in Brazil and United States",
-        "Crappy Birthday to You cast synopsis trailer and where to watch",
-        "what Comedy to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Crappy Birthday to You (2026) | MatchApp Ai",
-        "description": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos w",
-        "keywords": [
-          "Crappy Birthday to You",
-          "Crappy Birthday to You 2026",
-          "where to watch Crappy Birthday to You",
-          "Comedy movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Adrián Suar",
-          "Griselda Siciliani",
-          "where to watch Crappy Birthday to You 2026",
-          "Crappy Birthday to You streaming in Brazil and United States",
-          "Crappy Birthday to You cast synopsis trailer and where to watch",
-          "what Comedy to watch this week"
-        ],
-        "canonicalQuery": "Crappy Birthday to You"
-      }
-    },
-    {
-      "title": "Ramayana: Rise of a Legend",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "IN",
-      "originName": "India",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "656908",
-      "poster": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-      "genre": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "inLanguage": "hi",
-      "cast": [
-        "Ranbir Kapoor",
-        "Yash",
-        "Sai Pallavi",
-        "Ravi Dubey"
-      ],
-      "runtimeMinutes": 195,
-      "contentRating": "PG-13",
-      "voteAverage": 7.3,
-      "previewUrl": "https://www.youtube.com/watch?v=AYkPRN874m8",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-19"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-13"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-05"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-05"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/656908"
-      },
-      "sourceRank": 11,
-      "keywords": [
-        "Ramayana: Rise of a Legend",
-        "Ramayana: Rise of a Legend 2026",
-        "where to watch Ramayana: Rise of a Legend",
-        "Action movie",
-        "Adventure movie",
-        "Fantasy movie",
-        "Ranbir Kapoor",
-        "Yash"
-      ],
-      "longTailKeywords": [
-        "where to watch Ramayana: Rise of a Legend 2026",
-        "Ramayana: Rise of a Legend streaming in Brazil and United States",
-        "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
-        "what Action to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Ramayana: Rise of a Legend (2026) | MatchApp Ai",
-        "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty a",
-        "keywords": [
-          "Ramayana: Rise of a Legend",
-          "Ramayana: Rise of a Legend 2026",
-          "where to watch Ramayana: Rise of a Legend",
-          "Action movie",
-          "Adventure movie",
-          "Fantasy movie",
-          "Ranbir Kapoor",
-          "Yash",
-          "where to watch Ramayana: Rise of a Legend 2026",
-          "Ramayana: Rise of a Legend streaming in Brazil and United States",
-          "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
-          "what Action to watch this week"
-        ],
-        "canonicalQuery": "Ramayana: Rise of a Legend"
       }
     },
     {
@@ -1502,7 +1017,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1623160"
       },
-      "sourceRank": 12,
+      "sourceRank": 8,
       "keywords": [
         "Proxies",
         "Proxies 2026",
@@ -1541,6 +1056,508 @@
           "what Mystery to watch this week"
         ],
         "canonicalQuery": "Proxies"
+      }
+    },
+    {
+      "title": "I Play Rocky",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1286656",
+      "poster": "https://image.tmdb.org/t/p/w780/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "genre": [
+        "Drama",
+        "History"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Anthony Ippolito",
+        "AnnaSophia Robb",
+        "P.J. Byrne",
+        "Toby Kebbell"
+      ],
+      "runtimeMinutes": 128,
+      "contentRating": "PG-13",
+      "voteAverage": 8.1,
+      "previewUrl": "https://www.youtube.com/watch?v=jq5oCjhQtIc",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-19"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-06"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-03"
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/movie/1286656-i-play-rocky/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home",
+            "Plex"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-11-06"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1286656"
+      },
+      "sourceRank": 9,
+      "keywords": [
+        "I Play Rocky",
+        "I Play Rocky 2026",
+        "where to watch I Play Rocky",
+        "Drama movie",
+        "History movie",
+        "Anthony Ippolito",
+        "AnnaSophia Robb"
+      ],
+      "longTailKeywords": [
+        "where to watch I Play Rocky 2026",
+        "I Play Rocky streaming in Brazil and United States",
+        "I Play Rocky cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch I Play Rocky (2026) | MatchApp Ai",
+        "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unl",
+        "keywords": [
+          "I Play Rocky",
+          "I Play Rocky 2026",
+          "where to watch I Play Rocky",
+          "Drama movie",
+          "History movie",
+          "Anthony Ippolito",
+          "AnnaSophia Robb",
+          "where to watch I Play Rocky 2026",
+          "I Play Rocky streaming in Brazil and United States",
+          "I Play Rocky cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
+        ],
+        "canonicalQuery": "I Play Rocky"
+      }
+    },
+    {
+      "title": "Bruno Mars — Dance With Me",
+      "kind": "music-video",
+      "year": 2026,
+      "origin": "",
+      "platform": "YouTube",
+      "tmdbId": null,
+      "poster": "/assets/music-videos/1l7wbZmdtys.jpg",
+      "url": "https://www.youtube.com/watch?v=1l7wbZmdtys",
+      "artist": "Bruno Mars",
+      "songTitle": "Dance With Me",
+      "publishedAt": "2026-10-01T16:00:04+00:00",
+      "viewCount": 25346761,
+      "viewCountCheckedAt": "2026-12-19",
+      "channel": "Bruno Mars",
+      "channelUrl": "https://www.youtube.com/@brunomars",
+      "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 25,346,761 verified views at the latest daily check.",
+      "genre": [
+        "Music video"
+      ],
+      "inLanguage": "en",
+      "keywords": [
+        "Bruno Mars",
+        "Dance With Me",
+        "official music video",
+        "latest official music videos",
+        "YouTube music video",
+        "2026 music releases",
+        "Bruno Mars new music video",
+        "Bruno Mars Dance With Me official music video",
+        "Bruno Mars music videos",
+        "2026 music video releases"
+      ],
+      "longTailKeywords": [
+        "Bruno Mars Dance With Me official music video YouTube",
+        "where to watch Bruno Mars Dance With Me music video",
+        "new Bruno Mars music video 2026",
+        "Bruno Mars Dance With Me release date",
+        "Bruno Mars Dance With Me YouTube views"
+      ],
+      "seo": {
+        "title": "Bruno Mars — Dance With Me official music video | MatchApp Ai",
+        "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 25,346,761 verified views at the latest daily check.",
+        "keywords": [
+          "Bruno Mars",
+          "Dance With Me",
+          "official music video",
+          "YouTube music video",
+          "2026 music releases",
+          "Bruno Mars Dance With Me official music video",
+          "Bruno Mars music videos",
+          "2026 music video releases",
+          "latest official music videos"
+        ],
+        "canonicalQuery": "Bruno Mars Dance With Me official music video"
+      },
+      "source": "verified-official-music-video",
+      "sourceRank": 3
+    },
+    {
+      "title": "Ramayana: Rise of a Legend",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "IN",
+      "originName": "India",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "656908",
+      "poster": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "genre": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "inLanguage": "hi",
+      "cast": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Ravi Dubey"
+      ],
+      "runtimeMinutes": 195,
+      "contentRating": "PG-13",
+      "voteAverage": 7.3,
+      "previewUrl": "https://www.youtube.com/watch?v=AYkPRN874m8",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-19"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-13"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-05"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-05"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/656908"
+      },
+      "sourceRank": 10,
+      "keywords": [
+        "Ramayana: Rise of a Legend",
+        "Ramayana: Rise of a Legend 2026",
+        "where to watch Ramayana: Rise of a Legend",
+        "Action movie",
+        "Adventure movie",
+        "Fantasy movie",
+        "Ranbir Kapoor",
+        "Yash"
+      ],
+      "longTailKeywords": [
+        "where to watch Ramayana: Rise of a Legend 2026",
+        "Ramayana: Rise of a Legend streaming in Brazil and United States",
+        "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
+        "what Action to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Ramayana: Rise of a Legend (2026) | MatchApp Ai",
+        "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty a",
+        "keywords": [
+          "Ramayana: Rise of a Legend",
+          "Ramayana: Rise of a Legend 2026",
+          "where to watch Ramayana: Rise of a Legend",
+          "Action movie",
+          "Adventure movie",
+          "Fantasy movie",
+          "Ranbir Kapoor",
+          "Yash",
+          "where to watch Ramayana: Rise of a Legend 2026",
+          "Ramayana: Rise of a Legend streaming in Brazil and United States",
+          "Ramayana: Rise of a Legend cast synopsis trailer and where to watch",
+          "what Action to watch this week"
+        ],
+        "canonicalQuery": "Ramayana: Rise of a Legend"
+      }
+    },
+    {
+      "title": "The Gilded Age",
+      "kind": "tv",
+      "year": 2022,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "HBO Max",
+      "platforms": [
+        "HBO Max",
+        "Claro tv+",
+        "HBO Max Amazon Channel",
+        "Spectrum On Demand",
+        "Sky Go",
+        "Now TV"
+      ],
+      "tmdbId": "81723",
+      "poster": "https://image.tmdb.org/t/p/w780/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+      "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
+      "genre": [
+        "Drama"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Carrie Coon",
+        "Morgan Spector",
+        "Louisa Jacobson",
+        "Denée Benton"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 7.73,
+      "previewUrl": "https://www.youtube.com/watch?v=wKj1cMz3yfI",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/81723-the-gilded-age/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "HBO Max",
+            "Claro tv+",
+            "HBO Max Amazon Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [
+            "Apple TV Store",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "link": "https://www.themoviedb.org/tv/81723-the-gilded-age/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Sky Go",
+            "Now TV"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/81723-the-gilded-age/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "HBO Max"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/tv/81723-the-gilded-age/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "HBO Max Amazon Channel",
+            "Spectrum On Demand",
+            "HBO Max"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/81723"
+      },
+      "sourceRank": 11,
+      "keywords": [
+        "The Gilded Age",
+        "The Gilded Age 2022",
+        "where to watch The Gilded Age",
+        "Drama series",
+        "HBO Max trending series",
+        "Claro tv+ trending series",
+        "Carrie Coon",
+        "Morgan Spector"
+      ],
+      "longTailKeywords": [
+        "where to watch The Gilded Age 2022",
+        "The Gilded Age streaming in Brazil and United States",
+        "The Gilded Age cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Gilded Age (2022) | MatchApp Ai",
+        "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, a",
+        "keywords": [
+          "The Gilded Age",
+          "The Gilded Age 2022",
+          "where to watch The Gilded Age",
+          "Drama series",
+          "HBO Max trending series",
+          "Claro tv+ trending series",
+          "Carrie Coon",
+          "Morgan Spector",
+          "where to watch The Gilded Age 2022",
+          "The Gilded Age streaming in Brazil and United States",
+          "The Gilded Age cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
+        ],
+        "canonicalQuery": "The Gilded Age"
+      }
+    },
+    {
+      "title": "Frisco King",
+      "kind": "tv",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Paramount Plus",
+      "platforms": [
+        "Paramount Plus",
+        "Paramount+ Amazon Channel",
+        "Paramount Plus Apple TV channel",
+        "Paramount Plus Premium",
+        "Paramount Plus Essential",
+        "Paramount+ Roku Premium Channel",
+        "Paramount Plus Basic with Ads"
+      ],
+      "tmdbId": "296244",
+      "poster": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "genre": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Samuel L. Jackson",
+        "Asa Germann",
+        "Kai Caster",
+        "Savanna Gann"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 8.6,
+      "previewUrl": "https://www.youtube.com/watch?v=s3EPaBCzwXM",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/296244-frisco-king/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Paramount Plus",
+            "Paramount+ Amazon Channel",
+            "Paramount Plus Apple TV channel",
+            "Paramount Plus Premium"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/296244-frisco-king/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Paramount Plus",
+            "Paramount+ Amazon Channel",
+            "Paramount Plus Apple TV channel",
+            "Paramount Plus Premium",
+            "Paramount Plus Basic with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/296244-frisco-king/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Paramount Plus Premium",
+            "Paramount Plus Essential",
+            "Paramount Plus Apple TV channel",
+            "Paramount+ Amazon Channel",
+            "Paramount+ Roku Premium Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/296244"
+      },
+      "sourceRank": 12,
+      "keywords": [
+        "Frisco King",
+        "Frisco King 2026",
+        "where to watch Frisco King",
+        "Crime series",
+        "Drama series",
+        "Comedy series",
+        "Paramount Plus trending series",
+        "Paramount+ Amazon Channel trending series",
+        "Samuel L. Jackson",
+        "Asa Germann"
+      ],
+      "longTailKeywords": [
+        "where to watch Frisco King 2026",
+        "Frisco King streaming in Brazil and United States",
+        "Frisco King cast synopsis trailer and where to watch",
+        "what Crime to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Frisco King (2026) | MatchApp Ai",
+        "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious pro",
+        "keywords": [
+          "Frisco King",
+          "Frisco King 2026",
+          "where to watch Frisco King",
+          "Crime series",
+          "Drama series",
+          "Comedy series",
+          "Paramount Plus trending series",
+          "Paramount+ Amazon Channel trending series",
+          "Samuel L. Jackson",
+          "Asa Germann",
+          "where to watch Frisco King 2026",
+          "Frisco King streaming in Brazil and United States",
+          "Frisco King cast synopsis trailer and where to watch",
+          "what Crime to watch this week"
+        ],
+        "canonicalQuery": "Frisco King"
       }
     },
     {
@@ -1605,290 +1622,6 @@
       "sourceRank": 4
     },
     {
-      "title": "Tulsa King",
-      "kind": "tv",
-      "year": 2022,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Paramount Plus",
-      "platforms": [
-        "Paramount Plus",
-        "Claro tv+",
-        "Paramount+ Amazon Channel",
-        "Paramount Plus Apple TV channel",
-        "Paramount Plus Premium",
-        "Paramount Plus Essential",
-        "Paramount+ Roku Premium Channel",
-        "Paramount Plus Basic with Ads",
-        "SkyShowtime",
-        "Sky Showtime Amazon Channel"
-      ],
-      "tmdbId": "153312",
-      "poster": "https://image.tmdb.org/t/p/w780/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-      "genre": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Sylvester Stallone",
-        "Martin Starr",
-        "Jay Will",
-        "Vincent Piazza"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 8.3,
-      "previewUrl": "https://www.youtube.com/watch?v=aaQSScwZPbA",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/153312-tulsa-king/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Paramount Plus",
-            "Claro tv+",
-            "Paramount+ Amazon Channel",
-            "Paramount Plus Apple TV channel",
-            "Paramount Plus Premium"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [
-            "Apple TV Store",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "link": "https://www.themoviedb.org/tv/153312-tulsa-king/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Paramount Plus",
-            "Paramount+ Amazon Channel",
-            "Paramount Plus Apple TV channel",
-            "Paramount Plus Premium",
-            "Paramount Plus Basic with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/tv/153312-tulsa-king/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "SkyShowtime",
-            "Sky Showtime Amazon Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/tv/153312-tulsa-king/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Paramount Plus Premium",
-            "Paramount Plus Essential",
-            "Paramount Plus Apple TV channel",
-            "Paramount+ Amazon Channel",
-            "Paramount+ Roku Premium Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/153312"
-      },
-      "sourceRank": 13,
-      "keywords": [
-        "Tulsa King",
-        "Tulsa King 2022",
-        "where to watch Tulsa King",
-        "Crime series",
-        "Drama series",
-        "Comedy series",
-        "Paramount Plus trending series",
-        "Claro tv+ trending series",
-        "Sylvester Stallone",
-        "Martin Starr"
-      ],
-      "longTailKeywords": [
-        "where to watch Tulsa King 2022",
-        "Tulsa King streaming in Brazil and United States",
-        "Tulsa King cast synopsis trailer and where to watch",
-        "what Crime to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Tulsa King (2022) | MatchApp Ai",
-        "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing t",
-        "keywords": [
-          "Tulsa King",
-          "Tulsa King 2022",
-          "where to watch Tulsa King",
-          "Crime series",
-          "Drama series",
-          "Comedy series",
-          "Paramount Plus trending series",
-          "Claro tv+ trending series",
-          "Sylvester Stallone",
-          "Martin Starr",
-          "where to watch Tulsa King 2022",
-          "Tulsa King streaming in Brazil and United States",
-          "Tulsa King cast synopsis trailer and where to watch",
-          "what Crime to watch this week"
-        ],
-        "canonicalQuery": "Tulsa King"
-      }
-    },
-    {
-      "title": "Clayface",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Claro tv+",
-      "platforms": [
-        "Claro tv+"
-      ],
-      "tmdbId": "1400940",
-      "poster": "https://image.tmdb.org/t/p/w780/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "genre": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Tom Rhys Harries",
-        "Naomi Ackie",
-        "Eddie Marsan",
-        "Max Minghella"
-      ],
-      "runtimeMinutes": 109,
-      "contentRating": "R",
-      "voteAverage": 7.74,
-      "previewUrl": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
-      "availability": {
-        "BR": {
-          "buy": [
-            "Apple TV Store",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1400940-clayface/watch?locale=BR",
-          "rent": [
-            "Apple TV Store",
-            "Amazon Video"
-          ],
-          "stream": [
-            "Claro tv+"
-          ],
-          "cinema_release_date": "2026-10-22"
-        },
-        "GB": {
-          "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "link": "https://www.themoviedb.org/movie/1400940-clayface/watch?locale=GB",
-          "rent": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-19"
-        },
-        "PT": {
-          "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1400940-clayface/watch?locale=PT",
-          "rent": [
-            "Rakuten TV",
-            "Filmin Plus",
-            "Amazon Video"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-22"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "YouTube",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/1400940-clayface/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "YouTube",
-            "Fandango At Home",
-            "Plex"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-10-23"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1400940"
-      },
-      "sourceRank": 14,
-      "keywords": [
-        "Clayface",
-        "Clayface 2026",
-        "where to watch Clayface",
-        "Horror movie",
-        "Thriller movie",
-        "Science Fiction movie",
-        "Claro tv+ trending movie",
-        "Tom Rhys Harries",
-        "Naomi Ackie"
-      ],
-      "longTailKeywords": [
-        "where to watch Clayface 2026",
-        "Clayface streaming in Brazil and United States",
-        "Clayface cast synopsis trailer and where to watch",
-        "what Horror to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Clayface (2026) | MatchApp Ai",
-        "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfig",
-        "keywords": [
-          "Clayface",
-          "Clayface 2026",
-          "where to watch Clayface",
-          "Horror movie",
-          "Thriller movie",
-          "Science Fiction movie",
-          "Claro tv+ trending movie",
-          "Tom Rhys Harries",
-          "Naomi Ackie",
-          "where to watch Clayface 2026",
-          "Clayface streaming in Brazil and United States",
-          "Clayface cast synopsis trailer and where to watch",
-          "what Horror to watch this week"
-        ],
-        "canonicalQuery": "Clayface"
-      }
-    },
-    {
       "title": "Paper Tiger",
       "kind": "movie",
       "year": 2026,
@@ -1913,7 +1646,7 @@
       ],
       "runtimeMinutes": 115,
       "contentRating": "R",
-      "voteAverage": 7.05,
+      "voteAverage": 7.1,
       "previewUrl": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
       "availability": {
         "BR": {
@@ -1957,7 +1690,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1381273"
       },
-      "sourceRank": 15,
+      "sourceRank": 13,
       "keywords": [
         "Paper Tiger",
         "Paper Tiger 2026",
@@ -2022,7 +1755,7 @@
       ],
       "runtimeMinutes": 94,
       "contentRating": "R",
-      "voteAverage": 7.52,
+      "voteAverage": 7.51,
       "previewUrl": "https://www.youtube.com/watch?v=mNd1gb19A-c",
       "availability": {
         "BR": {
@@ -2093,7 +1826,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1423191"
       },
-      "sourceRank": 16,
+      "sourceRank": 14,
       "keywords": [
         "Resident Evil",
         "Resident Evil 2026",
@@ -2132,6 +1865,197 @@
           "what Horror to watch this week"
         ],
         "canonicalQuery": "Resident Evil"
+      }
+    },
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1300968",
+      "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "genre": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Joseph Zada",
+        "Jesse Plemons",
+        "Mckenna Grace",
+        "Ralph Fiennes"
+      ],
+      "runtimeMinutes": 159,
+      "contentRating": "PG-13",
+      "voteAverage": 7.6,
+      "previewUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-18"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-18"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-19"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-20"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1300968"
+      },
+      "sourceRank": 15,
+      "keywords": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Hunger Games: Sunrise on the Reaping 2026",
+        "where to watch The Hunger Games: Sunrise on the Reaping",
+        "Science Fiction movie",
+        "Action movie",
+        "Adventure movie",
+        "Joseph Zada",
+        "Jesse Plemons"
+      ],
+      "longTailKeywords": [
+        "where to watch The Hunger Games: Sunrise on the Reaping 2026",
+        "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
+        "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
+        "what Science Fiction to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Hunger Games: Sunrise on the Reaping (2026) | MatchApp Ai",
+        "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Ga",
+        "keywords": [
+          "The Hunger Games: Sunrise on the Reaping",
+          "The Hunger Games: Sunrise on the Reaping 2026",
+          "where to watch The Hunger Games: Sunrise on the Reaping",
+          "Science Fiction movie",
+          "Action movie",
+          "Adventure movie",
+          "Joseph Zada",
+          "Jesse Plemons",
+          "where to watch The Hunger Games: Sunrise on the Reaping 2026",
+          "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
+          "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
+          "what Science Fiction to watch this week"
+        ],
+        "canonicalQuery": "The Hunger Games: Sunrise on the Reaping"
+      }
+    },
+    {
+      "title": "Ebenezer",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1567605",
+      "poster": "https://image.tmdb.org/t/p/w780/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "genre": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Johnny Depp",
+        "Rupert Grint",
+        "Daisy Ridley",
+        "Ian McKellen"
+      ],
+      "runtimeMinutes": 115,
+      "contentRating": "PG-13",
+      "voteAverage": 7.45,
+      "previewUrl": "https://www.youtube.com/watch?v=D-n-lqKVr78",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-12"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-13"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-12"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-13"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1567605"
+      },
+      "sourceRank": 16,
+      "keywords": [
+        "Ebenezer",
+        "Ebenezer 2026",
+        "where to watch Ebenezer",
+        "Fantasy movie",
+        "Comedy movie",
+        "Johnny Depp",
+        "Rupert Grint"
+      ],
+      "longTailKeywords": [
+        "where to watch Ebenezer 2026",
+        "Ebenezer streaming in Brazil and United States",
+        "Ebenezer cast synopsis trailer and where to watch",
+        "what Fantasy to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Ebenezer (2026) | MatchApp Ai",
+        "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and ",
+        "keywords": [
+          "Ebenezer",
+          "Ebenezer 2026",
+          "where to watch Ebenezer",
+          "Fantasy movie",
+          "Comedy movie",
+          "Johnny Depp",
+          "Rupert Grint",
+          "where to watch Ebenezer 2026",
+          "Ebenezer streaming in Brazil and United States",
+          "Ebenezer cast synopsis trailer and where to watch",
+          "what Fantasy to watch this week"
+        ],
+        "canonicalQuery": "Ebenezer"
       }
     }
   ]
