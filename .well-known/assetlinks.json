@@ -11,5 +11,19 @@
         "12:E6:EE:F1:E7:B6:3D:04:96:3B:FD:A7:8B:55:8D:CE:CD:93:10:72:38:6C:9E:92:70:EE:AC:5E:90:53:87:80"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "tv.matchapp.kids",
+      "sha256_cert_fingerprints": [
+        "E7:70:E1:A8:2C:40:FC:B6:B8:71:6D:64:51:C4:F2:ED:81:82:66:8F:30:C5:84:8D:44:4B:5E:5E:BC:DE:DE:67",
+        "AD:1D:2F:35:10:9B:91:5F:E8:DA:3B:AF:96:D2:48:F1:7C:DF:96:10:FA:7C:E2:54:4D:2B:EC:32:EF:3D:98:82",
+        "81:3B:56:B3:8E:05:1A:83:75:04:55:D2:65:08:CA:5E:D5:FD:8D:44:69:80:85:EC:9E:BD:8D:B9:BC:04:23:7B"
+      ]
+    }
   }
 ]
