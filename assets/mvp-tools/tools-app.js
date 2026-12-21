@@ -65,7 +65,7 @@
   // Restore shared filter links (?max-minutes=47&...)
   try {
     var params = new URLSearchParams(location.search);
-    params.forEach(function (v, k) { var el = form.elements[k]; if (el) el.value = v; });
+    params.forEach(function (v, k) { if (k === "__proto__" || k === "constructor" || k === "prototype") return; var el = form.elements.namedItem(k); if (el) el.value = v; });
   } catch (e) { /* ignore */ }
   form.addEventListener("input", render);
   form.addEventListener("change", render);

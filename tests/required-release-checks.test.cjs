@@ -97,7 +97,7 @@ test('release evidence archives the verified CodeQL output and requires the matc
   assert.ok(codeql.includes('path: ${{ steps.scan.outputs.sarif-output }}/*.sarif'));
   assert.match(codeql, /Verify generated CodeQL SARIF[\s\S]*Preserve SARIF/);
   assert.match(codeql, /if-no-files-found: error/);
-  assert.match(codeql, /actions\/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f/);
+  assert.match(codeql, /actions\/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9/);
   assert.ok(readWorkflow('matching-ai-triple-audit').includes(
     "if-no-files-found: ${{ (env.CANDIDATE_SITE == 'true' || env.PRODUCTION_SITE == 'true') && 'error' || 'ignore' }}"));
 });

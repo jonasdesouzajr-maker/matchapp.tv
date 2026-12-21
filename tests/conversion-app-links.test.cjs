@@ -52,3 +52,16 @@ test('production assetlinks is either pending verified fingerprint or matches ad
  assert.equal(doc[0].target.package_name,links.PACKAGE,'Fix stale app package in production assetlinks.json');
  links.normalizeFingerprint(doc[0].target.sha256_cert_fingerprints[0]);
 });
+
+test('Kids and adult Play signing certificates are preserved in both association documents',()=>{
+ const doc=JSON.parse(read('.well-known/assetlinks.json'));
+ assert.deepEqual(doc,JSON.parse(read('android-studio/play/assetlinks.json')));
+ const adult=doc.find(x=>x.target.package_name===links.PACKAGE);
+ const kids=doc.find(x=>x.target.package_name==='tv.matchapp.kids');
+ assert.deepEqual(adult.target.sha256_cert_fingerprints,["66:EB:B2:FF:31:C6:57:42:FB:D9:9E:0D:89:0A:B2:F1:56:E4:DA:5C:19:1A:AF:67:5A:DA:4E:D5:FF:EE:74:B8","12:E6:EE:F1:E7:B6:3D:04:96:3B:FD:A7:8B:55:8D:CE:CD:93:10:72:38:6C:9E:92:70:EE:AC:5E:90:53:87:80"]);
+ assert.deepEqual(kids.target.sha256_cert_fingerprints,["E7:70:E1:A8:2C:40:FC:B6:B8:71:6D:64:51:C4:F2:ED:81:82:66:8F:30:C5:84:8D:44:4B:5E:5E:BC:DE:DE:67","AD:1D:2F:35:10:9B:91:5F:E8:DA:3B:AF:96:D2:48:F1:7C:DF:96:10:FA:7C:E2:54:4D:2B:EC:32:EF:3D:98:82","81:3B:56:B3:8E:05:1A:83:75:04:55:D2:65:08:CA:5E:D5:FD:8D:44:69:80:85:EC:9E:BD:8D:B9:BC:04:23:7B"]);
+ assert.deepEqual(kids.relation,['delegate_permission/common.handle_all_urls']);
+ const merged=JSON.parse(links.mergeAssetLinks(doc,EXAMPLE));
+ assert.deepEqual(merged.find(x=>x.target.package_name==='tv.matchapp.kids'),kids);
+ assert.deepEqual(merged.find(x=>x.target.package_name===links.PACKAGE).target.sha256_cert_fingerprints,[...adult.target.sha256_cert_fingerprints,EXAMPLE]);
+});

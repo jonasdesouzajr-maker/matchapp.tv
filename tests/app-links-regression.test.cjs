@@ -7,13 +7,13 @@ const links=require('../tools/prepare-android-app-links.cjs');
 const fp=n=>Array(32).fill(n).join(':');
 const adult=JSON.parse(links.buildAssetLinks(fp('11')));
 adult[0].target.sha256_cert_fingerprints.push(fp('22'));
-const both=links.mergeAssetLinks(adult,fp('33'),links.KIDS_PACKAGE);
+const both=JSON.parse(links.mergeAssetLinks(adult,fp('33'),links.KIDS_PACKAGE));
 test('adding Kids preserves both adult signing certificates and existing associations',()=>{
  assert.deepEqual(both[0],adult[0]);
  assert.equal(both[1].target.package_name,links.KIDS_PACKAGE);
  assert.deepEqual(both[1].target.sha256_cert_fingerprints,[fp('33')]);
- assert.deepEqual(links.mergeAssetLinks(both,fp('33'),links.KIDS_PACKAGE),both);
- assert.deepEqual(links.mergeAssetLinks(both,fp('44'),links.PACKAGE)[1],both[1]);
+ assert.deepEqual(JSON.parse(links.mergeAssetLinks(both,fp('33'),links.KIDS_PACKAGE)),both);
+ assert.deepEqual(JSON.parse(links.mergeAssetLinks(both,fp('44'),links.PACKAGE))[1],both[1]);
  assert.throws(()=>links.mergeAssetLinks(adult,'invalid',links.KIDS_PACKAGE));
  assert.throws(()=>links.mergeAssetLinks(adult,fp('33'),'example.other'));
 });

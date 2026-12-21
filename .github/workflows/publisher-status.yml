@@ -29,7 +29,7 @@ jobs:
           persist-credentials: false
           sparse-checkout: tools/publisher-status.cjs
           sparse-checkout-cone-mode: false
-      - uses: actions/github-script@v8
+      - uses: actions/github-script@v9
         env:
           VALIDATION_RUN: ${{ inputs.validation_run }}
           VALIDATION_ATTEMPT: ${{ inputs.validation_attempt }}

@@ -21,7 +21,7 @@ function allowedPackage(packageName){
 function matches(row,packageName){
  return row?.target?.namespace==='android_app' && row.target.package_name===packageName && row.relation?.includes(RELATION);
 }
-function mergeAssetLinks(existing,fingerprint,packageName=PACKAGE){
+function mergeDocument(existing,fingerprint,packageName=PACKAGE){
  allowedPackage(packageName);
  const normalized=normalizeFingerprint(fingerprint);
  if(!Array.isArray(existing)) throw new Error('Invalid Digital Asset Links document');
@@ -38,14 +38,15 @@ function mergeAssetLinks(existing,fingerprint,packageName=PACKAGE){
  }
  return doc;
 }
-function buildAssetLinks(fingerprint){return JSON.stringify(mergeAssetLinks([],fingerprint),null,2)+'\n';}
+function mergeAssetLinks(existing,fingerprint,packageName=PACKAGE){return JSON.stringify(mergeDocument(existing,fingerprint,packageName),null,2)+'\n';}
+function buildAssetLinks(fingerprint){return mergeAssetLinks([],fingerprint);}
 function readMirroredLinks(base=root){
  const [site,android]=FILES.map(relative=>JSON.parse(fs.readFileSync(path.join(base,relative),'utf8')));
  assert.deepEqual(site,android,'Hosted association and Android template disagree; reconcile before editing.');
  return site;
 }
 function writeVerifiedLinks(fingerprint,packageName=PACKAGE,base=root){
- const content=JSON.stringify(mergeAssetLinks(readMirroredLinks(base),fingerprint,packageName),null,2)+'\n';
+ const content=mergeAssetLinks(readMirroredLinks(base),fingerprint,packageName);
  for(const relative of FILES) fs.writeFileSync(path.join(base,relative),content,'utf8');
  return content;
 }
