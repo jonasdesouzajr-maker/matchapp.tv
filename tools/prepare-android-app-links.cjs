@@ -16,8 +16,21 @@ function buildAssetLinks(fingerprint){
   namespace:'android_app',package_name:PACKAGE,sha256_cert_fingerprints:[normalizeFingerprint(fingerprint)]
  }}],null,2)+'\n';
 }
+function mergeAssetLinks(existing,fingerprint){
+ if(!Array.isArray(existing)) throw new Error('Expected an array of existing Digital Asset Links');
+ const value=normalizeFingerprint(fingerprint);
+ const doc=structuredClone(existing);
+ const adult=doc.find(entry=>entry.target?.namespace==='android_app' && entry.target.package_name===PACKAGE && entry.relation?.includes('delegate_permission/common.handle_all_urls'));
+ if(adult){
+  adult.target.sha256_cert_fingerprints=[...new Set([...(adult.target.sha256_cert_fingerprints||[]).filter(x=>x!=='REPLACE_WITH_PLAY_APP_SIGNING_SHA256').map(normalizeFingerprint),value])];
+ }else{
+  doc.push(...JSON.parse(buildAssetLinks(value)));
+ }
+ return JSON.stringify(doc,null,2)+'\n';
+}
 function writeVerifiedLinks(fingerprint){
- const content=buildAssetLinks(fingerprint);
+ const existing=JSON.parse(fs.readFileSync(path.join(root,'.well-known/assetlinks.json'),'utf8'));
+ const content=mergeAssetLinks(existing,fingerprint);
  for(const relative of ['.well-known/assetlinks.json','android-studio/play/assetlinks.json'])
   fs.writeFileSync(path.join(root,relative),content,'utf8');
  return content;
@@ -32,4 +45,4 @@ if(require.main===module){
   catch(e){console.error(e.message);process.exitCode=2;}
  }
 }
-module.exports={PACKAGE,normalizeFingerprint,buildAssetLinks,writeVerifiedLinks};
+module.exports={PACKAGE,normalizeFingerprint,buildAssetLinks,mergeAssetLinks,writeVerifiedLinks};
