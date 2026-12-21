@@ -15,7 +15,7 @@ test('both Android modules target API 36 and preserve route separation',()=>{
 test('main Android launcher uses official icon and consent-safe production native AdMob',()=>{
  const manifest=read('android-studio/app/src/main/AndroidManifest.xml'),debugManifest=read('android-studio/app/src/debug/AndroidManifest.xml'),gradle=read('android-studio/app/build.gradle.kts'),admob=read('android-studio/app/src/main/java/com/jonas/papercup/AdMobController.kt'),main=read('android-studio/app/src/main/java/com/jonas/papercup/MainActivity.kt'),appAds=read('app-ads.txt'),launcher=read('android-studio/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml');
  assert.match(manifest,/MobileAdsInitProvider/);assert.match(manifest,/tools:node="remove"/);assert.match(manifest,/ca-app-pub-9541435081010948~6998171073/);assert.doesNotMatch(manifest,/ca-app-pub-3940256099942544~3347511713/);
- assert.match(debugManifest,/ca-app-pub-3940256099942544~3347511713/);assert.match(debugManifest,/tools:replace="android:value"/);assert.match(gradle,/play-services-ads:25\.5\.0/);assert.match(gradle,/user-messaging-platform:4\.0\.0/);
+ assert.match(debugManifest,/ca-app-pub-3940256099942544~3347511713/);assert.match(debugManifest,/tools:replace="android:value"/);assert.match(gradle,/play-services-ads:25\.6\.0/);assert.match(gradle,/user-messaging-platform:4\.0\.0/);
  assert.match(gradle,/ADMOB_ENABLED", "true"/);assert.match(gradle,/ca-app-pub-9541435081010948\/4843348278/);assert.match(gradle,/ca-app-pub-3940256099942544\/9214589741/);
  assert.equal(appAds.trim(),'google.com, pub-9541435081010948, DIRECT, f08c47fec0942fa0');
  for(const marker of ['requestConsentInfoUpdate','loadAndShowConsentFormIfRequired','canRequestAds','showPrivacyOptionsForm','MobileAds.initialize','getLargeAnchoredAdaptiveBannerAdSize','fun setAdFree(adFree: Boolean)'])assert.match(admob,new RegExp(marker.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')));
@@ -195,7 +195,7 @@ test('adult Android is Play-Billing ready and cannot fall through to Stripe chec
  const gradle=read('android-studio/app/build.gradle.kts');
  const kidsManifest=read('android-studio/kidsapp/src/main/AndroidManifest.xml');
  assert.match(manifest,/com\.android\.vending\.BILLING/);
- assert.match(gradle,/com\.android\.billingclient:billing:9\.1\.0/);
+ assert.match(gradle,/com\.android\.billingclient:billing:9\.2\.1/);
  assert.match(main,/__matchAppAndroidBillingGuard/);
  assert.match(main,/must never[\s\S]*Stripe checkout for digital goods/);
  assert.match(main,/#btn-vip_monthly,#btn-vip_annual,#btn-business/);

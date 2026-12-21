@@ -63,7 +63,7 @@ assert "ca-app-pub-3940256099942544/5224354917" not in default
 assert 'buildConfigField("Boolean", "ADMOB_ENABLED", "true")' in debug
 assert "ca-app-pub-3940256099942544/9214589741" in debug
 assert "ca-app-pub-3940256099942544/5224354917" in debug
-assert "com.google.android.gms:play-services-ads:25.5.0" in gradle
+assert "com.google.android.gms:play-services-ads:25.6.0" in gradle
 assert "com.google.android.ump:user-messaging-platform:4.0.0" in gradle
 assert "com.google.android.gms.ads.MobileAdsInitProvider" in manifest and 'tools:node="remove"' in manifest
 assert "ca-app-pub-9541435081010948~6998171073" in manifest
