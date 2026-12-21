@@ -20,9 +20,9 @@ updates:
       interval: "weekly"
     open-pull-requests-limit: 5
     ignore:
-      # Do not take alpha/beta/rc credentials builds (PR #623); stable 1.6 is allowed.
+      # Do not take alpha/beta/rc credentials builds (PR #623); stable 1.7 is allowed.
       - dependency-name: "androidx.credentials:*"
-        versions: ["[1.6.0-alpha01,1.6.0)"]
+        versions: ["[1.7.0-alpha01,1.7.0)"]
     groups:
       gradle:
         patterns:
