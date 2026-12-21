@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    ignore:
+      # jsdom 31 major breaks the test suite (PR #620); revisit deliberately.
+      - dependency-name: "jsdom"
+        update-types: ["version-update:semver-major"]
     groups:
       npm-minor-patch:
         update-types:
@@ -15,6 +19,10 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    ignore:
+      # Do not take alpha/beta/rc credentials builds (PR #623); stable 1.6 is allowed.
+      - dependency-name: "androidx.credentials:*"
+        versions: ["[1.6.0-alpha01,1.6.0)"]
     groups:
       gradle:
         patterns:
