@@ -22,5 +22,10 @@
     "jsdom": "26.1.0",
     "parse5": "8.1.1",
     "playwright": "1.66.1"
+  },
+  "overrides": {
+    "jsdom": {
+      "parse5": "$parse5"
+    }
   }
 }
