@@ -165,13 +165,20 @@ async function guarded(browser,label,fn){
     verified:[...node.querySelectorAll('.ebook-audio-verified[href]')].map(x=>x.href),
     preview:node.querySelector('audio.ebook-audio-preview')?.src||'',
     discovery:!!node.querySelector('.ebook-audio-discovery'),
-    safetyText:node.textContent.includes('Audio edition not verified'),
+    // The paid US discovery path renders these current English disclosures,
+    // not the retired book-profile phrase "Audio edition not verified".
+    // Require both unverified-source disclosure and an explicit no-credit notice.
+    safetyText:node.textContent.includes('No verified audiobook passed your filters right now.')&&
+      node.textContent.includes('Source searches (results unverified)')&&
+      node.textContent.includes('No Match credit was consumed. Search links do not confirm edition availability.'),
     fakeVerified:node.querySelector('.ebook-audio-discovery .ebook-audio-verified')!==null
    }));
    if(result.discovery){
      const quotaAfter=await page.evaluate(()=>localStorage.getItem('match_dailyCount'));
-     record('LIVE audiobook fails closed without invented edition or charging',result.safetyText&&!result.fakeVerified&&quotaAfter===quotaBefore,JSON.stringify(result));
-     warn('LIVE audiobook source coverage','No exact verified commercial edition found during this pass. Honest uncharged discovery was shown.');
+     const safe=result.safetyText&&!result.fakeVerified&&!result.title&&!result.preview&&
+       result.verified.length===0&&quotaAfter===quotaBefore;
+     record('LIVE audiobook fails closed without invented edition or charging',safe,JSON.stringify({...result,quotaUnchanged:quotaAfter===quotaBefore}));
+     if(safe)warn('LIVE audiobook source coverage','No exact verified commercial edition found during this pass. Honest uncharged discovery was shown.');
    }else{
      const legal=result.verified.length>0&&result.verified.every(h=>/^https:\/\/(?:books\.apple\.com|librivox\.org)/i.test(h));
      record('LIVE exact audiobook provider and original edition',legal,JSON.stringify(result));
