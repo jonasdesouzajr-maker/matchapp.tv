@@ -1,10 +1,2081 @@
 {
-  "generated_at": "2026-12-25T11:45:25.153Z",
-  "feed_version": "7e0f07eb",
+  "generated_at": "2026-12-26T11:14:49.630Z",
+  "feed_version": "e4de30ce",
   "sports_updated_at": "2026-12-25T11:44:49.912Z",
   "source_policy": "direct-trusted-publisher-rss+google-trends-keyword-signals",
   "seo_policy": "rebuilt per check; modification dates advance only with content + source citation + stable archive",
   "items": [
+    {
+      "id": "77bca55d",
+      "title": "Surto de ebola deixa mais de 7 mil mortos no Congo",
+      "url": "https://g1.globo.com/saude/noticia/2026/12/26/numero-de-mortos-por-ebola-ultrapassa-7-mil-no-congo.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-12-26T10:25:20.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-12-26. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/SHxWDGDW0mXVKB242dol2kYLAc0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/V/iREAc1QWauZPfHHBVyuw/ap26329472525576.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/surto-de-ebola-deixa-mais-de-7-mil-mortos-no-congo-77bca5/",
+      "landing_url": "https://matchapp.tv/?news=77bca55d#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-12-26",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "surto",
+          "ebola",
+          "deixa",
+          "mais",
+          "mil",
+          "mortos"
+        ],
+        "long_tail": [
+          "Surto de ebola deixa mais de 7 mil mortos no Congo 2026-12-26",
+          "notícias mundiais dezembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "surto",
+          "ebola",
+          "deixa",
+          "mais",
+          "mil",
+          "mortos"
+        ],
+        "freshness_keywords": [
+          "2026-12-26"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Surto de ebola deixa mais de 7 mil mortos no Congo |…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-26. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-12-26",
+          "notícias do mundo",
+          "notícias internacionais",
+          "surto",
+          "ebola",
+          "deixa",
+          "mais",
+          "mil",
+          "mortos",
+          "Surto de ebola deixa mais de 7 mil mortos no Congo 2026-12-26",
+          "notícias mundiais dezembro 2026",
+          "2026-12-26",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "093b3bf1",
+      "title": "Ataque do Boko Haram mata 56 soldados no Chade; cerca de 200 integrantes do grupo também morrem",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-boko-haram-no-chade.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-12-26T09:49:07.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-12-26. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/QhJx0fo5fVVSWEK5JK3lwr0fyXc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/s/jDOg7fRnyDpq0K1n68Rw/ap26360319236327.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/ataque-do-boko-haram-mata-56-soldados-no-chade-cerca-de-200-integrantes-do-grupo-093b3b/",
+      "landing_url": "https://matchapp.tv/?news=093b3bf1#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-12-26",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "ataque",
+          "boko",
+          "haram",
+          "mata",
+          "soldados",
+          "chade"
+        ],
+        "long_tail": [
+          "Ataque do Boko Haram mata 56 soldados no Chade; cerca de 200 integrantes do grupo também morrem 2026-12-26",
+          "notícias mundiais dezembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "ataque",
+          "boko",
+          "haram",
+          "mata",
+          "soldados",
+          "chade"
+        ],
+        "freshness_keywords": [
+          "2026-12-26"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Ataque do Boko Haram mata 56 soldados no Chade; cerca de…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-26. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-12-26",
+          "notícias do mundo",
+          "notícias internacionais",
+          "ataque",
+          "boko",
+          "haram",
+          "mata",
+          "soldados",
+          "chade",
+          "Ataque do Boko Haram mata 56 soldados no Chade; cerca de 200 integrantes do grupo também morrem 2026-12-26",
+          "notícias mundiais dezembro 2026",
+          "2026-12-26",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "1a50a51f",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-12-26T09:35:19.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC World on 2026-12-26. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/russia-resumes-strikes-across-ukraine-after-ceasefire-ends-1a50a5/",
+      "landing_url": "https://matchapp.tv/?news=1a50a51f#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-12-26",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "russia",
+          "resumes",
+          "strikes",
+          "across",
+          "ukraine",
+          "after"
+        ],
+        "long_tail": [
+          "Russia resumes strikes across Ukraine after ceasefire ends 2026-12-26",
+          "world news December 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "russia",
+          "resumes",
+          "strikes",
+          "across",
+          "ukraine",
+          "after"
+        ],
+        "freshness_keywords": [
+          "2026-12-26"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "Russia resumes strikes across Ukraine after ceasefire ends…",
+        "meta_description": "World report published by BBC World on 2026-12-26. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-12-26",
+          "world news",
+          "global headlines",
+          "russia",
+          "resumes",
+          "strikes",
+          "across",
+          "ukraine",
+          "after",
+          "Russia resumes strikes across Ukraine after ceasefire ends 2026-12-26",
+          "world news December 2026",
+          "2026-12-26",
+          "BBC World"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "d6bd6ce7",
+      "title": "Uma hora após fim da trégua de Natal, Rússia ataca Kiev e deixa 1 morto e 13 feridos",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/26/russia-ataca-kiev-com-misseis-apos-fim-de-tregua-de-natal.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-12-26T08:47:32.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-12-26. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/GSAXx-SQBasyyDCcGa24qrAHvXA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/K/9zRqUgREyTvbWBXwiW4g/afp-20261226-e3er9t4-v1-midres-ukrainerussiaconflictwar.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/uma-hora-apos-fim-da-tregua-de-natal-russia-ataca-kiev-e-deixa-1-morto-e-13-feri-d6bd6c/",
+      "landing_url": "https://matchapp.tv/?news=d6bd6ce7#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-12-26",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "hora",
+          "apos",
+          "fim",
+          "tregua",
+          "natal",
+          "russia"
+        ],
+        "long_tail": [
+          "Uma hora após fim da trégua de Natal, Rússia ataca Kiev e deixa 1 morto e 13 feridos 2026-12-26",
+          "notícias mundiais dezembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "hora",
+          "apos",
+          "fim",
+          "tregua",
+          "natal",
+          "russia"
+        ],
+        "freshness_keywords": [
+          "2026-12-26"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Uma hora após fim da trégua de Natal, Rússia ataca Kiev e…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-26. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-12-26",
+          "notícias do mundo",
+          "notícias internacionais",
+          "hora",
+          "apos",
+          "fim",
+          "tregua",
+          "natal",
+          "russia",
+          "Uma hora após fim da trégua de Natal, Rússia ataca Kiev e deixa 1 morto e 13 feridos 2026-12-26",
+          "notícias mundiais dezembro 2026",
+          "2026-12-26",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "fa9a80da",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-12-26T08:34:20.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "Boko Haram",
+      "description": "World news reported by BBC World on 2026-12-26. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/boko-haram-kills-56-chad-soldiers-near-niger-border-army-says-fa9a80/",
+      "landing_url": "https://matchapp.tv/?news=fa9a80da#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-12-26",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "boko",
+          "haram",
+          "kills",
+          "chad",
+          "soldiers",
+          "near"
+        ],
+        "long_tail": [
+          "Boko Haram kills 56 Chad soldiers near Niger border, army says 2026-12-26",
+          "world news December 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "boko",
+          "haram",
+          "kills",
+          "chad",
+          "soldiers",
+          "near"
+        ],
+        "freshness_keywords": [
+          "2026-12-26"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "Boko Haram kills 56 Chad soldiers near Niger border, army…",
+        "meta_description": "World report published by BBC World on 2026-12-26. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-12-26",
+          "world news",
+          "global headlines",
+          "boko",
+          "haram",
+          "kills",
+          "chad",
+          "soldiers",
+          "near",
+          "Boko Haram kills 56 Chad soldiers near Niger border, army says 2026-12-26",
+          "world news December 2026",
+          "2026-12-26",
+          "BBC World"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "bfbfe79c",
+      "title": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For",
+      "url": "https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996/",
+      "source": "The Hollywood Reporter",
+      "source_domain": "hollywoodreporter.com",
+      "source_home": "https://www.hollywoodreporter.com",
+      "country": "US",
+      "language": "en",
+      "published_at": "2026-12-26T07:15:16.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "",
+      "description": "entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/FotoJet-2026-12-16T115900.565.jpg?w=1440&h=810&crop=1",
+      "matchapp_url": "https://matchapp.tv/news/articles/harry-potter-review-hbo-s-sumptuous-detail-rich-series-adaptation-is-exactly-wha-bfbfe7/",
+      "landing_url": "https://matchapp.tv/?news=bfbfe79c#latest-news",
+      "seo": {
+        "primary_keyword": "harry potter review hbo latest news",
+        "short_tail": [
+          "harry potter review hbo",
+          "harry potter review hbo news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "harry potter review hbo latest news December 2026",
+          "harry potter review hbo entertainment update 2026",
+          "harry potter review hbo news 2026-12-26",
+          "latest entertainment news about harry potter review hbo",
+          "harry potter review hbo sumptuous detail latest update",
+          "The Hollywood Reporter harry potter review hbo entertainment",
+          "latest news about harry potter review hbo December 2026",
+          "harry potter review hbo entertainment news 2026-12-26",
+          "what happened with harry potter review hbo"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "harry",
+          "potter",
+          "review",
+          "hbo",
+          "sumptuous",
+          "detail",
+          "rich",
+          "series"
+        ],
+        "freshness_keywords": [
+          "December 2026",
+          "2026-12-26",
+          "harry potter review hbo 2026"
+        ],
+        "source_keywords": [
+          "The Hollywood Reporter harry potter review hbo",
+          "hollywoodreporter.com harry potter review hbo",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "meta_title": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series…",
+        "meta_description": "Entertainment update reported by The Hollywood Reporter on 2026-12-26. See verified context, publication time and the original source via MatchApp Ai.",
+        "keywords": [
+          "harry potter review hbo latest news",
+          "harry potter review hbo",
+          "harry potter review hbo news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "harry potter review hbo latest news December 2026",
+          "harry potter review hbo entertainment update 2026",
+          "harry potter review hbo news 2026-12-26",
+          "latest entertainment news about harry potter review hbo",
+          "harry potter review hbo sumptuous detail latest update",
+          "The Hollywood Reporter harry potter review hbo entertainment",
+          "latest news about harry potter review hbo December 2026",
+          "harry potter review hbo entertainment news 2026-12-26",
+          "what happened with harry potter review hbo",
+          "harry",
+          "potter",
+          "review",
+          "hbo",
+          "sumptuous",
+          "detail",
+          "rich",
+          "series",
+          "December 2026",
+          "2026-12-26",
+          "harry potter review hbo 2026",
+          "The Hollywood Reporter harry potter review hbo",
+          "hollywoodreporter.com harry potter review hbo",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "59b51fad",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-12-26T07:05:51.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "Al Jazeera",
+      "description": "World news reported by BBC World on 2026-12-26. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/al-jazeera-network-banned-from-operating-in-pakistan-59b51f/",
+      "landing_url": "https://matchapp.tv/?news=59b51fad#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-12-26",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "jazeera",
+          "network",
+          "banned",
+          "operating",
+          "pakistan"
+        ],
+        "long_tail": [
+          "Al Jazeera network banned from operating in Pakistan 2026-12-26",
+          "world news December 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "jazeera",
+          "network",
+          "banned",
+          "operating",
+          "pakistan"
+        ],
+        "freshness_keywords": [
+          "2026-12-26"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "Al Jazeera network banned from operating in Pakistan |…",
+        "meta_description": "World report published by BBC World on 2026-12-26. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-12-26",
+          "world news",
+          "global headlines",
+          "jazeera",
+          "network",
+          "banned",
+          "operating",
+          "pakistan",
+          "Al Jazeera network banned from operating in Pakistan 2026-12-26",
+          "world news December 2026",
+          "2026-12-26",
+          "BBC World"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "66f02cf6",
+      "title": "Canto de Maria Rita volta a atingir a dimensão do início da carreira da artista",
+      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/26/canto-de-maria-rita-volta-a-atingir-a-dimensao-do-inicio-da-carreira-da-artista.ghtml",
+      "source": "G1",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "BR",
+      "language": "pt",
+      "published_at": "2026-12-26T07:00:01.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "",
+      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
+      "image": "https://s2-g1.glbimg.com/_ECIuuO_aqgmRM4Xhv2IfKhfXpg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/u/rq3G1yRFCQ0fNaBfkmXA/mariaritaperfilface.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/canto-de-maria-rita-volta-a-atingir-a-dimensao-do-inicio-da-carreira-da-artista-66f02c/",
+      "landing_url": "https://matchapp.tv/?news=66f02cf6#latest-news",
+      "seo": {
+        "primary_keyword": "canto maria rita volta últimas notícias",
+        "short_tail": [
+          "canto maria rita volta",
+          "canto maria rita volta news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje"
+        ],
+        "long_tail": [
+          "canto maria rita volta latest news December 2026",
+          "canto maria rita volta entertainment update 2026",
+          "canto maria rita volta news 2026-12-26",
+          "latest entertainment news about canto maria rita volta",
+          "canto maria rita volta atingir dimensao latest update",
+          "G1 canto maria rita volta entertainment",
+          "últimas notícias sobre canto maria rita volta dezembro 2026",
+          "canto maria rita volta notícia de 2026-12-26",
+          "o que aconteceu com canto maria rita volta"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "canto",
+          "maria",
+          "rita",
+          "volta",
+          "atingir",
+          "dimensao",
+          "inicio",
+          "carreira"
+        ],
+        "freshness_keywords": [
+          "December 2026",
+          "2026-12-26",
+          "dezembro 2026",
+          "canto maria rita volta 2026"
+        ],
+        "source_keywords": [
+          "G1 canto maria rita volta",
+          "g1.globo.com canto maria rita volta",
+          "G1 entertainment news"
+        ],
+        "meta_title": "Canto de Maria Rita volta a atingir a dimensão do início…",
+        "meta_description": "Notícia publicada por G1 em 2026-12-26. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
+        "keywords": [
+          "canto maria rita volta últimas notícias",
+          "canto maria rita volta",
+          "canto maria rita volta news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje",
+          "canto maria rita volta latest news December 2026",
+          "canto maria rita volta entertainment update 2026",
+          "canto maria rita volta news 2026-12-26",
+          "latest entertainment news about canto maria rita volta",
+          "canto maria rita volta atingir dimensao latest update",
+          "G1 canto maria rita volta entertainment",
+          "últimas notícias sobre canto maria rita volta dezembro 2026",
+          "canto maria rita volta notícia de 2026-12-26",
+          "o que aconteceu com canto maria rita volta",
+          "canto",
+          "maria",
+          "rita",
+          "volta",
+          "atingir",
+          "dimensao",
+          "inicio",
+          "carreira",
+          "December 2026",
+          "2026-12-26",
+          "dezembro 2026",
+          "canto maria rita volta 2026",
+          "G1 canto maria rita volta",
+          "g1.globo.com canto maria rita volta",
+          "G1 entertainment news"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "46fd93d8",
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-12-26T05:23:39.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC World on 2026-12-26. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
+      "matchapp_url": "https://matchapp.tv/news/articles/at-least-14-elderly-killed-in-retirement-home-fire-in-southern-brazil-46fd93/",
+      "landing_url": "https://matchapp.tv/?news=46fd93d8#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-12-26",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "least",
+          "elderly",
+          "killed",
+          "retirement",
+          "home",
+          "fire"
+        ],
+        "long_tail": [
+          "At least 14 elderly killed in retirement home fire in southern Brazil 2026-12-26",
+          "world news December 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "least",
+          "elderly",
+          "killed",
+          "retirement",
+          "home",
+          "fire"
+        ],
+        "freshness_keywords": [
+          "2026-12-26"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "At least 14 elderly killed in retirement home fire in…",
+        "meta_description": "World report published by BBC World on 2026-12-26. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-12-26",
+          "world news",
+          "global headlines",
+          "least",
+          "elderly",
+          "killed",
+          "retirement",
+          "home",
+          "fire",
+          "At least 14 elderly killed in retirement home fire in southern Brazil 2026-12-26",
+          "world news December 2026",
+          "2026-12-26",
+          "BBC World"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "7b7c5221",
+      "title": "EUA e China conseguirão manter sua frágil trégua em 2027?",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/26/eua-e-china-conseguirao-manter-sua-fragil-tregua-em-2027.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-12-26T05:00:01.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-12-26. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/r665Z58Pn0_jwGDFcRzavX-QFJ4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/2/GVeinISvGLsVgMgwhyMQ/80229703-1004.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/eua-e-china-conseguirao-manter-sua-fragil-tregua-em-2027-7b7c52/",
+      "landing_url": "https://matchapp.tv/?news=7b7c5221#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-12-26",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "eua",
+          "china",
+          "conseguirao",
+          "manter",
+          "sua",
+          "fragil"
+        ],
+        "long_tail": [
+          "EUA e China conseguirão manter sua frágil trégua em 2027? 2026-12-26",
+          "notícias mundiais dezembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "eua",
+          "china",
+          "conseguirao",
+          "manter",
+          "sua",
+          "fragil"
+        ],
+        "freshness_keywords": [
+          "2026-12-26"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "EUA e China conseguirão manter sua frágil trégua em 2027?…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-26. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-12-26",
+          "notícias do mundo",
+          "notícias internacionais",
+          "eua",
+          "china",
+          "conseguirao",
+          "manter",
+          "sua",
+          "fragil",
+          "EUA e China conseguirão manter sua frágil trégua em 2027? 2026-12-26",
+          "notícias mundiais dezembro 2026",
+          "2026-12-26",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "f87ae733",
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-12-26T03:50:18.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC World on 2026-12-26. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/rescuers-search-for-survivors-after-deadly-ecuador-landslides-f87ae7/",
+      "landing_url": "https://matchapp.tv/?news=f87ae733#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-12-26",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "rescuers",
+          "search",
+          "survivors",
+          "after",
+          "deadly",
+          "ecuador"
+        ],
+        "long_tail": [
+          "Rescuers search for survivors after deadly Ecuador landslides 2026-12-26",
+          "world news December 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "rescuers",
+          "search",
+          "survivors",
+          "after",
+          "deadly",
+          "ecuador"
+        ],
+        "freshness_keywords": [
+          "2026-12-26"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "Rescuers search for survivors after deadly Ecuador…",
+        "meta_description": "World report published by BBC World on 2026-12-26. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-12-26",
+          "world news",
+          "global headlines",
+          "rescuers",
+          "search",
+          "survivors",
+          "after",
+          "deadly",
+          "ecuador",
+          "Rescuers search for survivors after deadly Ecuador landslides 2026-12-26",
+          "world news December 2026",
+          "2026-12-26",
+          "BBC World"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "b4b7d56e",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-12-26T02:46:24.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC World on 2026-12-26. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/cockroaches-memes-and-cricket-what-got-india-talking-in-2026-b4b7d5/",
+      "landing_url": "https://matchapp.tv/?news=b4b7d56e#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-12-26",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "cockroaches",
+          "memes",
+          "cricket",
+          "what",
+          "got",
+          "india"
+        ],
+        "long_tail": [
+          "Cockroaches, memes and cricket: What got India talking in 2026 2026-12-26",
+          "world news December 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "cockroaches",
+          "memes",
+          "cricket",
+          "what",
+          "got",
+          "india"
+        ],
+        "freshness_keywords": [
+          "2026-12-26"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "Cockroaches, memes and cricket: What got India talking in…",
+        "meta_description": "World report published by BBC World on 2026-12-26. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-12-26",
+          "world news",
+          "global headlines",
+          "cockroaches",
+          "memes",
+          "cricket",
+          "what",
+          "got",
+          "india",
+          "Cockroaches, memes and cricket: What got India talking in 2026 2026-12-26",
+          "world news December 2026",
+          "2026-12-26",
+          "BBC World"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "8848a012",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-12-26T00:15:05.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC Technology on 2026-12-26. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/german-voice-actors-who-fear-being-dubbed-out-of-existence-by-ai-8848a0/",
+      "landing_url": "https://matchapp.tv/?news=8848a012#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-12-26",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "german",
+          "voice",
+          "actors",
+          "who",
+          "fear",
+          "being"
+        ],
+        "long_tail": [
+          "German voice actors who fear being dubbed out of existence by AI 2026-12-26",
+          "world news December 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "german",
+          "voice",
+          "actors",
+          "who",
+          "fear",
+          "being"
+        ],
+        "freshness_keywords": [
+          "2026-12-26"
+        ],
+        "source_keywords": [
+          "BBC Technology"
+        ],
+        "meta_title": "German voice actors who fear being dubbed out of existence…",
+        "meta_description": "World report published by BBC Technology on 2026-12-26. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-12-26",
+          "world news",
+          "global headlines",
+          "german",
+          "voice",
+          "actors",
+          "who",
+          "fear",
+          "being",
+          "German voice actors who fear being dubbed out of existence by AI 2026-12-26",
+          "world news December 2026",
+          "2026-12-26",
+          "BBC Technology"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "76e22e95",
+      "title": "Finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-12-26T00:09:38.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-12-26. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/eiXKyWJez6Oa2OPrWRLso1zQTCY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/A/AkBiH6RPAmlBhsEZtwcQ/2026-12-25t112831z-1875917162-rc2qdpazcqn9-rtrmadp-3-ukraine-crisis-finland-russia.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia-76e22e/",
+      "landing_url": "https://matchapp.tv/?news=76e22e95#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-12-26",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "finlandia",
+          "suspeita",
+          "nova",
+          "invasao",
+          "seu",
+          "espaco"
+        ],
+        "long_tail": [
+          "Finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia 2026-12-26",
+          "notícias mundiais dezembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "finlandia",
+          "suspeita",
+          "nova",
+          "invasao",
+          "seu",
+          "espaco"
+        ],
+        "freshness_keywords": [
+          "2026-12-26"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Finlândia suspeita de nova invasão de seu espaço aéreo…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-26. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-12-26",
+          "notícias do mundo",
+          "notícias internacionais",
+          "finlandia",
+          "suspeita",
+          "nova",
+          "invasao",
+          "seu",
+          "espaco",
+          "Finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia 2026-12-26",
+          "notícias mundiais dezembro 2026",
+          "2026-12-26",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "872efbb0",
+      "title": "O cerco internacional aos óculos inteligentes da Meta",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/25/o-cerco-internacional-aos-oculos-inteligentes-da-meta.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-12-25T23:42:21.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/aQ1Vc8OXhVQjeM4YK58-isJBdwU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/0/hzOryUTPaKLSa8Z5CWkA/2026-03-31t133918z-899513602-rc21ugast36e-rtrmadp-3-meta-platforms-ray-ban-ai.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/o-cerco-internacional-aos-oculos-inteligentes-da-meta-872efb/",
+      "landing_url": "https://matchapp.tv/?news=872efbb0#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-12-25",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "cerco",
+          "internacional",
+          "aos",
+          "oculos",
+          "inteligentes",
+          "meta"
+        ],
+        "long_tail": [
+          "O cerco internacional aos óculos inteligentes da Meta 2026-12-25",
+          "notícias mundiais dezembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "cerco",
+          "internacional",
+          "aos",
+          "oculos",
+          "inteligentes",
+          "meta"
+        ],
+        "freshness_keywords": [
+          "2026-12-25"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "O cerco internacional aos óculos inteligentes da Meta |…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-25. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-12-25",
+          "notícias do mundo",
+          "notícias internacionais",
+          "cerco",
+          "internacional",
+          "aos",
+          "oculos",
+          "inteligentes",
+          "meta",
+          "O cerco internacional aos óculos inteligentes da Meta 2026-12-25",
+          "notícias mundiais dezembro 2026",
+          "2026-12-25",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "54d034e8",
+      "title": "Chega ao fim a trégua de Natal entre Ucrânia e Rússia",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/25/chega-ao-fim-a-tregua-de-natal-entre-ucrania-e-russia.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-12-25T22:35:56.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/-C4WDLoH8AVgD50upQeRJVM4ej8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/M/89on88SNKDMfzQLA7cQg/ap26358614252467.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/chega-ao-fim-a-tregua-de-natal-entre-ucrania-e-russia-54d034/",
+      "landing_url": "https://matchapp.tv/?news=54d034e8#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-12-25",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "chega",
+          "fim",
+          "tregua",
+          "natal",
+          "entre",
+          "ucrania"
+        ],
+        "long_tail": [
+          "Chega ao fim a trégua de Natal entre Ucrânia e Rússia 2026-12-25",
+          "notícias mundiais dezembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "chega",
+          "fim",
+          "tregua",
+          "natal",
+          "entre",
+          "ucrania"
+        ],
+        "freshness_keywords": [
+          "2026-12-25"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Chega ao fim a trégua de Natal entre Ucrânia e Rússia |…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-25. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-12-25",
+          "notícias do mundo",
+          "notícias internacionais",
+          "chega",
+          "fim",
+          "tregua",
+          "natal",
+          "entre",
+          "ucrania",
+          "Chega ao fim a trégua de Natal entre Ucrânia e Rússia 2026-12-25",
+          "notícias mundiais dezembro 2026",
+          "2026-12-25",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "1c664f2b",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2026-12-25T21:15:05.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC World on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+      "matchapp_url": "https://matchapp.tv/news/articles/us-storms-leave-thousands-without-power-and-travel-disrupted-on-christmas-day-1c664f/",
+      "landing_url": "https://matchapp.tv/?news=1c664f2b#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2026-12-25",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "storms",
+          "leave",
+          "thousands",
+          "without",
+          "power",
+          "travel"
+        ],
+        "long_tail": [
+          "US storms leave thousands without power and travel disrupted on Christmas Day 2026-12-25",
+          "world news December 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "storms",
+          "leave",
+          "thousands",
+          "without",
+          "power",
+          "travel"
+        ],
+        "freshness_keywords": [
+          "2026-12-25"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "US storms leave thousands without power and travel…",
+        "meta_description": "World report published by BBC World on 2026-12-25. Open the original report for full context.",
+        "keywords": [
+          "world news 2026-12-25",
+          "world news",
+          "global headlines",
+          "storms",
+          "leave",
+          "thousands",
+          "without",
+          "power",
+          "travel",
+          "US storms leave thousands without power and travel disrupted on Christmas Day 2026-12-25",
+          "world news December 2026",
+          "2026-12-25",
+          "BBC World"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "274d21c8",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GB",
+      "language": "en",
+      "published_at": "2026-12-25T21:01:04.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "Bruce Willis",
+      "description": "Bruce Willis: entertainment headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/bruce-willis-wife-calls-for-us-dementia-registry-274d21/",
+      "landing_url": "https://matchapp.tv/?news=274d21c8#latest-news",
+      "seo": {
+        "primary_keyword": "Bruce Willis latest news",
+        "short_tail": [
+          "Bruce Willis",
+          "Bruce Willis news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "Bruce Willis latest news December 2026",
+          "Bruce Willis entertainment update 2026",
+          "Bruce Willis news 2026-12-25",
+          "latest entertainment news about Bruce Willis",
+          "bruce willis bruce willis wife calls latest update",
+          "BBC Bruce Willis entertainment",
+          "latest news about Bruce Willis December 2026",
+          "Bruce Willis entertainment news 2026-12-25",
+          "what happened with Bruce Willis"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "Bruce Willis",
+          "bruce",
+          "willis",
+          "wife",
+          "calls",
+          "dementia",
+          "registry"
+        ],
+        "freshness_keywords": [
+          "December 2026",
+          "2026-12-25",
+          "Bruce Willis 2026"
+        ],
+        "source_keywords": [
+          "BBC Bruce Willis",
+          "bbc.co.uk Bruce Willis",
+          "BBC entertainment news"
+        ],
+        "meta_title": "Bruce Willis' wife calls for US dementia registry |…",
+        "meta_description": "Bruce Willis: Entertainment update reported by BBC on 2026-12-25. See verified context, publication time and the original source via MatchApp Ai.",
+        "keywords": [
+          "Bruce Willis latest news",
+          "Bruce Willis",
+          "Bruce Willis news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "Bruce Willis latest news December 2026",
+          "Bruce Willis entertainment update 2026",
+          "Bruce Willis news 2026-12-25",
+          "latest entertainment news about Bruce Willis",
+          "bruce willis bruce willis wife calls latest update",
+          "BBC Bruce Willis entertainment",
+          "latest news about Bruce Willis December 2026",
+          "Bruce Willis entertainment news 2026-12-25",
+          "what happened with Bruce Willis",
+          "bruce",
+          "willis",
+          "wife",
+          "calls",
+          "dementia",
+          "registry",
+          "December 2026",
+          "2026-12-25",
+          "Bruce Willis 2026",
+          "BBC Bruce Willis",
+          "bbc.co.uk Bruce Willis",
+          "BBC entertainment news"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "25e7833d",
+      "title": "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/25/numero-de-mortos-em-avalanche-de-lama-apos-fortes-chuvas-no-peru.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2026-12-25T18:50:56.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/VJq9r2SvxaPfF8pmz68MaW4OF4U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/6/CmMvWuSJuyqe8VB8DlJA/montagem-horizontal-1200px-2-.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/sobe-para-73-numero-de-mortos-em-avalanche-de-lama-apos-fortes-chuvas-no-peru-25e783/",
+      "landing_url": "https://matchapp.tv/?news=25e7833d#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2026-12-25",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "sobe",
+          "numero",
+          "mortos",
+          "avalanche",
+          "lama",
+          "apos"
+        ],
+        "long_tail": [
+          "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru 2026-12-25",
+          "notícias mundiais dezembro 2026"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "sobe",
+          "numero",
+          "mortos",
+          "avalanche",
+          "lama",
+          "apos"
+        ],
+        "freshness_keywords": [
+          "2026-12-25"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Sobe para 73 número de mortos em avalanche de lama após…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-25. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2026-12-25",
+          "notícias do mundo",
+          "notícias internacionais",
+          "sobe",
+          "numero",
+          "mortos",
+          "avalanche",
+          "lama",
+          "apos",
+          "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru 2026-12-25",
+          "notícias mundiais dezembro 2026",
+          "2026-12-25",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "e2fb88f1",
+      "title": "Strictly Come Dancing crowns its Christmas champions",
+      "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GB",
+      "language": "en",
+      "published_at": "2026-12-25T18:38:38.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "Strictly Come Dancing",
+      "description": "Strictly Come Dancing: entertainment headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/strictly-come-dancing-crowns-its-christmas-champions-e2fb88/",
+      "landing_url": "https://matchapp.tv/?news=e2fb88f1#latest-news",
+      "seo": {
+        "primary_keyword": "Strictly Come Dancing latest news",
+        "short_tail": [
+          "Strictly Come Dancing",
+          "Strictly Come Dancing news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "Strictly Come Dancing latest news December 2026",
+          "Strictly Come Dancing entertainment update 2026",
+          "Strictly Come Dancing news 2026-12-25",
+          "latest entertainment news about Strictly Come Dancing",
+          "strictly come dancing strictly come dancing latest update",
+          "BBC Strictly Come Dancing entertainment",
+          "latest news about Strictly Come Dancing December 2026",
+          "Strictly Come Dancing entertainment news 2026-12-25",
+          "what happened with Strictly Come Dancing"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "Strictly Come Dancing",
+          "strictly",
+          "come",
+          "dancing",
+          "crowns",
+          "its"
+        ],
+        "freshness_keywords": [
+          "December 2026",
+          "2026-12-25",
+          "Strictly Come Dancing 2026"
+        ],
+        "source_keywords": [
+          "BBC Strictly Come Dancing",
+          "bbc.co.uk Strictly Come Dancing",
+          "BBC entertainment news"
+        ],
+        "meta_title": "Strictly Come Dancing crowns its Christmas champions |…",
+        "meta_description": "Strictly Come Dancing: Entertainment update reported by BBC on 2026-12-25. See verified context, publication time and the original source via MatchApp Ai.",
+        "keywords": [
+          "Strictly Come Dancing latest news",
+          "Strictly Come Dancing",
+          "Strictly Come Dancing news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "Strictly Come Dancing latest news December 2026",
+          "Strictly Come Dancing entertainment update 2026",
+          "Strictly Come Dancing news 2026-12-25",
+          "latest entertainment news about Strictly Come Dancing",
+          "strictly come dancing strictly come dancing latest update",
+          "BBC Strictly Come Dancing entertainment",
+          "latest news about Strictly Come Dancing December 2026",
+          "Strictly Come Dancing entertainment news 2026-12-25",
+          "what happened with Strictly Come Dancing",
+          "strictly",
+          "come",
+          "dancing",
+          "crowns",
+          "its",
+          "December 2026",
+          "2026-12-25",
+          "Strictly Come Dancing 2026",
+          "BBC Strictly Come Dancing",
+          "bbc.co.uk Strictly Come Dancing",
+          "BBC entertainment news"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "0fdfdd74",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GB",
+      "language": "en",
+      "published_at": "2026-12-25T17:42:42.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "Music",
+      "category": "entertainment",
+      "person": "Harry Potter",
+      "description": "Harry Potter: music headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cebf/live/81b30830-00f8-11f2-83aa-1be806eb3ef7.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/harry-potter-fans-and-critics-give-their-verdicts-on-new-tv-show-0fdfdd/",
+      "landing_url": "https://matchapp.tv/?news=0fdfdd74#latest-news",
+      "seo": {
+        "primary_keyword": "Harry Potter latest news",
+        "short_tail": [
+          "Harry Potter",
+          "Harry Potter news",
+          "music",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "Harry Potter latest news December 2026",
+          "Harry Potter music update 2026",
+          "Harry Potter news 2026-12-25",
+          "latest music news about Harry Potter",
+          "harry potter harry potter fans critics latest update",
+          "BBC Harry Potter music",
+          "latest news about Harry Potter December 2026",
+          "Harry Potter entertainment news 2026-12-25",
+          "what happened with Harry Potter"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "Harry Potter",
+          "harry",
+          "potter",
+          "fans",
+          "critics",
+          "give",
+          "their"
+        ],
+        "freshness_keywords": [
+          "December 2026",
+          "2026-12-25",
+          "Harry Potter 2026"
+        ],
+        "source_keywords": [
+          "BBC Harry Potter",
+          "bbc.co.uk Harry Potter",
+          "BBC entertainment news"
+        ],
+        "meta_title": "Harry Potter fans and critics give their verdicts on new…",
+        "meta_description": "Harry Potter: Music update reported by BBC on 2026-12-25. See verified context, publication time and the original source via MatchApp Ai.",
+        "keywords": [
+          "Harry Potter latest news",
+          "Harry Potter",
+          "Harry Potter news",
+          "music",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "Harry Potter latest news December 2026",
+          "Harry Potter music update 2026",
+          "Harry Potter news 2026-12-25",
+          "latest music news about Harry Potter",
+          "harry potter harry potter fans critics latest update",
+          "BBC Harry Potter music",
+          "latest news about Harry Potter December 2026",
+          "Harry Potter entertainment news 2026-12-25",
+          "what happened with Harry Potter",
+          "harry",
+          "potter",
+          "fans",
+          "critics",
+          "give",
+          "their",
+          "December 2026",
+          "2026-12-25",
+          "Harry Potter 2026",
+          "BBC Harry Potter",
+          "bbc.co.uk Harry Potter",
+          "BBC entertainment news"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "73fc34a5",
+      "title": "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/",
+      "source": "The Hollywood Reporter",
+      "source_domain": "hollywoodreporter.com",
+      "source_home": "https://www.hollywoodreporter.com",
+      "country": "US",
+      "language": "en",
+      "published_at": "2026-12-25T16:43:06.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "Obituary",
+      "category": "entertainment",
+      "person": "Scott Eastwood Speaks Out",
+      "description": "Scott Eastwood Speaks Out: obituary headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Eastwood-family-getty-H-2026.png?w=1296&h=730&crop=1",
+      "matchapp_url": "https://matchapp.tv/news/articles/scott-eastwood-speaks-out-after-father-clint-eastwood-s-death-says-family-can-fe-73fc34/",
+      "landing_url": "https://matchapp.tv/?news=73fc34a5#latest-news",
+      "seo": {
+        "primary_keyword": "Scott Eastwood Speaks Out latest news",
+        "short_tail": [
+          "Scott Eastwood Speaks Out",
+          "Scott Eastwood Speaks Out news",
+          "obituary",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "Scott Eastwood Speaks Out latest news December 2026",
+          "Scott Eastwood Speaks Out obituary update 2026",
+          "Scott Eastwood Speaks Out news 2026-12-25",
+          "latest obituary news about Scott Eastwood Speaks Out",
+          "scott eastwood speaks out scott eastwood latest update",
+          "The Hollywood Reporter Scott Eastwood Speaks Out obituary",
+          "latest news about Scott Eastwood Speaks Out December 2026",
+          "Scott Eastwood Speaks Out entertainment news 2026-12-25",
+          "what happened with Scott Eastwood Speaks Out"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "Scott Eastwood Speaks Out",
+          "scott",
+          "eastwood",
+          "speaks",
+          "out"
+        ],
+        "freshness_keywords": [
+          "December 2026",
+          "2026-12-25",
+          "Scott Eastwood Speaks Out 2026"
+        ],
+        "source_keywords": [
+          "The Hollywood Reporter Scott Eastwood Speaks Out",
+          "hollywoodreporter.com Scott Eastwood Speaks Out",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "meta_title": "Scott Eastwood Speaks Out After Father Clint Eastwood’s…",
+        "meta_description": "Scott Eastwood Speaks Out: Obituary update reported by The Hollywood Reporter on 2026-12-25. See verified context, publication time and the original source…",
+        "keywords": [
+          "Scott Eastwood Speaks Out latest news",
+          "Scott Eastwood Speaks Out",
+          "Scott Eastwood Speaks Out news",
+          "obituary",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "Scott Eastwood Speaks Out latest news December 2026",
+          "Scott Eastwood Speaks Out obituary update 2026",
+          "Scott Eastwood Speaks Out news 2026-12-25",
+          "latest obituary news about Scott Eastwood Speaks Out",
+          "scott eastwood speaks out scott eastwood latest update",
+          "The Hollywood Reporter Scott Eastwood Speaks Out obituary",
+          "latest news about Scott Eastwood Speaks Out December 2026",
+          "Scott Eastwood Speaks Out entertainment news 2026-12-25",
+          "what happened with Scott Eastwood Speaks Out",
+          "scott",
+          "eastwood",
+          "speaks",
+          "out",
+          "December 2026",
+          "2026-12-25",
+          "Scott Eastwood Speaks Out 2026",
+          "The Hollywood Reporter Scott Eastwood Speaks Out",
+          "hollywoodreporter.com Scott Eastwood Speaks Out",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "40da499a",
+      "title": "Green and Mean 60 Years On: How Dr. Seuss’ Animated Grinch Special Stole a Holiday and Hearts",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/how-the-grinch-stole-christmas-tv-special-60th-anniversary-1236781434/",
+      "source": "The Hollywood Reporter",
+      "source_domain": "hollywoodreporter.com",
+      "source_home": "https://www.hollywoodreporter.com",
+      "country": "US",
+      "language": "en",
+      "published_at": "2026-12-25T15:45:00.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "",
+      "description": "entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GrinchColumnArt.jpg?w=1440&h=810&crop=1",
+      "matchapp_url": "https://matchapp.tv/news/articles/green-and-mean-60-years-on-how-dr-seuss-animated-grinch-special-stole-a-holiday--40da49/",
+      "landing_url": "https://matchapp.tv/?news=40da499a#latest-news",
+      "seo": {
+        "primary_keyword": "green mean years how latest news",
+        "short_tail": [
+          "green mean years how",
+          "green mean years how news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "green mean years how latest news December 2026",
+          "green mean years how entertainment update 2026",
+          "green mean years how news 2026-12-25",
+          "latest entertainment news about green mean years how",
+          "green mean years how seuss animated latest update",
+          "The Hollywood Reporter green mean years how entertainment",
+          "latest news about green mean years how December 2026",
+          "green mean years how entertainment news 2026-12-25",
+          "what happened with green mean years how"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "green",
+          "mean",
+          "years",
+          "how",
+          "seuss",
+          "animated",
+          "grinch",
+          "special"
+        ],
+        "freshness_keywords": [
+          "December 2026",
+          "2026-12-25",
+          "green mean years how 2026"
+        ],
+        "source_keywords": [
+          "The Hollywood Reporter green mean years how",
+          "hollywoodreporter.com green mean years how",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "meta_title": "Green and Mean 60 Years On: How Dr. Seuss’ Animated Grinch…",
+        "meta_description": "Entertainment update reported by The Hollywood Reporter on 2026-12-25. See verified context, publication time and the original source via MatchApp Ai.",
+        "keywords": [
+          "green mean years how latest news",
+          "green mean years how",
+          "green mean years how news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "green mean years how latest news December 2026",
+          "green mean years how entertainment update 2026",
+          "green mean years how news 2026-12-25",
+          "latest entertainment news about green mean years how",
+          "green mean years how seuss animated latest update",
+          "The Hollywood Reporter green mean years how entertainment",
+          "latest news about green mean years how December 2026",
+          "green mean years how entertainment news 2026-12-25",
+          "what happened with green mean years how",
+          "green",
+          "mean",
+          "years",
+          "how",
+          "seuss",
+          "animated",
+          "grinch",
+          "special",
+          "December 2026",
+          "2026-12-25",
+          "green mean years how 2026",
+          "The Hollywood Reporter green mean years how",
+          "hollywoodreporter.com green mean years how",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "6945124a",
+      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+      "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GB",
+      "language": "en",
+      "published_at": "2026-12-25T15:19:36.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "Wham's Last Christmas",
+      "description": "Wham's Last Christmas: entertainment headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/wham-s-last-christmas-makes-history-as-the-75th-christmas-number-one-694512/",
+      "landing_url": "https://matchapp.tv/?news=6945124a#latest-news",
+      "seo": {
+        "primary_keyword": "Wham's Last Christmas latest news",
+        "short_tail": [
+          "Wham's Last Christmas",
+          "Wham's Last Christmas news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "Wham's Last Christmas latest news December 2026",
+          "Wham's Last Christmas entertainment update 2026",
+          "Wham's Last Christmas news 2026-12-25",
+          "latest entertainment news about Wham's Last Christmas",
+          "wham last christmas wham last christmas latest update",
+          "BBC Wham's Last Christmas entertainment",
+          "latest news about Wham's Last Christmas December 2026",
+          "Wham's Last Christmas entertainment news 2026-12-25",
+          "what happened with Wham's Last Christmas"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "Wham's Last Christmas",
+          "wham",
+          "last",
+          "christmas",
+          "makes",
+          "history"
+        ],
+        "freshness_keywords": [
+          "December 2026",
+          "2026-12-25",
+          "Wham's Last Christmas 2026"
+        ],
+        "source_keywords": [
+          "BBC Wham's Last Christmas",
+          "bbc.co.uk Wham's Last Christmas",
+          "BBC entertainment news"
+        ],
+        "meta_title": "Wham's Last Christmas makes history as the 75th Christmas…",
+        "meta_description": "Wham's Last Christmas: Entertainment update reported by BBC on 2026-12-25. See verified context, publication time and the original source via MatchApp Ai.",
+        "keywords": [
+          "Wham's Last Christmas latest news",
+          "Wham's Last Christmas",
+          "Wham's Last Christmas news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "Wham's Last Christmas latest news December 2026",
+          "Wham's Last Christmas entertainment update 2026",
+          "Wham's Last Christmas news 2026-12-25",
+          "latest entertainment news about Wham's Last Christmas",
+          "wham last christmas wham last christmas latest update",
+          "BBC Wham's Last Christmas entertainment",
+          "latest news about Wham's Last Christmas December 2026",
+          "Wham's Last Christmas entertainment news 2026-12-25",
+          "what happened with Wham's Last Christmas",
+          "wham",
+          "last",
+          "christmas",
+          "makes",
+          "history",
+          "December 2026",
+          "2026-12-25",
+          "Wham's Last Christmas 2026",
+          "BBC Wham's Last Christmas",
+          "bbc.co.uk Wham's Last Christmas",
+          "BBC entertainment news"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "6560d42e",
+      "title": "Nostalgia, K-pop e preço baixo fazem CDs ensaiarem retorno entre a Geração Z",
+      "url": "https://g1.globo.com/pop-arte/noticia/2026/12/25/cds-retorno-geracao-z.ghtml",
+      "source": "G1",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "BR",
+      "language": "pt",
+      "published_at": "2026-12-25T14:22:51.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "",
+      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
+      "image": "https://s2-g1.glbimg.com/b8M7U8FW1YJtMhrSo_ifdFiMoA4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/n/AWPM0mRICWWaLKiY80fQ/2026-12-25t110007z-35853000-rc208pairzb8-rtrmadp-3-usa-music-compactdiscs.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/nostalgia-k-pop-e-preco-baixo-fazem-cds-ensaiarem-retorno-entre-a-geracao-z-6560d4/",
+      "landing_url": "https://matchapp.tv/?news=6560d42e#latest-news",
+      "seo": {
+        "primary_keyword": "nostalgia pop preco baixo últimas notícias",
+        "short_tail": [
+          "nostalgia pop preco baixo",
+          "nostalgia pop preco baixo news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje"
+        ],
+        "long_tail": [
+          "nostalgia pop preco baixo latest news December 2026",
+          "nostalgia pop preco baixo entertainment update 2026",
+          "nostalgia pop preco baixo news 2026-12-25",
+          "latest entertainment news about nostalgia pop preco baixo",
+          "nostalgia pop preco baixo fazem cds latest update",
+          "G1 nostalgia pop preco baixo entertainment",
+          "últimas notícias sobre nostalgia pop preco baixo dezembro 2026",
+          "nostalgia pop preco baixo notícia de 2026-12-25",
+          "o que aconteceu com nostalgia pop preco baixo"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "nostalgia",
+          "pop",
+          "preco",
+          "baixo",
+          "fazem",
+          "cds",
+          "ensaiarem",
+          "retorno"
+        ],
+        "freshness_keywords": [
+          "December 2026",
+          "2026-12-25",
+          "dezembro 2026",
+          "nostalgia pop preco baixo 2026"
+        ],
+        "source_keywords": [
+          "G1 nostalgia pop preco baixo",
+          "g1.globo.com nostalgia pop preco baixo",
+          "G1 entertainment news"
+        ],
+        "meta_title": "Nostalgia, K-pop e preço baixo fazem CDs ensaiarem retorno…",
+        "meta_description": "Notícia publicada por G1 em 2026-12-25. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
+        "keywords": [
+          "nostalgia pop preco baixo últimas notícias",
+          "nostalgia pop preco baixo",
+          "nostalgia pop preco baixo news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje",
+          "nostalgia pop preco baixo latest news December 2026",
+          "nostalgia pop preco baixo entertainment update 2026",
+          "nostalgia pop preco baixo news 2026-12-25",
+          "latest entertainment news about nostalgia pop preco baixo",
+          "nostalgia pop preco baixo fazem cds latest update",
+          "G1 nostalgia pop preco baixo entertainment",
+          "últimas notícias sobre nostalgia pop preco baixo dezembro 2026",
+          "nostalgia pop preco baixo notícia de 2026-12-25",
+          "o que aconteceu com nostalgia pop preco baixo",
+          "nostalgia",
+          "pop",
+          "preco",
+          "baixo",
+          "fazem",
+          "cds",
+          "ensaiarem",
+          "retorno",
+          "December 2026",
+          "2026-12-25",
+          "dezembro 2026",
+          "nostalgia pop preco baixo 2026",
+          "G1 nostalgia pop preco baixo",
+          "g1.globo.com nostalgia pop preco baixo",
+          "G1 entertainment news"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
+    {
+      "id": "23eba017",
+      "title": "Sabrina Sato celebra primeiro Natal com filho recém-nascido e brinca: 'Quase mudei o nome dele pra Natalino'",
+      "url": "https://g1.globo.com/pop-arte/noticia/2026/12/25/sabrina-sato-celebra-primeiro-natal-com-filho-recem-nascido-e-brinca-quase-mudei-o-nome-dele-pra-natalino.ghtml",
+      "source": "G1",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "BR",
+      "language": "pt",
+      "published_at": "2026-12-25T13:55:48.000Z",
+      "discovered_at": "2026-12-26T11:14:49.630Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "Sabrina Sato",
+      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
+      "image": "https://s2-g1.glbimg.com/CUA6mbysYy5iCOQJMGCOjfLl2IE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/V/NvXO5gRgSjUz7AkCeUKg/saveclip.app-960472710-2218563232065361-7790383050161184991-n.png",
+      "matchapp_url": "https://matchapp.tv/news/articles/sabrina-sato-celebra-primeiro-natal-com-filho-recem-nascido-e-brinca-quase-mudei-23eba0/",
+      "landing_url": "https://matchapp.tv/?news=23eba017#latest-news",
+      "seo": {
+        "primary_keyword": "Sabrina Sato últimas notícias",
+        "short_tail": [
+          "Sabrina Sato",
+          "Sabrina Sato news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje"
+        ],
+        "long_tail": [
+          "Sabrina Sato latest news December 2026",
+          "Sabrina Sato entertainment update 2026",
+          "Sabrina Sato news 2026-12-25",
+          "latest entertainment news about Sabrina Sato",
+          "sabrina sato sabrina sato celebra primeiro latest update",
+          "G1 Sabrina Sato entertainment",
+          "últimas notícias sobre Sabrina Sato dezembro 2026",
+          "Sabrina Sato notícia de 2026-12-25",
+          "o que aconteceu com Sabrina Sato"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "Sabrina Sato",
+          "sabrina",
+          "sato",
+          "celebra",
+          "primeiro",
+          "natal",
+          "filho"
+        ],
+        "freshness_keywords": [
+          "December 2026",
+          "2026-12-25",
+          "dezembro 2026",
+          "Sabrina Sato 2026"
+        ],
+        "source_keywords": [
+          "G1 Sabrina Sato",
+          "g1.globo.com Sabrina Sato",
+          "G1 entertainment news"
+        ],
+        "meta_title": "Sabrina Sato celebra primeiro Natal com filho…",
+        "meta_description": "Sabrina Sato: Notícia publicada por G1 em 2026-12-25. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
+        "keywords": [
+          "Sabrina Sato últimas notícias",
+          "Sabrina Sato",
+          "Sabrina Sato news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje",
+          "Sabrina Sato latest news December 2026",
+          "Sabrina Sato entertainment update 2026",
+          "Sabrina Sato news 2026-12-25",
+          "latest entertainment news about Sabrina Sato",
+          "sabrina sato sabrina sato celebra primeiro latest update",
+          "G1 Sabrina Sato entertainment",
+          "últimas notícias sobre Sabrina Sato dezembro 2026",
+          "Sabrina Sato notícia de 2026-12-25",
+          "o que aconteceu com Sabrina Sato",
+          "sabrina",
+          "sato",
+          "celebra",
+          "primeiro",
+          "natal",
+          "filho",
+          "December 2026",
+          "2026-12-25",
+          "dezembro 2026",
+          "Sabrina Sato 2026",
+          "G1 Sabrina Sato",
+          "g1.globo.com Sabrina Sato",
+          "G1 entertainment news"
+        ],
+        "seo_generated_at": "2026-12-26T11:14:49.630Z"
+      }
+    },
     {
       "id": "bd4c19c7",
       "title": "Belo planeja álbum de músicas inéditas e registro audiovisual de show com 'lados B' da discografia",
@@ -306,350 +2377,6 @@
       }
     },
     {
-      "id": "27781261",
-      "title": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/25/russia-e-ucrania-trocam-acusacoes-de-violacao-do-cessar-fogo-de-natal-ataques-deixam-mortos-e-feridos.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-12-25T10:44:28.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/-C4WDLoH8AVgD50upQeRJVM4ej8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/M/89on88SNKDMfzQLA7cQg/ap26358614252467.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/russia-e-ucrania-trocam-acusacoes-de-violacao-do-cessar-fogo-de-natal-ataques-de-277812/",
-      "landing_url": "https://matchapp.tv/?news=27781261#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-12-25",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "russia",
-          "ucrania",
-          "trocam",
-          "acusacoes",
-          "violacao",
-          "cessar"
-        ],
-        "long_tail": [
-          "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos 2026-12-25",
-          "notícias mundiais dezembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "russia",
-          "ucrania",
-          "trocam",
-          "acusacoes",
-          "violacao",
-          "cessar"
-        ],
-        "freshness_keywords": [
-          "2026-12-25"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Rússia e Ucrânia trocam acusações de violação do…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-25. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-12-25",
-          "notícias do mundo",
-          "notícias internacionais",
-          "russia",
-          "ucrania",
-          "trocam",
-          "acusacoes",
-          "violacao",
-          "cessar",
-          "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos 2026-12-25",
-          "notícias mundiais dezembro 2026",
-          "2026-12-25",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "52336292",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-12-25T09:57:25.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC World on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds-523362/",
-      "landing_url": "https://matchapp.tv/?news=52336292#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-12-25",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "pope",
-          "prays",
-          "peace",
-          "christmas",
-          "ukraine",
-          "russia"
-        ],
-        "long_tail": [
-          "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds 2026-12-25",
-          "world news December 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "pope",
-          "prays",
-          "peace",
-          "christmas",
-          "ukraine",
-          "russia"
-        ],
-        "freshness_keywords": [
-          "2026-12-25"
-        ],
-        "source_keywords": [
-          "BBC World"
-        ],
-        "meta_title": "Pope prays for 'peace of Christmas' as Ukraine and Russia…",
-        "meta_description": "World report published by BBC World on 2026-12-25. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-12-25",
-          "world news",
-          "global headlines",
-          "pope",
-          "prays",
-          "peace",
-          "christmas",
-          "ukraine",
-          "russia",
-          "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds 2026-12-25",
-          "world news December 2026",
-          "2026-12-25",
-          "BBC World"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "0b003219",
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-12-25T09:14:22.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC Science on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/i-m-spending-christmas-day-on-christmas-island-with-100-million-crabs-0b0032/",
-      "landing_url": "https://matchapp.tv/?news=0b003219#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-12-25",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "spending",
-          "christmas",
-          "day",
-          "christmas",
-          "island",
-          "100"
-        ],
-        "long_tail": [
-          "I'm spending Christmas Day on Christmas Island with 100 million crabs 2026-12-25",
-          "world news December 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "spending",
-          "christmas",
-          "day",
-          "christmas",
-          "island",
-          "100"
-        ],
-        "freshness_keywords": [
-          "2026-12-25"
-        ],
-        "source_keywords": [
-          "BBC Science"
-        ],
-        "meta_title": "I'm spending Christmas Day on Christmas Island with 100…",
-        "meta_description": "World report published by BBC Science on 2026-12-25. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-12-25",
-          "world news",
-          "global headlines",
-          "spending",
-          "christmas",
-          "day",
-          "island",
-          "100",
-          "I'm spending Christmas Day on Christmas Island with 100 million crabs 2026-12-25",
-          "world news December 2026",
-          "2026-12-25",
-          "BBC Science"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "0339a7af",
-      "title": "How the West's new animal arrivals are settling in",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-12-25T08:32:25.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC Science on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/329d/live/13806c70-fac9-11f1-ae35-e9a3296410f4.png",
-      "matchapp_url": "https://matchapp.tv/news/articles/how-the-west-s-new-animal-arrivals-are-settling-in-0339a7/",
-      "landing_url": "https://matchapp.tv/?news=0339a7af#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-12-25",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "how",
-          "west",
-          "new",
-          "animal",
-          "arrivals",
-          "settling"
-        ],
-        "long_tail": [
-          "How the West's new animal arrivals are settling in 2026-12-25",
-          "world news December 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "how",
-          "west",
-          "new",
-          "animal",
-          "arrivals",
-          "settling"
-        ],
-        "freshness_keywords": [
-          "2026-12-25"
-        ],
-        "source_keywords": [
-          "BBC Science"
-        ],
-        "meta_title": "How the West's new animal arrivals are settling in | World…",
-        "meta_description": "World report published by BBC Science on 2026-12-25. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-12-25",
-          "world news",
-          "global headlines",
-          "how",
-          "west",
-          "new",
-          "animal",
-          "arrivals",
-          "settling",
-          "How the West's new animal arrivals are settling in 2026-12-25",
-          "world news December 2026",
-          "2026-12-25",
-          "BBC Science"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "84722fcc",
-      "title": "China diz que EUA devem 'cessar ameaças de uso da força' contra Cuba",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/25/china-diz-que-eua-devem-cessar-ameacas-de-uso-da-forca-contra-cuba.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-12-25T07:42:28.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/0DF8JvbZYk2dFXopn_3FZQ5R65w=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/55/20/992055",
-      "matchapp_url": "https://matchapp.tv/news/articles/china-diz-que-eua-devem-cessar-ameacas-de-uso-da-forca-contra-cuba-84722f/",
-      "landing_url": "https://matchapp.tv/?news=84722fcc#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-12-25",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "china",
-          "diz",
-          "que",
-          "eua",
-          "devem",
-          "cessar"
-        ],
-        "long_tail": [
-          "China diz que EUA devem 'cessar ameaças de uso da força' contra Cuba 2026-12-25",
-          "notícias mundiais dezembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "china",
-          "diz",
-          "que",
-          "eua",
-          "devem",
-          "cessar"
-        ],
-        "freshness_keywords": [
-          "2026-12-25"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "China diz que EUA devem 'cessar ameaças de uso da força'…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-25. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-12-25",
-          "notícias do mundo",
-          "notícias internacionais",
-          "china",
-          "diz",
-          "que",
-          "eua",
-          "devem",
-          "cessar",
-          "China diz que EUA devem 'cessar ameaças de uso da força' contra Cuba 2026-12-25",
-          "notícias mundiais dezembro 2026",
-          "2026-12-25",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
       "id": "fcadbef5",
       "title": "Entre nostalgia dos filmes e boicote a J.K. Rowling, série 'Harry Potter' deixa boa primeira impressão",
       "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/25/entre-nostalgia-dos-filmes-e-boicote-a-jk-rowling-serie-harry-potter-deixa-boa-primeira-impressao.ghtml",
@@ -751,657 +2478,6 @@
       }
     },
     {
-      "id": "c6c6f41b",
-      "title": "When and Where to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Reboot",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2026-12-25T02:56:45.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "",
-      "description": "entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/04/FotoJet-2026-04-02T152216.258.jpg?w=1440&h=810&crop=1",
-      "matchapp_url": "https://matchapp.tv/news/articles/when-and-where-to-watch-harry-potter-and-the-philosopher-s-stone-tv-reboot-c6c6f4/",
-      "landing_url": "https://matchapp.tv/?news=c6c6f41b#latest-news",
-      "seo": {
-        "primary_keyword": "when where watch harry latest news",
-        "short_tail": [
-          "when where watch harry",
-          "when where watch harry news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "when where watch harry latest news December 2026",
-          "when where watch harry entertainment update 2026",
-          "when where watch harry news 2026-12-25",
-          "latest entertainment news about when where watch harry",
-          "when where watch harry potter philosopher latest update",
-          "The Hollywood Reporter when where watch harry entertainment",
-          "latest news about when where watch harry December 2026",
-          "when where watch harry entertainment news 2026-12-25",
-          "what happened with when where watch harry"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "when",
-          "where",
-          "watch",
-          "harry",
-          "potter",
-          "philosopher",
-          "stone",
-          "reboot"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-25",
-          "when where watch harry 2026"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter when where watch harry",
-          "hollywoodreporter.com when where watch harry",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "When and Where to Watch ‘Harry Potter and the…",
-        "meta_description": "Entertainment update reported by The Hollywood Reporter on 2026-12-25. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "when where watch harry latest news",
-          "when where watch harry",
-          "when where watch harry news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "when where watch harry latest news December 2026",
-          "when where watch harry entertainment update 2026",
-          "when where watch harry news 2026-12-25",
-          "latest entertainment news about when where watch harry",
-          "when where watch harry potter philosopher latest update",
-          "The Hollywood Reporter when where watch harry entertainment",
-          "latest news about when where watch harry December 2026",
-          "when where watch harry entertainment news 2026-12-25",
-          "what happened with when where watch harry",
-          "when",
-          "where",
-          "watch",
-          "harry",
-          "potter",
-          "philosopher",
-          "stone",
-          "reboot",
-          "December 2026",
-          "2026-12-25",
-          "when where watch harry 2026",
-          "The Hollywood Reporter when where watch harry",
-          "hollywoodreporter.com when where watch harry",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "63d119cc",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-12-25T01:21:15.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "Christmas Eve",
-      "description": "World news reported by BBC World on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/christmas-eve-storms-bring-flight-chaos-and-flood-warnings-to-us-63d119/",
-      "landing_url": "https://matchapp.tv/?news=63d119cc#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-12-25",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "christmas",
-          "eve",
-          "storms",
-          "bring",
-          "flight",
-          "chaos"
-        ],
-        "long_tail": [
-          "Christmas Eve storms bring flight chaos and flood warnings to US 2026-12-25",
-          "world news December 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "christmas",
-          "eve",
-          "storms",
-          "bring",
-          "flight",
-          "chaos"
-        ],
-        "freshness_keywords": [
-          "2026-12-25"
-        ],
-        "source_keywords": [
-          "BBC World"
-        ],
-        "meta_title": "Christmas Eve storms bring flight chaos and flood warnings…",
-        "meta_description": "World report published by BBC World on 2026-12-25. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-12-25",
-          "world news",
-          "global headlines",
-          "christmas",
-          "eve",
-          "storms",
-          "bring",
-          "flight",
-          "chaos",
-          "Christmas Eve storms bring flight chaos and flood warnings to US 2026-12-25",
-          "world news December 2026",
-          "2026-12-25",
-          "BBC World"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "f9027fab",
-      "title": "Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e tradições",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/natal-em-nova-york-atrai-8-milhoes-de-turistas-com-luzes-atracoes-e-tradicoes.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-12-25T00:27:10.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/8cQUroqkwhfQAW3KZF9GFO3n2EQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/y/zIMabER3S1JyBPf1kldg/natalny.png",
-      "matchapp_url": "https://matchapp.tv/news/articles/natal-em-nova-york-atrai-8-milhoes-de-turistas-com-luzes-atracoes-e-tradicoes-f9027f/",
-      "landing_url": "https://matchapp.tv/?news=f9027fab#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-12-25",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "natal",
-          "nova",
-          "york",
-          "atrai",
-          "milhoes",
-          "turistas"
-        ],
-        "long_tail": [
-          "Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e tradições 2026-12-25",
-          "notícias mundiais dezembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "natal",
-          "nova",
-          "york",
-          "atrai",
-          "milhoes",
-          "turistas"
-        ],
-        "freshness_keywords": [
-          "2026-12-25"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Natal em Nova York atrai 8 milhões de turistas com luzes,…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-25. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-12-25",
-          "notícias do mundo",
-          "notícias internacionais",
-          "natal",
-          "nova",
-          "york",
-          "atrai",
-          "milhoes",
-          "turistas",
-          "Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e tradições 2026-12-25",
-          "notícias mundiais dezembro 2026",
-          "2026-12-25",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "d2b23700",
-      "title": "Rússia e Ucrânia iniciam trégua de Natal após onda de ataques",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/russia-e-ucrania-iniciam-tregua-de-natal-apos-onda-de-ataques.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-12-25T00:23:59.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/n-3jM0ceCZ3K6puNFSNbV-3xeso=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/B/MuvxIDTSiDfomK3t0N0A/kiev.png",
-      "matchapp_url": "https://matchapp.tv/news/articles/russia-e-ucrania-iniciam-tregua-de-natal-apos-onda-de-ataques-d2b237/",
-      "landing_url": "https://matchapp.tv/?news=d2b23700#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-12-25",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "russia",
-          "ucrania",
-          "iniciam",
-          "tregua",
-          "natal",
-          "apos"
-        ],
-        "long_tail": [
-          "Rússia e Ucrânia iniciam trégua de Natal após onda de ataques 2026-12-25",
-          "notícias mundiais dezembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "russia",
-          "ucrania",
-          "iniciam",
-          "tregua",
-          "natal",
-          "apos"
-        ],
-        "freshness_keywords": [
-          "2026-12-25"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Rússia e Ucrânia iniciam trégua de Natal após onda de…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-25. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-12-25",
-          "notícias do mundo",
-          "notícias internacionais",
-          "russia",
-          "ucrania",
-          "iniciam",
-          "tregua",
-          "natal",
-          "apos",
-          "Rússia e Ucrânia iniciam trégua de Natal após onda de ataques 2026-12-25",
-          "notícias mundiais dezembro 2026",
-          "2026-12-25",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "4a003715",
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-12-25T00:22:28.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "As Bangladesh's",
-      "description": "World news reported by BBC World on 2026-12-25. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
-      "matchapp_url": "https://matchapp.tv/news/articles/as-bangladesh-s-ousted-leader-says-she-ll-return-any-minute-people-fear-violence-4a0037/",
-      "landing_url": "https://matchapp.tv/?news=4a003715#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-12-25",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "bangladesh",
-          "ousted",
-          "leader",
-          "says",
-          "she",
-          "return"
-        ],
-        "long_tail": [
-          "As Bangladesh's ousted leader says she'll return any minute, people fear violence 2026-12-25",
-          "world news December 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "bangladesh",
-          "ousted",
-          "leader",
-          "says",
-          "she",
-          "return"
-        ],
-        "freshness_keywords": [
-          "2026-12-25"
-        ],
-        "source_keywords": [
-          "BBC World"
-        ],
-        "meta_title": "As Bangladesh's ousted leader says she'll return any…",
-        "meta_description": "World report published by BBC World on 2026-12-25. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-12-25",
-          "world news",
-          "global headlines",
-          "bangladesh",
-          "ousted",
-          "leader",
-          "says",
-          "she",
-          "return",
-          "As Bangladesh's ousted leader says she'll return any minute, people fear violence 2026-12-25",
-          "world news December 2026",
-          "2026-12-25",
-          "BBC World"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "efb3091f",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-12-24T23:45:25.000Z",
-      "discovered_at": "2026-12-24T11:52:31.663Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC World on 2026-12-24. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png",
-      "matchapp_url": "https://matchapp.tv/news/articles/australian-mainland-set-for-first-white-christmas-in-20-years-efb309/",
-      "landing_url": "https://matchapp.tv/?news=efb3091f#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-12-24",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "australian",
-          "mainland",
-          "set",
-          "first",
-          "white",
-          "christmas"
-        ],
-        "long_tail": [
-          "Australian mainland set for first white Christmas in 20 years 2026-12-24",
-          "world news December 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "australian",
-          "mainland",
-          "set",
-          "first",
-          "white",
-          "christmas"
-        ],
-        "freshness_keywords": [
-          "2026-12-24"
-        ],
-        "source_keywords": [
-          "BBC World"
-        ],
-        "meta_title": "Australian mainland set for first white Christmas in 20…",
-        "meta_description": "World report published by BBC World on 2026-12-24. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-12-24",
-          "world news",
-          "global headlines",
-          "australian",
-          "mainland",
-          "set",
-          "first",
-          "white",
-          "christmas",
-          "Australian mainland set for first white Christmas in 20 years 2026-12-24",
-          "world news December 2026",
-          "2026-12-24",
-          "BBC World"
-        ],
-        "seo_generated_at": "2026-12-24T11:52:31.663Z"
-      }
-    },
-    {
-      "id": "08b3d7fc",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-12-24T23:14:26.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "DR Congo",
-      "description": "World news reported by BBC Science on 2026-12-24. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/dr-congo-floods-kill-at-least-115-in-kinshasa-08b3d7/",
-      "landing_url": "https://matchapp.tv/?news=08b3d7fc#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-12-24",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "congo",
-          "floods",
-          "kill",
-          "least",
-          "115",
-          "kinshasa"
-        ],
-        "long_tail": [
-          "DR Congo floods kill at least 115 in Kinshasa 2026-12-24",
-          "world news December 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "congo",
-          "floods",
-          "kill",
-          "least",
-          "115",
-          "kinshasa"
-        ],
-        "freshness_keywords": [
-          "2026-12-24"
-        ],
-        "source_keywords": [
-          "BBC Science"
-        ],
-        "meta_title": "DR Congo floods kill at least 115 in Kinshasa | World News…",
-        "meta_description": "World report published by BBC Science on 2026-12-24. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-12-24",
-          "world news",
-          "global headlines",
-          "congo",
-          "floods",
-          "kill",
-          "least",
-          "115",
-          "kinshasa",
-          "DR Congo floods kill at least 115 in Kinshasa 2026-12-24",
-          "world news December 2026",
-          "2026-12-24",
-          "BBC Science"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "21f20722",
-      "title": "Papa Leão XIV celebra Missa do Galo",
-      "url": "https://g1.globo.com/mundo/ao-vivo/papa-leao-xiv-celebra-missa-do-galo.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-12-24T22:58:18.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "Papa Leão XIV",
-      "description": "World news reported by G1 Mundo on 2026-12-24. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/XX1zNqzaS1KhV75DsW_fRC7lQJY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/F/baQBhhQVCkny4dRqz4iA/ap26355352819037-1-.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/papa-leao-xiv-celebra-missa-do-galo-21f207/",
-      "landing_url": "https://matchapp.tv/?news=21f20722#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-12-24",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "papa",
-          "leao",
-          "xiv",
-          "celebra",
-          "missa",
-          "galo"
-        ],
-        "long_tail": [
-          "Papa Leão XIV celebra Missa do Galo 2026-12-24",
-          "notícias mundiais dezembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "papa",
-          "leao",
-          "xiv",
-          "celebra",
-          "missa",
-          "galo"
-        ],
-        "freshness_keywords": [
-          "2026-12-24"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Papa Leão XIV celebra Missa do Galo | Notícias do Mundo |…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-24. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-12-24",
-          "notícias do mundo",
-          "notícias internacionais",
-          "papa",
-          "leao",
-          "xiv",
-          "celebra",
-          "missa",
-          "galo",
-          "Papa Leão XIV celebra Missa do Galo 2026-12-24",
-          "notícias mundiais dezembro 2026",
-          "2026-12-24",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "dda00d0c",
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2026-12-24T22:55:49.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "Where's Santa",
-      "description": "World news reported by BBC World on 2026-12-24. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506d/live/bad93d80-ffec-11f1-b462-6bbda1ac84cb.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/where-s-santa-trump-answers-kids-calls-to-norad-tracker-dda00d/",
-      "landing_url": "https://matchapp.tv/?news=dda00d0c#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2026-12-24",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "where",
-          "santa",
-          "trump",
-          "answers",
-          "kids",
-          "calls"
-        ],
-        "long_tail": [
-          "Where's Santa? Trump answers kids' calls to Norad tracker 2026-12-24",
-          "world news December 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "where",
-          "santa",
-          "trump",
-          "answers",
-          "kids",
-          "calls"
-        ],
-        "freshness_keywords": [
-          "2026-12-24"
-        ],
-        "source_keywords": [
-          "BBC World"
-        ],
-        "meta_title": "Where's Santa? Trump answers kids' calls to Norad tracker…",
-        "meta_description": "World report published by BBC World on 2026-12-24. Open the original report for full context.",
-        "keywords": [
-          "world news 2026-12-24",
-          "world news",
-          "global headlines",
-          "where",
-          "santa",
-          "trump",
-          "answers",
-          "kids",
-          "calls",
-          "Where's Santa? Trump answers kids' calls to Norad tracker 2026-12-24",
-          "world news December 2026",
-          "2026-12-24",
-          "BBC World"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
       "id": "da4f74ba",
       "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
       "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
@@ -1496,105 +2572,6 @@
           "BBC musicians emotional tribute glen",
           "bbc.co.uk musicians emotional tribute glen",
           "BBC entertainment news"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "562eef39",
-      "title": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2026-12-24T21:27:35.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "",
-      "description": "entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDJUOP_SP010-H-2026.jpg?w=1296&h=730&crop=1",
-      "matchapp_url": "https://matchapp.tv/news/articles/jumanji-open-world-to-lead-new-christmas-box-office-options-as-doomsday-eyes-rep-562eef/",
-      "landing_url": "https://matchapp.tv/?news=562eef39#latest-news",
-      "seo": {
-        "primary_keyword": "jumanji open world lead latest news",
-        "short_tail": [
-          "jumanji open world lead",
-          "jumanji open world lead news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "jumanji open world lead latest news December 2026",
-          "jumanji open world lead entertainment update 2026",
-          "jumanji open world lead news 2026-12-24",
-          "latest entertainment news about jumanji open world lead",
-          "jumanji open world lead new christmas latest update",
-          "The Hollywood Reporter jumanji open world lead entertainment",
-          "latest news about jumanji open world lead December 2026",
-          "jumanji open world lead entertainment news 2026-12-24",
-          "what happened with jumanji open world lead"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "jumanji",
-          "open",
-          "world",
-          "lead",
-          "new",
-          "christmas",
-          "box",
-          "office"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-24",
-          "jumanji open world lead 2026"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter jumanji open world lead",
-          "hollywoodreporter.com jumanji open world lead",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "‘Jumanji: Open World’ to Lead New Christmas Box Office…",
-        "meta_description": "Entertainment update reported by The Hollywood Reporter on 2026-12-24. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "jumanji open world lead latest news",
-          "jumanji open world lead",
-          "jumanji open world lead news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "jumanji open world lead latest news December 2026",
-          "jumanji open world lead entertainment update 2026",
-          "jumanji open world lead news 2026-12-24",
-          "latest entertainment news about jumanji open world lead",
-          "jumanji open world lead new christmas latest update",
-          "The Hollywood Reporter jumanji open world lead entertainment",
-          "latest news about jumanji open world lead December 2026",
-          "jumanji open world lead entertainment news 2026-12-24",
-          "what happened with jumanji open world lead",
-          "jumanji",
-          "open",
-          "world",
-          "lead",
-          "new",
-          "christmas",
-          "box",
-          "office",
-          "December 2026",
-          "2026-12-24",
-          "jumanji open world lead 2026",
-          "The Hollywood Reporter jumanji open world lead",
-          "hollywoodreporter.com jumanji open world lead",
-          "The Hollywood Reporter entertainment news"
         ],
         "seo_generated_at": "2026-12-25T11:45:25.153Z"
       }
@@ -1782,599 +2759,6 @@
           "The Conversation sports headlines",
           "2026-12-24",
           "December 2026"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "93bfa02e",
-      "title": "U2 Releasing New Version of ‘Bono & The Edge: A Sort of Christmas Homecoming, With David Letterman’ on Christmas Eve",
-      "url": "https://www.hollywoodreporter.com/music/music-news/u2-bono-the-edge-christmas-homecoming-david-letterman-new-1236783699/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2026-12-24T19:16:02.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "",
-      "description": "entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2025/08/GettyImages-873374126-1.jpg?w=1296&h=730&crop=1",
-      "matchapp_url": "https://matchapp.tv/news/articles/u2-releasing-new-version-of-bono-the-edge-a-sort-of-christmas-homecoming-with-da-93bfa0/",
-      "landing_url": "https://matchapp.tv/?news=93bfa02e#latest-news",
-      "seo": {
-        "primary_keyword": "releasing new version bono latest news",
-        "short_tail": [
-          "releasing new version bono",
-          "releasing new version bono news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "releasing new version bono latest news December 2026",
-          "releasing new version bono entertainment update 2026",
-          "releasing new version bono news 2026-12-24",
-          "latest entertainment news about releasing new version bono",
-          "releasing new version bono edge sort latest update",
-          "The Hollywood Reporter releasing new version bono entertainment",
-          "latest news about releasing new version bono December 2026",
-          "releasing new version bono entertainment news 2026-12-24",
-          "what happened with releasing new version bono"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "releasing",
-          "new",
-          "version",
-          "bono",
-          "edge",
-          "sort",
-          "christmas",
-          "homecoming"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-24",
-          "releasing new version bono 2026"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter releasing new version bono",
-          "hollywoodreporter.com releasing new version bono",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "U2 Releasing New Version of ‘Bono & The Edge: A Sort of…",
-        "meta_description": "Entertainment update reported by The Hollywood Reporter on 2026-12-24. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "releasing new version bono latest news",
-          "releasing new version bono",
-          "releasing new version bono news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "releasing new version bono latest news December 2026",
-          "releasing new version bono entertainment update 2026",
-          "releasing new version bono news 2026-12-24",
-          "latest entertainment news about releasing new version bono",
-          "releasing new version bono edge sort latest update",
-          "The Hollywood Reporter releasing new version bono entertainment",
-          "latest news about releasing new version bono December 2026",
-          "releasing new version bono entertainment news 2026-12-24",
-          "what happened with releasing new version bono",
-          "releasing",
-          "new",
-          "version",
-          "bono",
-          "edge",
-          "sort",
-          "christmas",
-          "homecoming",
-          "December 2026",
-          "2026-12-24",
-          "releasing new version bono 2026",
-          "The Hollywood Reporter releasing new version bono",
-          "hollywoodreporter.com releasing new version bono",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "ff603b1d",
-      "title": "Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-12-24T18:51:47.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-12-24. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/YrJaUQx8ZkkF7FVUVtKvoE2ec5w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/D/NSusYgQFaDics1vLTLQQ/reuters-carlos-barria.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua-ff603b/",
-      "landing_url": "https://matchapp.tv/?news=ff603b1d#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-12-24",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "trump",
-          "diz",
-          "que",
-          "assinara",
-          "lei",
-          "que"
-        ],
-        "long_tail": [
-          "Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA 2026-12-24",
-          "notícias mundiais dezembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "trump",
-          "diz",
-          "que",
-          "assinara",
-          "lei",
-          "que"
-        ],
-        "freshness_keywords": [
-          "2026-12-24"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Trump diz que assinará lei que restringe acesso da China a…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-24. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-12-24",
-          "notícias do mundo",
-          "notícias internacionais",
-          "trump",
-          "diz",
-          "que",
-          "assinara",
-          "lei",
-          "Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA 2026-12-24",
-          "notícias mundiais dezembro 2026",
-          "2026-12-24",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "e2357a66",
-      "title": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/24/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-12-24T18:12:14.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-12-24. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/BnYDVShd-YiuNAeNAarSYn7FKcI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/E/Exmvn4Sjm2p9edn5b8eQ/fotojet-13-.png",
-      "matchapp_url": "https://matchapp.tv/news/articles/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes-e2357a/",
-      "landing_url": "https://matchapp.tv/?news=e2357a66#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-12-24",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "divorcio",
-          "seculo",
-          "coreia",
-          "sul",
-          "chega",
-          "fim"
-        ],
-        "long_tail": [
-          "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões 2026-12-24",
-          "notícias mundiais dezembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "divorcio",
-          "seculo",
-          "coreia",
-          "sul",
-          "chega",
-          "fim"
-        ],
-        "freshness_keywords": [
-          "2026-12-24"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "'Divórcio do século' na Coreia do Sul chega ao fim com…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-24. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-12-24",
-          "notícias do mundo",
-          "notícias internacionais",
-          "divorcio",
-          "seculo",
-          "coreia",
-          "sul",
-          "chega",
-          "fim",
-          "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões 2026-12-24",
-          "notícias mundiais dezembro 2026",
-          "2026-12-24",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "4a39365e",
-      "title": "Adolescente viaja 150 km agarrado a trem-bala na Alemanha",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/24/adolescente-viaja-150-km-agarrado-a-trem-bala-na-alemanha.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2026-12-24T18:04:03.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2026-12-24. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/AUr4OwyqdWU90LOXKESqqTJP-x8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/o/F/0z1ux6RR2yQejxzigrkA/daniel-abadia-njq3nz6-5rq-unsplash.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/adolescente-viaja-150-km-agarrado-a-trem-bala-na-alemanha-4a3936/",
-      "landing_url": "https://matchapp.tv/?news=4a39365e#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2026-12-24",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "adolescente",
-          "viaja",
-          "150",
-          "agarrado",
-          "trem",
-          "bala"
-        ],
-        "long_tail": [
-          "Adolescente viaja 150 km agarrado a trem-bala na Alemanha 2026-12-24",
-          "notícias mundiais dezembro 2026"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "adolescente",
-          "viaja",
-          "150",
-          "agarrado",
-          "trem",
-          "bala"
-        ],
-        "freshness_keywords": [
-          "2026-12-24"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Adolescente viaja 150 km agarrado a trem-bala na Alemanha…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2026-12-24. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2026-12-24",
-          "notícias do mundo",
-          "notícias internacionais",
-          "adolescente",
-          "viaja",
-          "150",
-          "agarrado",
-          "trem",
-          "bala",
-          "Adolescente viaja 150 km agarrado a trem-bala na Alemanha 2026-12-24",
-          "notícias mundiais dezembro 2026",
-          "2026-12-24",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "42376a2f",
-      "title": "‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/the-studio-seth-rogen-evan-goldberg-madonna-biopic-season-2-1236783689/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2026-12-24T18:03:16.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "",
-      "description": "entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/01/The_Studio_Photo_010801-H-2026.jpg?w=1296&h=730&crop=1",
-      "matchapp_url": "https://matchapp.tv/news/articles/the-studio-creators-seth-rogen-and-evan-goldberg-reveal-how-madonna-biopic-becam-42376a/",
-      "landing_url": "https://matchapp.tv/?news=42376a2f#latest-news",
-      "seo": {
-        "primary_keyword": "studio creators seth rogen latest news",
-        "short_tail": [
-          "studio creators seth rogen",
-          "studio creators seth rogen news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "studio creators seth rogen latest news December 2026",
-          "studio creators seth rogen entertainment update 2026",
-          "studio creators seth rogen news 2026-12-24",
-          "latest entertainment news about studio creators seth rogen",
-          "studio creators seth rogen evan goldberg latest update",
-          "The Hollywood Reporter studio creators seth rogen entertainment",
-          "latest news about studio creators seth rogen December 2026",
-          "studio creators seth rogen entertainment news 2026-12-24",
-          "what happened with studio creators seth rogen"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "studio",
-          "creators",
-          "seth",
-          "rogen",
-          "evan",
-          "goldberg",
-          "reveal",
-          "how"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-24",
-          "studio creators seth rogen 2026"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter studio creators seth rogen",
-          "hollywoodreporter.com studio creators seth rogen",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal…",
-        "meta_description": "Entertainment update reported by The Hollywood Reporter on 2026-12-24. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "studio creators seth rogen latest news",
-          "studio creators seth rogen",
-          "studio creators seth rogen news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "studio creators seth rogen latest news December 2026",
-          "studio creators seth rogen entertainment update 2026",
-          "studio creators seth rogen news 2026-12-24",
-          "latest entertainment news about studio creators seth rogen",
-          "studio creators seth rogen evan goldberg latest update",
-          "The Hollywood Reporter studio creators seth rogen entertainment",
-          "latest news about studio creators seth rogen December 2026",
-          "studio creators seth rogen entertainment news 2026-12-24",
-          "what happened with studio creators seth rogen",
-          "studio",
-          "creators",
-          "seth",
-          "rogen",
-          "evan",
-          "goldberg",
-          "reveal",
-          "how",
-          "December 2026",
-          "2026-12-24",
-          "studio creators seth rogen 2026",
-          "The Hollywood Reporter studio creators seth rogen",
-          "hollywoodreporter.com studio creators seth rogen",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "01a2c88d",
-      "title": "The ‘Cliff Booth’ Novel Explains the Movie’s Biggest Mystery",
-      "url": "https://www.hollywoodreporter.com/movies/movie-features/quentin-tarantino-cliff-booth-novel-movie-biggest-mystery-1236781589/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2026-12-24T17:15:00.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "",
-      "description": "entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0363314_R2-H-2026.jpg?w=1296&h=730&crop=1",
-      "matchapp_url": "https://matchapp.tv/news/articles/the-cliff-booth-novel-explains-the-movie-s-biggest-mystery-01a2c8/",
-      "landing_url": "https://matchapp.tv/?news=01a2c88d#latest-news",
-      "seo": {
-        "primary_keyword": "cliff booth novel explains latest news",
-        "short_tail": [
-          "cliff booth novel explains",
-          "cliff booth novel explains news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "cliff booth novel explains latest news December 2026",
-          "cliff booth novel explains entertainment update 2026",
-          "cliff booth novel explains news 2026-12-24",
-          "latest entertainment news about cliff booth novel explains",
-          "cliff booth novel explains movie biggest latest update",
-          "The Hollywood Reporter cliff booth novel explains entertainment",
-          "latest news about cliff booth novel explains December 2026",
-          "cliff booth novel explains entertainment news 2026-12-24",
-          "what happened with cliff booth novel explains"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "cliff",
-          "booth",
-          "novel",
-          "explains",
-          "movie",
-          "biggest",
-          "mystery"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-24",
-          "cliff booth novel explains 2026"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter cliff booth novel explains",
-          "hollywoodreporter.com cliff booth novel explains",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "The ‘Cliff Booth’ Novel Explains the Movie’s Biggest…",
-        "meta_description": "Entertainment update reported by The Hollywood Reporter on 2026-12-24. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "cliff booth novel explains latest news",
-          "cliff booth novel explains",
-          "cliff booth novel explains news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "cliff booth novel explains latest news December 2026",
-          "cliff booth novel explains entertainment update 2026",
-          "cliff booth novel explains news 2026-12-24",
-          "latest entertainment news about cliff booth novel explains",
-          "cliff booth novel explains movie biggest latest update",
-          "The Hollywood Reporter cliff booth novel explains entertainment",
-          "latest news about cliff booth novel explains December 2026",
-          "cliff booth novel explains entertainment news 2026-12-24",
-          "what happened with cliff booth novel explains",
-          "cliff",
-          "booth",
-          "novel",
-          "explains",
-          "movie",
-          "biggest",
-          "mystery",
-          "December 2026",
-          "2026-12-24",
-          "cliff booth novel explains 2026",
-          "The Hollywood Reporter cliff booth novel explains",
-          "hollywoodreporter.com cliff booth novel explains",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "71c251f6",
-      "title": "TV’s Yule Log Turns 60 This Christmas",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/tv-yule-log-60-christmas-1236783665/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2026-12-24T16:46:25.000Z",
-      "discovered_at": "2026-12-25T11:45:25.153Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "TV’s Yule Log Turns",
-      "description": "TV’s Yule Log Turns: entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/littlehousefireplace.jpg?w=1200&h=675&crop=1",
-      "matchapp_url": "https://matchapp.tv/news/articles/tv-s-yule-log-turns-60-this-christmas-71c251/",
-      "landing_url": "https://matchapp.tv/?news=71c251f6#latest-news",
-      "seo": {
-        "primary_keyword": "TV’s Yule Log Turns latest news",
-        "short_tail": [
-          "TV’s Yule Log Turns",
-          "TV’s Yule Log Turns news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "TV’s Yule Log Turns latest news December 2026",
-          "TV’s Yule Log Turns entertainment update 2026",
-          "TV’s Yule Log Turns news 2026-12-24",
-          "latest entertainment news about TV’s Yule Log Turns",
-          "yule log turns yule log turns latest update",
-          "The Hollywood Reporter TV’s Yule Log Turns entertainment",
-          "latest news about TV’s Yule Log Turns December 2026",
-          "TV’s Yule Log Turns entertainment news 2026-12-24",
-          "what happened with TV’s Yule Log Turns"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "TV’s Yule Log Turns",
-          "yule",
-          "log",
-          "turns",
-          "christmas"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-24",
-          "TV’s Yule Log Turns 2026"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter TV’s Yule Log Turns",
-          "hollywoodreporter.com TV’s Yule Log Turns",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "TV’s Yule Log Turns 60 This Christmas | Entertainment News…",
-        "meta_description": "TV’s Yule Log Turns: Entertainment update reported by The Hollywood Reporter on 2026-12-24. See verified context, publication time and the original source…",
-        "keywords": [
-          "TV’s Yule Log Turns latest news",
-          "TV’s Yule Log Turns",
-          "TV’s Yule Log Turns news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "TV’s Yule Log Turns latest news December 2026",
-          "TV’s Yule Log Turns entertainment update 2026",
-          "TV’s Yule Log Turns news 2026-12-24",
-          "latest entertainment news about TV’s Yule Log Turns",
-          "yule log turns yule log turns latest update",
-          "The Hollywood Reporter TV’s Yule Log Turns entertainment",
-          "latest news about TV’s Yule Log Turns December 2026",
-          "TV’s Yule Log Turns entertainment news 2026-12-24",
-          "what happened with TV’s Yule Log Turns",
-          "yule",
-          "log",
-          "turns",
-          "christmas",
-          "December 2026",
-          "2026-12-24",
-          "TV’s Yule Log Turns 2026",
-          "The Hollywood Reporter TV’s Yule Log Turns",
-          "hollywoodreporter.com TV’s Yule Log Turns",
-          "The Hollywood Reporter entertainment news"
         ],
         "seo_generated_at": "2026-12-25T11:45:25.153Z"
       }
@@ -3162,404 +3546,6 @@
           "BBC entertainment news"
         ],
         "seo_generated_at": "2026-12-24T11:52:31.663Z"
-      }
-    },
-    {
-      "id": "cf0c95b5",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GB",
-      "language": "en",
-      "published_at": "2026-12-23T16:02:19.000Z",
-      "discovered_at": "2026-12-23T16:48:19.836Z",
-      "event_type": "Obituary",
-      "category": "entertainment",
-      "person": "",
-      "description": "obituary headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/hollywood-remembers-extraordinary-clint-eastwood-after-death-aged-96-cf0c95/",
-      "landing_url": "https://matchapp.tv/?news=cf0c95b5#latest-news",
-      "seo": {
-        "primary_keyword": "hollywood remembers extraordinary clint latest news",
-        "short_tail": [
-          "hollywood remembers extraordinary clint",
-          "hollywood remembers extraordinary clint news",
-          "obituary",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "hollywood remembers extraordinary clint latest news December 2026",
-          "hollywood remembers extraordinary clint obituary update 2026",
-          "hollywood remembers extraordinary clint news 2026-12-23",
-          "latest obituary news about hollywood remembers extraordinary clint",
-          "hollywood remembers extraordinary clint eastwood after latest update",
-          "BBC hollywood remembers extraordinary clint obituary",
-          "latest news about hollywood remembers extraordinary clint December 2026",
-          "hollywood remembers extraordinary clint entertainment news 2026-12-23",
-          "what happened with hollywood remembers extraordinary clint"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "hollywood",
-          "remembers",
-          "extraordinary",
-          "clint",
-          "eastwood",
-          "after",
-          "death",
-          "aged"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-23",
-          "hollywood remembers extraordinary clint 2026"
-        ],
-        "source_keywords": [
-          "BBC hollywood remembers extraordinary clint",
-          "bbc.co.uk hollywood remembers extraordinary clint",
-          "BBC entertainment news"
-        ],
-        "meta_title": "Hollywood remembers 'extraordinary' Clint Eastwood after…",
-        "meta_description": "Obituary update reported by BBC on 2026-12-23. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "hollywood remembers extraordinary clint latest news",
-          "hollywood remembers extraordinary clint",
-          "hollywood remembers extraordinary clint news",
-          "obituary",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "hollywood remembers extraordinary clint latest news December 2026",
-          "hollywood remembers extraordinary clint obituary update 2026",
-          "hollywood remembers extraordinary clint news 2026-12-23",
-          "latest obituary news about hollywood remembers extraordinary clint",
-          "hollywood remembers extraordinary clint eastwood after latest update",
-          "BBC hollywood remembers extraordinary clint obituary",
-          "latest news about hollywood remembers extraordinary clint December 2026",
-          "hollywood remembers extraordinary clint entertainment news 2026-12-23",
-          "what happened with hollywood remembers extraordinary clint",
-          "hollywood",
-          "remembers",
-          "extraordinary",
-          "clint",
-          "eastwood",
-          "after",
-          "death",
-          "aged",
-          "December 2026",
-          "2026-12-23",
-          "hollywood remembers extraordinary clint 2026",
-          "BBC hollywood remembers extraordinary clint",
-          "bbc.co.uk hollywood remembers extraordinary clint",
-          "BBC entertainment news"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "fc7557bb",
-      "title": "Vida e obra de Renato Russo originam série documental e cinebiografia",
-      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/23/vida-e-obra-de-renato-russo-originam-serie-documental-e-cinebiografia.ghtml",
-      "source": "G1",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "BR",
-      "language": "pt",
-      "published_at": "2026-12-23T12:39:40.000Z",
-      "discovered_at": "2026-12-23T16:48:19.836Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "",
-      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
-      "image": "https://s2-g1.glbimg.com/RyO41aMWgpxHYVMD9MStdXewnz8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/S/Azy5neT8eC5v69cc159A/renatorusso2027.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/vida-e-obra-de-renato-russo-originam-serie-documental-e-cinebiografia-fc7557/",
-      "landing_url": "https://matchapp.tv/?news=fc7557bb#latest-news",
-      "seo": {
-        "primary_keyword": "vida obra renato russo últimas notícias",
-        "short_tail": [
-          "vida obra renato russo",
-          "vida obra renato russo news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje"
-        ],
-        "long_tail": [
-          "vida obra renato russo latest news December 2026",
-          "vida obra renato russo entertainment update 2026",
-          "vida obra renato russo news 2026-12-23",
-          "latest entertainment news about vida obra renato russo",
-          "vida obra renato russo originam serie latest update",
-          "G1 vida obra renato russo entertainment",
-          "últimas notícias sobre vida obra renato russo dezembro 2026",
-          "vida obra renato russo notícia de 2026-12-23",
-          "o que aconteceu com vida obra renato russo"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "vida",
-          "obra",
-          "renato",
-          "russo",
-          "originam",
-          "serie",
-          "documental",
-          "cinebiografia"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-23",
-          "dezembro 2026",
-          "vida obra renato russo 2026"
-        ],
-        "source_keywords": [
-          "G1 vida obra renato russo",
-          "g1.globo.com vida obra renato russo",
-          "G1 entertainment news"
-        ],
-        "meta_title": "Vida e obra de Renato Russo originam série documental e…",
-        "meta_description": "Notícia publicada por G1 em 2026-12-23. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
-        "keywords": [
-          "vida obra renato russo últimas notícias",
-          "vida obra renato russo",
-          "vida obra renato russo news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje",
-          "vida obra renato russo latest news December 2026",
-          "vida obra renato russo entertainment update 2026",
-          "vida obra renato russo news 2026-12-23",
-          "latest entertainment news about vida obra renato russo",
-          "vida obra renato russo originam serie latest update",
-          "G1 vida obra renato russo entertainment",
-          "últimas notícias sobre vida obra renato russo dezembro 2026",
-          "vida obra renato russo notícia de 2026-12-23",
-          "o que aconteceu com vida obra renato russo",
-          "vida",
-          "obra",
-          "renato",
-          "russo",
-          "originam",
-          "serie",
-          "documental",
-          "cinebiografia",
-          "December 2026",
-          "2026-12-23",
-          "dezembro 2026",
-          "vida obra renato russo 2026",
-          "G1 vida obra renato russo",
-          "g1.globo.com vida obra renato russo",
-          "G1 entertainment news"
-        ],
-        "seo_generated_at": "2026-12-23T16:48:19.836Z"
-      }
-    },
-    {
-      "id": "ff2a01a7",
-      "title": "Clint Eastwood: relembre filmes marcantes do ator e diretor e saiba onde assistir",
-      "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/23/clint-eastwood-relembre-8-filmes-marcantes-do-ator-e-diretor-e-onde-assistir.ghtml",
-      "source": "G1",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "BR",
-      "language": "pt",
-      "published_at": "2026-12-23T10:45:13.000Z",
-      "discovered_at": "2026-12-23T16:48:19.836Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "Clint Eastwood",
-      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
-      "image": "https://s2-g1.glbimg.com/gMUpDWn-ZZw_H6siqDibmMnlzJY=/s.glbimg.com/jo/g1/f/original/2016/11/03/dolar.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/clint-eastwood-relembre-filmes-marcantes-do-ator-e-diretor-e-saiba-onde-assistir-ff2a01/",
-      "landing_url": "https://matchapp.tv/?news=ff2a01a7#latest-news",
-      "seo": {
-        "primary_keyword": "Clint Eastwood últimas notícias",
-        "short_tail": [
-          "Clint Eastwood",
-          "Clint Eastwood news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje"
-        ],
-        "long_tail": [
-          "Clint Eastwood latest news December 2026",
-          "Clint Eastwood entertainment update 2026",
-          "Clint Eastwood news 2026-12-23",
-          "latest entertainment news about Clint Eastwood",
-          "clint eastwood clint eastwood relembre filmes latest update",
-          "G1 Clint Eastwood entertainment",
-          "últimas notícias sobre Clint Eastwood dezembro 2026",
-          "Clint Eastwood notícia de 2026-12-23",
-          "o que aconteceu com Clint Eastwood"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "Clint Eastwood",
-          "clint",
-          "eastwood",
-          "relembre",
-          "filmes",
-          "marcantes",
-          "ator"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-23",
-          "dezembro 2026",
-          "Clint Eastwood 2026"
-        ],
-        "source_keywords": [
-          "G1 Clint Eastwood",
-          "g1.globo.com Clint Eastwood",
-          "G1 entertainment news"
-        ],
-        "meta_title": "Clint Eastwood: relembre filmes marcantes do ator e…",
-        "meta_description": "Clint Eastwood: Notícia publicada por G1 em 2026-12-23. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
-        "keywords": [
-          "Clint Eastwood últimas notícias",
-          "Clint Eastwood",
-          "Clint Eastwood news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje",
-          "Clint Eastwood latest news December 2026",
-          "Clint Eastwood entertainment update 2026",
-          "Clint Eastwood news 2026-12-23",
-          "latest entertainment news about Clint Eastwood",
-          "clint eastwood clint eastwood relembre filmes latest update",
-          "G1 Clint Eastwood entertainment",
-          "últimas notícias sobre Clint Eastwood dezembro 2026",
-          "Clint Eastwood notícia de 2026-12-23",
-          "o que aconteceu com Clint Eastwood",
-          "clint",
-          "eastwood",
-          "relembre",
-          "filmes",
-          "marcantes",
-          "ator",
-          "December 2026",
-          "2026-12-23",
-          "dezembro 2026",
-          "Clint Eastwood 2026",
-          "G1 Clint Eastwood",
-          "g1.globo.com Clint Eastwood",
-          "G1 entertainment news"
-        ],
-        "seo_generated_at": "2026-12-25T11:45:25.153Z"
-      }
-    },
-    {
-      "id": "38235f16",
-      "title": "Lô Borges ganha tributo póstumo em janeiro com álbum que apresenta 17 gravações do cancioneiro do artista",
-      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/23/lo-borges-ganha-tributo-postumo-em-janeiro-com-album-que-apresenta-17-gravacoes-do-cancioneiro-do-artista.ghtml",
-      "source": "G1",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "BR",
-      "language": "pt",
-      "published_at": "2026-12-23T09:00:00.000Z",
-      "discovered_at": "2026-12-23T16:48:19.836Z",
-      "event_type": "Music",
-      "category": "entertainment",
-      "person": "Lô Borges",
-      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
-      "image": "https://s2-g1.glbimg.com/i3yR3JViRSHhXVg2lgKZJhABNsA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/u/b/PQlUnKSpeX0Wmw6Quqvg/lo-borges-ensaio-divulgacao-toboga-25-05-24-c-flavio-charchar-finais-imprensa-19-cor.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/lo-borges-ganha-tributo-postumo-em-janeiro-com-album-que-apresenta-17-gravacoes--38235f/",
-      "landing_url": "https://matchapp.tv/?news=38235f16#latest-news",
-      "seo": {
-        "primary_keyword": "Lô Borges últimas notícias",
-        "short_tail": [
-          "Lô Borges",
-          "Lô Borges news",
-          "music",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje"
-        ],
-        "long_tail": [
-          "Lô Borges latest news December 2026",
-          "Lô Borges music update 2026",
-          "Lô Borges news 2026-12-23",
-          "latest music news about Lô Borges",
-          "borges borges ganha tributo postumo janeiro latest update",
-          "G1 Lô Borges music",
-          "últimas notícias sobre Lô Borges dezembro 2026",
-          "Lô Borges notícia de 2026-12-23",
-          "o que aconteceu com Lô Borges"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "Lô Borges",
-          "borges",
-          "ganha",
-          "tributo",
-          "postumo",
-          "janeiro",
-          "album",
-          "que"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-23",
-          "dezembro 2026",
-          "Lô Borges 2026"
-        ],
-        "source_keywords": [
-          "G1 Lô Borges",
-          "g1.globo.com Lô Borges",
-          "G1 entertainment news"
-        ],
-        "meta_title": "Lô Borges ganha tributo póstumo em janeiro com álbum que…",
-        "meta_description": "Lô Borges: Notícia publicada por G1 em 2026-12-23. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
-        "keywords": [
-          "Lô Borges últimas notícias",
-          "Lô Borges",
-          "Lô Borges news",
-          "music",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje",
-          "Lô Borges latest news December 2026",
-          "Lô Borges music update 2026",
-          "Lô Borges news 2026-12-23",
-          "latest music news about Lô Borges",
-          "borges borges ganha tributo postumo janeiro latest update",
-          "G1 Lô Borges music",
-          "últimas notícias sobre Lô Borges dezembro 2026",
-          "Lô Borges notícia de 2026-12-23",
-          "o que aconteceu com Lô Borges",
-          "borges",
-          "ganha",
-          "tributo",
-          "postumo",
-          "janeiro",
-          "album",
-          "que",
-          "December 2026",
-          "2026-12-23",
-          "dezembro 2026",
-          "Lô Borges 2026",
-          "G1 Lô Borges",
-          "g1.globo.com Lô Borges",
-          "G1 entertainment news"
-        ],
-        "seo_generated_at": "2026-12-23T16:48:19.836Z"
       }
     }
   ]
