@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "weekOf": "2026-12-21",
-  "updated": "2026-12-26T11:14:15.371Z",
+  "updated": "2026-12-27T11:23:41.212Z",
   "label": "Latest titles trending right now",
   "sourceNote": "Movie and TV positions refresh from MatchApp’s current TMDB daily trend metadata; verified official music-video releases from monitored top-artist channels refresh daily with release dates, YouTube view counts, direct links, keywords and structured metadata. Availability can vary by country.",
   "titles": [
@@ -29,7 +29,7 @@
       ],
       "runtimeMinutes": null,
       "contentRating": "TV-PG",
-      "voteAverage": 7.2,
+      "voteAverage": 7.7,
       "previewUrl": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
       "availability": {
         "source": "tmdb-watch-providers",
@@ -96,7 +96,7 @@
       ],
       "runtimeMinutes": 152,
       "contentRating": "PG-13",
-      "voteAverage": 6.59,
+      "voteAverage": 6.56,
       "previewUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
       "availability": {
         "BR": {
@@ -162,100 +162,90 @@
       }
     },
     {
-      "title": "Dune: Part Three",
+      "title": "Ghost Soldier",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
       "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "1170608",
-      "poster": "https://image.tmdb.org/t/p/w780/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "tmdbId": "1562642",
+      "poster": "https://image.tmdb.org/t/p/w780/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "genre": [
-        "Science Fiction",
-        "Drama",
-        "Action"
+        "Action",
+        "Thriller"
       ],
       "inLanguage": "en",
       "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Jason Momoa",
-        "Florence Pugh"
+        "Jim Caviezel",
+        "Cameron Gayden",
+        "Olivia Thirlby",
+        "Shea Whigham"
       ],
-      "runtimeMinutes": 151,
+      "runtimeMinutes": 90,
       "contentRating": "PG-13",
-      "voteAverage": 7.4,
-      "previewUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
+      "voteAverage": 7.84,
+      "previewUrl": "https://www.youtube.com/watch?v=UKaWzMf9Ybc",
       "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-15"
-        },
         "GB": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-12-18"
+          "cinema_release_date": "2026-11-27"
         },
         "PT": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-12-17"
+          "cinema_release_date": "2026-11-19"
         },
         "US": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-12-18"
+          "cinema_release_date": "2026-11-11"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1170608"
+        "source_page_url": "https://www.themoviedb.org/movie/1562642"
       },
       "sourceRank": 3,
       "keywords": [
-        "Dune: Part Three",
-        "Dune: Part Three 2026",
-        "where to watch Dune: Part Three",
-        "Science Fiction movie",
-        "Drama movie",
+        "Ghost Soldier",
+        "Ghost Soldier 2026",
+        "where to watch Ghost Soldier",
         "Action movie",
-        "Timothée Chalamet",
-        "Zendaya"
+        "Thriller movie",
+        "Jim Caviezel",
+        "Cameron Gayden"
       ],
       "longTailKeywords": [
-        "where to watch Dune: Part Three 2026",
-        "Dune: Part Three streaming in Brazil and United States",
-        "Dune: Part Three cast synopsis trailer and where to watch",
-        "what Science Fiction to watch this week"
+        "where to watch Ghost Soldier 2026",
+        "Ghost Soldier streaming in Brazil and United States",
+        "Ghost Soldier cast synopsis trailer and where to watch",
+        "what Action to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Dune: Part Three (2026) | MatchApp Ai",
-        "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies",
+        "title": "Where to watch Ghost Soldier (2026) | MatchApp Ai",
+        "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporatio",
         "keywords": [
-          "Dune: Part Three",
-          "Dune: Part Three 2026",
-          "where to watch Dune: Part Three",
-          "Science Fiction movie",
-          "Drama movie",
+          "Ghost Soldier",
+          "Ghost Soldier 2026",
+          "where to watch Ghost Soldier",
           "Action movie",
-          "Timothée Chalamet",
-          "Zendaya",
-          "where to watch Dune: Part Three 2026",
-          "Dune: Part Three streaming in Brazil and United States",
-          "Dune: Part Three cast synopsis trailer and where to watch",
-          "what Science Fiction to watch this week"
+          "Thriller movie",
+          "Jim Caviezel",
+          "Cameron Gayden",
+          "where to watch Ghost Soldier 2026",
+          "Ghost Soldier streaming in Brazil and United States",
+          "Ghost Soldier cast synopsis trailer and where to watch",
+          "what Action to watch this week"
         ],
-        "canonicalQuery": "Dune: Part Three"
+        "canonicalQuery": "Ghost Soldier"
       }
     },
     {
@@ -318,202 +308,100 @@
       "sourceRank": 1
     },
     {
-      "title": "Mission: Cross 2",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "KR",
-      "originName": "South Korea",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1579433",
-      "poster": "https://image.tmdb.org/t/p/w780/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
-      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-      "genre": [
-        "Action",
-        "Comedy"
-      ],
-      "inLanguage": "ko",
-      "cast": [
-        "Hwang Jung-min",
-        "Yum Jung-ah",
-        "Jeong Man-sik",
-        "Yoon Kyung-ho"
-      ],
-      "runtimeMinutes": 113,
-      "contentRating": "16",
-      "voteAverage": 7.5,
-      "previewUrl": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1579433"
-      },
-      "sourceRank": 4,
-      "keywords": [
-        "Mission: Cross 2",
-        "Mission: Cross 2 2026",
-        "where to watch Mission: Cross 2",
-        "Action movie",
-        "Comedy movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Hwang Jung-min",
-        "Yum Jung-ah"
-      ],
-      "longTailKeywords": [
-        "where to watch Mission: Cross 2 2026",
-        "Mission: Cross 2 streaming in Brazil and United States",
-        "Mission: Cross 2 cast synopsis trailer and where to watch",
-        "what Action to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Mission: Cross 2 (2026) | MatchApp Ai",
-        "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-        "keywords": [
-          "Mission: Cross 2",
-          "Mission: Cross 2 2026",
-          "where to watch Mission: Cross 2",
-          "Action movie",
-          "Comedy movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Hwang Jung-min",
-          "Yum Jung-ah",
-          "where to watch Mission: Cross 2 2026",
-          "Mission: Cross 2 streaming in Brazil and United States",
-          "Mission: Cross 2 cast synopsis trailer and where to watch",
-          "what Action to watch this week"
-        ],
-        "canonicalQuery": "Mission: Cross 2"
-      }
-    },
-    {
-      "title": "Ghost Soldier",
+      "title": "Dune: Part Three",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
       "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "1562642",
-      "poster": "https://image.tmdb.org/t/p/w780/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "tmdbId": "1170608",
+      "poster": "https://image.tmdb.org/t/p/w780/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "genre": [
-        "Action",
-        "Thriller"
+        "Science Fiction",
+        "Drama",
+        "Action"
       ],
       "inLanguage": "en",
       "cast": [
-        "Jim Caviezel",
-        "Cameron Gayden",
-        "Olivia Thirlby",
-        "Shea Whigham"
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Florence Pugh"
       ],
-      "runtimeMinutes": 90,
+      "runtimeMinutes": 151,
       "contentRating": "PG-13",
-      "voteAverage": 8.2,
-      "previewUrl": "https://www.youtube.com/watch?v=UKaWzMf9Ybc",
+      "voteAverage": 7.42,
+      "previewUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-15"
+        },
         "GB": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-11-27"
+          "cinema_release_date": "2026-12-18"
         },
         "PT": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-11-19"
+          "cinema_release_date": "2026-12-17"
         },
         "US": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-11-11"
+          "cinema_release_date": "2026-12-18"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1562642"
+        "source_page_url": "https://www.themoviedb.org/movie/1170608"
       },
-      "sourceRank": 5,
+      "sourceRank": 4,
       "keywords": [
-        "Ghost Soldier",
-        "Ghost Soldier 2026",
-        "where to watch Ghost Soldier",
+        "Dune: Part Three",
+        "Dune: Part Three 2026",
+        "where to watch Dune: Part Three",
+        "Science Fiction movie",
+        "Drama movie",
         "Action movie",
-        "Thriller movie",
-        "Jim Caviezel",
-        "Cameron Gayden"
+        "Timothée Chalamet",
+        "Zendaya"
       ],
       "longTailKeywords": [
-        "where to watch Ghost Soldier 2026",
-        "Ghost Soldier streaming in Brazil and United States",
-        "Ghost Soldier cast synopsis trailer and where to watch",
-        "what Action to watch this week"
+        "where to watch Dune: Part Three 2026",
+        "Dune: Part Three streaming in Brazil and United States",
+        "Dune: Part Three cast synopsis trailer and where to watch",
+        "what Science Fiction to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Ghost Soldier (2026) | MatchApp Ai",
-        "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporatio",
+        "title": "Where to watch Dune: Part Three (2026) | MatchApp Ai",
+        "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies",
         "keywords": [
-          "Ghost Soldier",
-          "Ghost Soldier 2026",
-          "where to watch Ghost Soldier",
+          "Dune: Part Three",
+          "Dune: Part Three 2026",
+          "where to watch Dune: Part Three",
+          "Science Fiction movie",
+          "Drama movie",
           "Action movie",
-          "Thriller movie",
-          "Jim Caviezel",
-          "Cameron Gayden",
-          "where to watch Ghost Soldier 2026",
-          "Ghost Soldier streaming in Brazil and United States",
-          "Ghost Soldier cast synopsis trailer and where to watch",
-          "what Action to watch this week"
+          "Timothée Chalamet",
+          "Zendaya",
+          "where to watch Dune: Part Three 2026",
+          "Dune: Part Three streaming in Brazil and United States",
+          "Dune: Part Three cast synopsis trailer and where to watch",
+          "what Science Fiction to watch this week"
         ],
-        "canonicalQuery": "Ghost Soldier"
+        "canonicalQuery": "Dune: Part Three"
       }
     },
     {
@@ -532,7 +420,6 @@
       "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "genre": [
         "Comedy",
-        "Drama",
         "Crime"
       ],
       "inLanguage": "en",
@@ -544,7 +431,7 @@
       ],
       "runtimeMinutes": 143,
       "contentRating": "R",
-      "voteAverage": 7.4,
+      "voteAverage": 7.38,
       "previewUrl": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
       "availability": {
         "BR": {
@@ -590,13 +477,12 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1457866"
       },
-      "sourceRank": 6,
+      "sourceRank": 5,
       "keywords": [
         "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
         "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
         "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
         "Comedy movie",
-        "Drama movie",
         "Crime movie",
         "Netflix trending movie",
         "Netflix Standard with Ads trending movie",
@@ -617,7 +503,6 @@
           "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
           "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "Comedy movie",
-          "Drama movie",
           "Crime movie",
           "Netflix trending movie",
           "Netflix Standard with Ads trending movie",
@@ -629,6 +514,118 @@
           "what Comedy to watch this week"
         ],
         "canonicalQuery": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH"
+      }
+    },
+    {
+      "title": "Mission: Cross 2",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "KR",
+      "originName": "South Korea",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "1579433",
+      "poster": "https://image.tmdb.org/t/p/w780/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "genre": [
+        "Action",
+        "Comedy"
+      ],
+      "inLanguage": "ko",
+      "cast": [
+        "Hwang Jung-min",
+        "Yum Jung-ah",
+        "Jeong Man-sik",
+        "Yoon Kyung-ho"
+      ],
+      "runtimeMinutes": 113,
+      "contentRating": "16",
+      "voteAverage": 7.2,
+      "previewUrl": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1579433"
+      },
+      "sourceRank": 6,
+      "keywords": [
+        "Mission: Cross 2",
+        "Mission: Cross 2 2026",
+        "where to watch Mission: Cross 2",
+        "Action movie",
+        "Comedy movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Hwang Jung-min",
+        "Yum Jung-ah"
+      ],
+      "longTailKeywords": [
+        "where to watch Mission: Cross 2 2026",
+        "Mission: Cross 2 streaming in Brazil and United States",
+        "Mission: Cross 2 cast synopsis trailer and where to watch",
+        "what Action to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Mission: Cross 2 (2026) | MatchApp Ai",
+        "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+        "keywords": [
+          "Mission: Cross 2",
+          "Mission: Cross 2 2026",
+          "where to watch Mission: Cross 2",
+          "Action movie",
+          "Comedy movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Hwang Jung-min",
+          "Yum Jung-ah",
+          "where to watch Mission: Cross 2 2026",
+          "Mission: Cross 2 streaming in Brazil and United States",
+          "Mission: Cross 2 cast synopsis trailer and where to watch",
+          "what Action to watch this week"
+        ],
+        "canonicalQuery": "Mission: Cross 2"
       }
     },
     {
@@ -691,93 +688,6 @@
       "sourceRank": 2
     },
     {
-      "title": "King",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "IN",
-      "originName": "India",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1145110",
-      "poster": "https://image.tmdb.org/t/p/w780/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
-      "description": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "genre": [
-        "Action",
-        "Thriller"
-      ],
-      "inLanguage": "hi",
-      "cast": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Anil Kapoor"
-      ],
-      "runtimeMinutes": 197,
-      "contentRating": "NR",
-      "voteAverage": 7,
-      "previewUrl": "https://www.youtube.com/watch?v=6AEju7_sZxg",
-      "availability": {
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2027-01-01"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-24"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-23"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1145110"
-      },
-      "sourceRank": 7,
-      "keywords": [
-        "King",
-        "King 2026",
-        "where to watch King",
-        "Action movie",
-        "Thriller movie",
-        "Shah Rukh Khan",
-        "Suhana Khan"
-      ],
-      "longTailKeywords": [
-        "where to watch King 2026",
-        "King streaming in Brazil and United States",
-        "King cast synopsis trailer and where to watch",
-        "what Action to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch King (2026) | MatchApp Ai",
-        "description": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-        "keywords": [
-          "King",
-          "King 2026",
-          "where to watch King",
-          "Action movie",
-          "Thriller movie",
-          "Shah Rukh Khan",
-          "Suhana Khan",
-          "where to watch King 2026",
-          "King streaming in Brazil and United States",
-          "King cast synopsis trailer and where to watch",
-          "what Action to watch this week"
-        ],
-        "canonicalQuery": "King"
-      }
-    },
-    {
       "title": "The Odyssey",
       "kind": "movie",
       "year": 2026,
@@ -804,7 +714,7 @@
       ],
       "runtimeMinutes": 173,
       "contentRating": "R",
-      "voteAverage": 8.04,
+      "voteAverage": 8.05,
       "previewUrl": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
       "availability": {
         "BR": {
@@ -876,7 +786,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1368337"
       },
-      "sourceRank": 8,
+      "sourceRank": 7,
       "keywords": [
         "The Odyssey",
         "The Odyssey 2026",
@@ -913,6 +823,93 @@
           "what Adventure to watch this week"
         ],
         "canonicalQuery": "The Odyssey"
+      }
+    },
+    {
+      "title": "King",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "IN",
+      "originName": "India",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1145110",
+      "poster": "https://image.tmdb.org/t/p/w780/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "description": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "genre": [
+        "Action",
+        "Thriller"
+      ],
+      "inLanguage": "hi",
+      "cast": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Anil Kapoor"
+      ],
+      "runtimeMinutes": 197,
+      "contentRating": "NR",
+      "voteAverage": 5.8,
+      "previewUrl": "https://www.youtube.com/watch?v=6AEju7_sZxg",
+      "availability": {
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-01-01"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-24"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-23"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1145110"
+      },
+      "sourceRank": 8,
+      "keywords": [
+        "King",
+        "King 2026",
+        "where to watch King",
+        "Action movie",
+        "Thriller movie",
+        "Shah Rukh Khan",
+        "Suhana Khan"
+      ],
+      "longTailKeywords": [
+        "where to watch King 2026",
+        "King streaming in Brazil and United States",
+        "King cast synopsis trailer and where to watch",
+        "what Action to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch King (2026) | MatchApp Ai",
+        "description": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+        "keywords": [
+          "King",
+          "King 2026",
+          "where to watch King",
+          "Action movie",
+          "Thriller movie",
+          "Shah Rukh Khan",
+          "Suhana Khan",
+          "where to watch King 2026",
+          "King streaming in Brazil and United States",
+          "King cast synopsis trailer and where to watch",
+          "what Action to watch this week"
+        ],
+        "canonicalQuery": "King"
       }
     },
     {
@@ -982,7 +979,8 @@
         "PT": {
           "buy": [
             "Apple TV Store",
-            "Rakuten TV"
+            "Rakuten TV",
+            "Amazon Video"
           ],
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=PT",
           "rent": [
@@ -1289,7 +1287,7 @@
       ],
       "runtimeMinutes": 120,
       "contentRating": "PG",
-      "voteAverage": 7.9,
+      "voteAverage": 7.88,
       "previewUrl": "https://www.youtube.com/watch?v=oAmCTknTA6I",
       "availability": {
         "BR": {
@@ -1377,66 +1375,94 @@
       }
     },
     {
-      "title": "On Your Ground",
-      "kind": "tv",
+      "title": "Werwulf",
+      "kind": "movie",
       "year": 2026,
-      "origin": "KR",
-      "originName": "South Korea",
-      "platform": "",
+      "origin": "GB",
+      "originName": "United Kingdom",
+      "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "302986",
-      "poster": "https://image.tmdb.org/t/p/w780/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
-      "description": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
+      "tmdbId": "1421903",
+      "poster": "https://image.tmdb.org/t/p/w780/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "genre": [
-        "Drama"
+        "Horror"
       ],
-      "inLanguage": "ko",
+      "inLanguage": "en",
       "cast": [
-        "Han Hyo-joo",
-        "Gong Myoung",
-        "Sung Joon",
-        "Kim Shin-rock"
+        "Aaron Taylor-Johnson",
+        "Willem Dafoe",
+        "Lily-Rose Depp",
+        "Vidal Arzoni"
       ],
-      "runtimeMinutes": null,
-      "contentRating": "",
-      "voteAverage": 0,
-      "previewUrl": "https://www.youtube.com/watch?v=j4UIYHK-F28",
+      "runtimeMinutes": 121,
+      "contentRating": "R",
+      "voteAverage": 7.9,
+      "previewUrl": "https://www.youtube.com/watch?v=CL1EFACsWag",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-01-21"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-01-01"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2027-01-07"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-25"
+        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/302986"
+        "source_page_url": "https://www.themoviedb.org/movie/1421903"
       },
       "sourceRank": 12,
       "keywords": [
-        "On Your Ground",
-        "On Your Ground 2026",
-        "where to watch On Your Ground",
-        "Drama series",
-        "Han Hyo-joo",
-        "Gong Myoung"
+        "Werwulf",
+        "Werwulf 2026",
+        "where to watch Werwulf",
+        "Horror movie",
+        "Aaron Taylor-Johnson",
+        "Willem Dafoe"
       ],
       "longTailKeywords": [
-        "where to watch On Your Ground 2026",
-        "On Your Ground streaming in Brazil and United States",
-        "On Your Ground cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
+        "where to watch Werwulf 2026",
+        "Werwulf streaming in Brazil and United States",
+        "Werwulf cast synopsis trailer and where to watch",
+        "what Horror to watch this week"
       ],
       "seo": {
-        "title": "Where to watch On Your Ground (2026) | MatchApp Ai",
-        "description": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
+        "title": "Where to watch Werwulf (2026) | MatchApp Ai",
+        "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full m",
         "keywords": [
-          "On Your Ground",
-          "On Your Ground 2026",
-          "where to watch On Your Ground",
-          "Drama series",
-          "Han Hyo-joo",
-          "Gong Myoung",
-          "where to watch On Your Ground 2026",
-          "On Your Ground streaming in Brazil and United States",
-          "On Your Ground cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
+          "Werwulf",
+          "Werwulf 2026",
+          "where to watch Werwulf",
+          "Horror movie",
+          "Aaron Taylor-Johnson",
+          "Willem Dafoe",
+          "where to watch Werwulf 2026",
+          "Werwulf streaming in Brazil and United States",
+          "Werwulf cast synopsis trailer and where to watch",
+          "what Horror to watch this week"
         ],
-        "canonicalQuery": "On Your Ground"
+        "canonicalQuery": "Werwulf"
       }
     },
     {
@@ -1527,7 +1553,7 @@
       ],
       "runtimeMinutes": null,
       "contentRating": "TV-MA",
-      "voteAverage": 7.79,
+      "voteAverage": 8,
       "previewUrl": "https://www.youtube.com/watch?v=jotnnMcKTBU",
       "availability": {
         "BR": {
@@ -1637,7 +1663,7 @@
       ],
       "runtimeMinutes": 121,
       "contentRating": "PG-13",
-      "voteAverage": 7.64,
+      "voteAverage": 7.19,
       "previewUrl": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
       "availability": {
         "BR": {
@@ -1655,8 +1681,10 @@
           "cinema_release_date": "2026-12-23"
         },
         "US": {
-          "buy": [],
-          "link": null,
+          "buy": [
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/movie/1260649-jumanji-open-world/watch?locale=US",
           "rent": [],
           "stream": [],
           "cinema_release_date": "2026-12-25"
@@ -1703,206 +1731,159 @@
       }
     },
     {
-      "title": "Werwulf",
-      "kind": "movie",
+      "title": "On Your Ground",
+      "kind": "tv",
       "year": 2026,
-      "origin": "GB",
-      "originName": "United Kingdom",
-      "platform": "Cinemas",
+      "origin": "KR",
+      "originName": "South Korea",
+      "platform": "",
       "platforms": [],
-      "tmdbId": "1421903",
-      "poster": "https://image.tmdb.org/t/p/w780/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-      "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "tmdbId": "302986",
+      "poster": "https://image.tmdb.org/t/p/w780/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
+      "description": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
       "genre": [
-        "Horror"
+        "Drama"
       ],
-      "inLanguage": "en",
+      "inLanguage": "ko",
       "cast": [
-        "Aaron Taylor-Johnson",
-        "Willem Dafoe",
-        "Lily-Rose Depp",
-        "Ralph Ineson"
+        "Han Hyo-joo",
+        "Gong Myoung",
+        "Sung Joon",
+        "Kim Shin-rock"
       ],
-      "runtimeMinutes": 121,
-      "contentRating": "R",
-      "voteAverage": 7.61,
-      "previewUrl": "https://www.youtube.com/watch?v=CL1EFACsWag",
+      "runtimeMinutes": null,
+      "contentRating": "",
+      "voteAverage": 2,
+      "previewUrl": "https://www.youtube.com/watch?v=j4UIYHK-F28",
       "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2027-01-21"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2027-01-01"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2027-01-07"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-25"
-        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1421903"
+        "source_page_url": "https://www.themoviedb.org/tv/302986"
       },
       "sourceRank": 15,
       "keywords": [
-        "Werwulf",
-        "Werwulf 2026",
-        "where to watch Werwulf",
-        "Horror movie",
-        "Aaron Taylor-Johnson",
-        "Willem Dafoe"
+        "On Your Ground",
+        "On Your Ground 2026",
+        "where to watch On Your Ground",
+        "Drama series",
+        "Han Hyo-joo",
+        "Gong Myoung"
       ],
       "longTailKeywords": [
-        "where to watch Werwulf 2026",
-        "Werwulf streaming in Brazil and United States",
-        "Werwulf cast synopsis trailer and where to watch",
-        "what Horror to watch this week"
+        "where to watch On Your Ground 2026",
+        "On Your Ground streaming in Brazil and United States",
+        "On Your Ground cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Werwulf (2026) | MatchApp Ai",
-        "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full m",
+        "title": "Where to watch On Your Ground (2026) | MatchApp Ai",
+        "description": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
         "keywords": [
-          "Werwulf",
-          "Werwulf 2026",
-          "where to watch Werwulf",
-          "Horror movie",
-          "Aaron Taylor-Johnson",
-          "Willem Dafoe",
-          "where to watch Werwulf 2026",
-          "Werwulf streaming in Brazil and United States",
-          "Werwulf cast synopsis trailer and where to watch",
-          "what Horror to watch this week"
+          "On Your Ground",
+          "On Your Ground 2026",
+          "where to watch On Your Ground",
+          "Drama series",
+          "Han Hyo-joo",
+          "Gong Myoung",
+          "where to watch On Your Ground 2026",
+          "On Your Ground streaming in Brazil and United States",
+          "On Your Ground cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
         ],
-        "canonicalQuery": "Werwulf"
+        "canonicalQuery": "On Your Ground"
       }
     },
     {
-      "title": "Emily in Paris",
-      "kind": "tv",
-      "year": 2020,
+      "title": "Club Kid",
+      "kind": "movie",
+      "year": 2026,
       "origin": "US",
       "originName": "United States",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "82596",
-      "poster": "https://image.tmdb.org/t/p/w780/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
-      "description": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1585239",
+      "poster": "https://image.tmdb.org/t/p/w780/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "genre": [
         "Drama",
         "Comedy"
       ],
       "inLanguage": "en",
       "cast": [
-        "Lily Collins",
-        "Philippine Leroy-Beaulieu",
-        "Ashley Park",
-        "Lucas Bravo"
+        "Jordan Firstman",
+        "Reggie Absolom",
+        "Cara Delevingne",
+        "Diego Calva"
       ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 7.52,
-      "previewUrl": "https://www.youtube.com/watch?v=lptctjAT-Mk",
+      "runtimeMinutes": 122,
+      "contentRating": "R",
+      "voteAverage": 7.85,
+      "previewUrl": "https://www.youtube.com/watch?v=guKEdb_iRXw",
       "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/82596-emily-in-paris/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
         "GB": {
           "buy": [],
-          "link": "https://www.themoviedb.org/tv/82596-emily-in-paris/watch?locale=GB",
+          "link": null,
           "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/82596-emily-in-paris/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
+          "stream": [],
+          "cinema_release_date": "2027-01-08"
         },
         "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/82596-emily-in-paris/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
           ],
-          "cinema_release_date": null
+          "link": "https://www.themoviedb.org/movie/1585239-club-kid/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home",
+            "Plex"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-11-06"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/82596"
+        "source_page_url": "https://www.themoviedb.org/movie/1585239"
       },
       "sourceRank": 16,
       "keywords": [
-        "Emily in Paris",
-        "Emily in Paris 2020",
-        "where to watch Emily in Paris",
-        "Drama series",
-        "Comedy series",
-        "Netflix trending series",
-        "Netflix Standard with Ads trending series",
-        "Lily Collins",
-        "Philippine Leroy-Beaulieu"
+        "Club Kid",
+        "Club Kid 2026",
+        "where to watch Club Kid",
+        "Drama movie",
+        "Comedy movie",
+        "Jordan Firstman",
+        "Reggie Absolom"
       ],
       "longTailKeywords": [
-        "where to watch Emily in Paris 2020",
-        "Emily in Paris streaming in Brazil and United States",
-        "Emily in Paris cast synopsis trailer and where to watch",
+        "where to watch Club Kid 2026",
+        "Club Kid streaming in Brazil and United States",
+        "Club Kid cast synopsis trailer and where to watch",
         "what Drama to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Emily in Paris (2020) | MatchApp Ai",
-        "description": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+        "title": "Where to watch Club Kid (2026) | MatchApp Ai",
+        "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
         "keywords": [
-          "Emily in Paris",
-          "Emily in Paris 2020",
-          "where to watch Emily in Paris",
-          "Drama series",
-          "Comedy series",
-          "Netflix trending series",
-          "Netflix Standard with Ads trending series",
-          "Lily Collins",
-          "Philippine Leroy-Beaulieu",
-          "where to watch Emily in Paris 2020",
-          "Emily in Paris streaming in Brazil and United States",
-          "Emily in Paris cast synopsis trailer and where to watch",
+          "Club Kid",
+          "Club Kid 2026",
+          "where to watch Club Kid",
+          "Drama movie",
+          "Comedy movie",
+          "Jordan Firstman",
+          "Reggie Absolom",
+          "where to watch Club Kid 2026",
+          "Club Kid streaming in Brazil and United States",
+          "Club Kid cast synopsis trailer and where to watch",
           "what Drama to watch this week"
         ],
-        "canonicalQuery": "Emily in Paris"
+        "canonicalQuery": "Club Kid"
       }
     }
   ]
