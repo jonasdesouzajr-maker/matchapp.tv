@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "weekOf": "2026-12-21",
-  "updated": "2026-12-27T11:23:41.212Z",
+  "weekOf": "2026-12-28",
+  "updated": "2026-12-28T13:36:36.070Z",
   "label": "Latest titles trending right now",
   "sourceNote": "Movie and TV positions refresh from MatchApp’s current TMDB daily trend metadata; verified official music-video releases from monitored top-artist channels refresh daily with release dates, YouTube view counts, direct links, keywords and structured metadata. Availability can vary by country.",
   "titles": [
@@ -11,8 +11,11 @@
       "year": 2026,
       "origin": "GB",
       "originName": "United Kingdom",
-      "platform": "",
-      "platforms": [],
+      "platform": "HBO Max",
+      "platforms": [
+        "HBO Max",
+        "HBO Max Amazon Channel"
+      ],
       "tmdbId": "224377",
       "poster": "https://image.tmdb.org/t/p/w780/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
@@ -29,9 +32,48 @@
       ],
       "runtimeMinutes": null,
       "contentRating": "TV-PG",
-      "voteAverage": 7.7,
+      "voteAverage": 7.92,
       "previewUrl": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/224377-harry-potter/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "HBO Max",
+            "HBO Max Amazon Channel"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/224377-harry-potter/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "HBO Max Amazon Channel",
+            "HBO Max"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/224377-harry-potter/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "HBO Max"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/224377-harry-potter/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "HBO Max Amazon Channel",
+            "HBO Max"
+          ],
+          "cinema_release_date": null
+        },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/tv/224377"
@@ -43,6 +85,8 @@
         "where to watch Harry Potter",
         "Sci-Fi & Fantasy series",
         "Action & Adventure series",
+        "HBO Max trending series",
+        "HBO Max Amazon Channel trending series",
         "Dominic McLaughlin",
         "Arabella Stanton"
       ],
@@ -61,6 +105,8 @@
           "where to watch Harry Potter",
           "Sci-Fi & Fantasy series",
           "Action & Adventure series",
+          "HBO Max trending series",
+          "HBO Max Amazon Channel trending series",
           "Dominic McLaughlin",
           "Arabella Stanton",
           "where to watch Harry Potter 2026",
@@ -162,90 +208,97 @@
       }
     },
     {
-      "title": "Ghost Soldier",
+      "title": "Ebenezer",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
       "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "1562642",
-      "poster": "https://image.tmdb.org/t/p/w780/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "tmdbId": "1567605",
+      "poster": "https://image.tmdb.org/t/p/w780/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "genre": [
-        "Action",
-        "Thriller"
+        "Fantasy",
+        "Comedy"
       ],
       "inLanguage": "en",
       "cast": [
-        "Jim Caviezel",
-        "Cameron Gayden",
-        "Olivia Thirlby",
-        "Shea Whigham"
+        "Johnny Depp",
+        "Rupert Grint",
+        "Daisy Ridley",
+        "Ian McKellen"
       ],
-      "runtimeMinutes": 90,
+      "runtimeMinutes": 115,
       "contentRating": "PG-13",
-      "voteAverage": 7.84,
-      "previewUrl": "https://www.youtube.com/watch?v=UKaWzMf9Ybc",
+      "voteAverage": 7.53,
+      "previewUrl": "https://www.youtube.com/watch?v=D-n-lqKVr78",
       "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-12"
+        },
         "GB": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-11-27"
+          "cinema_release_date": "2026-11-13"
         },
         "PT": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-11-19"
+          "cinema_release_date": "2026-11-12"
         },
         "US": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-11-11"
+          "cinema_release_date": "2026-11-13"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1562642"
+        "source_page_url": "https://www.themoviedb.org/movie/1567605"
       },
       "sourceRank": 3,
       "keywords": [
-        "Ghost Soldier",
-        "Ghost Soldier 2026",
-        "where to watch Ghost Soldier",
-        "Action movie",
-        "Thriller movie",
-        "Jim Caviezel",
-        "Cameron Gayden"
+        "Ebenezer",
+        "Ebenezer 2026",
+        "where to watch Ebenezer",
+        "Fantasy movie",
+        "Comedy movie",
+        "Johnny Depp",
+        "Rupert Grint"
       ],
       "longTailKeywords": [
-        "where to watch Ghost Soldier 2026",
-        "Ghost Soldier streaming in Brazil and United States",
-        "Ghost Soldier cast synopsis trailer and where to watch",
-        "what Action to watch this week"
+        "where to watch Ebenezer 2026",
+        "Ebenezer streaming in Brazil and United States",
+        "Ebenezer cast synopsis trailer and where to watch",
+        "what Fantasy to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Ghost Soldier (2026) | MatchApp Ai",
-        "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporatio",
+        "title": "Where to watch Ebenezer (2026) | MatchApp Ai",
+        "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and ",
         "keywords": [
-          "Ghost Soldier",
-          "Ghost Soldier 2026",
-          "where to watch Ghost Soldier",
-          "Action movie",
-          "Thriller movie",
-          "Jim Caviezel",
-          "Cameron Gayden",
-          "where to watch Ghost Soldier 2026",
-          "Ghost Soldier streaming in Brazil and United States",
-          "Ghost Soldier cast synopsis trailer and where to watch",
-          "what Action to watch this week"
+          "Ebenezer",
+          "Ebenezer 2026",
+          "where to watch Ebenezer",
+          "Fantasy movie",
+          "Comedy movie",
+          "Johnny Depp",
+          "Rupert Grint",
+          "where to watch Ebenezer 2026",
+          "Ebenezer streaming in Brazil and United States",
+          "Ebenezer cast synopsis trailer and where to watch",
+          "what Fantasy to watch this week"
         ],
-        "canonicalQuery": "Ghost Soldier"
+        "canonicalQuery": "Ebenezer"
       }
     },
     {
@@ -308,6 +361,105 @@
       "sourceRank": 1
     },
     {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1300968",
+      "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "genre": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Joseph Zada",
+        "Jesse Plemons",
+        "Mckenna Grace",
+        "Ralph Fiennes"
+      ],
+      "runtimeMinutes": 159,
+      "contentRating": "PG-13",
+      "voteAverage": 7.6,
+      "previewUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-18"
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1300968-the-hunger-games-sunrise-on-the-reaping/watch?locale=GB",
+          "rent": [
+            "Amazon Video"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-11-18"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-19"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-20"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1300968"
+      },
+      "sourceRank": 4,
+      "keywords": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Hunger Games: Sunrise on the Reaping 2026",
+        "where to watch The Hunger Games: Sunrise on the Reaping",
+        "Science Fiction movie",
+        "Action movie",
+        "Adventure movie",
+        "Joseph Zada",
+        "Jesse Plemons"
+      ],
+      "longTailKeywords": [
+        "where to watch The Hunger Games: Sunrise on the Reaping 2026",
+        "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
+        "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
+        "what Science Fiction to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Hunger Games: Sunrise on the Reaping (2026) | MatchApp Ai",
+        "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Ga",
+        "keywords": [
+          "The Hunger Games: Sunrise on the Reaping",
+          "The Hunger Games: Sunrise on the Reaping 2026",
+          "where to watch The Hunger Games: Sunrise on the Reaping",
+          "Science Fiction movie",
+          "Action movie",
+          "Adventure movie",
+          "Joseph Zada",
+          "Jesse Plemons",
+          "where to watch The Hunger Games: Sunrise on the Reaping 2026",
+          "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
+          "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
+          "what Science Fiction to watch this week"
+        ],
+        "canonicalQuery": "The Hunger Games: Sunrise on the Reaping"
+      }
+    },
+    {
       "title": "Dune: Part Three",
       "kind": "movie",
       "year": 2026,
@@ -367,7 +519,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1170608"
       },
-      "sourceRank": 4,
+      "sourceRank": 5,
       "keywords": [
         "Dune: Part Three",
         "Dune: Part Three 2026",
@@ -405,227 +557,97 @@
       }
     },
     {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "title": "Digger",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1457866",
-      "poster": "https://image.tmdb.org/t/p/w780/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1248832",
+      "poster": "https://image.tmdb.org/t/p/w780/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "genre": [
         "Comedy",
-        "Crime"
+        "Drama"
       ],
       "inLanguage": "en",
       "cast": [
-        "Brad Pitt",
-        "Elizabeth Debicki",
-        "Scott Caan",
-        "Yahya Abdul-Mateen II"
+        "Tom Cruise",
+        "Riz Ahmed",
+        "John Goodman",
+        "Sandra Hüller"
       ],
-      "runtimeMinutes": 143,
+      "runtimeMinutes": 129,
       "contentRating": "R",
-      "voteAverage": 7.38,
-      "previewUrl": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
+      "voteAverage": 7.4,
+      "previewUrl": "https://www.youtube.com/watch?v=job8V254NAE",
       "availability": {
         "BR": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=BR",
+          "link": null,
           "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": "2026-11-25"
+          "stream": [],
+          "cinema_release_date": "2026-10-01"
         },
         "GB": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=GB",
+          "link": null,
           "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": "2026-11-25"
+          "stream": [],
+          "cinema_release_date": "2026-10-02"
         },
         "PT": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=PT",
+          "link": null,
           "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": "2026-11-26"
+          "stream": [],
+          "cinema_release_date": "2026-10-01"
         },
         "US": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=US",
+          "link": null,
           "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": "2026-11-25"
+          "stream": [],
+          "cinema_release_date": "2026-10-02"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1457866"
-      },
-      "sourceRank": 5,
-      "keywords": [
-        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
-        "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "Comedy movie",
-        "Crime movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Brad Pitt",
-        "Elizabeth Debicki"
-      ],
-      "longTailKeywords": [
-        "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
-        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH streaming in Brazil and United States",
-        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH cast synopsis trailer and where to watch",
-        "what Comedy to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (2026) | MatchApp Ai",
-        "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the ",
-        "keywords": [
-          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
-          "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "Comedy movie",
-          "Crime movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Brad Pitt",
-          "Elizabeth Debicki",
-          "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
-          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH streaming in Brazil and United States",
-          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH cast synopsis trailer and where to watch",
-          "what Comedy to watch this week"
-        ],
-        "canonicalQuery": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH"
-      }
-    },
-    {
-      "title": "Mission: Cross 2",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "KR",
-      "originName": "South Korea",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1579433",
-      "poster": "https://image.tmdb.org/t/p/w780/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
-      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-      "genre": [
-        "Action",
-        "Comedy"
-      ],
-      "inLanguage": "ko",
-      "cast": [
-        "Hwang Jung-min",
-        "Yum Jung-ah",
-        "Jeong Man-sik",
-        "Yoon Kyung-ho"
-      ],
-      "runtimeMinutes": 113,
-      "contentRating": "16",
-      "voteAverage": 7.2,
-      "previewUrl": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1579433"
+        "source_page_url": "https://www.themoviedb.org/movie/1248832"
       },
       "sourceRank": 6,
       "keywords": [
-        "Mission: Cross 2",
-        "Mission: Cross 2 2026",
-        "where to watch Mission: Cross 2",
-        "Action movie",
+        "Digger",
+        "Digger 2026",
+        "where to watch Digger",
         "Comedy movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Hwang Jung-min",
-        "Yum Jung-ah"
+        "Drama movie",
+        "Tom Cruise",
+        "Riz Ahmed"
       ],
       "longTailKeywords": [
-        "where to watch Mission: Cross 2 2026",
-        "Mission: Cross 2 streaming in Brazil and United States",
-        "Mission: Cross 2 cast synopsis trailer and where to watch",
-        "what Action to watch this week"
+        "where to watch Digger 2026",
+        "Digger streaming in Brazil and United States",
+        "Digger cast synopsis trailer and where to watch",
+        "what Comedy to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Mission: Cross 2 (2026) | MatchApp Ai",
-        "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+        "title": "Where to watch Digger (2026) | MatchApp Ai",
+        "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
         "keywords": [
-          "Mission: Cross 2",
-          "Mission: Cross 2 2026",
-          "where to watch Mission: Cross 2",
-          "Action movie",
+          "Digger",
+          "Digger 2026",
+          "where to watch Digger",
           "Comedy movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Hwang Jung-min",
-          "Yum Jung-ah",
-          "where to watch Mission: Cross 2 2026",
-          "Mission: Cross 2 streaming in Brazil and United States",
-          "Mission: Cross 2 cast synopsis trailer and where to watch",
-          "what Action to watch this week"
+          "Drama movie",
+          "Tom Cruise",
+          "Riz Ahmed",
+          "where to watch Digger 2026",
+          "Digger streaming in Brazil and United States",
+          "Digger cast synopsis trailer and where to watch",
+          "what Comedy to watch this week"
         ],
-        "canonicalQuery": "Mission: Cross 2"
+        "canonicalQuery": "Digger"
       }
     },
     {
@@ -688,228 +710,210 @@
       "sourceRank": 2
     },
     {
-      "title": "The Odyssey",
+      "title": "Ghost Soldier",
       "kind": "movie",
       "year": 2026,
-      "origin": "GB",
-      "originName": "United Kingdom",
-      "platform": "Claro tv+",
-      "platforms": [
-        "Claro tv+"
-      ],
-      "tmdbId": "1368337",
-      "poster": "https://image.tmdb.org/t/p/w780/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "genre": [
-        "Adventure",
-        "Action",
-        "Fantasy"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Matt Damon",
-        "Tom Holland",
-        "Anne Hathaway",
-        "Robert Pattinson"
-      ],
-      "runtimeMinutes": 173,
-      "contentRating": "R",
-      "voteAverage": 8.05,
-      "previewUrl": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
-      "availability": {
-        "BR": {
-          "buy": [
-            "Apple TV Store",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=BR",
-          "rent": [
-            "Apple TV Store",
-            "Amazon Video"
-          ],
-          "stream": [
-            "Claro tv+"
-          ],
-          "cinema_release_date": "2026-07-16"
-        },
-        "GB": {
-          "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=GB",
-          "rent": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video",
-            "Sky Store"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-07-17"
-        },
-        "PT": {
-          "buy": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video"
-          ],
-          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=PT",
-          "rent": [
-            "Apple TV Store",
-            "Rakuten TV",
-            "Amazon Video"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-07-16"
-        },
-        "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "YouTube",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home",
-            "FlixFling"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-07-17"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1368337"
-      },
-      "sourceRank": 7,
-      "keywords": [
-        "The Odyssey",
-        "The Odyssey 2026",
-        "where to watch The Odyssey",
-        "Adventure movie",
-        "Action movie",
-        "Fantasy movie",
-        "Claro tv+ trending movie",
-        "Matt Damon",
-        "Tom Holland"
-      ],
-      "longTailKeywords": [
-        "where to watch The Odyssey 2026",
-        "The Odyssey streaming in Brazil and United States",
-        "The Odyssey cast synopsis trailer and where to watch",
-        "what Adventure to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Odyssey (2026) | MatchApp Ai",
-        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront ",
-        "keywords": [
-          "The Odyssey",
-          "The Odyssey 2026",
-          "where to watch The Odyssey",
-          "Adventure movie",
-          "Action movie",
-          "Fantasy movie",
-          "Claro tv+ trending movie",
-          "Matt Damon",
-          "Tom Holland",
-          "where to watch The Odyssey 2026",
-          "The Odyssey streaming in Brazil and United States",
-          "The Odyssey cast synopsis trailer and where to watch",
-          "what Adventure to watch this week"
-        ],
-        "canonicalQuery": "The Odyssey"
-      }
-    },
-    {
-      "title": "King",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "IN",
-      "originName": "India",
+      "origin": "US",
+      "originName": "United States",
       "platform": "Cinemas",
       "platforms": [],
-      "tmdbId": "1145110",
-      "poster": "https://image.tmdb.org/t/p/w780/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "description": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "tmdbId": "1562642",
+      "poster": "https://image.tmdb.org/t/p/w780/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "genre": [
         "Action",
         "Thriller"
       ],
-      "inLanguage": "hi",
+      "inLanguage": "en",
       "cast": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Anil Kapoor"
+        "Jim Caviezel",
+        "Cameron Gayden",
+        "Olivia Thirlby",
+        "Shea Whigham"
       ],
-      "runtimeMinutes": 197,
-      "contentRating": "NR",
-      "voteAverage": 5.8,
-      "previewUrl": "https://www.youtube.com/watch?v=6AEju7_sZxg",
+      "runtimeMinutes": 90,
+      "contentRating": "PG-13",
+      "voteAverage": 7.7,
+      "previewUrl": "https://www.youtube.com/watch?v=UKaWzMf9Ybc",
       "availability": {
         "GB": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2027-01-01"
+          "cinema_release_date": "2026-11-27"
         },
         "PT": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-12-24"
+          "cinema_release_date": "2026-11-19"
         },
         "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/movie/1562642-ghost-soldier/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ],
           "stream": [],
-          "cinema_release_date": "2026-12-23"
+          "cinema_release_date": "2026-11-11"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1145110"
+        "source_page_url": "https://www.themoviedb.org/movie/1562642"
       },
-      "sourceRank": 8,
+      "sourceRank": 7,
       "keywords": [
-        "King",
-        "King 2026",
-        "where to watch King",
+        "Ghost Soldier",
+        "Ghost Soldier 2026",
+        "where to watch Ghost Soldier",
         "Action movie",
         "Thriller movie",
-        "Shah Rukh Khan",
-        "Suhana Khan"
+        "Jim Caviezel",
+        "Cameron Gayden"
       ],
       "longTailKeywords": [
-        "where to watch King 2026",
-        "King streaming in Brazil and United States",
-        "King cast synopsis trailer and where to watch",
+        "where to watch Ghost Soldier 2026",
+        "Ghost Soldier streaming in Brazil and United States",
+        "Ghost Soldier cast synopsis trailer and where to watch",
         "what Action to watch this week"
       ],
       "seo": {
-        "title": "Where to watch King (2026) | MatchApp Ai",
-        "description": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+        "title": "Where to watch Ghost Soldier (2026) | MatchApp Ai",
+        "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporatio",
         "keywords": [
-          "King",
-          "King 2026",
-          "where to watch King",
+          "Ghost Soldier",
+          "Ghost Soldier 2026",
+          "where to watch Ghost Soldier",
           "Action movie",
           "Thriller movie",
-          "Shah Rukh Khan",
-          "Suhana Khan",
-          "where to watch King 2026",
-          "King streaming in Brazil and United States",
-          "King cast synopsis trailer and where to watch",
+          "Jim Caviezel",
+          "Cameron Gayden",
+          "where to watch Ghost Soldier 2026",
+          "Ghost Soldier streaming in Brazil and United States",
+          "Ghost Soldier cast synopsis trailer and where to watch",
           "what Action to watch this week"
         ],
-        "canonicalQuery": "King"
+        "canonicalQuery": "Ghost Soldier"
+      }
+    },
+    {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "1457866",
+      "poster": "https://image.tmdb.org/t/p/w780/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "genre": [
+        "Comedy",
+        "Crime"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Brad Pitt",
+        "Elizabeth Debicki",
+        "Scott Caan",
+        "Yahya Abdul-Mateen II"
+      ],
+      "runtimeMinutes": 143,
+      "contentRating": "R",
+      "voteAverage": 7.37,
+      "previewUrl": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": "2026-11-25"
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": "2026-11-25"
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": "2026-11-26"
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": "2026-11-25"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1457866"
+      },
+      "sourceRank": 8,
+      "keywords": [
+        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
+        "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "Comedy movie",
+        "Crime movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Brad Pitt",
+        "Elizabeth Debicki"
+      ],
+      "longTailKeywords": [
+        "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
+        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH streaming in Brazil and United States",
+        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH cast synopsis trailer and where to watch",
+        "what Comedy to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (2026) | MatchApp Ai",
+        "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the ",
+        "keywords": [
+          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
+          "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "Comedy movie",
+          "Crime movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Brad Pitt",
+          "Elizabeth Debicki",
+          "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
+          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH streaming in Brazil and United States",
+          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH cast synopsis trailer and where to watch",
+          "what Comedy to watch this week"
+        ],
+        "canonicalQuery": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH"
       }
     },
     {
@@ -1117,202 +1121,196 @@
       "sourceRank": 3
     },
     {
-      "title": "Dexter: Resurrection",
-      "kind": "tv",
-      "year": 2025,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Paramount Plus",
+      "title": "The Odyssey",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "GB",
+      "originName": "United Kingdom",
+      "platform": "Claro tv+",
       "platforms": [
-        "Paramount Plus",
-        "Claro tv+",
-        "Paramount+ Amazon Channel",
-        "Paramount Plus Apple TV channel",
-        "Paramount Plus Premium",
-        "fuboTV",
-        "Paramount+ Roku Premium Channel",
-        "Paramount Plus Basic with Ads",
-        "SkyShowtime",
-        "Sky Showtime Amazon Channel"
+        "Claro tv+"
       ],
-      "tmdbId": "259909",
-      "poster": "https://image.tmdb.org/t/p/w780/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "tmdbId": "1368337",
+      "poster": "https://image.tmdb.org/t/p/w780/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "genre": [
-        "Crime",
-        "Drama",
-        "Mystery"
+        "Adventure",
+        "Action",
+        "Fantasy"
       ],
       "inLanguage": "en",
       "cast": [
-        "Michael C. Hall",
-        "Uma Thurman",
-        "Jack Alcott",
-        "Dan Stevens"
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway",
+        "Robert Pattinson"
       ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 8.57,
-      "previewUrl": "https://www.youtube.com/watch?v=84o1Q6fB20k",
+      "runtimeMinutes": 173,
+      "contentRating": "R",
+      "voteAverage": 8.05,
+      "previewUrl": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
       "availability": {
         "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Paramount Plus",
-            "Claro tv+",
-            "Paramount+ Amazon Channel",
-            "Paramount Plus Apple TV channel",
-            "Paramount Plus Premium"
+          "buy": [
+            "Apple TV Store",
+            "Amazon Video"
           ],
-          "cinema_release_date": null
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=BR",
+          "rent": [
+            "Apple TV Store",
+            "Amazon Video"
+          ],
+          "stream": [
+            "Claro tv+"
+          ],
+          "cinema_release_date": "2026-07-16"
         },
         "GB": {
           "buy": [
             "Apple TV Store",
+            "Rakuten TV",
             "Amazon Video",
             "Sky Store"
           ],
-          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Paramount Plus",
-            "Paramount+ Amazon Channel",
-            "Paramount Plus Apple TV channel",
-            "Paramount Plus Premium",
-            "Paramount Plus Basic with Ads"
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=GB",
+          "rent": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
           ],
-          "cinema_release_date": null
+          "stream": [],
+          "cinema_release_date": "2026-07-17"
         },
         "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "SkyShowtime",
-            "Sky Showtime Amazon Channel"
+          "buy": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video"
           ],
-          "cinema_release_date": null
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=PT",
+          "rent": [
+            "Apple TV Store",
+            "Rakuten TV",
+            "Amazon Video"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-07-16"
         },
         "US": {
           "buy": [
             "Amazon Video",
             "Apple TV Store",
             "Google Play Movies",
+            "YouTube",
             "Fandango At Home"
           ],
-          "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "fuboTV",
-            "Paramount Plus Premium",
-            "Paramount Plus Apple TV channel",
-            "Paramount+ Amazon Channel",
-            "Paramount+ Roku Premium Channel"
+          "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
           ],
-          "cinema_release_date": null
+          "stream": [],
+          "cinema_release_date": "2026-07-17"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/259909"
+        "source_page_url": "https://www.themoviedb.org/movie/1368337"
       },
       "sourceRank": 10,
       "keywords": [
-        "Dexter: Resurrection",
-        "Dexter: Resurrection 2025",
-        "where to watch Dexter: Resurrection",
-        "Crime series",
-        "Drama series",
-        "Mystery series",
-        "Paramount Plus trending series",
-        "Claro tv+ trending series",
-        "Michael C. Hall",
-        "Uma Thurman"
+        "The Odyssey",
+        "The Odyssey 2026",
+        "where to watch The Odyssey",
+        "Adventure movie",
+        "Action movie",
+        "Fantasy movie",
+        "Claro tv+ trending movie",
+        "Matt Damon",
+        "Tom Holland"
       ],
       "longTailKeywords": [
-        "where to watch Dexter: Resurrection 2025",
-        "Dexter: Resurrection streaming in Brazil and United States",
-        "Dexter: Resurrection cast synopsis trailer and where to watch",
-        "what Crime to watch this week"
+        "where to watch The Odyssey 2026",
+        "The Odyssey streaming in Brazil and United States",
+        "The Odyssey cast synopsis trailer and where to watch",
+        "what Adventure to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Dexter: Resurrection (2025) | MatchApp Ai",
-        "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way dow",
+        "title": "Where to watch The Odyssey (2026) | MatchApp Ai",
+        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront ",
         "keywords": [
-          "Dexter: Resurrection",
-          "Dexter: Resurrection 2025",
-          "where to watch Dexter: Resurrection",
-          "Crime series",
-          "Drama series",
-          "Mystery series",
-          "Paramount Plus trending series",
-          "Claro tv+ trending series",
-          "Michael C. Hall",
-          "Uma Thurman",
-          "where to watch Dexter: Resurrection 2025",
-          "Dexter: Resurrection streaming in Brazil and United States",
-          "Dexter: Resurrection cast synopsis trailer and where to watch",
-          "what Crime to watch this week"
+          "The Odyssey",
+          "The Odyssey 2026",
+          "where to watch The Odyssey",
+          "Adventure movie",
+          "Action movie",
+          "Fantasy movie",
+          "Claro tv+ trending movie",
+          "Matt Damon",
+          "Tom Holland",
+          "where to watch The Odyssey 2026",
+          "The Odyssey streaming in Brazil and United States",
+          "The Odyssey cast synopsis trailer and where to watch",
+          "what Adventure to watch this week"
         ],
-        "canonicalQuery": "Dexter: Resurrection"
+        "canonicalQuery": "The Odyssey"
       }
     },
     {
-      "title": "Ray Gunn",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
+      "title": "The Åre Murders",
+      "kind": "tv",
+      "year": 2025,
+      "origin": "NO",
+      "originName": "NO",
       "platform": "Netflix",
       "platforms": [
         "Netflix",
         "Netflix Standard with Ads"
       ],
-      "tmdbId": "940009",
-      "poster": "https://image.tmdb.org/t/p/w780/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "tmdbId": "224021",
+      "poster": "https://image.tmdb.org/t/p/w780/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
+      "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
       "genre": [
-        "Animation",
-        "Science Fiction",
+        "Drama",
         "Crime",
         "Mystery"
       ],
-      "inLanguage": "en",
+      "inLanguage": "sv",
       "cast": [
-        "Sam Rockwell",
-        "Scarlett Johansson",
-        "Tom Waits",
-        "Bobby Cannavale"
+        "Carla Sehn",
+        "Kardo Razzazi",
+        "Charlie Gustafsson",
+        "Francisco Sobrado"
       ],
-      "runtimeMinutes": 120,
-      "contentRating": "PG",
-      "voteAverage": 7.88,
-      "previewUrl": "https://www.youtube.com/watch?v=oAmCTknTA6I",
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 6.66,
+      "previewUrl": "https://www.youtube.com/watch?v=BY7ChjDm0GY",
       "availability": {
         "BR": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=BR",
+          "link": "https://www.themoviedb.org/tv/224021-aremorden/watch?locale=BR",
           "rent": [],
           "stream": [
             "Netflix",
             "Netflix Standard with Ads"
           ],
-          "cinema_release_date": "2026-12-03"
+          "cinema_release_date": null
         },
         "GB": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=GB",
+          "link": "https://www.themoviedb.org/tv/224021-aremorden/watch?locale=GB",
           "rent": [],
           "stream": [
             "Netflix",
             "Netflix Standard with Ads"
           ],
-          "cinema_release_date": "2026-12-04"
+          "cinema_release_date": null
         },
         "PT": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=PT",
+          "link": "https://www.themoviedb.org/tv/224021-aremorden/watch?locale=PT",
           "rent": [],
           "stream": [
             "Netflix"
@@ -1321,57 +1319,57 @@
         },
         "US": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=US",
+          "link": "https://www.themoviedb.org/tv/224021-aremorden/watch?locale=US",
           "rent": [],
           "stream": [
             "Netflix",
             "Netflix Standard with Ads"
           ],
-          "cinema_release_date": "2026-12-04"
+          "cinema_release_date": null
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/940009"
+        "source_page_url": "https://www.themoviedb.org/tv/224021"
       },
       "sourceRank": 11,
       "keywords": [
-        "Ray Gunn",
-        "Ray Gunn 2026",
-        "where to watch Ray Gunn",
-        "Animation movie",
-        "Science Fiction movie",
-        "Crime movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Sam Rockwell",
-        "Scarlett Johansson"
+        "The Åre Murders",
+        "The Åre Murders 2025",
+        "where to watch The Åre Murders",
+        "Drama series",
+        "Crime series",
+        "Mystery series",
+        "Netflix trending series",
+        "Netflix Standard with Ads trending series",
+        "Carla Sehn",
+        "Kardo Razzazi"
       ],
       "longTailKeywords": [
-        "where to watch Ray Gunn 2026",
-        "Ray Gunn streaming in Brazil and United States",
-        "Ray Gunn cast synopsis trailer and where to watch",
-        "what Animation to watch this week"
+        "where to watch The Åre Murders 2025",
+        "The Åre Murders streaming in Brazil and United States",
+        "The Åre Murders cast synopsis trailer and where to watch",
+        "what Drama to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Ray Gunn (2026) | MatchApp Ai",
-        "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia",
+        "title": "Where to watch The Åre Murders (2025) | MatchApp Ai",
+        "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
         "keywords": [
-          "Ray Gunn",
-          "Ray Gunn 2026",
-          "where to watch Ray Gunn",
-          "Animation movie",
-          "Science Fiction movie",
-          "Crime movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Sam Rockwell",
-          "Scarlett Johansson",
-          "where to watch Ray Gunn 2026",
-          "Ray Gunn streaming in Brazil and United States",
-          "Ray Gunn cast synopsis trailer and where to watch",
-          "what Animation to watch this week"
+          "The Åre Murders",
+          "The Åre Murders 2025",
+          "where to watch The Åre Murders",
+          "Drama series",
+          "Crime series",
+          "Mystery series",
+          "Netflix trending series",
+          "Netflix Standard with Ads trending series",
+          "Carla Sehn",
+          "Kardo Razzazi",
+          "where to watch The Åre Murders 2025",
+          "The Åre Murders streaming in Brazil and United States",
+          "The Åre Murders cast synopsis trailer and where to watch",
+          "what Drama to watch this week"
         ],
-        "canonicalQuery": "Ray Gunn"
+        "canonicalQuery": "The Åre Murders"
       }
     },
     {
@@ -1397,7 +1395,7 @@
       ],
       "runtimeMinutes": 121,
       "contentRating": "R",
-      "voteAverage": 7.9,
+      "voteAverage": 7.6,
       "previewUrl": "https://www.youtube.com/watch?v=CL1EFACsWag",
       "availability": {
         "BR": {
@@ -1527,117 +1525,6 @@
       "sourceRank": 4
     },
     {
-      "title": "Tantara",
-      "kind": "tv",
-      "year": 2026,
-      "origin": "KR",
-      "originName": "South Korea",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads",
-        "The Roku Channel"
-      ],
-      "tmdbId": "256726",
-      "poster": "https://image.tmdb.org/t/p/w780/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "genre": [
-        "Drama"
-      ],
-      "inLanguage": "ko",
-      "cast": [
-        "Song Hye-kyo",
-        "Gong Yoo",
-        "Kim Seol-hyun",
-        "Cha Seung-won"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 8,
-      "previewUrl": "https://www.youtube.com/watch?v=jotnnMcKTBU",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads",
-            "The Roku Channel"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/256726"
-      },
-      "sourceRank": 13,
-      "keywords": [
-        "Tantara",
-        "Tantara 2026",
-        "where to watch Tantara",
-        "Drama series",
-        "Netflix trending series",
-        "Netflix Standard with Ads trending series",
-        "Song Hye-kyo",
-        "Gong Yoo"
-      ],
-      "longTailKeywords": [
-        "where to watch Tantara 2026",
-        "Tantara streaming in Brazil and United States",
-        "Tantara cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Tantara (2026) | MatchApp Ai",
-        "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-        "keywords": [
-          "Tantara",
-          "Tantara 2026",
-          "where to watch Tantara",
-          "Drama series",
-          "Netflix trending series",
-          "Netflix Standard with Ads trending series",
-          "Song Hye-kyo",
-          "Gong Yoo",
-          "where to watch Tantara 2026",
-          "Tantara streaming in Brazil and United States",
-          "Tantara cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
-        ],
-        "canonicalQuery": "Tantara"
-      }
-    },
-    {
       "title": "Jumanji: Open World",
       "kind": "movie",
       "year": 2026,
@@ -1663,7 +1550,7 @@
       ],
       "runtimeMinutes": 121,
       "contentRating": "PG-13",
-      "voteAverage": 7.19,
+      "voteAverage": 6.8,
       "previewUrl": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
       "availability": {
         "BR": {
@@ -1681,10 +1568,8 @@
           "cinema_release_date": "2026-12-23"
         },
         "US": {
-          "buy": [
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/1260649-jumanji-open-world/watch?locale=US",
+          "buy": [],
+          "link": null,
           "rent": [],
           "stream": [],
           "cinema_release_date": "2026-12-25"
@@ -1693,7 +1578,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1260649"
       },
-      "sourceRank": 14,
+      "sourceRank": 13,
       "keywords": [
         "Jumanji: Open World",
         "Jumanji: Open World 2026",
@@ -1731,159 +1616,318 @@
       }
     },
     {
-      "title": "On Your Ground",
-      "kind": "tv",
-      "year": 2026,
-      "origin": "KR",
-      "originName": "South Korea",
-      "platform": "",
-      "platforms": [],
-      "tmdbId": "302986",
-      "poster": "https://image.tmdb.org/t/p/w780/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
-      "description": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
-      "genre": [
-        "Drama"
-      ],
-      "inLanguage": "ko",
-      "cast": [
-        "Han Hyo-joo",
-        "Gong Myoung",
-        "Sung Joon",
-        "Kim Shin-rock"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "",
-      "voteAverage": 2,
-      "previewUrl": "https://www.youtube.com/watch?v=j4UIYHK-F28",
-      "availability": {
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/302986"
-      },
-      "sourceRank": 15,
-      "keywords": [
-        "On Your Ground",
-        "On Your Ground 2026",
-        "where to watch On Your Ground",
-        "Drama series",
-        "Han Hyo-joo",
-        "Gong Myoung"
-      ],
-      "longTailKeywords": [
-        "where to watch On Your Ground 2026",
-        "On Your Ground streaming in Brazil and United States",
-        "On Your Ground cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch On Your Ground (2026) | MatchApp Ai",
-        "description": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
-        "keywords": [
-          "On Your Ground",
-          "On Your Ground 2026",
-          "where to watch On Your Ground",
-          "Drama series",
-          "Han Hyo-joo",
-          "Gong Myoung",
-          "where to watch On Your Ground 2026",
-          "On Your Ground streaming in Brazil and United States",
-          "On Your Ground cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
-        ],
-        "canonicalQuery": "On Your Ground"
-      }
-    },
-    {
-      "title": "Club Kid",
+      "title": "Ray Gunn",
       "kind": "movie",
       "year": 2026,
       "origin": "US",
       "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1585239",
-      "poster": "https://image.tmdb.org/t/p/w780/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "940009",
+      "poster": "https://image.tmdb.org/t/p/w780/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "genre": [
-        "Drama",
-        "Comedy"
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
       ],
       "inLanguage": "en",
       "cast": [
-        "Jordan Firstman",
-        "Reggie Absolom",
-        "Cara Delevingne",
-        "Diego Calva"
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits",
+        "Bobby Cannavale"
       ],
-      "runtimeMinutes": 122,
-      "contentRating": "R",
-      "voteAverage": 7.85,
-      "previewUrl": "https://www.youtube.com/watch?v=guKEdb_iRXw",
+      "runtimeMinutes": 120,
+      "contentRating": "PG",
+      "voteAverage": 7.87,
+      "previewUrl": "https://www.youtube.com/watch?v=oAmCTknTA6I",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": "2026-12-03"
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": "2026-12-04"
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": "2026-12-04"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/940009"
+      },
+      "sourceRank": 14,
+      "keywords": [
+        "Ray Gunn",
+        "Ray Gunn 2026",
+        "where to watch Ray Gunn",
+        "Animation movie",
+        "Science Fiction movie",
+        "Crime movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Sam Rockwell",
+        "Scarlett Johansson"
+      ],
+      "longTailKeywords": [
+        "where to watch Ray Gunn 2026",
+        "Ray Gunn streaming in Brazil and United States",
+        "Ray Gunn cast synopsis trailer and where to watch",
+        "what Animation to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Ray Gunn (2026) | MatchApp Ai",
+        "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia",
+        "keywords": [
+          "Ray Gunn",
+          "Ray Gunn 2026",
+          "where to watch Ray Gunn",
+          "Animation movie",
+          "Science Fiction movie",
+          "Crime movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Sam Rockwell",
+          "Scarlett Johansson",
+          "where to watch Ray Gunn 2026",
+          "Ray Gunn streaming in Brazil and United States",
+          "Ray Gunn cast synopsis trailer and where to watch",
+          "what Animation to watch this week"
+        ],
+        "canonicalQuery": "Ray Gunn"
+      }
+    },
+    {
+      "title": "Mission: Cross 2",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "KR",
+      "originName": "South Korea",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "1579433",
+      "poster": "https://image.tmdb.org/t/p/w780/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "genre": [
+        "Action",
+        "Comedy"
+      ],
+      "inLanguage": "ko",
+      "cast": [
+        "Hwang Jung-min",
+        "Yum Jung-ah",
+        "Jeong Man-sik",
+        "Yoon Kyung-ho"
+      ],
+      "runtimeMinutes": 113,
+      "contentRating": "16",
+      "voteAverage": 7.1,
+      "previewUrl": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1579433"
+      },
+      "sourceRank": 15,
+      "keywords": [
+        "Mission: Cross 2",
+        "Mission: Cross 2 2026",
+        "where to watch Mission: Cross 2",
+        "Action movie",
+        "Comedy movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Hwang Jung-min",
+        "Yum Jung-ah"
+      ],
+      "longTailKeywords": [
+        "where to watch Mission: Cross 2 2026",
+        "Mission: Cross 2 streaming in Brazil and United States",
+        "Mission: Cross 2 cast synopsis trailer and where to watch",
+        "what Action to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Mission: Cross 2 (2026) | MatchApp Ai",
+        "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+        "keywords": [
+          "Mission: Cross 2",
+          "Mission: Cross 2 2026",
+          "where to watch Mission: Cross 2",
+          "Action movie",
+          "Comedy movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Hwang Jung-min",
+          "Yum Jung-ah",
+          "where to watch Mission: Cross 2 2026",
+          "Mission: Cross 2 streaming in Brazil and United States",
+          "Mission: Cross 2 cast synopsis trailer and where to watch",
+          "what Action to watch this week"
+        ],
+        "canonicalQuery": "Mission: Cross 2"
+      }
+    },
+    {
+      "title": "King",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "IN",
+      "originName": "India",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1145110",
+      "poster": "https://image.tmdb.org/t/p/w780/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "description": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
+      "genre": [
+        "Action",
+        "Thriller"
+      ],
+      "inLanguage": "hi",
+      "cast": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Anil Kapoor"
+      ],
+      "runtimeMinutes": 197,
+      "contentRating": "NR",
+      "voteAverage": 5.9,
+      "previewUrl": "https://www.youtube.com/watch?v=6AEju7_sZxg",
       "availability": {
         "GB": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2027-01-08"
+          "cinema_release_date": "2027-01-01"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-12-24"
         },
         "US": {
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "YouTube",
-            "Fandango At Home"
-          ],
-          "link": "https://www.themoviedb.org/movie/1585239-club-kid/watch?locale=US",
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "YouTube",
-            "Fandango At Home",
-            "Plex"
-          ],
+          "buy": [],
+          "link": null,
+          "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-11-06"
+          "cinema_release_date": "2026-12-23"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1585239"
+        "source_page_url": "https://www.themoviedb.org/movie/1145110"
       },
       "sourceRank": 16,
       "keywords": [
-        "Club Kid",
-        "Club Kid 2026",
-        "where to watch Club Kid",
-        "Drama movie",
-        "Comedy movie",
-        "Jordan Firstman",
-        "Reggie Absolom"
+        "King",
+        "King 2026",
+        "where to watch King",
+        "Action movie",
+        "Thriller movie",
+        "Shah Rukh Khan",
+        "Suhana Khan"
       ],
       "longTailKeywords": [
-        "where to watch Club Kid 2026",
-        "Club Kid streaming in Brazil and United States",
-        "Club Kid cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
+        "where to watch King 2026",
+        "King streaming in Brazil and United States",
+        "King cast synopsis trailer and where to watch",
+        "what Action to watch this week"
       ],
       "seo": {
-        "title": "Where to watch Club Kid (2026) | MatchApp Ai",
-        "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+        "title": "Where to watch King (2026) | MatchApp Ai",
+        "description": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal mu",
         "keywords": [
-          "Club Kid",
-          "Club Kid 2026",
-          "where to watch Club Kid",
-          "Drama movie",
-          "Comedy movie",
-          "Jordan Firstman",
-          "Reggie Absolom",
-          "where to watch Club Kid 2026",
-          "Club Kid streaming in Brazil and United States",
-          "Club Kid cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
+          "King",
+          "King 2026",
+          "where to watch King",
+          "Action movie",
+          "Thriller movie",
+          "Shah Rukh Khan",
+          "Suhana Khan",
+          "where to watch King 2026",
+          "King streaming in Brazil and United States",
+          "King cast synopsis trailer and where to watch",
+          "what Action to watch this week"
         ],
-        "canonicalQuery": "Club Kid"
+        "canonicalQuery": "King"
       }
     }
   ]
