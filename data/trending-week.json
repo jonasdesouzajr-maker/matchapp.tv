@@ -1,10 +1,222 @@
 {
   "schemaVersion": 2,
   "weekOf": "2026-12-28",
-  "updated": "2026-12-28T13:36:36.070Z",
+  "updated": "2026-12-29T12:57:58.142Z",
   "label": "Latest titles trending right now",
   "sourceNote": "Movie and TV positions refresh from MatchApp’s current TMDB daily trend metadata; verified official music-video releases from monitored top-artist channels refresh daily with release dates, YouTube view counts, direct links, keywords and structured metadata. Availability can vary by country.",
   "titles": [
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1300968",
+      "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "description": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+      "genre": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Joseph Zada",
+        "Jesse Plemons",
+        "Mckenna Grace",
+        "Ralph Fiennes"
+      ],
+      "runtimeMinutes": 159,
+      "contentRating": "PG-13",
+      "voteAverage": 7.61,
+      "previewUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-18"
+        },
+        "GB": {
+          "buy": [
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "link": "https://www.themoviedb.org/movie/1300968-the-hunger-games-sunrise-on-the-reaping/watch?locale=GB",
+          "rent": [
+            "Rakuten TV",
+            "Amazon Video",
+            "Sky Store"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-11-18"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-11-19"
+        },
+        "US": {
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ],
+          "link": "https://www.themoviedb.org/movie/1300968-the-hunger-games-sunrise-on-the-reaping/watch?locale=US",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home",
+            "Plex"
+          ],
+          "stream": [],
+          "cinema_release_date": "2026-11-20"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1300968"
+      },
+      "sourceRank": 1,
+      "keywords": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Hunger Games: Sunrise on the Reaping 2026",
+        "where to watch The Hunger Games: Sunrise on the Reaping",
+        "Science Fiction movie",
+        "Action movie",
+        "Adventure movie",
+        "Joseph Zada",
+        "Jesse Plemons"
+      ],
+      "longTailKeywords": [
+        "where to watch The Hunger Games: Sunrise on the Reaping 2026",
+        "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
+        "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
+        "what Science Fiction to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch The Hunger Games: Sunrise on the Reaping (2026) | MatchApp Ai",
+        "description": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that ",
+        "keywords": [
+          "The Hunger Games: Sunrise on the Reaping",
+          "The Hunger Games: Sunrise on the Reaping 2026",
+          "where to watch The Hunger Games: Sunrise on the Reaping",
+          "Science Fiction movie",
+          "Action movie",
+          "Adventure movie",
+          "Joseph Zada",
+          "Jesse Plemons",
+          "where to watch The Hunger Games: Sunrise on the Reaping 2026",
+          "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
+          "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
+          "what Science Fiction to watch this week"
+        ],
+        "canonicalQuery": "The Hunger Games: Sunrise on the Reaping"
+      }
+    },
+    {
+      "title": "Digger",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1248832",
+      "poster": "https://image.tmdb.org/t/p/w780/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "genre": [
+        "Comedy",
+        "Drama"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Tom Cruise",
+        "Riz Ahmed",
+        "John Goodman",
+        "Sandra Hüller"
+      ],
+      "runtimeMinutes": 129,
+      "contentRating": "R",
+      "voteAverage": 7.44,
+      "previewUrl": "https://www.youtube.com/watch?v=job8V254NAE",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-01"
+        },
+        "GB": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-02"
+        },
+        "PT": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-01"
+        },
+        "US": {
+          "buy": [],
+          "link": null,
+          "rent": [],
+          "stream": [],
+          "cinema_release_date": "2026-10-02"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1248832"
+      },
+      "sourceRank": 2,
+      "keywords": [
+        "Digger",
+        "Digger 2026",
+        "where to watch Digger",
+        "Comedy movie",
+        "Drama movie",
+        "Tom Cruise",
+        "Riz Ahmed"
+      ],
+      "longTailKeywords": [
+        "where to watch Digger 2026",
+        "Digger streaming in Brazil and United States",
+        "Digger cast synopsis trailer and where to watch",
+        "what Comedy to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Digger (2026) | MatchApp Ai",
+        "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+        "keywords": [
+          "Digger",
+          "Digger 2026",
+          "where to watch Digger",
+          "Comedy movie",
+          "Drama movie",
+          "Tom Cruise",
+          "Riz Ahmed",
+          "where to watch Digger 2026",
+          "Digger streaming in Brazil and United States",
+          "Digger cast synopsis trailer and where to watch",
+          "what Comedy to watch this week"
+        ],
+        "canonicalQuery": "Digger"
+      }
+    },
     {
       "title": "Harry Potter",
       "kind": "tv",
@@ -32,7 +244,7 @@
       ],
       "runtimeMinutes": null,
       "contentRating": "TV-PG",
-      "voteAverage": 7.92,
+      "voteAverage": 7.9,
       "previewUrl": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
       "availability": {
         "BR": {
@@ -78,7 +290,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/tv/224377"
       },
-      "sourceRank": 1,
+      "sourceRank": 3,
       "keywords": [
         "Harry Potter",
         "Harry Potter 2026",
@@ -118,6 +330,65 @@
       }
     },
     {
+      "title": "The Weeknd — Hong Kong (feat. 王菲季候風)",
+      "kind": "music-video",
+      "year": 2026,
+      "origin": "",
+      "platform": "YouTube",
+      "tmdbId": null,
+      "poster": "/assets/music-videos/hX9S94XsySk.jpg",
+      "url": "https://www.youtube.com/watch?v=hX9S94XsySk",
+      "artist": "The Weeknd",
+      "songTitle": "Hong Kong (feat. 王菲季候風)",
+      "publishedAt": "2026-11-12T16:00:33+00:00",
+      "viewCount": 46117079,
+      "viewCountCheckedAt": "2026-12-19",
+      "channel": "The Weeknd",
+      "channelUrl": "https://www.youtube.com/@TheWeeknd",
+      "description": "Official The Weeknd music video for “Hong Kong (feat. 王菲季候風)”, released on YouTube 2026-11-12 with 46,117,079 verified views at the latest daily check.",
+      "genre": [
+        "Music video"
+      ],
+      "inLanguage": "en",
+      "keywords": [
+        "The Weeknd",
+        "Hong Kong (feat. 王菲季候風)",
+        "official music video",
+        "latest official music videos",
+        "YouTube music video",
+        "2026 music releases",
+        "The Weeknd new music video",
+        "The Weeknd Hong Kong (feat. 王菲季候風) official music video",
+        "The Weeknd music videos",
+        "2026 music video releases"
+      ],
+      "longTailKeywords": [
+        "The Weeknd Hong Kong (feat. 王菲季候風) official music video YouTube",
+        "where to watch The Weeknd Hong Kong (feat. 王菲季候風) music video",
+        "new The Weeknd music video 2026",
+        "The Weeknd Hong Kong (feat. 王菲季候風) release date",
+        "The Weeknd Hong Kong (feat. 王菲季候風) YouTube views"
+      ],
+      "seo": {
+        "title": "The Weeknd — Hong Kong (feat. 王菲季候風) official music video | MatchApp Ai",
+        "description": "Official The Weeknd music video for “Hong Kong (feat. 王菲季候風)”, released on YouTube 2026-11-12 with 46,117,079 verified views at the latest daily check.",
+        "keywords": [
+          "The Weeknd",
+          "Hong Kong (feat. 王菲季候風)",
+          "official music video",
+          "YouTube music video",
+          "2026 music releases",
+          "The Weeknd Hong Kong (feat. 王菲季候風) official music video",
+          "The Weeknd music videos",
+          "2026 music video releases",
+          "latest official music videos"
+        ],
+        "canonicalQuery": "The Weeknd Hong Kong (feat. 王菲季候風) official music video"
+      },
+      "source": "verified-official-music-video",
+      "sourceRank": 1
+    },
+    {
       "title": "Avengers: Doomsday",
       "kind": "movie",
       "year": 2026,
@@ -126,7 +397,7 @@
       "platform": "Cinemas",
       "platforms": [],
       "tmdbId": "1003596",
-      "poster": "https://image.tmdb.org/t/p/w780/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "genre": [
         "Science Fiction",
@@ -142,7 +413,7 @@
       ],
       "runtimeMinutes": 152,
       "contentRating": "PG-13",
-      "voteAverage": 6.56,
+      "voteAverage": 6.53,
       "previewUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
       "availability": {
         "BR": {
@@ -170,7 +441,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1003596"
       },
-      "sourceRank": 2,
+      "sourceRank": 4,
       "keywords": [
         "Avengers: Doomsday",
         "Avengers: Doomsday 2026",
@@ -266,7 +537,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1567605"
       },
-      "sourceRank": 3,
+      "sourceRank": 5,
       "keywords": [
         "Ebenezer",
         "Ebenezer 2026",
@@ -302,164 +573,6 @@
       }
     },
     {
-      "title": "The Weeknd — Hong Kong (feat. 王菲季候風)",
-      "kind": "music-video",
-      "year": 2026,
-      "origin": "",
-      "platform": "YouTube",
-      "tmdbId": null,
-      "poster": "/assets/music-videos/hX9S94XsySk.jpg",
-      "url": "https://www.youtube.com/watch?v=hX9S94XsySk",
-      "artist": "The Weeknd",
-      "songTitle": "Hong Kong (feat. 王菲季候風)",
-      "publishedAt": "2026-11-12T16:00:33+00:00",
-      "viewCount": 46117079,
-      "viewCountCheckedAt": "2026-12-19",
-      "channel": "The Weeknd",
-      "channelUrl": "https://www.youtube.com/@TheWeeknd",
-      "description": "Official The Weeknd music video for “Hong Kong (feat. 王菲季候風)”, released on YouTube 2026-11-12 with 46,117,079 verified views at the latest daily check.",
-      "genre": [
-        "Music video"
-      ],
-      "inLanguage": "en",
-      "keywords": [
-        "The Weeknd",
-        "Hong Kong (feat. 王菲季候風)",
-        "official music video",
-        "latest official music videos",
-        "YouTube music video",
-        "2026 music releases",
-        "The Weeknd new music video",
-        "The Weeknd Hong Kong (feat. 王菲季候風) official music video",
-        "The Weeknd music videos",
-        "2026 music video releases"
-      ],
-      "longTailKeywords": [
-        "The Weeknd Hong Kong (feat. 王菲季候風) official music video YouTube",
-        "where to watch The Weeknd Hong Kong (feat. 王菲季候風) music video",
-        "new The Weeknd music video 2026",
-        "The Weeknd Hong Kong (feat. 王菲季候風) release date",
-        "The Weeknd Hong Kong (feat. 王菲季候風) YouTube views"
-      ],
-      "seo": {
-        "title": "The Weeknd — Hong Kong (feat. 王菲季候風) official music video | MatchApp Ai",
-        "description": "Official The Weeknd music video for “Hong Kong (feat. 王菲季候風)”, released on YouTube 2026-11-12 with 46,117,079 verified views at the latest daily check.",
-        "keywords": [
-          "The Weeknd",
-          "Hong Kong (feat. 王菲季候風)",
-          "official music video",
-          "YouTube music video",
-          "2026 music releases",
-          "The Weeknd Hong Kong (feat. 王菲季候風) official music video",
-          "The Weeknd music videos",
-          "2026 music video releases",
-          "latest official music videos"
-        ],
-        "canonicalQuery": "The Weeknd Hong Kong (feat. 王菲季候風) official music video"
-      },
-      "source": "verified-official-music-video",
-      "sourceRank": 1
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1300968",
-      "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "genre": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Joseph Zada",
-        "Jesse Plemons",
-        "Mckenna Grace",
-        "Ralph Fiennes"
-      ],
-      "runtimeMinutes": 159,
-      "contentRating": "PG-13",
-      "voteAverage": 7.6,
-      "previewUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-18"
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1300968-the-hunger-games-sunrise-on-the-reaping/watch?locale=GB",
-          "rent": [
-            "Amazon Video"
-          ],
-          "stream": [],
-          "cinema_release_date": "2026-11-18"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-19"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-11-20"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1300968"
-      },
-      "sourceRank": 4,
-      "keywords": [
-        "The Hunger Games: Sunrise on the Reaping",
-        "The Hunger Games: Sunrise on the Reaping 2026",
-        "where to watch The Hunger Games: Sunrise on the Reaping",
-        "Science Fiction movie",
-        "Action movie",
-        "Adventure movie",
-        "Joseph Zada",
-        "Jesse Plemons"
-      ],
-      "longTailKeywords": [
-        "where to watch The Hunger Games: Sunrise on the Reaping 2026",
-        "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
-        "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
-        "what Science Fiction to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch The Hunger Games: Sunrise on the Reaping (2026) | MatchApp Ai",
-        "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Ga",
-        "keywords": [
-          "The Hunger Games: Sunrise on the Reaping",
-          "The Hunger Games: Sunrise on the Reaping 2026",
-          "where to watch The Hunger Games: Sunrise on the Reaping",
-          "Science Fiction movie",
-          "Action movie",
-          "Adventure movie",
-          "Joseph Zada",
-          "Jesse Plemons",
-          "where to watch The Hunger Games: Sunrise on the Reaping 2026",
-          "The Hunger Games: Sunrise on the Reaping streaming in Brazil and United States",
-          "The Hunger Games: Sunrise on the Reaping cast synopsis trailer and where to watch",
-          "what Science Fiction to watch this week"
-        ],
-        "canonicalQuery": "The Hunger Games: Sunrise on the Reaping"
-      }
-    },
-    {
       "title": "Dune: Part Three",
       "kind": "movie",
       "year": 2026,
@@ -484,7 +597,7 @@
       ],
       "runtimeMinutes": 151,
       "contentRating": "PG-13",
-      "voteAverage": 7.42,
+      "voteAverage": 7.41,
       "previewUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
       "availability": {
         "BR": {
@@ -519,7 +632,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1170608"
       },
-      "sourceRank": 5,
+      "sourceRank": 6,
       "keywords": [
         "Dune: Part Three",
         "Dune: Part Three 2026",
@@ -554,100 +667,6 @@
           "what Science Fiction to watch this week"
         ],
         "canonicalQuery": "Dune: Part Three"
-      }
-    },
-    {
-      "title": "Digger",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1248832",
-      "poster": "https://image.tmdb.org/t/p/w780/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-      "genre": [
-        "Comedy",
-        "Drama"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Tom Cruise",
-        "Riz Ahmed",
-        "John Goodman",
-        "Sandra Hüller"
-      ],
-      "runtimeMinutes": 129,
-      "contentRating": "R",
-      "voteAverage": 7.4,
-      "previewUrl": "https://www.youtube.com/watch?v=job8V254NAE",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-01"
-        },
-        "GB": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-02"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-01"
-        },
-        "US": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-10-02"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1248832"
-      },
-      "sourceRank": 6,
-      "keywords": [
-        "Digger",
-        "Digger 2026",
-        "where to watch Digger",
-        "Comedy movie",
-        "Drama movie",
-        "Tom Cruise",
-        "Riz Ahmed"
-      ],
-      "longTailKeywords": [
-        "where to watch Digger 2026",
-        "Digger streaming in Brazil and United States",
-        "Digger cast synopsis trailer and where to watch",
-        "what Comedy to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Digger (2026) | MatchApp Ai",
-        "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-        "keywords": [
-          "Digger",
-          "Digger 2026",
-          "where to watch Digger",
-          "Comedy movie",
-          "Drama movie",
-          "Tom Cruise",
-          "Riz Ahmed",
-          "where to watch Digger 2026",
-          "Digger streaming in Brazil and United States",
-          "Digger cast synopsis trailer and where to watch",
-          "what Comedy to watch this week"
-        ],
-        "canonicalQuery": "Digger"
       }
     },
     {
@@ -733,7 +752,7 @@
       ],
       "runtimeMinutes": 90,
       "contentRating": "PG-13",
-      "voteAverage": 7.7,
+      "voteAverage": 7.69,
       "previewUrl": "https://www.youtube.com/watch?v=UKaWzMf9Ybc",
       "availability": {
         "GB": {
@@ -754,12 +773,16 @@
           "buy": [
             "Amazon Video",
             "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
             "Fandango At Home"
           ],
           "link": "https://www.themoviedb.org/movie/1562642-ghost-soldier/watch?locale=US",
           "rent": [
             "Amazon Video",
             "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
             "Fandango At Home"
           ],
           "stream": [],
@@ -802,118 +825,6 @@
           "what Action to watch this week"
         ],
         "canonicalQuery": "Ghost Soldier"
-      }
-    },
-    {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "US",
-      "originName": "United States",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1457866",
-      "poster": "https://image.tmdb.org/t/p/w780/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "genre": [
-        "Comedy",
-        "Crime"
-      ],
-      "inLanguage": "en",
-      "cast": [
-        "Brad Pitt",
-        "Elizabeth Debicki",
-        "Scott Caan",
-        "Yahya Abdul-Mateen II"
-      ],
-      "runtimeMinutes": 143,
-      "contentRating": "R",
-      "voteAverage": 7.37,
-      "previewUrl": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": "2026-11-25"
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": "2026-11-25"
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": "2026-11-26"
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": "2026-11-25"
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1457866"
-      },
-      "sourceRank": 8,
-      "keywords": [
-        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
-        "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "Comedy movie",
-        "Crime movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Brad Pitt",
-        "Elizabeth Debicki"
-      ],
-      "longTailKeywords": [
-        "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
-        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH streaming in Brazil and United States",
-        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH cast synopsis trailer and where to watch",
-        "what Comedy to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (2026) | MatchApp Ai",
-        "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the ",
-        "keywords": [
-          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
-          "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "Comedy movie",
-          "Crime movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Brad Pitt",
-          "Elizabeth Debicki",
-          "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
-          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH streaming in Brazil and United States",
-          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH cast synopsis trailer and where to watch",
-          "what Comedy to watch this week"
-        ],
-        "canonicalQuery": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH"
       }
     },
     {
@@ -1020,7 +931,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/969681"
       },
-      "sourceRank": 9,
+      "sourceRank": 8,
       "keywords": [
         "Spider-Man: Brand New Day",
         "Spider-Man: Brand New Day 2026",
@@ -1060,65 +971,6 @@
         ],
         "canonicalQuery": "Spider-Man: Brand New Day"
       }
-    },
-    {
-      "title": "Bruno Mars — Dance With Me",
-      "kind": "music-video",
-      "year": 2026,
-      "origin": "",
-      "platform": "YouTube",
-      "tmdbId": null,
-      "poster": "/assets/music-videos/1l7wbZmdtys.jpg",
-      "url": "https://www.youtube.com/watch?v=1l7wbZmdtys",
-      "artist": "Bruno Mars",
-      "songTitle": "Dance With Me",
-      "publishedAt": "2026-10-01T16:00:04+00:00",
-      "viewCount": 25346761,
-      "viewCountCheckedAt": "2026-12-19",
-      "channel": "Bruno Mars",
-      "channelUrl": "https://www.youtube.com/@brunomars",
-      "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 25,346,761 verified views at the latest daily check.",
-      "genre": [
-        "Music video"
-      ],
-      "inLanguage": "en",
-      "keywords": [
-        "Bruno Mars",
-        "Dance With Me",
-        "official music video",
-        "latest official music videos",
-        "YouTube music video",
-        "2026 music releases",
-        "Bruno Mars new music video",
-        "Bruno Mars Dance With Me official music video",
-        "Bruno Mars music videos",
-        "2026 music video releases"
-      ],
-      "longTailKeywords": [
-        "Bruno Mars Dance With Me official music video YouTube",
-        "where to watch Bruno Mars Dance With Me music video",
-        "new Bruno Mars music video 2026",
-        "Bruno Mars Dance With Me release date",
-        "Bruno Mars Dance With Me YouTube views"
-      ],
-      "seo": {
-        "title": "Bruno Mars — Dance With Me official music video | MatchApp Ai",
-        "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 25,346,761 verified views at the latest daily check.",
-        "keywords": [
-          "Bruno Mars",
-          "Dance With Me",
-          "official music video",
-          "YouTube music video",
-          "2026 music releases",
-          "Bruno Mars Dance With Me official music video",
-          "Bruno Mars music videos",
-          "2026 music video releases",
-          "latest official music videos"
-        ],
-        "canonicalQuery": "Bruno Mars Dance With Me official music video"
-      },
-      "source": "verified-official-music-video",
-      "sourceRank": 3
     },
     {
       "title": "The Odyssey",
@@ -1218,7 +1070,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1368337"
       },
-      "sourceRank": 10,
+      "sourceRank": 9,
       "keywords": [
         "The Odyssey",
         "The Odyssey 2026",
@@ -1258,119 +1110,63 @@
       }
     },
     {
-      "title": "The Åre Murders",
-      "kind": "tv",
-      "year": 2025,
-      "origin": "NO",
-      "originName": "NO",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "224021",
-      "poster": "https://image.tmdb.org/t/p/w780/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
-      "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
+      "title": "Bruno Mars — Dance With Me",
+      "kind": "music-video",
+      "year": 2026,
+      "origin": "",
+      "platform": "YouTube",
+      "tmdbId": null,
+      "poster": "/assets/music-videos/1l7wbZmdtys.jpg",
+      "url": "https://www.youtube.com/watch?v=1l7wbZmdtys",
+      "artist": "Bruno Mars",
+      "songTitle": "Dance With Me",
+      "publishedAt": "2026-10-01T16:00:04+00:00",
+      "viewCount": 25346761,
+      "viewCountCheckedAt": "2026-12-19",
+      "channel": "Bruno Mars",
+      "channelUrl": "https://www.youtube.com/@brunomars",
+      "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 25,346,761 verified views at the latest daily check.",
       "genre": [
-        "Drama",
-        "Crime",
-        "Mystery"
+        "Music video"
       ],
-      "inLanguage": "sv",
-      "cast": [
-        "Carla Sehn",
-        "Kardo Razzazi",
-        "Charlie Gustafsson",
-        "Francisco Sobrado"
-      ],
-      "runtimeMinutes": null,
-      "contentRating": "TV-MA",
-      "voteAverage": 6.66,
-      "previewUrl": "https://www.youtube.com/watch?v=BY7ChjDm0GY",
-      "availability": {
-        "BR": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/224021-aremorden/watch?locale=BR",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/224021-aremorden/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/224021-aremorden/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/tv/224021-aremorden/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/tv/224021"
-      },
-      "sourceRank": 11,
+      "inLanguage": "en",
       "keywords": [
-        "The Åre Murders",
-        "The Åre Murders 2025",
-        "where to watch The Åre Murders",
-        "Drama series",
-        "Crime series",
-        "Mystery series",
-        "Netflix trending series",
-        "Netflix Standard with Ads trending series",
-        "Carla Sehn",
-        "Kardo Razzazi"
+        "Bruno Mars",
+        "Dance With Me",
+        "official music video",
+        "latest official music videos",
+        "YouTube music video",
+        "2026 music releases",
+        "Bruno Mars new music video",
+        "Bruno Mars Dance With Me official music video",
+        "Bruno Mars music videos",
+        "2026 music video releases"
       ],
       "longTailKeywords": [
-        "where to watch The Åre Murders 2025",
-        "The Åre Murders streaming in Brazil and United States",
-        "The Åre Murders cast synopsis trailer and where to watch",
-        "what Drama to watch this week"
+        "Bruno Mars Dance With Me official music video YouTube",
+        "where to watch Bruno Mars Dance With Me music video",
+        "new Bruno Mars music video 2026",
+        "Bruno Mars Dance With Me release date",
+        "Bruno Mars Dance With Me YouTube views"
       ],
       "seo": {
-        "title": "Where to watch The Åre Murders (2025) | MatchApp Ai",
-        "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
+        "title": "Bruno Mars — Dance With Me official music video | MatchApp Ai",
+        "description": "Official Bruno Mars music video for “Dance With Me”, released on YouTube 2026-10-01 with 25,346,761 verified views at the latest daily check.",
         "keywords": [
-          "The Åre Murders",
-          "The Åre Murders 2025",
-          "where to watch The Åre Murders",
-          "Drama series",
-          "Crime series",
-          "Mystery series",
-          "Netflix trending series",
-          "Netflix Standard with Ads trending series",
-          "Carla Sehn",
-          "Kardo Razzazi",
-          "where to watch The Åre Murders 2025",
-          "The Åre Murders streaming in Brazil and United States",
-          "The Åre Murders cast synopsis trailer and where to watch",
-          "what Drama to watch this week"
+          "Bruno Mars",
+          "Dance With Me",
+          "official music video",
+          "YouTube music video",
+          "2026 music releases",
+          "Bruno Mars Dance With Me official music video",
+          "Bruno Mars music videos",
+          "2026 music video releases",
+          "latest official music videos"
         ],
-        "canonicalQuery": "The Åre Murders"
-      }
+        "canonicalQuery": "Bruno Mars Dance With Me official music video"
+      },
+      "source": "verified-official-music-video",
+      "sourceRank": 3
     },
     {
       "title": "Werwulf",
@@ -1395,7 +1191,7 @@
       ],
       "runtimeMinutes": 121,
       "contentRating": "R",
-      "voteAverage": 7.6,
+      "voteAverage": 7.63,
       "previewUrl": "https://www.youtube.com/watch?v=CL1EFACsWag",
       "availability": {
         "BR": {
@@ -1430,7 +1226,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/1421903"
       },
-      "sourceRank": 12,
+      "sourceRank": 10,
       "keywords": [
         "Werwulf",
         "Werwulf 2026",
@@ -1461,6 +1257,230 @@
           "what Horror to watch this week"
         ],
         "canonicalQuery": "Werwulf"
+      }
+    },
+    {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "1457866",
+      "poster": "https://image.tmdb.org/t/p/w780/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "genre": [
+        "Comedy",
+        "Crime"
+      ],
+      "inLanguage": "en",
+      "cast": [
+        "Brad Pitt",
+        "Elizabeth Debicki",
+        "Scott Caan",
+        "Yahya Abdul-Mateen II"
+      ],
+      "runtimeMinutes": 143,
+      "contentRating": "R",
+      "voteAverage": 7.33,
+      "previewUrl": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": "2026-11-25"
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": "2026-11-25"
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": "2026-11-26"
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": "2026-11-25"
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1457866"
+      },
+      "sourceRank": 11,
+      "keywords": [
+        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
+        "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "Comedy movie",
+        "Crime movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Brad Pitt",
+        "Elizabeth Debicki"
+      ],
+      "longTailKeywords": [
+        "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
+        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH streaming in Brazil and United States",
+        "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH cast synopsis trailer and where to watch",
+        "what Comedy to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (2026) | MatchApp Ai",
+        "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the ",
+        "keywords": [
+          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
+          "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "Comedy movie",
+          "Crime movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Brad Pitt",
+          "Elizabeth Debicki",
+          "where to watch THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH 2026",
+          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH streaming in Brazil and United States",
+          "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH cast synopsis trailer and where to watch",
+          "what Comedy to watch this week"
+        ],
+        "canonicalQuery": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH"
+      }
+    },
+    {
+      "title": "Mission: Cross 2",
+      "kind": "movie",
+      "year": 2026,
+      "origin": "KR",
+      "originName": "South Korea",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "tmdbId": "1579433",
+      "poster": "https://image.tmdb.org/t/p/w780/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "genre": [
+        "Action",
+        "Comedy"
+      ],
+      "inLanguage": "ko",
+      "cast": [
+        "Hwang Jung-min",
+        "Yum Jung-ah",
+        "Jeong Man-sik",
+        "Yoon Kyung-ho"
+      ],
+      "runtimeMinutes": 113,
+      "contentRating": "16",
+      "voteAverage": 7.2,
+      "previewUrl": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/movie/1579433"
+      },
+      "sourceRank": 12,
+      "keywords": [
+        "Mission: Cross 2",
+        "Mission: Cross 2 2026",
+        "where to watch Mission: Cross 2",
+        "Action movie",
+        "Comedy movie",
+        "Netflix trending movie",
+        "Netflix Standard with Ads trending movie",
+        "Hwang Jung-min",
+        "Yum Jung-ah"
+      ],
+      "longTailKeywords": [
+        "where to watch Mission: Cross 2 2026",
+        "Mission: Cross 2 streaming in Brazil and United States",
+        "Mission: Cross 2 cast synopsis trailer and where to watch",
+        "what Action to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Mission: Cross 2 (2026) | MatchApp Ai",
+        "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+        "keywords": [
+          "Mission: Cross 2",
+          "Mission: Cross 2 2026",
+          "where to watch Mission: Cross 2",
+          "Action movie",
+          "Comedy movie",
+          "Netflix trending movie",
+          "Netflix Standard with Ads trending movie",
+          "Hwang Jung-min",
+          "Yum Jung-ah",
+          "where to watch Mission: Cross 2 2026",
+          "Mission: Cross 2 streaming in Brazil and United States",
+          "Mission: Cross 2 cast synopsis trailer and where to watch",
+          "what Action to watch this week"
+        ],
+        "canonicalQuery": "Mission: Cross 2"
       }
     },
     {
@@ -1550,7 +1570,7 @@
       ],
       "runtimeMinutes": 121,
       "contentRating": "PG-13",
-      "voteAverage": 6.8,
+      "voteAverage": 6.81,
       "previewUrl": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
       "availability": {
         "BR": {
@@ -1613,6 +1633,140 @@
           "what Adventure to watch this week"
         ],
         "canonicalQuery": "Jumanji: Open World"
+      }
+    },
+    {
+      "title": "Signal",
+      "kind": "tv",
+      "year": 2016,
+      "origin": "KR",
+      "originName": "South Korea",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix",
+        "Amazon Prime Video",
+        "Netflix Standard with Ads",
+        "Amazon Prime Video with Ads",
+        "Tencent Video",
+        "The Roku Channel",
+        "Tubi TV",
+        "Amasian TV"
+      ],
+      "tmdbId": "64840",
+      "poster": "https://image.tmdb.org/t/p/w780/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "description": "Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "genre": [
+        "Crime",
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "inLanguage": "ko",
+      "cast": [
+        "Lee Je-hoon",
+        "Kim Hye-soo",
+        "Cho Jin-woong",
+        "Ahn Jae-hong"
+      ],
+      "runtimeMinutes": null,
+      "contentRating": "TV-MA",
+      "voteAverage": 8.1,
+      "previewUrl": "https://www.youtube.com/watch?v=JnX9ctyNrAI",
+      "availability": {
+        "BR": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/64840-sigeuneol/watch?locale=BR",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Amazon Prime Video",
+            "Netflix Standard with Ads",
+            "Amazon Prime Video with Ads",
+            "Tencent Video"
+          ],
+          "cinema_release_date": null
+        },
+        "GB": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/64840-sigeuneol/watch?locale=GB",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Amazon Prime Video",
+            "Netflix Standard with Ads",
+            "Amazon Prime Video with Ads"
+          ],
+          "cinema_release_date": null
+        },
+        "PT": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/64840-sigeuneol/watch?locale=PT",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Tencent Video"
+          ],
+          "cinema_release_date": null
+        },
+        "US": {
+          "buy": [],
+          "link": "https://www.themoviedb.org/tv/64840-sigeuneol/watch?locale=US",
+          "rent": [],
+          "stream": [
+            "Netflix",
+            "Amazon Prime Video",
+            "Netflix Standard with Ads",
+            "Amazon Prime Video with Ads",
+            "Tencent Video",
+            "The Roku Channel",
+            "Tubi TV",
+            "Amasian TV"
+          ],
+          "cinema_release_date": null
+        },
+        "source": "tmdb-watch-providers",
+        "attribution": "JustWatch via TMDB",
+        "source_page_url": "https://www.themoviedb.org/tv/64840"
+      },
+      "sourceRank": 14,
+      "keywords": [
+        "Signal",
+        "Signal 2016",
+        "where to watch Signal",
+        "Crime series",
+        "Mystery series",
+        "Sci-Fi & Fantasy series",
+        "Netflix trending series",
+        "Amazon Prime Video trending series",
+        "Lee Je-hoon",
+        "Kim Hye-soo"
+      ],
+      "longTailKeywords": [
+        "where to watch Signal 2016",
+        "Signal streaming in Brazil and United States",
+        "Signal cast synopsis trailer and where to watch",
+        "what Crime to watch this week"
+      ],
+      "seo": {
+        "title": "Where to watch Signal (2016) | MatchApp Ai",
+        "description": "Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+        "keywords": [
+          "Signal",
+          "Signal 2016",
+          "where to watch Signal",
+          "Crime series",
+          "Mystery series",
+          "Sci-Fi & Fantasy series",
+          "Netflix trending series",
+          "Amazon Prime Video trending series",
+          "Lee Je-hoon",
+          "Kim Hye-soo",
+          "where to watch Signal 2016",
+          "Signal streaming in Brazil and United States",
+          "Signal cast synopsis trailer and where to watch",
+          "what Crime to watch this week"
+        ],
+        "canonicalQuery": "Signal"
       }
     },
     {
@@ -1690,7 +1844,7 @@
         "attribution": "JustWatch via TMDB",
         "source_page_url": "https://www.themoviedb.org/movie/940009"
       },
-      "sourceRank": 14,
+      "sourceRank": 15,
       "keywords": [
         "Ray Gunn",
         "Ray Gunn 2026",
@@ -1732,202 +1886,90 @@
       }
     },
     {
-      "title": "Mission: Cross 2",
+      "title": "Focker In-Law",
       "kind": "movie",
       "year": 2026,
-      "origin": "KR",
-      "originName": "South Korea",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "tmdbId": "1579433",
-      "poster": "https://image.tmdb.org/t/p/w780/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
-      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "origin": "US",
+      "originName": "United States",
+      "platform": "Cinemas",
+      "platforms": [],
+      "tmdbId": "1400336",
+      "poster": "https://image.tmdb.org/t/p/w780/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
       "genre": [
-        "Action",
-        "Comedy"
+        "Comedy",
+        "Romance"
       ],
-      "inLanguage": "ko",
+      "inLanguage": "en",
       "cast": [
-        "Hwang Jung-min",
-        "Yum Jung-ah",
-        "Jeong Man-sik",
-        "Yoon Kyung-ho"
+        "Ben Stiller",
+        "Ariana Grande",
+        "Robert De Niro",
+        "Skyler Gisondo"
       ],
-      "runtimeMinutes": 113,
-      "contentRating": "16",
-      "voteAverage": 7.1,
-      "previewUrl": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
+      "runtimeMinutes": 105,
+      "contentRating": "PG-13",
+      "voteAverage": 6.86,
+      "previewUrl": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
       "availability": {
         "BR": {
           "buy": [],
-          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=BR",
+          "link": null,
           "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
+          "stream": [],
+          "cinema_release_date": "2026-11-26"
         },
-        "GB": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=GB",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "PT": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=PT",
-          "rent": [],
-          "stream": [
-            "Netflix"
-          ],
-          "cinema_release_date": null
-        },
-        "US": {
-          "buy": [],
-          "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=US",
-          "rent": [],
-          "stream": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ],
-          "cinema_release_date": null
-        },
-        "source": "tmdb-watch-providers",
-        "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1579433"
-      },
-      "sourceRank": 15,
-      "keywords": [
-        "Mission: Cross 2",
-        "Mission: Cross 2 2026",
-        "where to watch Mission: Cross 2",
-        "Action movie",
-        "Comedy movie",
-        "Netflix trending movie",
-        "Netflix Standard with Ads trending movie",
-        "Hwang Jung-min",
-        "Yum Jung-ah"
-      ],
-      "longTailKeywords": [
-        "where to watch Mission: Cross 2 2026",
-        "Mission: Cross 2 streaming in Brazil and United States",
-        "Mission: Cross 2 cast synopsis trailer and where to watch",
-        "what Action to watch this week"
-      ],
-      "seo": {
-        "title": "Where to watch Mission: Cross 2 (2026) | MatchApp Ai",
-        "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-        "keywords": [
-          "Mission: Cross 2",
-          "Mission: Cross 2 2026",
-          "where to watch Mission: Cross 2",
-          "Action movie",
-          "Comedy movie",
-          "Netflix trending movie",
-          "Netflix Standard with Ads trending movie",
-          "Hwang Jung-min",
-          "Yum Jung-ah",
-          "where to watch Mission: Cross 2 2026",
-          "Mission: Cross 2 streaming in Brazil and United States",
-          "Mission: Cross 2 cast synopsis trailer and where to watch",
-          "what Action to watch this week"
-        ],
-        "canonicalQuery": "Mission: Cross 2"
-      }
-    },
-    {
-      "title": "King",
-      "kind": "movie",
-      "year": 2026,
-      "origin": "IN",
-      "originName": "India",
-      "platform": "Cinemas",
-      "platforms": [],
-      "tmdbId": "1145110",
-      "poster": "https://image.tmdb.org/t/p/w780/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "description": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
-      "genre": [
-        "Action",
-        "Thriller"
-      ],
-      "inLanguage": "hi",
-      "cast": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Anil Kapoor"
-      ],
-      "runtimeMinutes": 197,
-      "contentRating": "NR",
-      "voteAverage": 5.9,
-      "previewUrl": "https://www.youtube.com/watch?v=6AEju7_sZxg",
-      "availability": {
         "GB": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2027-01-01"
-        },
-        "PT": {
-          "buy": [],
-          "link": null,
-          "rent": [],
-          "stream": [],
-          "cinema_release_date": "2026-12-24"
+          "cinema_release_date": "2026-11-25"
         },
         "US": {
           "buy": [],
           "link": null,
           "rent": [],
           "stream": [],
-          "cinema_release_date": "2026-12-23"
+          "cinema_release_date": "2026-11-25"
         },
         "source": "tmdb-watch-providers",
         "attribution": "JustWatch via TMDB",
-        "source_page_url": "https://www.themoviedb.org/movie/1145110"
+        "source_page_url": "https://www.themoviedb.org/movie/1400336"
       },
       "sourceRank": 16,
       "keywords": [
-        "King",
-        "King 2026",
-        "where to watch King",
-        "Action movie",
-        "Thriller movie",
-        "Shah Rukh Khan",
-        "Suhana Khan"
+        "Focker In-Law",
+        "Focker In-Law 2026",
+        "where to watch Focker In-Law",
+        "Comedy movie",
+        "Romance movie",
+        "Ben Stiller",
+        "Ariana Grande"
       ],
       "longTailKeywords": [
-        "where to watch King 2026",
-        "King streaming in Brazil and United States",
-        "King cast synopsis trailer and where to watch",
-        "what Action to watch this week"
+        "where to watch Focker In-Law 2026",
+        "Focker In-Law streaming in Brazil and United States",
+        "Focker In-Law cast synopsis trailer and where to watch",
+        "what Comedy to watch this week"
       ],
       "seo": {
-        "title": "Where to watch King (2026) | MatchApp Ai",
-        "description": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal mu",
+        "title": "Where to watch Focker In-Law (2026) | MatchApp Ai",
+        "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, f",
         "keywords": [
-          "King",
-          "King 2026",
-          "where to watch King",
-          "Action movie",
-          "Thriller movie",
-          "Shah Rukh Khan",
-          "Suhana Khan",
-          "where to watch King 2026",
-          "King streaming in Brazil and United States",
-          "King cast synopsis trailer and where to watch",
-          "what Action to watch this week"
+          "Focker In-Law",
+          "Focker In-Law 2026",
+          "where to watch Focker In-Law",
+          "Comedy movie",
+          "Romance movie",
+          "Ben Stiller",
+          "Ariana Grande",
+          "where to watch Focker In-Law 2026",
+          "Focker In-Law streaming in Brazil and United States",
+          "Focker In-Law cast synopsis trailer and where to watch",
+          "what Comedy to watch this week"
         ],
-        "canonicalQuery": "King"
+        "canonicalQuery": "Focker In-Law"
       }
     }
   ]
