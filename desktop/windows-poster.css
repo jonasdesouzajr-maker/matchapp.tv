@@ -68,3 +68,30 @@ button:focus-visible,a:focus-visible {outline:3px solid white;outline-offset:4px
   .foot span:first-child {flex:auto}
 }
 @media (forced-colors:active) {button {border:2px solid ButtonText} section {border-color:CanvasText}}
+
+/* Keep the primary control above the fixed site dock on short laptop displays. */
+:host([data-windows-guide]) {max-width:1120px!important;margin-inline:auto!important}
+@media (min-width:880px) and (max-height:820px) {
+  :host([data-windows-guide]) {max-width:min(100%,860px)!important;margin-block:0!important}
+  :host([data-windows-guide]) .copy {padding-block:2.6cqw}
+  :host([data-windows-guide]) button {margin-top:1.7cqw}
+}
+:host(#ma-free-account) {max-width:960px!important;margin:14px auto!important}
+.membership {
+  display:flex;align-items:center;gap:1.25em;
+  padding:1.15em 1.45em;border:1px solid #775838;border-radius:16px;
+  background:linear-gradient(110deg,#22132e,#140d20);color:#f6edf8;
+  font:500 clamp(14px,1.77cqw,17px)/1.5 "Segoe UI",system-ui,sans-serif;
+  text-align:start;text-transform:none;letter-spacing:normal;
+}
+.membership p {flex:1}
+.membership a {
+  text-decoration:none;display:inline-flex;align-items:center;justify-content:center;
+  min-height:46px;max-width:45%;padding:.65em 1.1em;border:1px solid #ffc977;
+  color:#ffe0a1;font-weight:700;border-radius:11px;text-align:center;
+}
+.membership a:hover {background:#422739;color:#ffebbf}
+@container (max-width:620px) {
+  .membership {flex-direction:column;text-align:center;gap:.9em;padding:1.2em}
+  .membership a {max-width:100%;width:100%}
+}

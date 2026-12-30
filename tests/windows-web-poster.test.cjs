@@ -65,3 +65,30 @@ test('Exclude other platforms, native, standalone, and Kids on Home',t=>{
     assert.equal(setup(t,cfg).host.hidden,true);
   }
 });
+test('Free registration opens the existing signup flow for guests and hides on login',t=>{
+  const {w,host}=setup(t,{agent:'Android Chrome'});
+  const offer=w.document.getElementById('ma-free-account');
+  const root=offer.shadowRoot;
+  root.querySelector('link').dispatchEvent(new w.Event('load'));
+  const cta=root.querySelector('a');
+  assert.equal(host.hidden,true);
+  assert.equal(offer.hidden,false);
+  assert.equal(cta.href,'https://matchapp.tv/?openAuth=1');
+  w.dispatchEvent(new w.CustomEvent('matchapp:langchange',{detail:'pt-BR'}));
+  assert.equal(cta.textContent,'Criar conta grátis');
+  const calls=[];
+  w.openAuthModal=()=>calls.push('open');
+  w.switchAuthTab=which=>calls.push(which);
+  assert.deepEqual(calls,[]);
+  cta.click();
+  assert.deepEqual(calls,['open','signup']);
+  for (const signedIn of [true,false]) {
+    w.document.dispatchEvent(new w.CustomEvent('matchapp:authchange',{detail:{signedIn}}));
+    assert.equal(offer.hidden,signedIn);
+  }
+});
+test('Membership promotion stays off Kids and native Android',t=>{
+  for (const options of [{path:'/kids/'},{agent:'MatchAppAiAndroid'}]) {
+    assert.equal(setup(t,options).w.document.getElementById('ma-free-account'),null);
+  }
+});
