@@ -56,21 +56,35 @@
 <meta name="twitter:image" content="https://matchapp.tv/og-image.jpg?v=20260928-brand-preview1" data-ma-preview>
 <script type="application/ld+json" data-ma-preview>{"@context":"https://schema.org","@type":"WebPage","url":"https://matchapp.tv/desktop/windows.html","name":"Install MatchApp Ai for Windows","description":"Use MatchApp Ai on Windows with the browser app. Find installation steps, permissions, update help and current official download availability.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"MatchApp Ai","url":"https://matchapp.tv/"}}</script>
 <!-- end MatchApp discovery previews -->
+<link rel="manifest" href="/manifest.json">
+<script src="/app-install-state.js?v=20260930-install-recovery1"></script>
+<script defer src="/install.js?v=20260930-install-recovery1&amp;icon=20261003-premiumicon1&amp;device=20261005-playroute2"></script>
+<script defer src="/desktop/windows-poster.js?v=20261230-2"></script>
+<style>
+  html body main#win-guide {max-width:1160px!important; margin:0 auto!important; padding:0!important; background:none!important;border:none!important}
+  #win-guide .install-notes {max-width:740px;margin:20px auto;padding:0 8px}
+  #win-guide .install-notes h1 {font-size:clamp(24px,4vw,32px);line-height:1.2}
+  #win-guide .install-notes a {text-decoration:underline;text-underline-offset:3px}
+  #win-guide .btn[hidden] {display:none!important}
+
+  @media (min-width:880px) and (max-height:820px) {
+    html.ma-reference body main#win-guide#win-guide {max-width:950px!important;margin-top:0!important}
+    #win-guide #ma-windows {margin:0 auto}
+  }
+</style>
 </head>
 <body>
 <div class="matchapp-brand-bar"><a class="matchapp-brand-link" href="/" aria-label="MatchApp Ai"><img class="matchapp-wordmark ma-playai-mark" src="/assets/brand/matchapp-ai-mark.svg?v=20261022-vector1" alt="" width="48" height="48" decoding="async" style="width:48px;height:48px;object-fit:contain;border:0;border-radius:0;box-shadow:none;background:transparent;vertical-align:middle"><span class="ma-playai-wordmark" translate="no" style="display:inline-block;vertical-align:middle;margin-left:12px;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:clamp(22px,4.6vw,30px);letter-spacing:.04em;line-height:1;white-space:nowrap;color:#E6C36A;text-shadow:0 1px 12px rgba(230,195,106,.28)">MatchApp <span style="color:#f8f1e0">Ai</span></span></a></div>
 
-<main>
-  <p>Official download · https://matchapp.tv</p>
+<main id="win-guide">
+  <div id="ma-windows" data-windows-guide data-ma-pill-exclude hidden></div>
+  <div class="install-notes">
   <h1>MatchApp Ai for Windows</h1>
-  <p class="sec" id="status">You can use MatchApp Ai in your browser now. This page checks whether a separate signed Windows installer is available.</p>
-  <p>
-    <button class="btn" type="button" id="pwa">Install as a Windows app</button>
-    <a class="btn" id="file" hidden href="#">Download Windows installer</a>
-  </p>
-  <p class="sec">Downloads are served only from matchapp.tv over HTTPS. We do not host installers on third-party sites. When a signed Setup.exe is published, its SHA-256 is shown here before you download.</p>
-<section class="sec" aria-labelledby="install-guide"><h2 id="install-guide">Add MatchApp Ai to Windows</h2><p>Open <a href="https://matchapp.tv/">MatchApp Ai</a> in Microsoft Edge. Use the app-install icon when offered, or open the browser menu and find its Apps installation option. Confirm the installation, then manage the shortcut and permissions through Edge’s apps page. See <a href="https://support.microsoft.com/en-us/edge/install-manage-or-uninstall-apps-in-microsoft-edge" target="_blank" rel="noopener noreferrer">Microsoft’s installation and removal guide</a> for your browser version.</p><h2>If the install option is missing</h2><p>You can continue in a normal browser tab. Check whether the app is already installed in the same browser profile, and whether an organisation manages installation permissions on your device. The website remains the official way to use the service when a separate Windows installer is unavailable.</p></section><section class="sec"><h2>What installation changes</h2><p>The browser app gives you a convenient way to open the live MatchApp Ai service. It does not include a streaming subscription or download films. Matching, AI responses and current provider information need an internet connection. Viewing, rental and purchase offers remain with the linked providers.</p><h2>Permissions, updates and help</h2><p>Allow microphone access only when you want to use voice input; typing remains available. Website changes arrive through the online service. If the app appears outdated, close and reopen it and check the same page in your browser. Before clearing browser data, remember that local preferences and sign-in state may be removed.</p><p>For help, send your operating system, browser, page address and the visible error to <a href="/contact.html">MatchApp support</a>. Never send passwords or payment details. Read our <a href="/privacy.html">privacy notice</a> for information about data and controls.</p></section>
+  <p class="sec" id="status">Use MatchApp Ai in your browser now or install the web app from matchapp.tv over HTTPS. The native Windows download and Microsoft Store release are coming soon.</p>
+  <a class="btn" id="file" hidden>Download Windows installer</a>
+<section class="sec" aria-labelledby="install-guide"><h2 id="install-guide">Add MatchApp Ai to Windows</h2><p>In Chrome, open the menu and choose Cast, save, and share → Install page as app. In Microsoft Edge, open <a href="https://matchapp.tv/">MatchApp Ai</a>. Use the app-install icon when offered, or open the browser menu and find its Apps installation option. Confirm the installation, then manage the shortcut and permissions through Edge’s apps page. See <a href="https://support.microsoft.com/en-us/edge/install-manage-or-uninstall-apps-in-microsoft-edge" target="_blank" rel="noopener noreferrer">Microsoft’s installation and removal guide</a> for your browser version.</p><h2>If the install option is missing</h2><p>You can continue in a normal browser tab. Check whether the app is already installed in the same browser profile, and whether an organisation manages installation permissions on your device. The website remains the official way to use the service when a separate Windows installer is unavailable.</p></section><section class="sec"><h2>What installation changes</h2><p>The browser app gives you a convenient way to open the live MatchApp Ai service. It does not include a streaming subscription or download films. Matching, AI responses and current provider information need an internet connection. Viewing, rental and purchase offers remain with the linked providers.</p><h2>Permissions, updates and help</h2><p>Allow microphone access only when you want to use voice input; typing remains available. Website changes arrive through the online service. If the app appears outdated, close and reopen it and check the same page in your browser. Before clearing browser data, remember that local preferences and sign-in state may be removed.</p><p>For help, send your operating system, browser, page address and the visible error to <a href="/contact.html">MatchApp support</a>. Never send passwords or payment details. Read our <a href="/privacy.html">privacy notice</a> for information about data and controls.</p></section>
   <p><a href="/" style="color:#e8c56a">Back to MatchApp</a></p>
+  </div>
 </main>
 <script src="/desktop-install.js?v=20260923-desk1"></script>
 <script>
@@ -78,17 +92,13 @@ fetch('/desktop/packages.json',{cache:'no-store'}).then(function(r){return r.jso
   var w=p.adult&&p.adult.windows;
   var status=document.getElementById('status');
   var file=document.getElementById('file');
-  if(w&&w.available&&w.url&&w.url.indexOf('https://matchapp.tv/')===0){
-    file.href=w.url; file.hidden=false;
-    status.textContent='Signed Windows installer ready. SHA-256: '+(w.sha256||'listed with the file')+'.';
-  } else {
-    status.textContent='The secure Windows software install today is the official MatchApp Ai app package through Microsoft Edge or Google Chrome. A signed Setup.exe will appear here when it is published.';
-  }
+  if (!w || w.available!==true || typeof w.url!=='string' || !/^[a-f0-9]{64}$/i.test(w.sha256 || '')) return;
+  var url=new URL(w.url);
+  if(url.origin!=='https://matchapp.tv'||url.username||url.password||!url.pathname.endsWith('.exe')) return;
+  file.href=url.href;
+  file.hidden=false;
+  status.textContent='Windows installer · SHA-256 '+w.sha256;
 }).catch(function(){});
-document.getElementById('pwa').onclick=function(){
-  if(typeof installMatchApp==='function') installMatchApp();
-  else location.href='/?install=windows';
-};
 </script>
 </body>
 </html>
