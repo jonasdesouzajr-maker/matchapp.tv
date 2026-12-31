@@ -15,8 +15,9 @@ async function fingerprint(value:string){
  const raw=new TextEncoder().encode(secret+":"+value);
  return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",raw))).map(b=>b.toString(16).padStart(2,"0")).join("");
 }
-// Keep the existing buffered contract for older clients. New clients can play
-// Cedar's 24 kHz signed little-endian PCM as it arrives, before synthesis ends.
+// Buffered MP3 contract for all clients (streaming clients already decode
+// non-PCM responses using WebAudio). The deprecated TTS primary
+// was removed ahead of its 2027-01-06 shutdown; modern Cedar is now first.
 // One bounded modern-voice request. The returned transcript must match the
 // supplied text before accepting generated audio.
 async function synthModernOpenAI(openai:string,text:string,locale:string):Promise<{audio:Uint8Array,provider:string,mime:string}|null>{
@@ -54,48 +55,10 @@ async function synthModernOpenAI(openai:string,text:string,locale:string):Promis
   }catch(error){console.error("[jonas-speech] Modern OpenAI unavailable",String(error).slice(0,80));}
  return null;
 }
-async function synth(text:string,locale:string,stream=false,allowElevenLabs=false,preferModern=false):Promise<{audio:Uint8Array|ReadableStream<Uint8Array>,provider:string,mime:string}|null>{
+async function synth(text:string,locale:string,allowElevenLabs=false):Promise<{audio:Uint8Array,provider:string,mime:string}|null>{
  const openai=Deno.env.get("OPENAI_API_KEY")?.trim();
- if(openai&&preferModern){const modern=await synthModernOpenAI(openai,text,locale);if(modern)return modern;}
- if(openai){
-  try{
-   const resp=await fetch("https://api.openai.com/v1/audio/speech",{
-    method:"POST",headers:{"Authorization":"Bearer "+openai,"Content-Type":"application/json"},
-    signal:AbortSignal.timeout(18000),
-    body:JSON.stringify({
-     model:"gpt-4o-mini-tts",voice:"cedar",response_format:stream?"pcm":"mp3",speed:1,
-     input:text,
-     instructions:"Speak ONLY the supplied text in its original language ("+locale+"). Use "+JONAS_VOICE_STYLE+". The voice represents Jonas, the adult entertainment concierge. Speak clearly and naturally, never robotically. Never change the meaning, add speech or switch language."
-    })
-   });
-   if(resp.ok){
-    if(stream&&resp.body){
-     const reader=resp.body.getReader();
-     // Validate the start before committing headers, so empty/error responses
-     // still reach the approved Charon fallback. Never buffer the full reply.
-     const first=await reader.read();
-     if(!first.done&&first.value.length){
-      let size=first.value.length;
-      const audio=new ReadableStream<Uint8Array>({
-       start(controller){controller.enqueue(first.value)},
-       async pull(controller){
-        try{
-         const next=await reader.read();
-         if(next.done){controller.close();return}
-         size+=next.value.length;
-         if(size>=4_000_000)throw new Error("invalid_audio");
-         controller.enqueue(next.value);
-        }catch(error){await reader.cancel().catch(()=>{});controller.error(error)}
-       },
-       cancel(reason){return reader.cancel(reason)}
-      });
-      return {audio,provider:"openai",mime:"audio/pcm;rate=24000"};
-     }
-    }else{const data=new Uint8Array(await resp.arrayBuffer());if(data.length>100&&data.length<4_000_000)return {audio:data,provider:"openai",mime:"audio/mpeg"};}
-   }
-   else console.error("[jonas-speech] OpenAI HTTP",resp.status);
-  }catch(error){console.error("[jonas-speech] OpenAI unavailable",String(error).slice(0,80));}
- }
+ // Modern Cedar (gpt-audio-1.5) is the primary voice for every client.
+ if(openai){const modern=await synthModernOpenAI(openai,text,locale);if(modern)return modern;}
  // ElevenLabs is an opt-in, server-side fallback: never expose its key to browsers.
  // MP3 is returned as buffered audio, including to clients that requested PCM.
  // Those clients already decode non-PCM responses using WebAudio.
@@ -146,8 +109,6 @@ async function synth(text:string,locale:string,stream=false,allowElevenLabs=fals
    } else console.error("[jonas-speech] Gemini TTS HTTP",response.status);
   }catch(error){console.error("[jonas-speech] Gemini TTS unavailable",String(error).slice(0,90));}
  }
- // Modern OpenAI is tried at the end when normal providers fail.
- if(openai&&!preferModern){const modern=await synthModernOpenAI(openai,text,locale);if(modern)return modern;}
  // Never substitute an unverified voice provider; fail closed. 
  return null;
 }
@@ -175,7 +136,7 @@ Deno.serve(async(req:Request)=>{
  const bucket=await fingerprint(userId?"user:"+userId:"guest:"+trustedIp);
  const {data:allowed,error:limitError}=await admin.rpc("jonas_speech_reserve",{p_bucket:bucket,p_limit:userId?35:12,p_global_limit:700});
  if(limitError||allowed!==true)return result({error:"speech_limit_reached"},429,origin);
- const speech=await synth(text,localeMap[language],body?.stream===true,body?.voiceVersion===2,body?.voiceVersion===3);
+ const speech=await synth(text,localeMap[language],body?.voiceVersion===2);
  if(!speech)return result({error:"speech_provider_unavailable"},503,origin);
- return new Response(speech.audio,{status:200,headers:{...headers,"Content-Type":speech.mime,"X-Jonas-Voice":(speech.provider==="openai"||speech.provider==="openai-modern")?"male-cedar":speech.provider==="elevenlabs"?"male-elevenlabs":"male-charon","X-Jonas-Voice-Backend":speech.provider,"Access-Control-Expose-Headers":"X-Jonas-Voice,X-Jonas-Voice-Backend","Cache-Control":"private,no-store",...(speech.audio instanceof Uint8Array?{"Content-Length":String(speech.audio.length)}:{})}});
+ return new Response(speech.audio,{status:200,headers:{...headers,"Content-Type":speech.mime,"X-Jonas-Voice":speech.provider==="openai-modern"?"male-cedar":speech.provider==="elevenlabs"?"male-elevenlabs":"male-charon","X-Jonas-Voice-Backend":speech.provider,"Access-Control-Expose-Headers":"X-Jonas-Voice,X-Jonas-Voice-Backend","Cache-Control":"private,no-store",...(speech.audio instanceof Uint8Array?{"Content-Length":String(speech.audio.length)}:{})}});
 });
