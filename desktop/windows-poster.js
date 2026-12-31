@@ -20,7 +20,7 @@
       "Web app installed",
       "Windows preview",
       "Create a free account",
-      "Save your picks, get alerts and claim daily check-in rewards on the web. No card required."
+      "Save your picks and earn daily check-in rewards. No card needed."
     ],
     "pt-BR": [
       "No Windows",
@@ -33,7 +33,7 @@
       "App web instalado",
       "Prévia para Windows",
       "Criar conta grátis",
-      "Salve suas escolhas, receba avisos e ganhe recompensas com o check-in diário no site. Não precisa de cartão."
+      "Salve suas escolhas e ganhe recompensas diárias. Sem cartão."
     ],
     "es": [
       "En Windows",
@@ -217,7 +217,10 @@
   invitation.id = 'ma-free-account';
   invitation.hidden = true;
   invitation.setAttribute('data-ma-pill-exclude','');
-  host.after(invitation);
+  const discovery = !guide && document.documentElement.classList.contains('ma-plain-browser')
+    ? document.getElementById('matcher') : null;
+  if (discovery) { invitation.setAttribute('data-inline',''); discovery.append(invitation); }
+  else host.after(invitation);
   const account = invitation.attachShadow({mode:'open'});
   const link = document.createElement('a');
   link.href = '/?openAuth=1';
@@ -234,7 +237,7 @@
   });
   const style = document.createElement('link');
   style.rel = 'stylesheet';
-  style.href = '/desktop/windows-poster.css?v=20261230-2';
+  style.href = '/desktop/windows-poster.css?v=20261230-2&discovery=20261231-1';
   let styled = false;
   style.onload = () => { styled = true; render(); };
   const accountStyle = style.cloneNode();

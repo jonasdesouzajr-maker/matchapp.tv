@@ -4,12 +4,13 @@ test('all current curated titles have exact verified Apple or Open Library sourc
  const data=JSON.parse(read('ebooks/verified-book-index-20261011.json'));
  const seen=new Set();
  assert.equal(data.source,'Open Library + Apple Books');
- assert.equal(data.entries.length,13);
+ assert.equal(data.entries.length,13+data.catalogAdditions);
+ assert.equal(data.catalogAdditions,166);
  for(const e of data.entries){
   assert.ok(['Open Library','Apple Books'].includes(e.source));
   if(e.source==='Open Library'){
-   assert.match(e.cover,/^https:\/\/covers\.openlibrary\.org\/b\/id\/\d+-L\.jpg$/);
-   assert.match(e.url,/^https:\/\/openlibrary\.org\/works\/OL\d+W$/);
+   assert.match(e.cover,/^https:\/\/covers\.openlibrary\.org\/b\/id\/\d+-L\.jpg(?:\?default=false)?$/);
+   assert.match(e.url,/^https:\/\/openlibrary\.org\/(?:works\/OL\d+W|books\/OL\d+M)$/);
   }else{
    assert.match(e.cover,/^https:\/\/is\d+-ssl\.mzstatic\.com\/image\/thumb\/.+\/600x600bb\.jpg$/);
    assert.match(e.url,/^https:\/\/books\.apple\.com\/(?:br|us)\/book\/[^\s]+\/id\d+/);
@@ -40,8 +41,8 @@ test('browser uses same-origin verified snapshot before external searches',async
   const burn=await d.lookup({title:'Burn of the Everflame',author:'Penn Cole'});
   assert.equal(burn.source,'Open Library');
   assert.equal(burn.url,'https://openlibrary.org/works/OL45342463W');
-  assert.equal(burn.cover,'https://covers.openlibrary.org/b/id/15259750-L.jpg');
-  assert.deepEqual(urls,['/ebooks/verified-book-index-20261011.json?v=20261011-a2']);
+  assert.equal(burn.cover,'https://covers.openlibrary.org/b/id/15259750-L.jpg?default=false');
+  assert.deepEqual(urls,['/ebooks/verified-book-index-20261011.json?v=20261231-b1']);
  }finally{if(oldWindow===undefined)delete global.window;else global.window=oldWindow;global.fetch=oldFetch}
 });
 test('ebook header, visual loading, and Jonas legacy controls are constrained',()=>{
