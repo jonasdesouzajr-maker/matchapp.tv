@@ -17,7 +17,7 @@ async function prepare(){
   if(!root.MatchAppEbooks?.ready){
    if(!preparing)preparing=new Promise((resolve,reject)=>{
     const script=document.createElement('script');script.dataset.readingStateOnly='1';
-    script.src='/ebooks/ebook-matcher.js?v=20261011-meta1&reliability=20261018-1&lifetime=20261019-1&art=20261020-source1&locale=20261020-books14-1&ebookart=20261020-renditions1&fastart=20261020-1&audiocover=20261022-1&guestcountry=20261027-1&shelves=20261104&locale71=1';
+    script.src='/ebooks/ebook-matcher.js?v=20261011-meta1&reliability=20261018-1&lifetime=20261019-1&art=20261020-source1&locale=20261020-books14-1&ebookart=20261020-renditions1&fastart=20261020-1&audiocover=20261022-1&guestcountry=20261027-1&shelves=20261104&locale71=1&discovery=20261231-1';
     const timer=setTimeout(()=>reject(Error(copy('reading.historyUnavailable','Reading history unavailable'))),7000);
     script.onload=()=>{clearTimeout(timer);resolve();};script.onerror=()=>{clearTimeout(timer);reject(Error(copy('reading.historyUnavailable','Reading history unavailable')));};
     document.head.appendChild(script);
@@ -146,8 +146,9 @@ function bookCard(b,format){
   links+=external(first,'Amazon — check edition',{paid:tagged,affiliate:tagged,copy:'reading.amazonEdition'})+
    external('https://www.kobo.com/search?query='+q,'Kobo book search',{copy:'reading.koboSearch'});
  }
- return '<article class="reading-ai-card"><div class="reading-ai-wordmark" aria-hidden="true">📚</div>'+
- '<div><span class="reading-ai-label"'+copyAttributes(audio?'reading.audioLabel':'reading.ebookLabel')+'>'+esc(copy(audio?'reading.audioLabel':'reading.ebookLabel','CURATED BOOK PROFILE · '+(audio?'AUDIO VERIFICATION REQUIRED':'E-BOOK')))+
+ return '<article class="reading-ai-card reading-book-card">'+
+ (audio ? '' : '<div class="reading-source-art" hidden><img data-reading-cover hidden alt=""></div>') +
+ '<div class="reading-book-copy"><span class="reading-ai-label"'+copyAttributes(audio?'reading.audioLabel':'reading.ebookLabel')+'>'+esc(copy(audio?'reading.audioLabel':'reading.ebookLabel','CURATED BOOK PROFILE · '+(audio?'AUDIO VERIFICATION REQUIRED':'E-BOOK')))+
  '</span><h4 data-book-identity>'+esc(b.title)+'</h4><p'+copyAttributes('reading.by',{author:b.author})+'>'+esc(copy('reading.by','by '+b.author,{author:b.author}))+'</p><p class="reading-ai-description" data-source-lang="en" data-book-source-content lang="en" translate="no">'+esc(b.summary)+'</p>'+sourceLanguage()+
  '<div class="reading-ai-links">'+links+'</div>'+
  '<small'+copyAttributes(audio?'reading.audioNote':'reading.ebookNote')+'>'+esc(copy(audio?'reading.audioNote':'reading.ebookNote',audio?'An audiobook edition is not confirmed by a store search. Use Match E-books Ai to verify exact title and author.':'Stores and free edition eligibility vary by country.'))+'</small>'+
@@ -174,6 +175,14 @@ function paintSources(mode,results,host,previous){
  results.map(r=>mode==='magazine'?magCard(r):bookCard(r,mode)).join('');
  if(previous)previous.replaceWith(section);else host.appendChild(section);
  paintedSources.set(section,{mode,results});
+ // Text and store links are immediately usable, even if the cover service is down.
+ // A work-level cover is never evidence for a specific audio recording.
+ if(mode==='ebook' && root.MatchAppBookDetails?.hydrate){
+  section.querySelectorAll('.reading-book-card').forEach((card,i)=>{
+   const book=results[i];
+   if(book)void root.MatchAppBookDetails.hydrate(card,book,{format:'ebook'}).catch(()=>{});
+  });
+ }
  root.MatchAppBooksLocale?.paint?.(section);
  section.querySelectorAll('[data-reading-icon-title]').forEach(img=>root.MatchAppBooksLocale?.bind?.(img,'reading.publisherIcon',{title:img.dataset.readingIconTitle},'alt'));
  // A publisher may block off-site icons, so keep its real name visible

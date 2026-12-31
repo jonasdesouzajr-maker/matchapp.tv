@@ -631,3 +631,17 @@ html body.page-home #ebook-matcher-root details.ebook-home-picks .ebook-top-sect
 html body.page-home #ebook-matcher-root details.ebook-home-picks .ebook-top-rail{padding-bottom:12px!important;}
 @media(max-width:620px){.ebook-page .ebook-hub-top,.ebook-page .ebook-hub-magazines{padding:12px!important;}
  .ebook-page .ebook-top-rail{grid-auto-columns:minmax(156px,min(75vw,218px));}}
+
+/* Source artwork in Ask AI. Reserve no empty column for a missing image. */
+.reading-ai-card.reading-book-card{grid-template-columns:minmax(0,1fr)}
+.reading-ai-card.reading-book-card.reading-has-art{grid-template-columns:clamp(76px,18vw,124px) minmax(0,1fr)}
+.reading-source-art[hidden]{display:none!important}
+.reading-source-art img[data-reading-cover]{display:block;width:100%!important;height:auto!important;max-height:200px;object-fit:contain!important;border-radius:6px}
+.reading-book-copy{min-width:0;overflow-wrap:anywhere}
+.reading-book-copy .ebook-verified-meta{display:flex;gap:6px 12px;flex-wrap:wrap;font-size:.825rem;margin:8px 0}
+.reading-book-copy .ebook-verified-meta a{color:inherit;text-decoration:underline}
+@media(max-width:480px){
+ .reading-ai-card.reading-book-card.reading-has-art{display:block}
+ .reading-source-art{float:inline-start;width:82px;margin-inline-end:12px;margin-bottom:10px}
+ .reading-book-copy .reading-ai-links{clear:both}
+}

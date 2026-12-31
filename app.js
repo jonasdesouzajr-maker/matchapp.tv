@@ -554,7 +554,7 @@ const COVER_SAFE_MODE = new Set([
 window.COVER_SAFE_MODE = COVER_SAFE_MODE;
 
 // In-memory cache so the same title never re-hits the network twice per session.
-const COVER_CACHE = {};
+const COVER_CACHE = Object.create(null);
 
 // Kept as a named function because several call sites use it, but it no longer
 // depends on placehold.co. Relying on a third-party image host for the fallback
@@ -1178,7 +1178,11 @@ async function getRealCoverImage(title, hints) {
     const cacheKey = hints && (hints.year || hints.countryCode) ? `${title}::${hints.year || ''}${hints.countryCode || ''}` : title;
     if (COVER_CACHE[cacheKey]) return COVER_CACHE[cacheKey];
 
-    const cacheAndReturn = (url) => { COVER_CACHE[cacheKey] = url; return url; };
+    // Provider outages should not turn a temporary SVG into a session-long poster.
+    const cacheAndReturn = (url) => {
+        if (typeof url === 'string' && url.startsWith('https://')) COVER_CACHE[cacheKey] = url;
+        return url;
+    };
 
     // 1. Offline Dictionary — exact match only (case-insensitive). The previous
     //    version used title.includes(key) in either direction, so a title that

@@ -73,7 +73,8 @@ test('current E-book suggestions carry source labels and refresh metadata',()=>{
  assert.match(top,/Current US bestseller list/);
  assert((top.match(/\{title:/g)||[]).length>=10);
  const hub=read('ebooks/index.html');
- assert.match(hub,/Top E-books right now/);
+ assert.match(hub,/E-book picks/);
+ assert.doesNotMatch(hub,/Top E-books right now/);
  assert.match(hub,/UPDATED SEPTEMBER 24, 2026/);
 });
 

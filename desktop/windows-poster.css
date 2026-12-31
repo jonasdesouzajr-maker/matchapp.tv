@@ -95,3 +95,12 @@ button:focus-visible,a:focus-visible {outline:3px solid white;outline-offset:4px
   .membership {flex-direction:column;text-align:center;gap:.9em;padding:1.2em}
   .membership a {max-width:100%;width:100%}
 }
+
+:host(#ma-free-account[data-inline]){margin:0!important;width:100%!important;max-width:none!important}
+:host([data-inline]) .membership{background:transparent;border:0;border-top:1px solid #76688766;border-radius:0;padding:12px 0 0;gap:8px 16px;font-size:14px;color:var(--cinema-text,#f6edf8)}
+:host([data-inline]) .membership p{margin:0}
+:host([data-inline]) .membership a{color:var(--cinema-gold,#ffe0a1);border-color:currentColor;padding:.45em 1.1em;min-height:44px}
+:host([data-inline]) .membership a:hover{color:#fff2cb;background:#35233e}
+@container(max-width:620px){
+ :host([data-inline]) .membership{font-size:13px;line-height:1.4;text-align:start;align-items:stretch}
+}
