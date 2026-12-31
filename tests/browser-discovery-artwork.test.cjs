@@ -50,7 +50,7 @@ test('Ask AI shows real art only after successful load and keeps e-books separat
   assert.equal(w.MatchAppReadingAI.render('book Pro Git',host),1);
   await new Promise(r=>setImmediate(r));
   const img=host.querySelector('img[data-reading-cover]');
-  assert.match(img.src,/covers\.openlibrary\.org\/b\/id\/7892827-L\.jpg/);
+  assert.equal(img.src,'https://covers.openlibrary.org/b/id/7892827-L.jpg?default=false');
   assert.equal(img.parentElement.hidden,true);
   Object.defineProperty(img,'naturalWidth',{value:270});
   img.dispatchEvent(new w.Event('load'));
