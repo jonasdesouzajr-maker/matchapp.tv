@@ -38,9 +38,12 @@ require('node:test')('Where to Watch surfaces filtered titles and restores the d
   assert.strictEqual(doc.activeElement,input);
   assert.strictEqual(status.textContent,'0 titles found');
   assert.deepStrictEqual(visible(),[]);
+  let aligned;
+  status.scrollIntoView=options=>{aligned=options.block;};
   input.value='The Bear';
   input.form.dispatchEvent(new w.Event('submit',{cancelable:true}));
   assert.notStrictEqual(doc.activeElement,input);
+  assert.strictEqual(aligned,'center');
   assert.strictEqual(status.textContent,'1 title found');
   assert.deepStrictEqual(visible(),['The Bear']);
   assert.strictEqual(new URL(w.location.href).searchParams.get('src'),'guide');
