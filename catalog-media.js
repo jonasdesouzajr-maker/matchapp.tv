@@ -1213,14 +1213,14 @@
   function renderAvailability(host,meta,{title='',kids=false,region=''}={}){
     if(!host)return;host.replaceChildren();host.hidden=true;
     if(!meta||(kids&&meta.kids_approved!==true))return;
-    const actualTitle=title||meta.title||'',a=availability(meta,region);
+    const actualTitle=title||meta.title||'';
     const identity=window.currentMatchIdentity;
     const selected=host.id==='matchapp-main-availability' && !kids &&
       identity?.title===actualTitle && identity.watchProviders;
     const wanted=Array.isArray(selected) && selected.length>0;
     const matches=name=>!wanted || selected.some(service=>typeof canonicalProviderName==='function'
       ? canonicalProviderName(name)===canonicalProviderName(service) : name===service);
-    const links=providerLinks(meta,actualTitle,a.region).filter(link=>matches(link.provider));
+    const a=availability(meta,region),links=providerLinks(meta,actualTitle,a.region).filter(link=>matches(link.provider));
     const streaming=a.streams.some(matches);
     const genres=(Array.isArray(meta.genres)?meta.genres:[]).filter(Boolean);
     const wrap=document.createElement('div');wrap.className='matchapp-title-availability';

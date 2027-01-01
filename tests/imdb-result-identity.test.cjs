@@ -72,10 +72,11 @@ test('initial result identity preserves the exact source release year and valida
  const marker=app.indexOf('    const sourceImdbId = ',app.indexOf('async function renderResult('));
  const end=app.indexOf("    document.dispatchEvent(new CustomEvent('matchapp:newmatch'",marker);
  assert(marker>0&&end>marker);
- for(const value of [id,'tt21626284/unsafe']){
-  const win={};
-  vm.runInNewContext(app.slice(marker,end),{window:win,selected:{title,cats:['movie'],_tmdbId:1163194,_tmdbKind:'movie',
+ for(const value of [id,'tt21626284/unsafe'])for(const isSpecificSearch of [false,true]){
+  const win={lastMatchCriteria:{plat:['Netflix','Prime Video']}};
+  vm.runInNewContext(app.slice(marker,end),{window:win,isSpecificSearch,selected:{title,cats:['movie'],platformVerified:true,_tmdbId:1163194,_tmdbKind:'movie',
     _meta:{year:'2024',imdbId:value}},exactSpotifyPlaylistCover:()=>null});
+  assert.deepEqual([...win.currentMatchIdentity.watchProviders],isSpecificSearch?[]:['Netflix','Prime Video']);
   assert.equal(win.currentMatchIdentity.year,'2024','iTunes source years must survive before optional enrichment');
   assert.equal(win.currentMatchIdentity.imdbId,value===id?id:'');
  }
