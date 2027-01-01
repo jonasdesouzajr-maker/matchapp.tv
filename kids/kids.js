@@ -278,7 +278,9 @@
   function renderWatchLinks() {
     const item=currentWatchItem;if(!item||!allowedForAge(item,currentAge()))return;
     const link=document.getElementById('kids-watch-continue');link.href=watchUrl(item);link.textContent=tr(officialChannels[item.title]?'channel':new URL(link.href).origin==='https://www.justwatch.com'?'watchGuide':'watchFallback');
-    document.getElementById('kids-watch-fallback').href=watchFallback(item);
+    const fallback=document.getElementById('kids-watch-fallback');
+    fallback.href=watchFallback(item);
+    fallback.hidden=fallback.href===link.href;
     document.getElementById('kids-watch-note').textContent=item.note?tr(item.note):'';
   }
 
@@ -671,7 +673,12 @@
   function highlightTitle(key) {
     const item = allowedLibrary(currentAge()).find(x => slug(x) === key);
     if (!item) return;
-    category='all';document.getElementById('kids-search').value='';document.getElementById('kids-era').value='all';renderChips();renderGrid();
+    // A shared title may be beyond the first browse batch. Use the same
+    // age-filtered search as a manual lookup, without spending a match.
+    category='all';
+    document.getElementById('kids-search').value=item.title;
+    document.getElementById('kids-era').value='all';
+    renderChips();renderGrid();
     const card = [...document.querySelectorAll('#kids-grid .kids-card')].find(el => el.dataset.title === item.title);
     card?.scrollIntoView({behavior:'auto', block:'center'});
     card?.querySelector('button')?.focus({preventScroll:true});
@@ -725,7 +732,11 @@
       const poster=document.getElementById('kid-detail-'+slug(item));
       await window.KidsAccount.remember({title:item.title,posterUrl:poster?.currentSrc||makePoster(item),streamUrl:watchUrl(item)},action,matchedUserId);
       status.textContent=tr('historySaved');document.getElementById('kids-rematch-actions').hidden=false;
-      if(action==='save'){savedTitles.add(slug(item));write(SAVED_KEY,JSON.stringify([...savedTitles]));renderSaved();notifyFavorites();}
+      if(action==='save'){
+        savedTitles.add(slug(item));
+        write(SAVED_KEY,JSON.stringify([...savedTitles]));
+        paintSavedButtons();renderSaved();notifyFavorites();
+      }
     }catch(_){status.textContent=tr('historyError');window.MatchAppErrors?.decorate(status,{code:'kids-history'});button.disabled=false;}
   }
   async function awardKidsShareReward(){
@@ -790,10 +801,6 @@
     if (ranked.length) { event.preventDefault(); ranked[0].el.focus({preventScroll:true}); ranked[0].el.scrollIntoView({block:'nearest',behavior:'auto'}); }
   }
 
-  function exitKids() {
-    write(MODE_KEY, 'false');
-  }
-
   function boot() {
     write(MODE_KEY, 'true');
     const params = new URLSearchParams(location.search);
@@ -809,7 +816,6 @@
       const label=event.target;
       if(label?.matches('.kids-install [data-k]'))label.textContent=tr(label.dataset.k);
     });
-    document.getElementById('kids-exit')?.addEventListener('click', exitKids);
     ageSelect?.addEventListener('change', () => { kidsBrowseVisible=KIDS_BROWSE_BATCH;write(AGE_KEY, ageSelect.value); clearChat();clearMatch(); document.getElementById('kids-watch-dialog')?.close?.(); renderChips();renderGrid(); renderFeatured();renderNostalgia();renderSaved(); });
     document.getElementById('kids-match-form').addEventListener('submit',event=>{event.preventDefault();makeKidsMatch();});
     document.querySelectorAll('#kids-match-form select').forEach(select=>select.addEventListener('change',clearMatch));
@@ -845,7 +851,13 @@
       await awardKidsShareReward();
     });
     document.getElementById('kids-rematch-same').addEventListener('click',()=>{document.getElementById('kids-watch-dialog').close();makeKidsMatch();});
-    document.getElementById('kids-rematch-new').addEventListener('click',()=>{document.getElementById('kids-watch-dialog').close();document.getElementById('kids-match-form').scrollIntoView({block:'center'});document.getElementById('kids-match-mood').focus();});
+    document.getElementById('kids-rematch-new').addEventListener('click',()=>{
+      watchOpener=null;
+      document.getElementById('kids-watch-dialog').close();
+      const target=document.getElementById('kids-quest')||document.getElementById('kids-match-form');
+      target.scrollIntoView({block:'start'});
+      target.querySelector('button,select')?.focus({preventScroll:true});
+    });
     window.KidsAccount?.prepare().catch(()=>{});
     const sharedTitle=params.get('title');if(sharedTitle)highlightTitle(sharedTitle);
     document.getElementById('kids-watch-dialog').addEventListener('close',()=>{clearKidsCelebrate();currentWatchItem=null;currentWatchShared=false;pendingKidsShareNetwork='';const confirm=document.getElementById('kids-share-confirm');if(confirm)confirm.hidden=true;watchOpener?.focus({preventScroll:true});});

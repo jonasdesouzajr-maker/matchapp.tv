@@ -3758,7 +3758,7 @@ function isBlockedText(text) {
 }
 window.isBlockedText = isBlockedText;
 
-async function discoverFromITunes(cat, mood, vibe, decade, rating) {
+async function discoverFromITunes(cat, mood, vibe, decade, rating, maxMinutes) {
     // iTunes takes ONE search term, so a multi-ticked field has to be reduced
     // to a single value here. The first ticked value wins rather than some
     // blend: a query built from "funny cozy nostalgic epic" matches nothing
@@ -3835,6 +3835,10 @@ async function discoverFromITunes(cat, mood, vibe, decade, rating) {
             // iTunes cannot prove a playlist, channel, country-specific drama,
             // anime origin, limited-series status or stand-up performance.
             return false;
+        });
+        if (maxMinutes != null) pool = pool.filter(r => {
+            const time = window.MatchAppWatchTime.apple(r);
+            return time && time.runtimeMinutes <= maxMinutes;
         });
         pool = pool.filter(r => !excluded.has(window.matchPolicy?.key(sourceTitle(r))));
         const ITUNES_GENRE = {
@@ -3950,6 +3954,7 @@ async function discoverFromITunes(cat, mood, vibe, decade, rating) {
             platformVerified: false,
             cats: cat&&cat!=='any'?[cat]:['movie'],
             source: 'itunes-live',
+            ...(maxMinutes != null ? window.MatchAppWatchTime.apple(r) : {}),
             _meta: {
                 artwork: upgradeArtwork(r.artworkUrl100),
                 preview: r.previewUrl || null,
@@ -4121,7 +4126,7 @@ async function discoverVerifiedExactTMDB(requested){
     // no exact fit. Keep source calls and UI wait bounded by the match deadline.
     const sourceStarted=Date.now(),MAX_EXACT_DETAILS=14;
     let exactDetails=0;
-    const cursorKey=JSON.stringify({cat:[...cat].sort(),mood:[...mood].sort(),genre:[...realGenres].sort(),
+    const cursorKey=JSON.stringify({maxMinutes:requested.maxMinutes,cat:[...cat].sort(),mood:[...mood].sort(),genre:[...realGenres].sort(),
         vibe:[...vibe].sort(),rating:[...rating].sort(),decade:[...decade].sort(),platform:[...platform].sort(),region});
     let cursors={};
     try{cursors=JSON.parse(window.localStorage?.getItem('match_source_cursors_v1')||'{}')||{};}catch(_){}
@@ -4139,6 +4144,7 @@ async function discoverVerifiedExactTMDB(requested){
       if(Date.now()-sourceStarted>46000||exactDetails>=MAX_EXACT_DETAILS)break;
       const candidates=await window.tmdbDiscover({
         kind,genre_ids:genreIds,original_language:queryCats.length===1?(queryCats[0]==='anime'?'ja':queryCats[0]==='Bollywood'?'hi':''):'',
+        ...(requested.maxMinutes != null ? {max_minutes:requested.maxMinutes} : {}),
         format:queryCats.length===1?queryCats[0]:'',min_votes:0,
         origin_countries:queryCats.length&&queryCats.every(c=>COUNTRY_CATEGORY_CODES[c])?[...new Set(queryCats.flatMap(c=>COUNTRY_CATEGORY_CODES[c]))]:[],
         decade_start:start||0,page_start:pageStart,pages:pageCount,provider,providers:platform.length>1?platform:[],region
@@ -4174,6 +4180,7 @@ async function discoverVerifiedExactTMDB(requested){
       if(baseGenres.length&&!moodFitsVerified(mood,baseGenres,base.overview||'',base.kind))continue;
       exactDetails++;
       const d=await window.tmdbDetails(base.tmdbId,base.kind,{priority:true});
+      if(requested.maxMinutes != null && !window.MatchAppWatchTime.detailFits(base,d,requested.maxMinutes))continue;
       const sourceProvesProvider=!!(provider&&base.providerFiltered===true&&base.verifiedRegion===region&&base.verifiedProvider===canonicalProviderName(provider));
       // A provider-filtered TMDB Discover result is already source proof that
       // this exact identity is on the selected service in this region. Detail
@@ -4215,6 +4222,7 @@ async function discoverVerifiedExactTMDB(requested){
         cats:cat.length?cat.filter(c=>categoryFitsVerified(base.kind,genres,countries,[c],d)):[base.kind==='movie'?'movie':'series'],
         moods:mood,vibes:vibe,ratings:rating,source:'tmdb-exact-live',
         _tmdbId:base.tmdbId,_tmdbKind:base.kind,
+        ...(requested.maxMinutes != null ? {runtimeMinutes:window.MatchAppWatchTime.minutes(d.runtimeMinutes)} : {}),
         // Discovery already returned artwork for this exact numeric TMDB
         // identity. Carry it into renderResult so the result never throws
         // that verified poster away and replaces it with a branded placeholder.
@@ -4258,6 +4266,7 @@ async function aiProposedVerifiedExact(requested){
     if(platform.length&&!region)return null;
     const prefs=currentPreferenceExclusions(),known=window.matchPolicy?.known?.()||new Set();
     const wants=[];
+    if(requested.maxMinutes != null)wants.push('movie or single episode at most '+requested.maxMinutes+' minutes');
     if(cat.length)wants.push('format: '+cat.join(' or '));
     if(realGenres.length)wants.push('genre: '+realGenres.join(' or '));
     if(mood.length)wants.push('mood: '+mood.join(' or '));
@@ -4280,6 +4289,7 @@ async function aiProposedVerifiedExact(requested){
         const base=await window.tmdbLookup(title,{year:Number(p.year)||'',kind:kindHint,cats:cat.length?cat:[kindHint==='tv'?'series':'movie'],lang:'en-US',priority:true});
         if(!base||!Number.isSafeInteger(base.tmdbId)||!['movie','tv'].includes(base.kind))continue;
         const d=await window.tmdbDetails(base.tmdbId,base.kind,{priority:true});if(!d)continue;
+        if(requested.maxMinutes != null && !window.MatchAppWatchTime.detailFits(base,d,requested.maxMinutes))continue;
         const finalKey=window.matchPolicy?.key?.(d.title||base.title)||key;
         if(known.has(finalKey)||window.matchPolicy?.excludes?.({...base,...d})||SESSION_SHOWN.has(String(d.title||base.title)))continue;
         const genres=Array.isArray(d.genres)?d.genres:[],countries=Array.isArray(d.originCountries)?d.originCountries:[];
@@ -4308,6 +4318,7 @@ async function aiProposedVerifiedExact(requested){
             cats:cat.length?cat.filter(c=>categoryFitsVerified(base.kind,genres,countries,[c],d)):[base.kind==='movie'?'movie':'series'],
             moods:mood,vibes:vibe,ratings:rating,source:'tmdb-exact-live',
             _tmdbId:base.tmdbId,_tmdbKind:base.kind,
+            ...(requested.maxMinutes != null ? {runtimeMinutes:window.MatchAppWatchTime.minutes(d.runtimeMinutes)} : {}),
             // This title has already been verified against this exact TMDB
             // numeric identity. Preserve its real artwork instead of throwing
             // that proof away and forcing renderResult to identify the work
@@ -4473,6 +4484,17 @@ async function verifyCuratedPlatform(selected,requested) {
     const platforms=normCriteria(requested?.plat);
     const region=window.MatchAppCountry?.regionCode?.()||window.MatchAppCatalogMedia?.regionCode?.()||'';
     let result={...selected,platformVerified:false};
+    if (requested.maxMinutes != null && selected._verifyWatchRuntime) {
+        // Indexed estimates may predate a correction. Verify the chosen identity
+        // even when no provider is selected. Only the selected row needs details.
+        const base = {tmdbId:selected._tmdbId, kind:selected._tmdbKind};
+        let detail;
+        try { detail = await window.tmdbDetails?.(base.tmdbId,base.kind,{priority:true}); }
+        catch (_) { return null; }
+        if (!window.MatchAppWatchTime.detailFits(base,detail,requested.maxMinutes)) return null;
+        if (detail.year && selected.year && Number(detail.year)!==Number(selected.year)) return null;
+        result.runtimeMinutes = window.MatchAppWatchTime.minutes(detail.runtimeMinutes);
+    }
     // Optional poster/identity lookups can stall when their service is down.
     // They must NEVER prevent an already-curated, filter-compatible title
     // from reaching the result card when no provider was demanded.
@@ -4484,6 +4506,8 @@ async function verifyCuratedPlatform(selected,requested) {
     let identity=null;
     try{if(typeof getCatalogTmdbIdentity==='function')identity=await getCatalogTmdbIdentity(selected.title);}catch(_){}
     if(identity){
+        if (requested.maxMinutes != null && selected._tmdbId &&
+            (Number(identity.tmdbId)!==Number(selected._tmdbId) || identity.kind!==selected._tmdbKind)) return null;
         result={...result,_tmdbId:identity.tmdbId,_tmdbKind:identity.kind,year:result.year||identity.year};
         let art=null;try{if(typeof getCuratedPoster==='function')art=await getCuratedPoster(selected.title);}catch(_){}
         result._meta={...(result._meta||{}),tmdbId:identity.tmdbId,kind:identity.kind,...(art?{artwork:art}:{})};
@@ -4503,12 +4527,20 @@ async function verifyCuratedPlatform(selected,requested) {
     const wanted=new Set(platforms.map(canonicalProviderName));
     const hit=providers.find(name=>wanted.has(canonicalProviderName(name)));
     if(!hit)return null;
+    if (requested.maxMinutes != null) {
+        if (selected._tmdbId && (Number(meta.tmdb_id)!==Number(selected._tmdbId) ||
+            meta.media_kind!==selected._tmdbKind)) return null;
+        if (selected.year && meta.year && Number(selected.year)!==Number(meta.year)) return null;
+        const liveMinutes = window.MatchAppWatchTime.minutes(meta.runtime_minutes);
+        if (liveMinutes != null) result.runtimeMinutes = Math.max(result.runtimeMinutes || 0, liveMinutes);
+        if (!window.MatchAppWatchTime.fits(result, requested.maxMinutes)) return null;
+    }
     return {...result,platform:hit,platformVerified:true,originalTitle:meta.originalTitle||meta.original_title||result.originalTitle||'',
         _tmdbId:Number(meta.tmdb_id),_tmdbKind:meta.media_kind,_catalogMedia:meta,
         _meta:{...(result._meta||{}),tmdbId:Number(meta.tmdb_id),kind:meta.media_kind,imdbId:meta.imdb_id||'',
             artwork:meta.poster_large_url||meta.poster_original_url||meta.poster_url||result._meta?.artwork||null}};
 }
-async function rankVerifiedCuratedMatch(requested) {
+async function rankVerifiedCuratedMatch(requested, catalog = CONTENT_CATALOG) {
     const policy=window.matchPolicy,ranker=window.MatchAppAIRank?.rank;
     if(!policy||typeof ranker!=='function')return null;
     const wantedFaith=normCriteria(requested.cat).includes('Gospel & Faith')||
@@ -4516,7 +4548,7 @@ async function rankVerifiedCuratedMatch(requested) {
     const criteria={cat:requested.cat,plat:requested.plat,mood:requested.mood,
        vibe:requested.vibe,rating:requested.rating,decade:requested.decade};
     // Mandatory checks are identical to those used by the ordinary shelf.
-    const eligible=CONTENT_CATALOG.filter(e=>policy.matches(e,criteria)&&
+    const eligible=catalog.filter(e=>policy.matches(e,criteria)&&
        (!window.__matchappGenreFilterActive||titlePassesRealGenre(e))&&
        entryPassesPreferenceExclusions(e)&&regionAvailabilityFits(e,criteria)&&!isBlockedEntry(e)&&
        !SESSION_SHOWN.has(e.title)&&
@@ -4561,7 +4593,7 @@ async function rankVerifiedCuratedMatch(requested) {
 // Source-backed curation runs before generative title proposals: the AI only
 // orders already eligible real titles. If that shelf is empty, the proposal
 // route still requires exact TMDB identity/genre/country/provider verification.
-function pickFromCatalog(cat, plat, mood, vibe, rating, decade) {
+function pickFromCatalog(cat, plat, mood, vibe, rating, decade, catalog = CONTENT_CATALOG) {
     try { if (typeof window !== 'undefined') window.lastMatchTasteBiased = false; } catch (_) {}
     const criteria = {cat, plat, mood, vibe, rating, decade: decade || window.getMatchCriteria?.().decade || []};
     const policy = window.matchPolicy;
@@ -4583,8 +4615,8 @@ function pickFromCatalog(cat, plat, mood, vibe, rating, decade) {
             : JSON.parse(localStorage.getItem('match_recentTitles') || '[]');
     } catch (e) { recentSource = []; }
     const recent = new Set(recentSource);
-    const fresh = CONTENT_CATALOG.filter(e => eligible(e) && !recent.has(e.title));
-    let pool = fresh.length ? fresh : CONTENT_CATALOG.filter(eligible);
+    const fresh = catalog.filter(e => eligible(e) && !recent.has(e.title));
+    let pool = fresh.length ? fresh : catalog.filter(eligible);
     if (!pool.length) return null;
     // Surprise Me with no taste-shaping choice (category, mood, vibe, genre):
     // let Taste DNA (taste.js) break the tie among titles that already pass
@@ -4606,7 +4638,8 @@ function pickFromCatalog(cat, plat, mood, vibe, rating, decade) {
 
 // Kept for callers using the former recovery name. Exhaustion never grants
 // permission to return a title already shown, saved or declined.
-function pickRecycledCatalog(cat, plat, mood, vibe, rating, decade) {
+function pickRecycledCatalog(cat, plat, mood, vibe, rating, decade, catalog) {
+    if (catalog !== undefined) return pickFromCatalog(cat, plat, mood, vibe, rating, decade, catalog);
     return pickFromCatalog(cat, plat, mood, vibe, rating, decade);
 }
 
@@ -4615,7 +4648,7 @@ function pickRecycledCatalog(cat, plat, mood, vibe, rating, decade) {
 // in a predictable order while keeping the selected category anchored as long
 // as the catalogue has an eligible title in that category. Watch Later and
 // Not For Me are always hard exclusions, including cloud-restored history.
-function pickGuaranteedCatalog(cat, plat, mood, vibe, rating, decade, freshOnly = true) {
+function pickGuaranteedCatalog(cat, plat, mood, vibe, rating, decade, freshOnly = true, catalog = CONTENT_CATALOG) {
     const policy = window.matchPolicy;
     if (!policy || typeof policy.matchesCriteria !== 'function') return null;
     const requested = {
@@ -4671,7 +4704,7 @@ function pickGuaranteedCatalog(cat, plat, mood, vibe, rating, decade, freshOnly 
         _relaxedStage: stage
     });
     const choose = (criteria, stage) => {
-        let candidates = CONTENT_CATALOG.filter(entry => allowed(entry) && policy.matchesCriteria(entry, criteria));
+        let candidates = catalog.filter(entry => allowed(entry) && policy.matchesCriteria(entry, criteria));
         if (!candidates.length) return null;
         const fresh = candidates.filter(entry => {
             const k = policy.key(entry.title);
@@ -4943,13 +4976,30 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         ['Cooking & Recipes','Fitness & Wellness','Spotify playlist','Spotify single',
          'Apple Music playlist','music album','music artist','Music & Concerts',
          'Classical Music','podcast','audiobook','News','Sports'].includes(cat));
+    // Filter once before ranking. The same candidates and hard ceiling apply to
+    // fallback, relaxed preferences and claim retries. Typed title search is separate.
+    const cap = isSpecificSearch ? null : requested.maxMinutes;
+    // An omitted catalog uses the ordinary picker. An empty timed catalog must
+    // stay empty through recovery, even when no duration data is available.
+    let catalog;
+    if (cap != null) {
+        let rows;
+        try { rows = await withMatchSourceDeadline(() => window.MatchAppCatalogMedia?.watchTimes?.(), sourceMs(2000)); }
+        catch (_) { rows = []; }
+        const entries = typeof CONTENT_CATALOG === 'undefined' ? [] : CONTENT_CATALOG;
+        catalog = window.MatchAppWatchTime.catalog(entries, rows, cap) ?? [];
+    }
+    const fitsTime = item => cap == null || window.MatchAppWatchTime.fits(item, cap);
     let preflight = null;
     if(!isSpecificSearch && window.MatchAppAIRank?.rank){
-        try{preflight=await withMatchSourceDeadline(()=>rankVerifiedCuratedMatch(requested),sourceMs(8000));}
+        try {
+            if (cap == null) preflight=await withMatchSourceDeadline(()=>rankVerifiedCuratedMatch(requested),sourceMs(8000));
+            else preflight=await withMatchSourceDeadline(()=>rankVerifiedCuratedMatch(requested,catalog),sourceMs(8000));
+        }
         catch(_){preflight=null;}
     }
     if(!isSpecificSearch && !preflight){
-        preflight=pickFromCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade);
+        preflight=pickFromCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade,catalog);
     }
     if(preflight)preflight=await withMatchSourceDeadline(()=>verifyCuratedPlatform(preflight,requested),sourceMs(10000,35000));
     // Never recycle a previously shown title. If the curated exact pool is
@@ -4967,7 +5017,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
     // iTunes is a real-source fallback only when no third-party platform,
     // source genre or blocked-source filter needs verification.
     if (!isSpecificSearch && !preflight && !normCriteria(requested.plat).length && !wantedGenres.length && !blockedGenres.length && !blockedCountries.length) {
-        try { preflight = await withMatchSourceDeadline(()=>discoverFromITunes(requested.cat,requested.mood,requested.vibe,requested.decade,requested.rating),sourceMs(MATCH_SOURCE_DEADLINES.itunes)); }
+        try { preflight = await withMatchSourceDeadline(()=>discoverFromITunes(requested.cat,requested.mood,requested.vibe,requested.decade,requested.rating,cap),sourceMs(MATCH_SOURCE_DEADLINES.itunes)); }
         catch (_) { preflight = null; }
     }
     // An external result never gets to override a topic picked by the user.
@@ -4975,7 +5025,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
     // Legacy recovery entry points now obey the same fresh-title boundary.
     // Exhaustion must not silently repeat the card the viewer just dismissed.
     if (!isSpecificSearch && !preflight && typeof pickRecycledCatalog === 'function') {
-        try { preflight = pickRecycledCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade); } catch (_) { preflight = null; }
+        try { preflight = pickRecycledCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade,catalog); } catch (_) { preflight = null; }
         if(preflight)preflight=await withMatchSourceDeadline(()=>verifyCuratedPlatform(preflight,requested),sourceMs(8000));
     }
     // Recover a fresh, verified catalogue title under the hard category,
@@ -4983,7 +5033,9 @@ window.triggerMatch = async function(isSpecificSearch = false) {
     // Previously shown titles remain excluded even during recovery.
     if (!isSpecificSearch && !preflight && typeof pickGuaranteedCatalog === 'function') {
         try {
-            preflight = pickGuaranteedCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade,true);
+            preflight = cap == null
+                ? pickGuaranteedCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade,true)
+                : pickGuaranteedCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade,true,catalog);
             // A deliberately broadened provider is a discovery suggestion,
             // not a claim that the original service carries this title.
             // Re-verifying with the user's unavailable provider discarded
@@ -5000,6 +5052,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
     }
     if(matchRunId!==window.__matchappMatchRunId){clearInterval(timerInterval);return;}
     const typed = document.getElementById('specific-search-input')?.value || '';
+    if (!fitsTime(preflight)) preflight = null;
     if (!isSpecificSearch && !preflight) {
         ['questionnaire-box','search-box'].forEach(id=>{const el=document.getElementById(id);if(el)el.style.display='block';});
         ['loading-box','result-box'].forEach(id=>{const el=document.getElementById(id);if(el)el.style.display='none';});
@@ -5010,7 +5063,8 @@ window.triggerMatch = async function(isSpecificSearch = false) {
             ? 'Não encontramos um título verificado para essas escolhas agora. Suas escolhas foram mantidas e nenhum match foi consumido. Tente novamente ou ajuste Vibe, Época ou Plataforma.'
             : 'No verified exact title is available for these choices right now. Your choices are saved and no match was used. Please retry, or change Vibe, Era, or Platform.';
         const translated=window.t?.('polish.noFresh');
-        const message=translated&&translated!=='polish.noFresh'?translated:noExactMatchMessage;
+        const message=cap != null ? window.MatchAppWatchTime.noMatch(cap)
+            : translated&&translated!=='polish.noFresh'?translated:noExactMatchMessage;
         if(window.showMatchRecovery)window.showMatchRecovery(message);
         else window.showToast?.(message,true,{recovery:'empty'});
         return;
@@ -5037,6 +5091,8 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         return;
     }
     window.lastMatchWasSpecificSearch = isSpecificSearch;
+    // A direct title lookup is independent of the form. Keep its budget for the next match only.
+    if (isSpecificSearch && window.lastMatchCriteria?.maxMinutes != null) window.lastMatchCriteria = null;
     
     let promptText = "";
     if (isSpecificSearch) {
@@ -5120,6 +5176,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         // reads as arbitrary — especially after the taste-DNA tie-break, which
         // legitimately narrows things in ways the user didn't explicitly request.
         window.lastMatchCriteria = { cat, plat, genre, mood, vibe, rating, decade };
+        if (cap != null) window.lastMatchCriteria.maxMinutes = cap;
 
         matchResult = catalogPick;
         window.lastMatchRelaxation = matchResult?._relaxedStage || 'exact';
@@ -5157,10 +5214,11 @@ window.triggerMatch = async function(isSpecificSearch = false) {
     let titleClaimed=false;
     for(let attempt=0;!titleClaimed&&attempt<3;attempt++){
         if(matchRunId!==window.__matchappMatchRunId)break;
+        if(!fitsTime(matchResult))break;
         titleClaimed=await window.matchPolicy?.claim?.(matchResult)===true;
         if(titleClaimed)break;
         if(isSpecificSearch||!window.matchPolicy?.excludes?.(matchResult)||Date.now()>=sourceDeadline)break;
-        matchResult=pickFromCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade);
+        matchResult=pickFromCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade,catalog);
         if(matchResult)matchResult=await withMatchSourceDeadline(()=>verifyCuratedPlatform(matchResult,requested),sourceMs(8000));
         if(!matchResult)break;
         if(!matchResult.platformVerified)matchResult.platform='any';
@@ -5173,7 +5231,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         window.__matchappMatchPhase='idle';
         if(loadBox)loadBox.style.display='none';
         if(typeof window.goToQuestionnaire==='function')window.goToQuestionnaire();else if(qBox)qBox.style.display='block';
-        window.showToast?.(tSafe('polish.noFresh'),true);
+        window.showToast?.(cap != null ? window.MatchAppWatchTime.noMatch(cap) : tSafe('polish.noFresh'),true);
         return;
     }
     // Charge only after a fresh usable title has passed validation. Keep the
@@ -5212,6 +5270,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         await window.MatchAppTokens?.noteUnconfirmed?.('one_match',matchRunId);
         return;
     }
+    if (cap != null) window.lastMatchCriteria.timeFit = window.MatchAppWatchTime.resultText(matchResult,cap);
     window.__matchappMatchPhase='result';
     try {
         await renderResult(matchResult, isSpecificSearch);
@@ -5286,6 +5345,7 @@ function renderMatchCriteria() {
         normCriteria(c[k]).forEach(v => parts.push(pretty(v,k)));
     });
 
+    if (c.timeFit) parts.push(c.timeFit);
     if (!parts.length) {
         chips.innerHTML = `<span>${window.t ? t('res.surpriseMe') : 'Surprise me — no filters set'}</span>`;
     } else {

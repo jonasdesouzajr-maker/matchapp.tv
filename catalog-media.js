@@ -538,6 +538,16 @@
     document.dispatchEvent(new CustomEvent('matchapp:optionspruned'));
   }
 
+  // One bounded read per timed match. Never infer a runtime from a title string alone.
+  async function watchTimes(){
+    const sb=window.supabaseClient;
+    if(!sb)return [];
+    const {data,error}=await sb.from(TABLE)
+      .select('normalized_title,year,media_kind,tmdb_id,runtime_minutes')
+      .eq('is_catalog_title',true).in('media_kind',['movie','tv']).limit(5000);
+    return !error && Array.isArray(data) ? data : [];
+  }
+
   async function titleKeysForGenres(genres){
     const wanted=[...new Set((Array.isArray(genres)?genres:[genres]).map(g=>String(g||'').trim().toLowerCase()).filter(Boolean))];
     if(!wanted.length)return null;
@@ -1457,7 +1467,9 @@
     // phone, tablet and Android WebView.
     const synopsis=document.getElementById('res-synopsis');
     const desktopInfo=desktopResultInfo()&&!!synopsis;
-    const anchor=(desktopInfo&&synopsis)||document.getElementById('res-platform-badge')||synopsis||document.getElementById('res-actions')||titleEl;
+    // A late availability panel must not split the title from its watch action.
+    const browserResult = resultRoot.querySelector?.('.res-info-col #res-direct-link')?.closest?.('.res-media-row');
+    const anchor=(desktopInfo&&synopsis)||browserResult||document.getElementById('res-platform-badge')||synopsis||document.getElementById('res-actions')||titleEl;
     const availabilityHost=ensurePlayerHost(anchor,'matchapp-main-availability');
     const host=ensurePlayerHost(availabilityHost||anchor,'matchapp-main-preview');
     if(desktopInfo&&availabilityHost&&availabilityHost.previousElementSibling!==synopsis)
@@ -1655,7 +1667,7 @@
       queueKidsEnrich();
     });
   }
-  window.MatchAppCatalogMedia=Object.freeze({hardenWithin,localizeResultFacts,localizeResultLabels,resultFact,recoverAdultPoster,posterVariants,lookup,lookupLive,refreshExact,resolvePoster,normalise,localPoster,enrichMain,enrichKids,enrichTrendingRail,renderPreview,renderApplePreviewCredit,renderAvailability,availability,streamingElsewhere,viewingTarget,providerLinks,providerSearch,showtimesUrl,sourcePage,regionCode,resolveCountryCode,countryName,titleKeysForGenres,availableGenres,syncGenreFilter});
+  window.MatchAppCatalogMedia=Object.freeze({hardenWithin,localizeResultFacts,localizeResultLabels,resultFact,recoverAdultPoster,posterVariants,lookup,lookupLive,refreshExact,resolvePoster,normalise,localPoster,enrichMain,enrichKids,enrichTrendingRail,renderPreview,renderApplePreviewCredit,renderAvailability,availability,streamingElsewhere,viewingTarget,providerLinks,providerSearch,showtimesUrl,sourcePage,regionCode,resolveCountryCode,countryName,watchTimes,titleKeysForGenres,availableGenres,syncGenreFilter});
   document.dispatchEvent(new Event('matchapp:catalog-media-ready'));
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
 })();

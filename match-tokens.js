@@ -189,7 +189,12 @@
       if(current!==epoch)return null;
       return refresh();
     }
-    function balanceText(value=currentWallet,target='match_tokens'){const copy=(key,args)=>target==='extra_matches'?legacyText(locale(w),key,args):text(locale(w),key,args);if(!value)return copy('loading');return value.unlimited?copy('unlimited'):copy('balance',{count:new Intl.NumberFormat(locale(w)).format(value.available_total)});}
+    function balanceText(value=currentWallet,target='match_tokens'){const copy=(key,args)=>target==='extra_matches'?legacyText(locale(w),key,args):text(locale(w),key,args);if(!value)return copy('loading');
+      if(value.unlimited)return copy('unlimited');
+      const lang=locale(w);
+      if(target==='match_tokens' && value.available_total===1 && (lang==='pt-BR'||lang==='es'))return '1 token de Match';
+      return copy('balance',{count:new Intl.NumberFormat(lang).format(value.available_total)});
+    }
     function balanceButton(chosen=surface()){const el=node('button','ma-token-balance no-depth');el.type='button';el.setAttribute('data-match-token-balance','');el.addEventListener('click',event=>{if(trusted(w,event)){action='match';gateSurface=chosen;open(event);}});return el;}
     function paintBalances(){try{paintBalanceView();}catch(_){}}
     function paintBalanceView(){

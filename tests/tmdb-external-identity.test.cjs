@@ -10,7 +10,9 @@ const entry=path.join(directory,'tmdb-proxy.cts');
 let install;
 try{
  fs.writeFileSync(entry,'module.exports = function install(createClient, Deno, fetch) {\n'+
-  original.replace(/^import\s+\{ createClient \}[^\n]+\n/m,'')+'\n};\n');
+  original.replace('import { watchRuntime, discoverCap } from "../_shared/watch-minutes.ts";',
+   'const {watchRuntime, discoverCap} = require('+JSON.stringify(require.resolve('../supabase/functions/_shared/watch-minutes.ts'))+');')
+   .replace(/^import\s+\{ createClient \}[^\n]+\n/m,'')+'\n};\n');
  install=require(entry);
 }finally{fs.rmSync(directory,{recursive:true,force:true});}
 
@@ -25,7 +27,7 @@ function server(record,{allowed=true}={}){
  install(()=>({rpc:async()=>({data:{allowed},error:null})}),
   {env:{get:name=>name==='TMDB_API_KEY'?'test-source-token':''},serve:fn=>{handler=fn;}},
   async url=>{const u=new URL(url);requests.push(u);return Response.json(
-   u.pathname.includes('/search/')?{results:[record]}:record);});
+   (u.pathname.includes('/search/')||u.pathname.includes('/discover/'))?{results:[record]}:record);});
  return {requests,async call(body,origin='https://matchapp.tv'){
   const response=await handler(new Request('https://example.test/tmdb-proxy',{
    method:'POST',headers:{Origin:origin,'Content-Type':'application/json'},body:JSON.stringify(body)}));
@@ -96,4 +98,29 @@ test('exact identity, adult filtering, origins and rate limiting still gate enri
  const limited=server(fixture(),{allowed:false});
  assert.equal((await limited.call({tmdb_id:42,kind:'movie',details:true})).status,429);
  assert.equal(limited.requests.length,0);
+});
+
+test('discovery sends the chosen runtime to the provider and preserves shorter format limits',async()=>{
+ for(const [kind,max_minutes,format,expected] of [
+  ['movie',47,'','47'], ['tv',31,'','31'], ['movie',90,'short film','39'],
+  ['movie',15,'short film','15'], ['movie',undefined,'',null], ['movie',0,'',null]
+ ]){
+  const s=server(fixture(kind));
+  const answer=await s.call({discover:{kind,max_minutes,format}});
+  assert.equal(answer.status,200);
+  assert.equal(s.requests.length,1);
+  assert.equal(s.requests[0].pathname,'/3/discover/'+kind);
+  assert.equal(s.requests[0].searchParams.get('with_runtime.lte'),expected);
+ }
+});
+test('details cannot understate movie or episode durations',async()=>{
+ for(const [kind,fields,expected] of [
+  ['tv',{episode_run_time:[24,46.2,39]},47], ['movie',{runtime:47.1},48],
+  ['tv',{episode_run_time:[]},null], ['movie',{runtime:'unknown'},null]
+ ]){
+  const s=server({...fixture(kind),...fields});
+  const answer=await s.call({tmdb_id:42,kind,details:true});
+  assert.equal(answer.status,200);
+  assert.equal(answer.data.results[0].runtimeMinutes,expected);
+ }
 });

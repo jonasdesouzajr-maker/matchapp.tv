@@ -13,7 +13,7 @@
 <link rel="preload" as="style" data-cinema-preload="critical-style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Outfit:wght@500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
 <link rel="preload" as="style" data-cinema-preload="critical-style" href="/patches/premium-type-20261014.css?v=type3">
 <link rel="preload" as="style" data-cinema-preload="critical-style" href="/patches/premium-touch-motion-20261014.css?v=touch1">
-<link rel="preload" as="script" href="/criteria.js?compact=20261026-1&amp;v=20260928-topics1&amp;ui=20260930-1&amp;androidqa=20261021-1&amp;fold=20261026-2&amp;startup=20261026-1&amp;tap=20261101-1">
+<link rel="preload" as="script" href="/criteria.js?compact=20261026-1&amp;v=20260928-topics1&amp;ui=20260930-1&amp;androidqa=20261021-1&amp;fold=20261026-2&amp;startup=20261026-1&amp;tap=20261101-1&amp;watch=1">
 
 <link rel="preload" as="script" href="/patches/reference-header.js?v=20261020-header1&amp;polish=20261020-ui1&amp;launcher=20261020-1&amp;androidqa=20261021-1&amp;headercls=20261022-prepaint3&amp;masthead=20261025-1">
 <link rel="preload" as="script" href="/patches/reference-system.js?v=20261020-review1&amp;dialogs=20261020-1&amp;pills=20261020-1&amp;headernav=20261020-1&amp;polish=20261020-ui1&amp;launcher=20261020-1&amp;androidqa=20261021-1&amp;headercls=20261022-prepaint3&amp;masthead=20261025-1&amp;perf=20261027-1&amp;uiperf=20261029-1&amp;scroll=20261104-1&amp;locale71=1&amp;opening=20261203-1">
@@ -24,7 +24,7 @@
 <script>if (/^[a-zA-Z0-9_-]{8,64}$/.test(new URLSearchParams(location.search).get("lumina") || "")) location.replace("https://play.google.com/store/apps/details?id=com.jonas.luminamatch");</script>
 <script src="/pro-plan.js?v=20261017-3&amp;billingcopy=20261018-1&amp;cinemasound=20261020-1&amp;locale71=1"></script>
 <script defer src="/growth-core.js?v=20261017-1&amp;locale71=1"></script>
-<script src="/one-match-continuation.js?v=20261029-play-pill-2&amp;locale71=1"></script>
+<script src="/one-match-continuation.js?v=20261029-play-pill-2&amp;locale71=1&amp;watch=1"></script>
     <script id="ma-publisher-review-hold">
     window.adsbygoogle = window.adsbygoogle || [];
     window.adsbygoogle.pauseAdRequests = 1;
@@ -1828,6 +1828,12 @@ html body.page-home #mh-topbox .mh-deck>.sound-toggle-btn,html body.page-home #m
 <link rel="stylesheet" href="/patches/browser-chrome-invitation.css?v=20261203-1">
 <script defer src="/patches/browser-chrome-invitation.js?v=20261203-1"></script>
 <script defer src="/patches/google-ads-visit.js"></script>
+<link rel="stylesheet" href="/watch-time.css?v=1">
+<link rel="stylesheet" href="/patches/browser-screen.css?v=20270101-1">
+<script defer src="/patches/browser-screen.js?v=20270101-1"></script>
+<link rel="stylesheet" href="/patches/browser-benefits.css?v=20270101-1">
+<script defer src="/patches/browser-benefits.js?v=20270101-1"></script>
+
 </head>
 <body class="page-home ma-watch-focused">
     <!-- Google Tag Manager (noscript) -->
@@ -2478,6 +2484,14 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
                 <div id="ma-windows" data-ma-pill-exclude hidden></div>
 
 
+                <section class="ma-screen-tools" data-ma-pill-exclude aria-label="Discover">
+  <a class="stage" href="/music-discovery/#swifties" data-studio-path="music"><small>Taylor Swift</small><strong data-studio="fan">Swiftie too?</strong><span data-studio="fanLink">Explore the eras and play the quiz</span></a>
+  <a class="scene" data-studio-scene href="/discover.html?focus=start"><strong data-studio="scene">What was that scene?</strong><span data-studio="sceneLink">Describe a moment to Jonas</span></a>
+  <a class="sound" href="/music-discovery/#sound-finder" data-studio-path="music"><strong data-studio="sound">What’s that song?</strong><span data-studio="soundLink">Find a track by sound or title</span></a>
+  <a class="vintage" href="/music-discovery/#performances" data-studio-path="music"><strong>TopPop &amp; Vintage TV</strong><span data-studio="vintage">65 performances across seven channels</span></a>
+  <a class="guide" href="/trending/first-episodes/" data-studio-path="episodes"><small>Netflix</small><strong data-studio="episodes">First episodes in 30–58 minutes</strong></a>
+  <a class="guide" href="/trending/movie-night/" data-studio-path="films"><small data-studio="guide">Movie night</small><strong data-studio="films">Four films for tonight</strong></a>
+</section>
                 <section id="ma-home-static-intro" class="premium-card" aria-labelledby="ma-home-static-title" style="text-align:left;padding:22px 20px;margin:0 0 18px 0;line-height:1.65;">
                     <h2 id="ma-home-static-title" style="margin:0 0 10px 0;color:var(--gold);font-size:1.25rem;">What this Home page does</h2>
                     <p style="margin:0 0 10px 0;color:#cfc7e0;">MatchApp Ai returns one entertainment match from your mood, format, platform and era choices, then shows synopsis and official viewing options when they can be verified for your country. Guests receive a small daily allowance of AI actions; registering raises that allowance. No credit card is required to try the free allowance.</p>
@@ -2665,6 +2679,17 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
                 </div>
                 <script>window.MatchCinemaShell?.prepareContent();</script>
 
+                <template id="ma-studio-template">
+  <div class="studio-entry" data-ma-pill-exclude>
+    <a class="studio-tv" href="https://play.google.com/store/apps/details?id=com.jonas.papercup" target="_blank" rel="noopener"><small>Android TV · Google TV</small><strong data-studio="tv">Get MatchApp Ai on TV</strong><span>Google Play →</span></a>
+    <a class="studio-kids" href="/kids/" data-matchapp-kids-entry="true"><img src="/kids/lumi.svg" alt="" width="52" height="52"><strong data-studio="kids">Kids with Luma</strong></a>
+  </div>
+  <button type="button" class="studio-solo" data-ma-pill-exclude><strong data-studio="alone">Home alone?</strong><span data-studio="solo">Plan a solo night</span></button>
+  <section class="studio-types" data-ma-pill-exclude>
+    <h2 data-studio="types">Categories</h2>
+    <div class="studio-type-grid"></div>
+  </section>
+</template>
                 <article id="questionnaire-box" class="premium-card">
                     <h2 style="margin: 0 0 25px 0; font-size: 34px; color: var(--gold); text-align: center; font-weight: 900; text-transform: uppercase;" data-i18n="q.title">Find what to watch here</h2>
                     <p id="matchapp-topic-description" class="matchapp-topic-description" aria-live="polite">Start with Surprise Me for movies, television series, telenovelas and selected entertainment YouTube channels. To find recipe videos, trusted cooking channels, fitness workouts, Spotify playlists, music or podcasts, choose that topic explicitly below.</p>
@@ -2806,6 +2831,35 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
                             </select>
                             <div id="platform-country-hint"></div>
                         </div>
+                    </div>
+                    <div class="watch-choices">
+                    <fieldset id="watch-budget" data-ma-pill-exclude hidden>
+                        <legend><span class="watch-heading">
+                            <span class="watch-question">How much time do you have?</span>
+                            <output aria-live="polite" aria-atomic="true">No limit</output>
+                        </span></legend>
+                        <div class="watch-options">
+                            <button type="button" data-budget="">No limit</button>
+                            <button type="button" data-budget="30">30 min</button>
+                            <button type="button" data-budget="60">60 min</button>
+                            <button type="button" data-budget="90">90 min</button>
+                            <button type="button" data-budget="120">120 min</button>
+                            <button type="button" data-budget="custom" aria-haspopup="dialog">Custom</button>
+                        </div>
+                        <p class="watch-hint" hidden></p>
+                        <dialog aria-labelledby="watch-label">
+                            <form method="dialog" novalidate>
+                                <label id="watch-label" for="watch-custom">Maximum minutes</label>
+                                <input id="watch-custom" type="text" inputmode="numeric" autocomplete="off" aria-describedby="watch-help watch-error">
+                                <p id="watch-help" class="watch-help"></p>
+                                <p id="watch-error" role="alert"></p>
+                                <div class="watch-actions">
+                                    <button type="button" data-cancel>Cancel</button>
+                                    <button type="submit">Apply</button>
+                                </div>
+                            </form>
+                        </dialog>
+                    </fieldset>
                     </div>
                     <details class="match-more-filters">
                         <summary>
@@ -3069,7 +3123,20 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
                         <button id="btn-not-for-me" onclick="openNotForMeChooser()" style="background: rgba(255,82,82,0.1); border: 1px solid rgba(255,82,82,0.6); color: #ff5252; padding: 14px 10px; border-radius: 12px; cursor: pointer; font-size: 14px; font-weight: bold;" data-i18n="res.notforme">👎 Not For Me</button>
                     </div>
 
-                    <aside class="match-fun-share" aria-label="Share this Match">
+                    <div data-ma-benefits data-ma-pill-exclude hidden>
+  <div data-ma-join hidden>
+    <span data-benefit-text="0"></span>
+    <strong data-benefit-text="1"></strong>
+    <span data-benefit-text="2"></span>
+    <a href="/?openAuth=1" data-benefit-text="3"></a>
+  </div>
+  <div data-ma-play hidden>
+    <strong data-benefit-text="4"></strong>
+    <span data-benefit-text="5"></span>
+    <a href="https://play.google.com/store/apps/details?id=com.jonas.papercup" rel="noopener noreferrer" target="_blank" data-benefit-text="6"></a>
+  </div>
+</div>
+<aside class="match-fun-share" aria-label="Share this Match">
                         <span class="match-fun-share__icon" aria-hidden="true">✨</span>
                         <div class="match-fun-share__copy">
                             <strong>Love this pick? Show your friends.</strong>
@@ -3259,6 +3326,7 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
   </div>
 </section>
 
+<aside data-browser-banner="adaptive" hidden></aside>
 <section id="global-events" class="events-wrapper"><details class="global-events-fold" open><summary class="global-events-summary"><span class="ge-sum-label"><span data-i18n="global.heading">Upcoming global events</span></span><span class="ge-sum-count">0</span><span class="ge-sum-chev" aria-hidden="true">⌄</span></summary><div class="global-events-body"><p class="ge-help">Tap a poster for a MatchApp Ai event guide, official programme links and title discovery.</p><div class="events-rail-shell"><button type="button" class="marquee-arrow events-prev" data-rail-dir="-1" aria-label="Scroll global events left" aria-controls="events-viewport">‹</button><button type="button" class="marquee-arrow events-next" data-rail-dir="1" aria-label="Scroll global events right" aria-controls="events-viewport">›</button><div class="global-event-grid events-viewport" id="events-viewport" role="region" aria-label="Upcoming global event posters" tabindex="0"></div></div><a class="ge-archive gold-btn" href="/events-archive.html">All event guides</a></div></details></section>
 
                 <!-- SPOTLIGHT: upcoming major release -->
@@ -4062,9 +4130,10 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
 <script src="/result-experience.js?v=20261017-1&amp;reliability=20261018-1&amp;locale71=1"></script>
 <script src="/match-tokens.js?v=20261019-refresh1&amp;legacyrewards=20261101-1&amp;locale71=1"></script>
 <script src="/viewer-country.js?v=20261018-1&amp;guestcountry=20261027-1&amp;locale71=1"></script>
-<script src="/app.js?v=20260926-catalogscale1&amp;auth=20260926-emailsingle1&amp;welcome=20260926-welcome1&amp;login=20260926-loginfix1&amp;trial=20260926-guesttrial1&amp;openai=20260927-criteria1&amp;global=20260927-ranked1&amp;mobilefresh=20260927-1&amp;providerfix=20260927-1&amp;poster=20260927-mobile1&amp;matching=20260928-session1&amp;topic=20260928-1&amp;formatfix=20260929-1&amp;fallbackfix=20260929-1&amp;recovery=20260929-2&amp;desktop=20260929-details1&amp;series=20260929-horrortv2&amp;language=20260930-fix2&amp;coverreuse=20261001-1&amp;sound=20261001-modern1&amp;spotlightfix=20261002-1&amp;sbt=20261004-1&amp;androidauth=20261010-v49&amp;audio=20261014-1&amp;experience=20261017-1&amp;resultlabels=20261018-1&amp;tokens=20261017-1&amp;regional=20261016-1&amp;reliability=20261018-1&amp;lifetime=20261019-1&amp;art=20261020-source1&amp;dialogs=20261020-1&amp;accountphoto=20261020-1&amp;polish=20261020-ui1&amp;androidqa=20261021-1&amp;readiness=20261022-1&amp;repair=20261023-1&amp;delivery=20261023-2&amp;matchingfix=20261026-1&amp;recoveryfix=20261026-1&amp;sourcewire=20261026-1&amp;errors=20261027-2&amp;guestcountry=20261027-1&amp;lumina=20261028-1&amp;authsession=20261101-1&amp;scroll=20261104-1&amp;locale71=1&amp;copyright=20261212-illustration1&amp;discovery=20261231-1"></script>
+<script src="/watch-time.js?v=1"></script>
+<script src="/app.js?v=20260926-catalogscale1&amp;auth=20260926-emailsingle1&amp;welcome=20260926-welcome1&amp;login=20260926-loginfix1&amp;trial=20260926-guesttrial1&amp;openai=20260927-criteria1&amp;global=20260927-ranked1&amp;mobilefresh=20260927-1&amp;providerfix=20260927-1&amp;poster=20260927-mobile1&amp;matching=20260928-session1&amp;topic=20260928-1&amp;formatfix=20260929-1&amp;fallbackfix=20260929-1&amp;recovery=20260929-2&amp;desktop=20260929-details1&amp;series=20260929-horrortv2&amp;language=20260930-fix2&amp;coverreuse=20261001-1&amp;sound=20261001-modern1&amp;spotlightfix=20261002-1&amp;sbt=20261004-1&amp;androidauth=20261010-v49&amp;audio=20261014-1&amp;experience=20261017-1&amp;resultlabels=20261018-1&amp;tokens=20261017-1&amp;watch=1&amp;regional=20261016-1&amp;reliability=20261018-1&amp;lifetime=20261019-1&amp;art=20261020-source1&amp;dialogs=20261020-1&amp;accountphoto=20261020-1&amp;polish=20261020-ui1&amp;androidqa=20261021-1&amp;readiness=20261022-1&amp;repair=20261023-1&amp;delivery=20261023-2&amp;matchingfix=20261026-1&amp;recoveryfix=20261026-1&amp;sourcewire=20261026-1&amp;errors=20261027-2&amp;guestcountry=20261027-1&amp;lumina=20261028-1&amp;authsession=20261101-1&amp;scroll=20261104-1&amp;locale71=1&amp;copyright=20261212-illustration1&amp;discovery=20261231-1"></script>
     <!-- Mount the parsed matcher before unrelated reading and optional scripts. -->
-    <script src="/criteria.js?compact=20261026-1&amp;v=20260928-topics1&amp;ui=20260930-1&amp;androidqa=20261021-1&amp;fold=20261026-2&amp;startup=20261026-1&amp;tap=20261101-1"></script>
+    <script src="/criteria.js?compact=20261026-1&amp;v=20260928-topics1&amp;ui=20260930-1&amp;androidqa=20261021-1&amp;fold=20261026-2&amp;startup=20261026-1&amp;tap=20261101-1&amp;watch=1"></script>
 <script src="/guest-share-rewards.js?v=20260928-three-shares1&amp;tokens=20261017-1"></script>
 <script src="/verified-public-guest-share.js?v=20261002-shareposter-recovery1&amp;tokens=20261017-1"></script>
 <script src="/registration-welcome.js?v=20260926-welcome1&amp;tokens=20261017-1"></script>
@@ -4083,7 +4152,7 @@ html body.page-home #daily-match-checkin { padding: 11px 12px !important; }
 <script defer src="/ebooks/book-details-20261011.js?v=20261011-meta3&amp;art=20261020-source1&amp;locale=20261020-books14-1&amp;catalogyear=20261028-1&amp;discovery=20261231-1"></script>
 <script defer src="/ebooks/ebook-matcher.js?v=20261011-meta1&amp;tokens=20261017-1&amp;reliability=20261018-1&amp;cover=20261019-handoff1&amp;lifetime=20261019-1&amp;coverload=20261019-eager1&amp;art=20261020-source1&amp;locale=20261020-books14-1&amp;audioart=20261020-exact1&amp;ebookart=20261020-renditions1&amp;fastart=20261020-1&amp;androidqa=20261021-1&amp;audiocover=20261022-1&amp;guestcountry=20261027-1&amp;legacyrewards=20261101-1&amp;shelves=20261104&amp;locale71=1&amp;discovery=20261231-1"></script>
 <script src="/phone-auth-i18n.js?v=20260926-phoneverify1&amp;locale71=1&amp;otp=20270101"></script><script src="/phone-auth.js?v=20261010-sms-errors49&amp;errors=20261027-2&amp;otp=20270101"></script><script src="/phone-auth-localize.js?v=1&amp;otp=20270101"></script>
-    <script src="/catalog-media.js?v=20260927-posterrecovery2&amp;desktop=20260929-details1&amp;experience=20261017-1&amp;resultlabels=20261018-1&amp;sbt=20261004-1&amp;reliability=20261018-1&amp;posters=20261020-1&amp;fastart=20261020-1&amp;androidqa=20261021-1&amp;cinemalocation=20261022-1&amp;repair=20261023-1&amp;delivery=20261023-2&amp;guestcountry=20261027-1&amp;locale71=1"></script>
+    <script src="/catalog-media.js?v=20260927-posterrecovery2&amp;desktop=20260929-details1&amp;experience=20261017-1&amp;resultlabels=20261018-1&amp;sbt=20261004-1&amp;reliability=20261018-1&amp;posters=20261020-1&amp;fastart=20261020-1&amp;androidqa=20261021-1&amp;cinemalocation=20261022-1&amp;repair=20261023-1&amp;delivery=20261023-2&amp;guestcountry=20261027-1&amp;locale71=1&amp;watch=1"></script>
 <script src="/title-experience.js?v=20260920-freeze2&amp;music=20260930-1"></script>
 <script src="/omdb-ratings.js?v=20260928-1&repair=20261023-1&rights=20261031-1"></script>
     <script src="/rapidapi-streaming.js?v=20260928-optional1"></script>
@@ -4212,14 +4281,14 @@ document.addEventListener('click',function(event){
     <script defer src="/jonas/floating-voice-20261010-v5.js?v=20261011-live2&amp;voicepair=20261014-1"></script>
 <script src="/passkeys.js?v=187&amp;dialogs=20261020-1&amp;errors=20261027-2&amp;locale71=1"></script>
 <script src="/app-updates.js?v=20260927-mobilefresh1&amp;installfix=20260930-1&amp;brand=20261001-canonicalai1&amp;androidqa=20261021-1&amp;locale71=1"></script>
-<script defer src="/browser-banner.js?v=20261215-compact1"></script>
+<script defer src="/browser-banner.js?v=20261215-compact1&amp;units=20270101-2"></script>
 <script src="/global-events.js?v=20260924-event4"></script><script defer src="/international-day.js?v=20261201-day-crawl1&amp;locale71=1"></script>
 <script src="/title-captions.js?v=20260921-ui2&amp;auth=20260926-emailsingle1&amp;posters=20261020-1&amp;accountphoto=20261020-1&amp;registry=20261026-1&amp;locale71=1"></script><script defer src="/gold-sheen.js?v=20260921-ui2"></script><script src="/daily-checkin.js?v=20260927-bubble1&amp;coach=20261024-1&amp;approvedlogo=20261014"></script>
 <script defer src="/onboarding-tour-locales-20261010.js?locale71=1"></script>
 <script defer src="/onboarding-tour.js?v=20261010-tour-v10&amp;locale71=1"></script>
 <script defer src="/guided-coach-locales-20261022.js?v=20261022-1&amp;locale71=1"></script>
 <script defer src="/guided-coach-20261022.js?v=20261022-1&amp;clearance=20261024-1"></script>
-<script defer src="/match-insights.js?v=20260922-insights1&amp;sourcewire=20261026-1&amp;locale71=1"></script>
+<script defer src="/match-insights.js?v=20260922-insights1&amp;sourcewire=20261026-1&amp;locale71=1&amp;watch=1"></script>
 <script defer src="/premium-nav-20261010.js?v=20261010-luxe1&amp;locale71=1"></script>
 <script defer src="/brand-lock-20261011.js?v=20261011-a1"></script>
 <script src="/patches/support-donations-config.js?v=20261015-paypal2"></script>

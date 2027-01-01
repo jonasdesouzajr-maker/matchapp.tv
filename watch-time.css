@@ -1,0 +1,36 @@
+#watch-budget {
+  min-inline-size:0; container-type:inline-size; margin:12px 0 10px; padding:0; border:0; text-align:start;
+  font:inherit; color:var(--cream,#fff5de); --time-gold:var(--cinema-gold,var(--gold,#ffd675));
+}
+#watch-budget[hidden], #watch-budget [hidden] {display:none !important}
+#watch-budget legend {width:100%; font-size:1rem; font-weight:700; padding:0; line-height:1.4}
+#watch-budget .watch-heading {display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:2px 10px}
+#watch-budget output {white-space:nowrap; color:var(--time-gold); font-weight:700; line-height:1.6}
+#watch-budget .watch-options {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; padding-top:9px}
+@container (min-width: 590px) {
+  #watch-budget .watch-options {grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+@container (max-width: 265px) {
+  #watch-budget .watch-options {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+#watch-budget button {
+  cursor:pointer; display:inline-flex; align-items:center; justify-content:center; flex:1 0 auto;
+  min-height:48px; padding:8px 4px; overflow-wrap:anywhere; font:inherit; font-size:.92rem; font-weight:600;
+  color:inherit; border:1px solid #ffffff42; background:#ffffff08; border-radius:15px;
+}
+#watch-budget button:hover {border-color:var(--time-gold)}
+#watch-budget :is(button[aria-pressed=true],button[type=submit]) {background:var(--time-gold); color:#241833; border-color:transparent}
+#watch-budget button[aria-pressed=true]::before {content:""; width:5px; height:10px; border:solid currentColor; border-width:0 2px 2px 0; transform:translateY(-1px) rotate(45deg); margin-inline-end:7px; flex:none}
+#watch-budget :focus-visible {outline:3px solid #fff; outline-offset:3px}
+#watch-budget p {font-size:.9rem; line-height:1.45; margin:8px 0 0; color:#e6dff2}
+#watch-budget dialog {
+  background:#211933; color:#fff8e9; padding:22px; border:1px solid #ffffff40;
+  border-radius:20px; width:min(360px,90vw); margin:auto; box-sizing:border-box;
+}
+#watch-budget dialog::backdrop {background:#090515c9}
+#watch-budget form {display:block; margin:0}
+#watch-budget label {font-size:1.15rem; font-weight:700; display:block; color:inherit}
+#watch-budget input {width:100%; min-height:48px; padding:10px; box-sizing:border-box; margin-top:14px; font:inherit; font-size:1.15rem; color:inherit; background:#0e091b; border-radius:10px; border:1px solid var(--time-gold)}
+#watch-budget [role=alert] {color:#ffbca9}
+#watch-budget [role=alert]:empty {display:none}
+#watch-budget .watch-actions {display:flex; gap:10px; margin-top:18px; flex-wrap:wrap}

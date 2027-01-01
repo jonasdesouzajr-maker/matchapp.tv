@@ -1,0 +1,110 @@
+/* The app shell owns the fixed header, speaker and bottom navigation. */
+#music-discovery {
+  --gold: #f7d083;
+  --mist: #d6c9de;
+  --ink: #110c1b;
+  --edge: #524362;
+  --surface: #21172f;
+  width: min(71rem, calc(100% - 1.25rem));
+  margin: 0 auto;
+  padding: .6rem 0 calc(6rem + env(safe-area-inset-bottom));
+  font: 400 1rem/1.5 system-ui, sans-serif;
+  color: #fff9f6;
+  overflow-wrap: anywhere;
+  color-scheme: dark;
+}
+#music-discovery *, #music-discovery { box-sizing: border-box; min-width: 0 }
+#music-discovery [hidden] { display: none !important }
+#music-discovery :is(a,button,input,summary,select) {
+  font: inherit; line-height: 1.25;
+  min-height: 44px; border-radius: .8rem; max-width: 100%;
+  scroll-margin-block: calc(var(--ma-reference-header-height, 112px) + 12px) 110px;
+}
+#music-discovery :is(a,button,summary,select) {
+  cursor: pointer; display: inline-flex; align-items: center;
+  font-weight: 650;
+}
+#music-discovery a { color: var(--gold); text-decoration: none }
+#music-discovery :is(button,select,input:not([type=checkbox])) {
+  color: #fff; background: var(--ink); border: 1px solid #7a658f; padding: .68rem .8rem;
+}
+#music-discovery input:not([type=checkbox]), #music-discovery select { width: 100%; margin-top: .3rem; font-size: 1rem }
+#music-discovery input::placeholder { color: #bcadc9; opacity: 1 }
+#music-discovery button { justify-content: center }
+#music-discovery button.md-main { background: var(--gold); color: var(--ink); border-color: transparent }
+#music-discovery button:disabled { cursor: default; color: #c1b5cb }
+#music-discovery :focus-visible { outline: 3px solid #9cfcfa; outline-offset: 2px }
+#music-discovery :is(a,button,summary):hover { text-decoration: underline; text-underline-offset: .2em }
+#music-discovery :is(h1,h2,h3,p) { margin: 0; padding: 0 }
+#music-discovery :is(h1,h2,h3) { line-height: 1.16; letter-spacing: -.02em; text-wrap: balance }
+#music-discovery h1 { margin: .6rem 0 1.25rem; font: 600 clamp(1.9rem,5vw,3.4rem)/1.1 Georgia,serif; color: var(--gold) }
+#music-discovery h2 { font: 500 clamp(1.55rem,3.6vw,2.4rem)/1.15 Georgia,serif }
+#music-discovery h3 { font-size: 1.2rem; color: #fff }
+#music-discovery :is(p,small) { color: var(--mist); display: block; margin-top: .55rem; max-width: 74ch }
+#music-discovery section {
+  scroll-margin-top: calc(var(--ma-reference-header-height, 112px) + .7rem);
+  margin: .8rem 0 1.1rem; padding: clamp(.9rem,2vw,1.5rem);
+  background: var(--surface); border: 1px solid var(--edge); border-radius: 1.35rem;
+}
+.md-row, .md-links, #md-sound { display: flex; align-items: center; gap: .5rem 1rem; flex-wrap: wrap }
+.md-row { justify-content: space-between }
+.md-jump, #md-grid, #md-answers, #md-albums, #md-filters { display: grid; gap: .6rem }
+.md-jump { grid-template-columns: repeat(3, minmax(0,1fr)) }
+#music-discovery .md-jump a { justify-content: center; padding: .45rem; background: var(--surface); border: 1px solid var(--edge); text-align: center; font-size: .93rem }
+#music-discovery .md-jump a:nth-child(2) { color: #ffbddd; background: #381c38; border-color: #8c547c }
+.md-eyebrow { color: var(--gold); font-size: .77rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; margin-bottom: .4rem }
+#md-filters { margin: 1rem 0; grid-template-columns: 1.5fr 1.2fr 1fr auto; align-items: end }
+#md-filters label, #md-count, #md-score { font-weight: 600; font-size: .9rem; color: var(--mist) }
+#md-grid { grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); margin-top: .75rem }
+#md-grid article {
+  display: flex; flex-direction: column; align-items: flex-start; border-radius: 1rem; background: var(--ink);
+  padding: 1rem .9rem .4rem; border: 1px solid #544263;
+}
+#md-grid article .md-row { width: 100%; margin-top: auto; font-size: .91rem; gap: .25rem }
+#music-discovery #md-grid article .md-row a + a { color: var(--mist) }
+#md-grid article h3 { margin: .25em 0 .7em }
+#md-grid article p { margin: 0 }
+#md-more { margin-top: .75rem; width: 100% }
+#music-discovery #swifties { --gold: #ffc1e1; --surface: #30162e; border-color: #955578 }
+.md-spotlight { display: grid; align-items: center; grid-template-columns: clamp(6rem,20vw,11rem) 1fr; gap: clamp(.85rem,3vw,2rem) }
+.md-spotlight img { width: 100%; height: auto; border-radius: 1rem; align-self: start }
+#md-game #md-stop { background: #362c43 }
+#md-start label { display: flex; align-items: center; gap: .5rem; min-height: 44px; margin: .25rem 0; cursor: pointer }
+#md-start input { margin: 0; width: 1.2rem; accent-color: #ffc1e1 }
+#md-game { margin: .8rem 0; background: var(--ink); padding: .9rem; border-radius: 1rem }
+#md-time { font-variant-numeric: tabular-nums; color: #ffdbac }
+#music-discovery #md-question { margin: .9rem 0; scroll-margin-top: calc(var(--ma-reference-header-height, 112px) + 4rem) }
+#md-answers, #md-albums { grid-template-columns: repeat(2,minmax(0,1fr)) }
+#music-discovery #md-answers button { width: 100%; background: #332944; min-height: 52px; text-align: center }
+#music-discovery #md-answers button[data-state=right] { border-color: #b8ffd9; color: #c3ffda; background: #133529 }
+#music-discovery #md-answers button[data-state=wrong] { border-color: #ffc9bb; color: #ffdbd6; background: #491e28 }
+#music-discovery #md-feedback { margin: .8rem 0 }
+#swifties details { border-top: 1px solid #855173; padding-top: .5rem; margin-top: .7rem }
+#swifties summary { display: flex; justify-content: space-between; color: var(--gold); gap: 1rem; list-style: none }
+#swifties summary::after { content: '+'; font-size: 1.45rem }
+#swifties details[open] summary::after { content: '−' }
+#md-albums { margin-top: .7rem }
+#md-albums a { padding: .5rem; background: var(--ink); justify-content: space-between; gap: .45rem }
+#md-headlines a { display: flex; border-top: 1px solid #805777; margin-top: .45rem; padding-top: .45rem }
+#md-sound { margin-top: .45rem; gap: .65rem; align-items: stretch }
+#md-sound input[type=search] { flex: 2 1 12rem; margin: 0 }
+#md-sound button { flex: 1 0 auto }
+@media(max-width: 860px) {
+  #md-filters { grid-template-columns: repeat(2,minmax(0,1fr)) }
+}
+@media(max-width: 540px) {
+  .md-spotlight { grid-template-columns: 1fr 4.5rem; gap: .8rem }
+  .md-spotlight > div { grid-area: 1/1/2/3 }
+  .md-spotlight img { grid-area: 1/2; height: 8rem; border-radius: .65rem }
+  .md-spotlight :is(.md-eyebrow,h2) { max-width: calc(100% - 5rem) }
+  .md-spotlight > div::before { content:''; float: right; width: 5rem; height: 8rem }
+  #md-play, #md-stop { width: 100% }
+  #md-albums { grid-template-columns: 1fr }
+  #md-filters { grid-template-columns: minmax(0,1.4fr) minmax(0,1fr) }
+  #md-filters :is(label:first-child,button) { grid-column: 1/-1 }
+  #music-discovery .md-jump a { font-size: .85rem; padding-inline: .2rem }
+}
+@media(max-width: 375px) {
+  #md-filters, #md-answers { grid-template-columns: 1fr }
+  #music-discovery .md-jump { gap: .35rem }
+}
