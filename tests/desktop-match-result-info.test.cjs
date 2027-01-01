@@ -79,12 +79,46 @@ test('desktop shows verified facts and title before availability and preview', a
   dom.window.close();
 });
 
+test('a second tablet lookup immediately discards stale media and provider links', async () => {
+  const dom = await renderResult({desktop:false});
+  const w = dom.window, d = w.document, api = w.MatchAppCatalogMedia;
+  try {
+    const panel=d.getElementById('matchapp-main-availability');
+    const player=d.getElementById('matchapp-main-preview');
+    w.canonicalProviderName=name=>String(name).replace(/^Amazon /,'');
+    const providers={availability:{BR:{stream:['Amazon Prime Video','Netflix','HBO Max Amazon Channel']}}};
+    for(const [services,count] of [[[],3],[['Prime Video','Netflix'],2],[['Max'],0]]){
+      w.currentMatchIdentity.watchProviders=services;
+      api.renderAvailability(panel,providers,{title:'YES DAY',region:'BR'});
+      assert.equal(panel.querySelectorAll('.matchapp-provider-actions a').length,count);
+    }
+    w.currentMatchIdentity.watchProviders=['Prime Video'];
+    api.renderAvailability(panel, {availability:{BR:{stream:['Amazon Prime Video','Netflix','HBO Max Amazon Channel']}}},
+      {title:'YES DAY',region:'BR'});
+    assert.equal(panel.querySelectorAll('.matchapp-provider-actions a').length,1);
+    assert.match(panel.querySelector('.matchapp-provider-actions a').href,/primevideo\.com/);
+    api.renderPreview(player,{preview_kind:'video',preview_embed_url:'https://www.youtube-nocookie.com/embed/abcdEFGH123'},{title:'YES DAY'});
+    assert.ok(player.querySelector('iframe'));
+    w.globalMatchTitle='Second movie';
+    w.currentMatchIdentity={title:w.globalMatchTitle,kind:'movie',tmdbId:202};
+    w.tmdbDetails=async()=>null;
+    const pending=api.enrichMain();
+    for(const host of [panel,player]){assert.equal(host.hidden,true);assert.equal(host.childElementCount,0);}
+    assert.equal(d.getElementById('res-title-facts'),null);
+    await pending;
+    assert.equal(player.querySelector('iframe'),null);
+    assert.equal(panel.querySelector('a'),null);
+  } finally {w.close();}
+});
+
 test('phone and Android keep their existing result host order', async () => {
   for (const options of [{desktop: false}, {desktop: true, android: true}]) {
     const dom = await renderResult(options);
     const d = dom.window.document;
     const availability = d.getElementById('matchapp-main-availability');
     assert.equal(availability.parentElement.id, 'res-info-col');
+    assert.match(d.getElementById('res-factbar').textContent, /2021.*United States.*Family.*Comedy/);
+    assert.doesNotMatch(d.getElementById('result-box').textContent, /2011|Wrong actor|Wrong work|Drama/);
     assert.equal(availability.previousElementSibling.id, 'res-media-meta');
     assert.equal(availability.previousElementSibling.previousElementSibling.id, 'res-platform-badge');
     dom.window.close();

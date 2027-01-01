@@ -48,15 +48,24 @@ async function update(detail){
     if(!response?.error&&response?.data?.providers?.length)cache.set(key,response);
   }
   if(mine!==generation||!host.isConnected||
-    String(document.getElementById('res-title')?.textContent||'').trim()!==title)return;
+    String(window.globalMatchTitle||document.getElementById('res-title')?.textContent||'').trim()!==title)return;
+  const identity=window.currentMatchIdentity;
+  if(identity && (identity.title!==title || (identity.tmdbId && Number(identity.tmdbId)!==tmdbId) ||
+      (identity.kind && identity.kind!==kind)))return;
   if(['feature_disabled','not_configured'].includes(response?.data?.code))disabled=true;
   const data=response?.data;
   if(response?.error||!data||data.unavailable||data.kind!==kind||
     data.verifiedTmdbId!==tmdbId||data.country!==country||
     !Array.isArray(data.providers)||!data.providers.length)return;
-  render(data);
+  if(identity?.watchProviders?.length){
+    const matches=p=>identity.watchProviders.some(service=>typeof canonicalProviderName==='function'
+      ? canonicalProviderName(p.name)===canonicalProviderName(service)
+      : p.name===service);
+    render({...data,providers:data.providers.filter(matches)});
+  }else render(data);
 }
 document.addEventListener('matchapp:newmatch',clear);
+document.addEventListener('matchapp:countrychange',clear);
 document.addEventListener('matchapp:adult-metadata',e=>{clear();void update(e.detail);});
 document.getElementById('result-dismiss')?.addEventListener('click',clear);
 })();
