@@ -208,7 +208,11 @@
         Array.prototype.forEach.call(sel.children, node => {
             if (node.tagName === 'OPTGROUP') {
                 groups.push({
-                    label: node.label,
+                    label: /^pt\b/i.test(window.MATCH_LANG||'') ? ({
+                        'Free / Ad-Supported':'Grátis com anúncios','Global Giants':'Plataformas globais',
+                        'Vertical Micro-Drama Apps':'Minidramas verticais','Brazil':'Brasil',
+                        'Regional & Local':'Regionais e locais','Faith & Gospel':'Fé e gospel','Audio':'Áudio'
+                    }[node.label] || node.label) : node.label,
                     options: Array.prototype.map.call(node.children, o => ({ value: o.value, label: o.textContent.trim() }))
                 });
             } else if (node.tagName === 'OPTION') {

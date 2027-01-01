@@ -2590,6 +2590,7 @@ window.dismissMatchResult = function () {
             box.classList.remove('is-revealed');
             box.style.display = 'none';
             box.setAttribute('aria-hidden', 'true');
+            document.getElementById('matchapp-main-preview')?.replaceChildren();
             const form = document.getElementById('questionnaire-box');
             if (form) form.style.removeProperty('display');
             const search = document.getElementById('search-box');
@@ -2657,6 +2658,7 @@ function goToQuestionnaire() {
     }
     const resultBox = document.getElementById('result-box');
     if (resultBox && resultBox.style.display !== 'none') resultBox.style.display = 'none';
+    document.getElementById('matchapp-main-preview')?.replaceChildren();
 
     // Align the section start below the current measured header, even when
     // the form is taller than the viewport or a fold changes the layout.
@@ -3580,6 +3582,7 @@ document.addEventListener('matchapp:countrychange',()=>{
         document.body.classList.remove('match-searching');
         const loader=document.getElementById('loading-box');if(loader)loader.style.display='none';
         const result=document.getElementById('result-box');if(result){result.hidden=true;result.style.display='none';}
+        document.getElementById('matchapp-main-preview')?.replaceChildren();
         ['questionnaire-box','search-box'].forEach(id=>{
             const form=document.getElementById(id);if(form)form.style.setProperty('display','block','important');
         });
@@ -4917,6 +4920,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
     const sBox = document.getElementById('search-box');
     const resultBox = document.getElementById('result-box');
     if (resultBox) { resultBox.style.display = 'none'; resultBox.hidden = true; }
+    document.getElementById('matchapp-main-preview')?.replaceChildren();
     // Match layout CSS keeps the chooser visible with !important; use the
     // same priority for the runtime hidden state while matching runs.
     if (qBox) qBox.style.setProperty('display','none','important');
@@ -4955,6 +4959,22 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         { at: 78, head: 'Pulling cover art & trailer…', sub: 'Fetching artwork in high resolution' },
         { at: 92, head: 'Finalising your match…', sub: 'Almost there' }
     ];
+    const stepCopy = {
+        pt:['Lendo suas preferências','Consultando as plataformas da sua região','Excluindo títulos que você já viu','Comparando clima, época e estilo','Buscando a capa e a prévia','Quase lá'],
+        es:['Leyendo tus preferencias','Consultando plataformas de tu región','Excluyendo títulos vistos','Comparando ánimo, época y estilo','Buscando portada y avance','Ya casi está'],
+        fr:['Lecture de vos préférences','Vérification des plateformes locales','Exclusion des titres déjà vus','Comparaison des ambiances et des époques','Recherche de l’affiche et de la bande-annonce','Presque terminé'],
+        de:['Vorlieben prüfen','Regionale Anbieter prüfen','Gesehene Titel ausschließen','Stimmung und Zeitraum vergleichen','Cover und Vorschau suchen','Fast fertig'],
+        it:['Lettura delle preferenze','Verifica delle piattaforme locali','Esclusione dei titoli già visti','Confronto di atmosfera ed epoca','Ricerca di copertina e anteprima','Ci siamo quasi'],
+        tr:['Tercihlerin okunuyor','Yerel platformlar kontrol ediliyor','İzlenenler çıkarılıyor','Ruh hali ve dönem karşılaştırılıyor','Afiş ve fragman aranıyor','Neredeyse hazır'],
+        ru:['Проверяем предпочтения','Проверяем местные сервисы','Исключаем просмотренное','Сравниваем настроение и эпоху','Ищем постер и трейлер','Почти готово'],
+        ar:['نراجع تفضيلاتك','نتحقق من منصات منطقتك','نستبعد ما شاهدته','نقارن الأجواء والفترة','نبحث عن الملصق والمعاينة','أوشكنا على الانتهاء'],
+        hi:['पसंद पढ़ रहे हैं','स्थानीय सेवाएँ जाँच रहे हैं','देखे गए शीर्षक हटा रहे हैं','मूड और दौर मिला रहे हैं','पोस्टर और झलक खोज रहे हैं','लगभग तैयार है'],
+        id:['Membaca preferensi','Memeriksa platform lokal','Menyisihkan yang sudah ditonton','Mencocokkan suasana dan era','Mencari poster dan pratinjau','Hampir selesai'],
+        ja:['好みを確認中','地域の配信サービスを確認中','視聴済みの作品を除外中','気分と年代を照合中','ポスターと予告編を検索中','まもなく完了'],
+        ko:['취향 확인 중','지역 서비스 확인 중','이미 본 작품 제외 중','분위기와 시대 비교 중','포스터와 예고편 검색 중','거의 완료되었습니다'],
+        zh:['正在读取偏好','正在核对本地平台','正在排除看过的作品','正在匹配心情和年代','正在查找海报和预告片','即将完成'],
+        'zh-TW':['正在讀取偏好','正在確認當地平台','正在排除看過的作品','正在比對心情和年代','正在尋找海報和預告片','即將完成']
+    };
     const updateMatchProgress = () => {
         const elapsed=Date.now()-startTime;
         const pct=elapsed<8000 ? 8+(elapsed/8000)*66
@@ -4964,7 +4984,16 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         const intensity = 0.35 + (pct / 100) * 0.65;
         eqBars.forEach((b) => { b.style.animationDuration = (1.15 - intensity * 0.55).toFixed(2) + 's'; b.style.opacity = (0.55 + intensity * 0.45).toFixed(2); });
         let next = -1; for (let i=0;i<STAGES.length;i++) if(pct>=STAGES[i].at) next=i;
-        if(next!==stageIdx&&next>=0){stageIdx=next;if(headline)headline.innerText=tSafe('match.loading',STAGES[next].head);if(substep){substep.innerText=STAGES[next].sub;substep.style.opacity='1';}}
+        if(next!==stageIdx && next>=0){
+            stageIdx=next;
+            if(headline)headline.innerText=tSafe('match.loading',STAGES[next].head);
+            if(substep){
+                const lang=String(window.MATCH_LANG||'en');
+                const steps=stepCopy[lang]||stepCopy[lang.split('-')[0]];
+                substep.innerText=steps?.[next]||STAGES[next].sub;
+                substep.style.opacity='1';
+            }
+        }
     };
     updateMatchProgress();
     let timerInterval = setInterval(updateMatchProgress, 100);
@@ -5378,13 +5407,13 @@ async function hydrateTitleFacts(selected, hints) {
     if (!selected || !selected.title) return;
 
     hints = hints || {};
-    // Desktop results receive exact movie/TV identity and facts from the
-    // catalogue media layer. TVMaze can describe a same-named show (or an
-    // older work) and overwrite the verified film year, cast or synopsis.
-    // Keep the selected title's immediate hints, then let verified media
-    // replace them. Phone, tablet and Android result hydration is unchanged.
-    const desktopVerifiedFacts = window.matchMedia?.('(min-width: 1180px) and (hover: hover) and (pointer: fine)')?.matches
-        && !document.documentElement.classList.contains('matchapp-android');
+    // A name-only TV search must never replace a pinned identity or film.
+    const run = window.__matchappMatchRunId;
+    const generation = window.__matchappResultRenderGeneration;
+    const sourceOwnsFacts = hints.kind === 'movie' || selected._tmdbId || selected._meta?.tmdbId ||
+        (window.currentMatchIdentity?.title === selected.title && window.currentMatchIdentity.tmdbId) ||
+        (window.matchMedia?.('(min-width: 1180px) and (hover: hover) and (pointer: fine)')?.matches &&
+         !document.documentElement.classList.contains('matchapp-android'));
 
     // Show what the catalog already knows immediately, so the card is never
     // empty while the network call is in flight.
@@ -5408,11 +5437,13 @@ async function hydrateTitleFacts(selected, hints) {
         castEl.style.display = 'block';
     }
 
-    if (desktopVerifiedFacts) return;
+    if (sourceOwnsFacts) return;
 
     let meta = null;
     try { meta = await fetchTitleMeta(selected.title, hints); } catch (e) {}
-    if (!meta) return;
+    if (!meta || window.__matchappMatchRunId !== run ||
+        window.__matchappResultRenderGeneration !== generation ||
+        (window.currentMatchIdentity?.title === selected.title && window.currentMatchIdentity.tmdbId)) return;
 
     const merged = [];
     if (meta.year) merged.push(meta.year);
@@ -5531,6 +5562,13 @@ async function renderResult(selected, isSpecificSearch) {
         return;
     }
     window.lastMatchHistoryFallback = false;
+    // Match provider aliases against known routes without collapsing add-on
+    // channels into base subscriptions. Keep the source identity untouched.
+    if (selected.platformVerified && selected.platform && !PLATFORMS[selected.platform]) {
+        const provider = canonicalProviderName(selected.platform);
+        const route = Object.keys(PLATFORMS).find(key => canonicalProviderName(key) === provider);
+        if (route) selected = {...selected, platform: route};
+    }
     // This title was already proven fresh in triggerMatch. known() also
     // contains match_recentTitles, so re-checking here after a remember
     // skipped the result card, confetti, and left the premiere poster in view.
@@ -5620,6 +5658,10 @@ async function renderResult(selected, isSpecificSearch) {
         originalTitle:selected.originalTitle||selected._meta?.originalTitle||'',
         identityKeys:[...(window.matchPolicy?.identityKeys?.(selected)||[])],
         streamUrl:selected.watchUrl||'',
+        // Keep all and only the user's requested services. A result with no
+        // platform constraint still shows its complete regional availability.
+        watchProviders:!isSpecificSearch && selected.platformVerified
+            ? [window.lastMatchCriteria?.plat].flat().filter(name=>name && name!=='any') : [],
         year:selected.year||selected._meta?.year||'',
         country:selected.country||'',
         countryCode:selected.countryCode||'',
@@ -5739,6 +5781,80 @@ async function renderResult(selected, isSpecificSearch) {
     // "NEVER FAIL" COVER PULL + TRAILER METADATA (single lookup, cached)
     const posterEl = document.getElementById('res-poster-img');
     const categoryHint = matchHints.cats?.[0] || document.getElementById('q-category')?.value || '';
+
+    // DIRECT LINK SETUP — routed through the platform catalog so every service
+    // gets a real deep link into that service.
+    const directBtn = document.getElementById('res-direct-link');
+    const catIsAudio = isAudioCategory(categoryHint);
+    const pfEntry = PLATFORMS[selected.platform];
+    const audioPick = catIsAudio || (pfEntry && pfEntry.audio);
+
+    // A verified per-title deep link always wins over a platform search.
+    // Netflix (and most apps) reliably honour /title/<id> universal links, but
+    // frequently drop the ?q= parameter when a search URL hands off to the
+    // native app — the app opens on an EMPTY search screen and the user
+    // assumes the title doesn't exist. Direct links avoid that entirely.
+    if (selected.watchUrl) {
+        directBtn.href = selected.watchUrl;
+    } else if (selected.platform && selected.platform !== 'any' && pfEntry) {
+        directBtn.href = platformSearchUrl(selected.platform, selected.title);
+    } else if (audioPick) {
+        directBtn.href = `https://open.spotify.com/search/${encodeURIComponent(selected.title)}`;
+    } else {
+        const countryResolver=window.MatchAppCountry||window.MatchAppCatalogMedia;
+        const region=countryResolver?.regionCode?.()||'';
+        directBtn.href = region ? `https://www.justwatch.com/${region.toLowerCase()}/search?q=${encodeURIComponent(selected.title)}` : 'https://www.justwatch.com/';
+    }
+
+    if (audioPick) directBtn.innerText = window.t ? t('res.listennow') : '🎧 Listen Now';
+    else if (selected.platform && selected.platform !== 'any' && pfEntry) directBtn.innerText = tSafe('res.findwhere', 'Find where to watch')+' · '+selected.platform;
+    else directBtn.innerText = window.t ? t('res.findwhere') : '▶ Find Where To Stream';
+
+    // SAFETY NET for every link that isn't a verified per-title deep link.
+    // Two distinct failure modes are handled here:
+    //   1. Search URL exists, but the native app drops the ?q= on handoff and
+    //      opens a blank search screen (confirmed with Netflix).
+    //   2. The platform exposes no URL-based search at all — ShortMax,
+    //      GoodShort and FlexTV search entirely client-side, so any link can
+    //      only ever land on their homepage.
+    // We can't change how a third-party app parses a link, but we can make it
+    // a paste instead of retyping the title from memory.
+    const usesSearchUrl = !selected.watchUrl;
+    const pfSearchable = !pfEntry || pfEntry.searchable !== false;
+    directBtn.onclick = usesSearchUrl ? function() {
+        try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(selected.title);
+                if (window.showToast) {
+                    showToast(pfSearchable
+                        ? `📋 "${selected.title}" copied — paste it if the app's search opens empty.`
+                        : `📋 "${selected.title}" copied — ${selected.platform} has no direct search link, so paste it into the app's search box.`);
+                }
+            }
+        } catch (e) { /* clipboard blocked; the link still opens normally */ }
+    } : null;
+
+    // Optional presentation reads the completed route; the existing href,
+    // clipboard handoff and all portfolio/rematch handlers stay authoritative.
+    try { window.MatchAppResultExperience?.present?.(selected, {audioPick}); } catch (_) {}
+
+    // Keep the save/seen buttons worded for the medium being shown.
+    applyAudioModeLabels(audioPick);
+
+    // A separate YouTube search remains available even without a verified embed.
+    const trailerContainer = document.getElementById('res-trailer-container');
+    const ytLink = document.getElementById('yt-trailer-link');
+    const ytLabel = ytLink ? ytLink.querySelector('span') : null;
+
+    trailerContainer.style.display = 'block';
+
+    const wantsAudio = isAudioCategory(categoryHint);
+    const queryTerm = wantsAudio ? `${selected.title} official audio` : `${selected.title} official trailer`;
+    ytLink.href = `https://www.youtube.com/results?search_query=${encodeURIComponent(queryTerm)}`;
+    if (ytLabel) {
+        const key = wantsAudio ? 'res.listenyt' : 'res.watchtrailer';
+        ytLabel.textContent = window.t ? t(key) : (wantsAudio ? 'Listen on YouTube' : 'Watch Trailer on YouTube');
+    }
 
     // Vertical micro-dramas (ReelShort, DramaBox, ShortMax, Globoplay's line)
     // live entirely inside proprietary apps with no public catalog anywhere —
@@ -5862,88 +5978,6 @@ async function renderResult(selected, isSpecificSearch) {
         probe.src = realCover;
     }
 
-    // DIRECT LINK SETUP — routed through the platform catalog so every service
-    // gets a real deep link into that service.
-    const directBtn = document.getElementById('res-direct-link');
-    const catIsAudio = isAudioCategory(categoryHint);
-    const pfEntry = PLATFORMS[selected.platform];
-    const audioPick = catIsAudio || (pfEntry && pfEntry.audio);
-
-    // A verified per-title deep link always wins over a platform search.
-    // Netflix (and most apps) reliably honour /title/<id> universal links, but
-    // frequently drop the ?q= parameter when a search URL hands off to the
-    // native app — the app opens on an EMPTY search screen and the user
-    // assumes the title doesn't exist. Direct links avoid that entirely.
-    if (selected.watchUrl) {
-        directBtn.href = selected.watchUrl;
-    } else if (selected.platform && selected.platform !== 'any' && pfEntry) {
-        directBtn.href = platformSearchUrl(selected.platform, selected.title);
-    } else if (audioPick) {
-        directBtn.href = `https://open.spotify.com/search/${encodeURIComponent(selected.title)}`;
-    } else {
-        const countryResolver=window.MatchAppCountry||window.MatchAppCatalogMedia;
-        const region=countryResolver?.regionCode?.()||'';
-        directBtn.href = region ? `https://www.justwatch.com/${region.toLowerCase()}/search?q=${encodeURIComponent(selected.title)}` : 'https://www.justwatch.com/';
-    }
-
-    if (audioPick) directBtn.innerText = window.t ? t('res.listennow') : '🎧 Listen Now';
-    else if (selected.platform && selected.platform !== 'any' && pfEntry) directBtn.innerText = tSafe('res.findwhere', 'Find where to watch')+' · '+selected.platform;
-    else directBtn.innerText = window.t ? t('res.findwhere') : '▶ Find Where To Stream';
-
-    // SAFETY NET for every link that isn't a verified per-title deep link.
-    // Two distinct failure modes are handled here:
-    //   1. Search URL exists, but the native app drops the ?q= on handoff and
-    //      opens a blank search screen (confirmed with Netflix).
-    //   2. The platform exposes no URL-based search at all — ShortMax,
-    //      GoodShort and FlexTV search entirely client-side, so any link can
-    //      only ever land on their homepage.
-    // We can't change how a third-party app parses a link, but we can make it
-    // a paste instead of retyping the title from memory.
-    const usesSearchUrl = !selected.watchUrl;
-    const pfSearchable = !pfEntry || pfEntry.searchable !== false;
-    directBtn.onclick = usesSearchUrl ? function() {
-        try {
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(selected.title);
-                if (window.showToast) {
-                    showToast(pfSearchable
-                        ? `📋 "${selected.title}" copied — paste it if the app's search opens empty.`
-                        : `📋 "${selected.title}" copied — ${selected.platform} has no direct search link, so paste it into the app's search box.`);
-                }
-            }
-        } catch (e) { /* clipboard blocked; the link still opens normally */ }
-    } : null;
-
-    // Optional presentation reads the completed route; the existing href,
-    // clipboard handoff and all portfolio/rematch handlers stay authoritative.
-    try { window.MatchAppResultExperience?.present?.(selected, {audioPick}); } catch (_) {}
-
-    // Keep the save/seen buttons worded for the medium being shown.
-    applyAudioModeLabels(audioPick);
-
-    // ----------------------------------------------------
-    // TRAILER — always a link to YouTube, never an embedded player.
-    // An embedded clip used to play here, sourced from the SAME iTunes
-    // record used for the cover art. When that record was mismatched (the
-    // core bug just fixed above), the "trailer" played the WRONG title's
-    // clip too — compounding the damage rather than just showing a bad
-    // poster. A YouTube search link carries none of that risk: it always
-    // opens, and lets the user's own eyes confirm it's the right title,
-    // which a small embedded thumbnail never really achieved anyway.
-    // ----------------------------------------------------
-    const trailerContainer = document.getElementById('res-trailer-container');
-    const ytLink = document.getElementById('yt-trailer-link');
-    const ytLabel = ytLink ? ytLink.querySelector('span') : null;
-
-    trailerContainer.style.display = 'block';
-
-    const wantsAudio = isAudioCategory(categoryHint);
-    const queryTerm = wantsAudio ? `${selected.title} official audio` : `${selected.title} official trailer`;
-    ytLink.href = `https://www.youtube.com/results?search_query=${encodeURIComponent(queryTerm)}`;
-    if (ytLabel) {
-        const key = wantsAudio ? 'res.listenyt' : 'res.watchtrailer';
-        ytLabel.textContent = window.t ? t(key) : (wantsAudio ? 'Listen on YouTube' : 'Watch Trailer on YouTube');
-    }
 
     updateActionButtonStates();
 }

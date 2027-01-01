@@ -26,6 +26,36 @@ async function start(t, plain=true) {
   await new Promise(resolve=>setImmediate(resolve));
   return {w,$,doc,state,action,trust,clicks:()=>clicks};
 }
+test('Music page opens only the requested Spotify player, including after a publisher refresh',{timeout:10000},async t=>{
+  const dom=new JSDOM(source('music.html'),{url:'https://matchapp.tv/music.html',runScripts:'outside-only'});
+  const w=dom.window,d=w.document;
+  t.after(()=>w.close());
+  let publish;
+  w.fetch=()=>new Promise(resolve=>{publish=resolve;});
+  if(!w.AbortSignal.timeout)w.AbortSignal.timeout=()=>new w.AbortController().signal;
+  w.eval(source('patches/music-hub.js'));
+  function open(index,override){
+    const frames=d.querySelectorAll('#swifties-spotify .swifties-player-block iframe.swifties-embed');
+    assert.equal(frames.length,2);
+    const frame=frames[index];
+    const details=d.createElement('details');
+    details.className='ma-density-player-fold';
+    frame.before(details);
+    details.appendChild(frame);
+    if(override)frame.dataset.src=override;
+    assert.equal(frame.hasAttribute('src'),false);
+    details.open=true;details.dispatchEvent(new w.Event('toggle'));
+    assert.equal(frame.getAttribute('src'),override?null:frame.dataset.src);
+    return frames;
+  }
+  assert.equal(open(0)[1].hasAttribute('src'),false);
+  const done=new Promise(resolve=>d.addEventListener('matchapp:music-rendered',resolve,{once:true}));
+  publish({ok:true,text:async()=>home});
+  await done;
+  open(0,'https://open.spotify.com.example.org/embed/artist/06HL4z0CvFAxyc27GXpf02');
+  open(1);
+});
+
 test('the browser puts the same provider link and evidence beside the result, retaining its handler',async t=>{
   const {$,doc,action,trust,clicks}=await start(t);
   assert.equal(doc.querySelectorAll('#res-direct-link').length,1);

@@ -21,6 +21,23 @@ body.page-explore,body.page-music{margin:0;background:radial-gradient(ellipse at
 .page-music a{color:#f0dcae}.page-music .billboard-card{min-width:0;padding:12px;border:1px solid #e9cd8b40;border-radius:18px;overflow-wrap:anywhere}
 .page-music .swifties-track{display:flex;gap:16px;overflow-x:auto;scrollbar-width:thin}.page-music .swifties-track>*{flex:0 0 200px}
 .page-music button[data-rail-dir]{display:none}
+/* Keep each padded title and its listening caption on separate rows. */
+body.page-music #swifties-spotify .swifties-new-album {
+ display:flex; align-items:center; gap:12px; max-width:100%; box-sizing:border-box;
+}
+body.page-music #swifties-spotify .swifties-new-album > img {
+ width:clamp(56px,14vw,96px); flex:none; align-self:center;
+}
+body.page-music #swifties-spotify :is(.swifties-new-album,.swifties-official-link) > span:has(> small) {
+ display:grid; grid-template-columns:minmax(0,1fr); gap:8px; min-width:0; line-height:1.5;
+ white-space:normal; overflow-wrap:anywhere;
+}
+body.page-music #swifties-spotify .swifties-grid {
+ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:12px; margin-block:16px;
+}
+body.page-music #swifties-spotify .swifties-grid > a {
+ display:flex; align-items:center; min-width:0; gap:8px; padding:10px 12px;
+}
 @media(prefers-reduced-motion:reduce){.explore-card{transition:none}.explore-card:hover{transform:none}}
 
 /* Adult Explore/Music art direction — presentation only. No content, ad or source-art mutations. */

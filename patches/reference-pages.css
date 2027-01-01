@@ -337,6 +337,29 @@ html.ma-reference:not(#ma-reference-legacy) body:not(.page-home):not(.page-explo
   text-underline-offset: 3px;
 }
 
+/* Touch search on the streaming directory only. */
+html.ma-reference .w2w-wrap > .w2w-search {
+ display:flex; flex-wrap:wrap; gap:8px; align-items:center;
+}
+html.ma-reference .w2w-wrap > .w2w-search > label {flex-basis:100%}
+html.ma-reference .w2w-wrap > .w2w-search > :is(input,button) {
+ box-sizing:border-box; min-width:0; max-width:100%; min-height:44px;
+ padding:10px 14px; border:1px solid var(--reference-gold); border-radius:12px;
+ font:inherit; font-size:1rem; line-height:1.4;
+}
+html.ma-reference .w2w-wrap > .w2w-search > input {
+ flex:2 1 14rem; background:var(--reference-raised); color:var(--reference-copy);
+}
+html.ma-reference .w2w-wrap > .w2w-search > button {
+ flex:1 0 auto; background:var(--reference-gold); color:var(--cinema-ink);
+ font-weight:700; cursor:pointer; white-space:normal; overflow-wrap:anywhere;
+}
+html.ma-reference .w2w-wrap > #w2w-search-status + .w2w-related > a:not([hidden]) {
+ display:inline-flex; align-items:center; min-height:44px; box-sizing:border-box;
+ max-width:100%; overflow-wrap:anywhere;
+}
+html.ma-reference .w2w-wrap > #w2w-search-status + .w2w-related > a[hidden] {display:none!important}
+
 /* Music, cooking, source-led news and legal/help pages retain their content layouts. */
 html.ma-reference:not(#ma-reference-legacy) body.page-music :is(details, .swifties-spotify) {
   border: 1px solid var(--reference-line-soft) !important;
