@@ -85,6 +85,9 @@ test('Kids generator produces original, readable unique title snippets without t
  }
  assert.notEqual(bluey,learn);
  assert.match(learn,/science/);
- assert.match(read('tools/update-sitemap.js'),/kids\/.*2026-10-01|lastmod: '2026-10-01T00:00:00\+00:00'/);
+ const hubRoute=read('tools/update-sitemap.js').split('\n').find(line=>line.includes('/kids/'));
+ assert.ok(hubRoute,'Kids hub is a canonical route');
+ assert.match(hubRoute,/freq:\s*'weekly'/);
+ assert.doesNotMatch(hubRoute,/lastmod:/,'derive the hub date from actual page changes');
  assert.match(read('.github/workflows/kids-seo-refresh.yml'),/node tools\/build-kids-pages\.js/);
 });

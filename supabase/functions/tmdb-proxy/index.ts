@@ -27,6 +27,7 @@
 // title name or an AI answer.
 // ============================================================
 
+import { watchRuntime, discoverCap } from "../_shared/watch-minutes.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.105.0";
 
 const adminDb = createClient(
@@ -235,13 +236,11 @@ function availabilityFrom(record: Record<string, unknown>, kind: "movie" | "tv")
   return out;
 }
 function detailMetadata(record: Record<string, unknown>, kind: "movie" | "tv"): Record<string, unknown> {
-  const runtime = kind === "movie" ? Number(record.runtime)
-    : Number(Array.isArray(record.episode_run_time) ? record.episode_run_time[0] : NaN);
   return {
     genres: Array.isArray(record.genres)
       ? (record.genres as Array<Record<string, unknown>>).map((g) => String(g?.name || "").trim()).filter(Boolean).slice(0, 24)
       : [],
-    runtimeMinutes: Number.isFinite(runtime) && runtime > 0 && runtime <= 1440 ? Math.round(runtime) : null,
+    runtimeMinutes: watchRuntime(record, kind),
     contentRating: detailRating(record, kind),
     seriesType: kind === "tv" && typeof record.type === "string" ? record.type.slice(0, 60) : null,
     numberOfSeasons: kind === "tv" && Number.isSafeInteger(record.number_of_seasons) ? record.number_of_seasons : null,
@@ -526,7 +525,8 @@ Deno.serve(async (req: Request) => {
           if(format==="limited series"&&k==="tv")params.set("with_type","2");
           if(format==="reality show"&&k==="tv")params.set("with_genres","10764");
           if(["novela brasileira","telenovela"].includes(format)&&k==="tv")params.set("with_genres","10766");
-          if(format==="short film"&&k==="movie")params.set("with_runtime.lte","39");
+          const cap = discoverCap(d.max_minutes, format === "short film" && k === "movie");
+          if (cap !== null) params.set("with_runtime.lte", String(cap));
           if(standupKeyword&&k==="movie")params.set("with_keywords",String(standupKeyword));
           if (Number.isSafeInteger(decade) && decade >= 1900 && decade <= 2100) {
             if (k === "movie") {

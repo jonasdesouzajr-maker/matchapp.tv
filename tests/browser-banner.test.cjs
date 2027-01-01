@@ -229,10 +229,30 @@ for(const [name,configure] of Object.entries({
   assert.equal(f.frames.length,0);if(name==='essential')assert.equal(f.w.localStorage.getItem('match_cookie_choice'),'essential');
 });
 test('eligible pages declare distinct placements and exactly one shared advertising engine',t=>{
-  for(const [file,pathname,count] of [['index.html','/',3],['explore.html','/explore.html',3],['events-archive.html','/events-archive.html',3],['discover.html','/discover.html',2]]) {
+  for(const [file,pathname,count] of [['index.html','/',3],['explore.html','/explore.html',3],['events-archive.html','/events-archive.html',3],['discover.html','/discover.html',3],
+    ["music-discovery/index.html","/music-discovery/",3],
+    ["music-discovery/pt-br/index.html","/music-discovery/pt-br/",3],
+    ["trending/first-episodes/index.html","/trending/first-episodes/",3],
+    ["trending/first-episodes/pt-br/index.html","/trending/first-episodes/pt-br/",3],
+    ["trending/movie-night/index.html","/trending/movie-night/",3],
+    ["trending/movie-night/pt-br/index.html","/trending/movie-night/pt-br/",3],
+    ["watch-night/index.html","/watch-night/",3],
+    ["pt-br/noite-de-filme/index.html","/pt-br/noite-de-filme/",3],
+    ["ferramentas/index.html","/ferramentas/",3],
+    ["ferramentas/en/what-to-watch-in-47-minutes.html","/ferramentas/en/what-to-watch-in-47-minutes.html",3],
+    ["ferramentas/o-que-assistir-em-47-minutos.html","/ferramentas/o-que-assistir-em-47-minutos.html",3],
+    ["ferramentas/assistir-com-a-mae.html","/ferramentas/assistir-com-a-mae.html",3],
+    ["ferramentas/casal-sem-briga.html","/ferramentas/casal-sem-briga.html",3],
+    ["ferramentas/por-pais-e-idioma.html","/ferramentas/por-pais-e-idioma.html",3],
+    ["ferramentas/por-tempo-e-humor.html","/ferramentas/por-tempo-e-humor.html",3],
+    ["ferramentas/sem-spoiler.html","/ferramentas/sem-spoiler.html",3]
+  ]) {
     const dom=new JSDOM(fs.readFileSync(file,'utf8'));
     try {
-      const d=dom.window.document;assert.equal(d.querySelectorAll('[data-browser-banner]').length,count,file);
+      const d=dom.window.document;
+      const adaptive=['index.html','explore.html'].includes(file)||/^(music-discovery|ferramentas)\//.test(file);
+      assert.equal(d.querySelectorAll('[data-browser-banner="adaptive"]').length,Number(adaptive),file);
+      assert.equal(d.querySelectorAll('[data-browser-banner]').length,count+Number(adaptive),file);
       assert.equal(d.querySelectorAll('[data-browser-banner="match"]').length,1,file);
       assert.equal(d.querySelectorAll('[data-browser-banner="footer"]').length,count===3?1:0,file);
       assert.equal(d.querySelectorAll('script[src^="/browser-banner.js"]').length,1,file);
@@ -240,4 +260,77 @@ test('eligible pages declare distinct placements and exactly one shared advertis
     } finally {dom.window.close();}
     const f=fixture(t,{url:'https://matchapp.tv'+pathname,configure:allow});f.approach();assert.equal(f.frames.length,1,pathname);
   }
+});
+
+for(const [width,expected] of [[299,[]],[320,[320,300]],[390,[320,300]],[728,[728,300,320]],[1024,[728,300,320]]]){
+ test('guide banners fit '+width+'px with one use per approved size',t=>{
+   const f=fixture(t,{url:'https://matchapp.tv/music-discovery/pt-br/',width,kinds:['','match','footer'],configure:allow});
+   [0,1,2].forEach(i=>f.approach(i));
+   assert.deepEqual(f.frames.map(frame=>+frame.width),expected);
+   const ids=f.frames.map(frame=>options(frame).key);
+   assert.equal(new Set(ids).size,ids.length);
+ });
+}
+for(const [mode,configure] of Object.entries({
+  noConsent:()=>{}, declined:w=>w.localStorage.setItem(consent,'deny'),
+  native:w=>{allow(w);w.MatchAppNativeAuth={}},
+  kids:w=>{allow(w);w.localStorage.setItem('match_kids_mode','true')},
+  entitlement:w=>{allow(w);w.localStorage.setItem('match_profile','{"is_ad_free":true}')},
+  pro:w=>{allow(w);w.MatchAppTokens={isPro:()=>true}},
+  essential:w=>{allow(w);w.localStorage.setItem('match_cookie_choice','essential')},
+  gpc:w=>{allow(w);Object.defineProperty(w.navigator,'globalPrivacyControl',{value:true})}
+}))test('new viewing guides honor '+mode+' in all slots',t=>{
+  const f=fixture(t,{url:'https://matchapp.tv/trending/movie-night/',width:800,kinds:['','match','footer'],configure});
+  [0,1,2].forEach(i=>f.approach(i));
+  assert.equal(f.frames.length,0);
+});
+test('unknown subpages of a public guide stay excluded',t=>{
+ const f=fixture(t,{url:'https://matchapp.tv/music-discovery/private/',width:850,kinds:['','match','footer'],configure:allow});
+ [0,1,2].forEach(i=>f.approach(i));
+ assert.equal(f.frames.length,0);
+});
+
+for (const [width,height,format] of [[275,3200,null],[390,900,null],[390,2700,'native'],[468,4200,'compact'],[820,4200,'compact']]) {
+  test('adaptive break on a '+width+' × '+height+' page fits, protects the origin and never repeats',t=>{
+    const f=fixture(t,{width,kinds:['','adaptive'],configure:w=>{
+      allow(w);
+      Object.defineProperty(w.document.body,'scrollHeight',{value:height});
+    }});
+    f.approach(1);
+    assert.equal(f.frames.length,format ? 1 : 0);
+    if (!format) return;
+    const ad=f.frames[0];
+    assert.ok(+ad.width<=width);
+    if (format==='compact') {
+      const cfg=options(ad);
+      assert.equal(cfg.width,468);
+      assert.equal(cfg.height,60);
+    } else {
+      const frag=JSDOM.fragment(decodeURIComponent(ad.src.split(',').slice(1).join(',')));
+      assert.equal(frag.querySelectorAll('script[src]').length,1);
+      const src=frag.querySelector('script[src]').src;
+      assert.match(src,/^https:\/\/bancadeltempoidea\.org\/21\/[a-f0-9]{32}$/);
+      assert.ok(frag.getElementById('container-'+src.split('/').pop()));
+      assert.ok(!ad.hasAttribute('srcdoc') && ad.hasAttribute('sandbox'));
+      const resize=(origin,px)=>f.w.dispatchEvent(new f.w.MessageEvent('message',{source:ad.contentWindow,origin,data:{type:'ma-banner-status',state:'height',height:px}}));
+      resize('https://example.org',311);
+      assert.equal(ad.height,'250');
+      resize('null',311);
+      assert.equal(ad.height,'311');
+      resize('null',900);
+      assert.equal(f.panels[1].hidden,true);
+    }
+    f.approach(1,false);f.approach(1,true);
+    assert.equal(f.frames.length,1);
+  });
+}
+test('the new native and compact formats require specific consent and disappear on revocation',t=>{
+ const f=fixture(t,{width:820,kinds:['','adaptive'],configure:w=>Object.defineProperty(w.document.body,'scrollHeight',{value:3200})});
+ f.approach(1);
+ assert.equal(f.frames.length,0);
+ f.host.querySelector('button').click();
+ assert.equal(f.frames.length,1);
+ f.w.localStorage.setItem(consent,'deny');
+ f.w.dispatchEvent(new f.w.Event('storage'));
+ assert.equal(f.panels[1].querySelector('iframe'),null);
 });

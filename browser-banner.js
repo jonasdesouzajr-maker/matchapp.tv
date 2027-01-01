@@ -4,8 +4,28 @@
   const hosts = [...document.querySelectorAll('[data-browser-banner]')];
   const preferences = document.getElementById('adsterra-preferences');
   const path = location.pathname;
+  const publicGuides = new Set([
+    "/music-discovery/",
+    "/music-discovery/pt-br/",
+    "/trending/first-episodes/",
+    "/trending/first-episodes/pt-br/",
+    "/trending/movie-night/",
+    "/trending/movie-night/pt-br/",
+    "/watch-night/",
+    "/pt-br/noite-de-filme/",
+    "/ferramentas/",
+    "/ferramentas/en/what-to-watch-in-47-minutes.html",
+    "/ferramentas/o-que-assistir-em-47-minutos.html",
+    "/ferramentas/assistir-com-a-mae.html",
+    "/ferramentas/casal-sem-briga.html",
+    "/ferramentas/por-pais-e-idioma.html",
+    "/ferramentas/por-tempo-e-humor.html",
+    "/ferramentas/sem-spoiler.html"
+  ]);
+  const guide = publicGuides.has(path.replace(/\/index\.html$/, "/"));
+
   if (location.origin !== 'https://matchapp.tv' || window.top !== window ||
-      !(hosts.length && ['/', '/index.html', '/explore.html', '/events-archive.html', '/discover.html'].includes(path) ||
+      !(hosts.length && (guide || ['/', '/index.html', '/explore.html', '/events-archive.html', '/discover.html'].includes(path)) ||
         preferences && path === '/cookies.html')) return;
 
   const first = preferences || hosts[0];
@@ -17,6 +37,9 @@
     {width: 320, height: 50, key: '68e9ac19651daed7b897389328f76cef'}
   ];
   const matchUnit = {width: 300, height: 250, key: 'e095338695cef83d4822abc2a5d21a90'};
+  // Additional units approved for matchapp.tv on 2027-01-01. A break serves one format only.
+  const compactUnit = {width: 468, height: 60, key: 'df87c6b2940b809cb0916fbf12f87017'};
+  const nativeUnit = {width: 300, height: 250, key: '6f619f14470d6f2914f1a31ef8de419d'};
   const messages = {
     en: ['Allow Adsterra to use cookies and device information to show and measure a banner?', 'Allow', 'Decline', 'Advertisement', 'Ad preferences'],
     pt: ['Permitir que a Adsterra use cookies e dados do dispositivo para exibir e medir um anúncio?', 'Permitir', 'Recusar', 'Publicidade', 'Preferências de anúncios'],
@@ -97,9 +120,10 @@
   function refreshAll() { slots.forEach(refresh => refresh()); }
 
   function setup(panel, index) {
-    const secondary = panel.dataset.browserBanner === 'match';
+    const adaptive = panel.dataset.browserBanner === 'adaptive';
+    const secondary = adaptive || panel.dataset.browserBanner === 'match';
     const footer = panel.dataset.browserBanner === 'footer';
-    const fittingUnits = secondary ? [matchUnit] : footer ? [units[1]] : units;
+    const fittingUnits = adaptive ? [compactUnit, nativeUnit] : secondary ? [matchUnit] : footer ? [units[1]] : units;
     let near = false;
     let creative = null;
     let state = '';
@@ -241,11 +265,21 @@
       // alternative must be verified before changing this origin boundary.
       const src = 'https://bancadeltempoidea.org/22/' + unit.key;
       const notify = value => "parent.postMessage({type:'ma-banner-status',state:'" + value + "'},'https://matchapp.tv')";
-      const markup = '<!doctype html><meta name="referrer" content="strict-origin"><style>body{margin:0;overflow:hidden}</style><body>' +
+      const standard = '<!doctype html><meta name="referrer" content="strict-origin"><style>body{margin:0;overflow:hidden}</style><body>' +
         '<script>window.atOptions=' + JSON.stringify({...unit, format:'iframe', params:{}}) +
         ';(' + watchCreative.toString() + ')();<\/script>' +
         '<script data-cfasync="false" type="text/javascript" src="' + src + '" onload="' + notify('script-loaded') +
         '" onerror="' + notify('request-failed') + '"><\/script></body>';
+      // A native card stays in the isolated frame. Only the current frame can report its height.
+      const markup = unit !== nativeUnit ? standard :
+        '<!doctype html><meta name="referrer" content="strict-origin"><style>body{margin:0;background:#fff;color:#25222a;font:16px system-ui;overflow:hidden}</style><body>' +
+        '<script>(' + watchCreative.toString() + ')();<\/script>' +
+        '<script async fetchpriority="high" data-cfasync="false" src="https://bancadeltempoidea.org/21/' + unit.key +
+        '" onload="' + notify('script-loaded') + '" onerror="' + notify('request-failed') + '"><\/script>' +
+        '<div id="container-' + unit.key + '"></div>' +
+        '<script>new ResizeObserver(()=>{const height=Math.ceil(document.body.scrollHeight);' +
+        'if(height>0)parent.postMessage({type:"ma-banner-status",state:"height",height},"https://matchapp.tv")' +
+        '}).observe(document.body)<\/script></body>';
       frame.src = 'data:text/html;charset=utf-8,' + encodeURIComponent(markup);
       creative = frame;
       attempts += 1;
@@ -282,7 +316,7 @@
         return;
       }
       if (!preferences && choice === 'allow' && attempts > 0 &&
-          ['unavailable:unfilled','unavailable:request-failed','unavailable:frame-error','unavailable:too-narrow'].includes(state)) {
+          ['unavailable:oversize','unavailable:unfilled','unavailable:request-failed','unavailable:frame-error','unavailable:too-narrow'].includes(state)) {
         const canRetry = attempts < 2 && Boolean(availableUnit());
         if (changedLanguage || Boolean(panel.querySelector('[data-banner-retry]')) !== canRetry) showUnavailable(state.slice(12));
         return;
@@ -306,6 +340,11 @@
         if (width < Number(creative.width)) showUnavailable('too-narrow');
         return;
       }
+      // Reserve the extra placement for long reads. Never crowd the controls of a short page.
+      if (adaptive && (panel.closest('main')?.scrollHeight ?? document.body.scrollHeight) < (width >= 468 ? 1700 : 2350)) {
+        panel.dataset.providerState = 'short-page';
+        return;
+      }
       if (!near || document.visibilityState === 'hidden') return;
       // The desktop footer uses the distinct mobile code. On a narrow page that
       // code belongs to the primary banner; duplicate tags do not add paid inventory.
@@ -318,6 +357,13 @@
       if (!creative || event.source !== creative.contentWindow || event.origin !== 'null' ||
           !event.data || event.data.type !== 'ma-banner-status') return;
       const status = event.data.state;
+      if (status === 'height' && selectedUnit === nativeUnit) {
+        const h = event.data.height;
+        if (!Number.isInteger(h) || h < 32) return;
+        if (h > 400) { showUnavailable('oversize'); return; }
+        if (Number(creative.height) !== h) creative.height = h;
+        return;
+      }
       if (status === 'request-failed') { showUnavailable(status); return; }
       if (!['script-loaded','frame-loaded-unverified','creative-visible'].includes(status)) return;
       const rank = {'requested':0,'script-loaded':1,'frame-loaded-unverified':2,'creative-visible':3};
@@ -334,6 +380,9 @@
         {rootMargin:'200px 0px'}).observe(panel);
     } else near = true;
     if (!preferences && 'ResizeObserver' in window) new ResizeObserver(refresh).observe(panel);
+    if (adaptive && 'ResizeObserver' in window) {
+      new ResizeObserver(refresh).observe(panel.closest('main') || document.body);
+    }
     return refresh;
   }
 

@@ -142,7 +142,7 @@
     homePlay.querySelector('strong').textContent=HOME_PLAY_TITLE[c.lang];
     const featured=homePlay.classList.contains('ma-play-featured');
     homePlay.querySelector('.ma-home-play-description').textContent=featured
-      ? ({en:'Movie night, made easier.', 'pt-BR':'Escolha seu próximo filme no app.'}[c.lang]||'MatchApp Ai · Android')
+      ? ({en:'Immersive view. No web banners.', 'pt-BR':'Tela imersiva, sem banners da web.'}[c.lang]||'MatchApp Ai · Android')
       : 'MatchApp Ai · Android';
     const link=homePlay.querySelector('a');link.setAttribute('aria-label',c.title);
     const badge=link.querySelector('img');badge.alt=c.title;

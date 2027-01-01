@@ -1,0 +1,38 @@
+.watch-guide [hidden] {display:none!important}
+.watch-guide .channel-header {gap:.7rem; margin-block:.5rem 1rem}
+.watch-guide .ust-hero {margin-block:1rem; padding:clamp(1.05rem,3vw,2rem)}
+.watch-guide .ust-hero h1 {font-size:clamp(1.9rem,4.4vw,3.6rem);max-width:28ch;text-wrap:balance}
+.watch-guide .ust-hero p:first-child {margin-top:0}
+.watch-guide .ust-hero p:last-child {margin-bottom:0}
+.watch-guide .ust-section {margin-block:1.75rem}
+.watch-guide .ust-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+.watch-guide .ust-card h3 {margin:.45rem 0; font-size:clamp(1.3rem,2vw,1.6rem)}
+.watch-guide .ust-card p {margin:.3rem 0}
+.watch-guide .runtime, .watch-guide output {font-variant-numeric:tabular-nums;color:#ffe6a8;font-weight:750}
+.watch-guide .runtime {font-size:1.1rem}
+.watch-guide .ust-card .schedule {border-top:1px solid #6a5378;padding-top:.65rem;margin-top:.8rem}
+.watch-guide [data-watch-plan] {margin-block:1rem;display:flex;align-items:center;gap:.5rem 1.5rem;flex-wrap:wrap}
+.watch-guide label {display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;min-height:44px;cursor:pointer}
+.watch-guide input {font:inherit;accent-color:#e4bf7c;color-scheme:dark}
+.watch-guide input[type="time"] {color:#fff3d6;background:#30263c;padding:.45rem;border:1px solid #9b7aa0;min-height:44px;max-width:100%;border-radius:.75rem;box-sizing:border-box}
+.watch-guide input[type="checkbox"] {margin:0;width:1.3rem;height:1.3rem}
+.watch-guide .channel-button {text-align:center;max-width:100%;white-space:normal}
+.watch-guide .ust-method li a {line-height:1.45}
+.watch-guide .ust-card-links {display:flex;flex-wrap:wrap;gap:.6rem}
+.watch-guide .ust-card a.ust-button {text-decoration:underline;text-underline-offset:.23em}
+.watch-guide .ust-footer {padding-bottom:calc(6rem + env(safe-area-inset-bottom))}
+@media(max-width:42rem) {.watch-guide .ust-grid {grid-template-columns:minmax(0,1fr)}}
+.watch-guide .channel-header .channel-button {margin:0}
+.watch-guide .ust-eyebrow {font-size:.82rem;letter-spacing:.1em}
+.watch-guide .ust-section > h2 {text-wrap:balance}
+.watch-guide .ust-card .ust-badge {padding:0;background:none;color:#dfc0fe}
+.watch-guide .ust-card:nth-child(even) .ust-badge {color:#a8dfdc}
+.watch-guide .ust-card p.runtime {font-weight:700;color:#ffd98a}
+.watch-guide .ust-card .schedule {font-size:1.06rem}
+@media(max-width:42rem) {
+  .watch-guide .channel-layout {padding-top:.4rem}
+  .watch-guide .ust-hero {margin-top:.5rem}
+  .watch-guide .ust-hero h1 {font-size:clamp(1.5rem,6.4vw,2rem)}
+}
+/* Use the static logo until the shared masthead is available. */
+.watch-guide #ma-reference-header ~ .ust-layout .guide-brand {display:none}

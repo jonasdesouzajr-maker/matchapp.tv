@@ -12,20 +12,20 @@
   window.__kidsGuardian = true;
 
   const STR = {
-    'en': { gateTitle: 'Grown-ups only', gateText: 'Hold the button for 3 seconds, or answer the sum.', hold: 'Press and hold', holding: 'Keep holding… {s}', sum: 'What is {a} + {b}?', go: 'Continue', wrong: 'Not quite — try again.', cancel: 'Cancel', timeBtn: 'Time limit', timeTitle: 'Daily time in MatchApp Ai KIDS', timeText: 'Counts time spent browsing MatchApp Ai KIDS on this device. When it runs out, a friendly break screen appears.', off: 'Off', min: '{n} min', save: 'Save', upTitle: 'That’s enough for today!', upText: 'Time for a break — play, read or rest. A grown-up can add more time.', unlock: 'Grown-ups: add 15 minutes' },
-    'pt-BR': { gateTitle: 'Só para adultos', gateText: 'Segure o botão por 3 segundos ou responda à conta.', hold: 'Toque e segure', holding: 'Continue segurando… {s}', sum: 'Quanto é {a} + {b}?', go: 'Continuar', wrong: 'Quase — tente de novo.', cancel: 'Cancelar', timeBtn: 'Limite de tempo', timeTitle: 'Tempo diário no MatchApp Ai KIDS', timeText: 'Conta o tempo navegando no MatchApp Ai KIDS neste aparelho. Quando acabar, aparece uma tela de pausa amigável.', off: 'Desligado', min: '{n} min', save: 'Salvar', upTitle: 'Por hoje é só!', upText: 'Hora de uma pausa — brincar, ler ou descansar. Um adulto pode liberar mais tempo.', unlock: 'Adultos: +15 minutos' },
-    'es': { gateTitle: 'Solo para adultos', gateText: 'Mantén pulsado el botón 3 segundos o responde la suma.', hold: 'Mantén pulsado', holding: 'Sigue pulsando… {s}', sum: '¿Cuánto es {a} + {b}?', go: 'Continuar', wrong: 'Casi: inténtalo de nuevo.', cancel: 'Cancelar', timeBtn: 'Límite de tiempo', timeTitle: 'Tiempo diario en MatchApp Ai KIDS', timeText: 'Cuenta el tiempo navegando en MatchApp Ai KIDS en este dispositivo. Al terminar, aparece una pantalla de descanso amigable.', off: 'Desactivado', min: '{n} min', save: 'Guardar', upTitle: '¡Por hoy es suficiente!', upText: 'Hora de un descanso: jugar, leer o descansar. Un adulto puede añadir más tiempo.', unlock: 'Adultos: +15 minutos' },
-    'fr': { gateTitle: 'Réservé aux adultes', gateText: 'Maintenez le bouton 3 secondes ou répondez au calcul.', hold: 'Maintenir appuyé', holding: 'Continuez… {s}', sum: 'Combien font {a} + {b} ?', go: 'Continuer', wrong: 'Presque — réessayez.', cancel: 'Annuler', timeBtn: 'Limite de temps', timeTitle: 'Temps quotidien sur MatchApp Ai KIDS', timeText: 'Compte le temps passé sur MatchApp Ai KIDS sur cet appareil. À la fin, un écran de pause bienveillant s’affiche.', off: 'Désactivé', min: '{n} min', save: 'Enregistrer', upTitle: 'C’est assez pour aujourd’hui !', upText: 'C’est l’heure d’une pause : jouer, lire ou se reposer. Un adulte peut ajouter du temps.', unlock: 'Adultes : +15 minutes' },
-    'de': { gateTitle: 'Nur für Erwachsene', gateText: 'Halte die Taste 3 Sekunden gedrückt oder löse die Rechenaufgabe.', hold: 'Gedrückt halten', holding: 'Weiter halten … {s}', sum: 'Was ist {a} + {b}?', go: 'Weiter', wrong: 'Fast – versuch es noch einmal.', cancel: 'Abbrechen', timeBtn: 'Zeitlimit', timeTitle: 'Tägliche Zeit in MatchApp Ai KIDS', timeText: 'Zählt die Zeit in MatchApp Ai KIDS auf diesem Gerät. Danach erscheint ein freundlicher Pausenbildschirm.', off: 'Aus', min: '{n} Min.', save: 'Speichern', upTitle: 'Für heute ist genug!', upText: 'Zeit für eine Pause – spielen, lesen oder ausruhen. Ein Erwachsener kann mehr Zeit freigeben.', unlock: 'Erwachsene: +15 Minuten' },
-    'it': { gateTitle: 'Solo per adulti', gateText: 'Tieni premuto il pulsante per 3 secondi o rispondi al calcolo.', hold: 'Tieni premuto', holding: 'Continua a tenere… {s}', sum: 'Quanto fa {a} + {b}?', go: 'Continua', wrong: 'Quasi: riprova.', cancel: 'Annulla', timeBtn: 'Limite di tempo', timeTitle: 'Tempo giornaliero su MatchApp Ai KIDS', timeText: 'Conta il tempo trascorso su MatchApp Ai KIDS su questo dispositivo. Allo scadere compare una schermata di pausa gentile.', off: 'Disattivato', min: '{n} min', save: 'Salva', upTitle: 'Per oggi basta così!', upText: 'È ora di una pausa: gioca, leggi o riposa. Un adulto può aggiungere altro tempo.', unlock: 'Adulti: +15 minuti' },
-    'tr': { gateTitle: 'Yalnızca yetişkinler', gateText: 'Düğmeyi 3 saniye basılı tutun ya da işlemi yanıtlayın.', hold: 'Basılı tutun', holding: 'Tutmaya devam… {s}', sum: '{a} + {b} kaç eder?', go: 'Devam', wrong: 'Az kaldı — tekrar deneyin.', cancel: 'Vazgeç', timeBtn: 'Süre sınırı', timeTitle: 'MatchApp Ai KIDS’te günlük süre', timeText: 'Bu cihazda MatchApp Ai KIDS’te geçen süreyi sayar. Süre dolunca dostça bir mola ekranı açılır.', off: 'Kapalı', min: '{n} dk', save: 'Kaydet', upTitle: 'Bugünlük bu kadar!', upText: 'Mola zamanı — oyna, oku ya da dinlen. Bir yetişkin daha fazla süre ekleyebilir.', unlock: 'Yetişkinler: +15 dakika' },
-    'ru': { gateTitle: 'Только для взрослых', gateText: 'Удерживайте кнопку 3 секунды или решите пример.', hold: 'Нажмите и держите', holding: 'Держите… {s}', sum: 'Сколько будет {a} + {b}?', go: 'Продолжить', wrong: 'Почти — попробуйте ещё раз.', cancel: 'Отмена', timeBtn: 'Лимит времени', timeTitle: 'Время в MatchApp Ai KIDS в день', timeText: 'Считает время в MatchApp Ai KIDS на этом устройстве. Когда оно закончится, появится дружелюбный экран перерыва.', off: 'Выкл.', min: '{n} мин', save: 'Сохранить', upTitle: 'На сегодня хватит!', upText: 'Пора сделать перерыв — поиграть, почитать или отдохнуть. Взрослый может добавить время.', unlock: 'Взрослым: +15 минут' },
-    'ar': { gateTitle: 'للكبار فقط', gateText: 'اضغط مطولاً على الزر 3 ثوانٍ أو أجب عن المسألة.', hold: 'اضغط مطولاً', holding: 'واصل الضغط… {s}', sum: 'كم يساوي {a} + {b}؟', go: 'متابعة', wrong: 'اقتربت — حاول مجدداً.', cancel: 'إلغاء', timeBtn: 'حد الوقت', timeTitle: 'الوقت اليومي في MatchApp Ai KIDS', timeText: 'يحسب الوقت المستغرق في MatchApp Ai KIDS على هذا الجهاز. عند انتهائه تظهر شاشة استراحة لطيفة.', off: 'إيقاف', min: '{n} دقيقة', save: 'حفظ', upTitle: 'يكفي لهذا اليوم!', upText: 'حان وقت الاستراحة — العب أو اقرأ أو استرح. يمكن لشخص بالغ إضافة المزيد من الوقت.', unlock: 'للكبار: +15 دقيقة' },
-    'hi': { gateTitle: 'केवल बड़ों के लिए', gateText: 'बटन को 3 सेकंड दबाए रखें या जोड़ का जवाब दें।', hold: 'दबाकर रखें', holding: 'दबाए रखें… {s}', sum: '{a} + {b} कितना होता है?', go: 'आगे बढ़ें', wrong: 'लगभग — फिर से कोशिश करें।', cancel: 'रद्द करें', timeBtn: 'समय सीमा', timeTitle: 'MatchApp Ai KIDS में रोज़ का समय', timeText: 'इस डिवाइस पर MatchApp Ai KIDS में बिताया समय गिनता है। समय पूरा होने पर एक प्यारी ब्रेक स्क्रीन दिखती है।', off: 'बंद', min: '{n} मिनट', save: 'सेव करें', upTitle: 'आज के लिए इतना काफ़ी है!', upText: 'ब्रेक का समय — खेलें, पढ़ें या आराम करें। कोई बड़ा और समय जोड़ सकता है।', unlock: 'बड़ों के लिए: +15 मिनट' },
-    'id': { gateTitle: 'Khusus orang dewasa', gateText: 'Tahan tombol selama 3 detik, atau jawab soal penjumlahan.', hold: 'Tekan dan tahan', holding: 'Terus tahan… {s}', sum: 'Berapa {a} + {b}?', go: 'Lanjutkan', wrong: 'Hampir — coba lagi.', cancel: 'Batal', timeBtn: 'Batas waktu', timeTitle: 'Waktu harian di MatchApp Ai KIDS', timeText: 'Menghitung waktu menjelajah MatchApp Ai KIDS di perangkat ini. Saat habis, layar istirahat yang ramah akan muncul.', off: 'Mati', min: '{n} mnt', save: 'Simpan', upTitle: 'Cukup untuk hari ini!', upText: 'Waktunya istirahat — bermain, membaca, atau beristirahat. Orang dewasa bisa menambah waktu.', unlock: 'Orang dewasa: +15 menit' },
-    'ja': { gateTitle: '保護者の方へ', gateText: 'ボタンを3秒間長押しするか、計算に答えてください。', hold: '長押し', holding: 'そのまま押し続けて… {s}', sum: '{a} + {b} はいくつ？', go: '続ける', wrong: 'おしい！もう一度どうぞ。', cancel: 'キャンセル', timeBtn: '利用時間', timeTitle: 'MatchApp Ai KIDS の1日の利用時間', timeText: 'この端末でMatchApp Ai KIDSを見ている時間を数えます。時間になると、やさしい休憩画面が表示されます。', off: 'オフ', min: '{n}分', save: '保存', upTitle: '今日はここまで！', upText: '休憩の時間です。遊んだり、本を読んだり、ひと休みしましょう。保護者の方は時間を追加できます。', unlock: '保護者：15分追加' },
-    'ko': { gateTitle: '보호자 전용', gateText: '버튼을 3초 동안 누르고 있거나 덧셈 문제에 답하세요.', hold: '길게 누르기', holding: '계속 누르세요… {s}', sum: '{a} + {b}는 얼마일까요?', go: '계속', wrong: '아쉬워요. 다시 해 보세요.', cancel: '취소', timeBtn: '이용 시간', timeTitle: 'MatchApp Ai KIDS 하루 이용 시간', timeText: '이 기기에서 MatchApp Ai KIDS를 둘러본 시간을 셉니다. 시간이 다 되면 친근한 휴식 화면이 나타나요.', off: '끄기', min: '{n}분', save: '저장', upTitle: '오늘은 여기까지!', upText: '쉬는 시간이에요. 놀거나 책을 읽거나 쉬어요. 보호자가 시간을 더 줄 수 있어요.', unlock: '보호자: 15분 추가' },
-    'zh': { gateTitle: '仅限家长', gateText: '按住按钮 3 秒，或回答算术题。', hold: '按住', holding: '继续按住… {s}', sum: '{a} + {b} 等于多少？', go: '继续', wrong: '差一点——再试一次。', cancel: '取消', timeBtn: '时间限制', timeTitle: '每天在 MatchApp Ai KIDS 的时间', timeText: '统计在这台设备上浏览 MatchApp Ai KIDS 的时间。时间到了会出现友好的休息画面。', off: '关闭', min: '{n} 分钟', save: '保存', upTitle: '今天就到这里！', upText: '休息一下吧——玩耍、读书或歇一歇。家长可以增加时间。', unlock: '家长：增加 15 分钟' }
+    'en': { gateTitle: 'Grown-ups only', cancel: 'Cancel', timeBtn: 'Time limit', timeTitle: 'Daily time in MatchApp Ai KIDS', timeText: 'Counts time spent browsing MatchApp Ai KIDS on this device. When it runs out, a friendly break screen appears.', off: 'Off', min: '{n} min', save: 'Save', upTitle: 'That’s enough for today!', upText: 'Time for a break — play, read or rest. A grown-up can add more time.', unlock: 'Grown-ups: add 15 minutes' },
+    'pt-BR': { gateTitle: 'Só para adultos', cancel: 'Cancelar', timeBtn: 'Limite de tempo', timeTitle: 'Tempo diário no MatchApp Ai KIDS', timeText: 'Conta o tempo navegando no MatchApp Ai KIDS neste aparelho. Quando acabar, aparece uma tela de pausa amigável.', off: 'Desligado', min: '{n} min', save: 'Salvar', upTitle: 'Por hoje é só!', upText: 'Hora de uma pausa — brincar, ler ou descansar. Um adulto pode liberar mais tempo.', unlock: 'Adultos: +15 minutos' },
+    'es': { gateTitle: 'Solo para adultos', cancel: 'Cancelar', timeBtn: 'Límite de tiempo', timeTitle: 'Tiempo diario en MatchApp Ai KIDS', timeText: 'Cuenta el tiempo navegando en MatchApp Ai KIDS en este dispositivo. Al terminar, aparece una pantalla de descanso amigable.', off: 'Desactivado', min: '{n} min', save: 'Guardar', upTitle: '¡Por hoy es suficiente!', upText: 'Hora de un descanso: jugar, leer o descansar. Un adulto puede añadir más tiempo.', unlock: 'Adultos: +15 minutos' },
+    'fr': { gateTitle: 'Réservé aux adultes', cancel: 'Annuler', timeBtn: 'Limite de temps', timeTitle: 'Temps quotidien sur MatchApp Ai KIDS', timeText: 'Compte le temps passé sur MatchApp Ai KIDS sur cet appareil. À la fin, un écran de pause bienveillant s’affiche.', off: 'Désactivé', min: '{n} min', save: 'Enregistrer', upTitle: 'C’est assez pour aujourd’hui !', upText: 'C’est l’heure d’une pause : jouer, lire ou se reposer. Un adulte peut ajouter du temps.', unlock: 'Adultes : +15 minutes' },
+    'de': { gateTitle: 'Nur für Erwachsene', cancel: 'Abbrechen', timeBtn: 'Zeitlimit', timeTitle: 'Tägliche Zeit in MatchApp Ai KIDS', timeText: 'Zählt die Zeit in MatchApp Ai KIDS auf diesem Gerät. Danach erscheint ein freundlicher Pausenbildschirm.', off: 'Aus', min: '{n} Min.', save: 'Speichern', upTitle: 'Für heute ist genug!', upText: 'Zeit für eine Pause – spielen, lesen oder ausruhen. Ein Erwachsener kann mehr Zeit freigeben.', unlock: 'Erwachsene: +15 Minuten' },
+    'it': { gateTitle: 'Solo per adulti', cancel: 'Annulla', timeBtn: 'Limite di tempo', timeTitle: 'Tempo giornaliero su MatchApp Ai KIDS', timeText: 'Conta il tempo trascorso su MatchApp Ai KIDS su questo dispositivo. Allo scadere compare una schermata di pausa gentile.', off: 'Disattivato', min: '{n} min', save: 'Salva', upTitle: 'Per oggi basta così!', upText: 'È ora di una pausa: gioca, leggi o riposa. Un adulto può aggiungere altro tempo.', unlock: 'Adulti: +15 minuti' },
+    'tr': { gateTitle: 'Yalnızca yetişkinler', cancel: 'Vazgeç', timeBtn: 'Süre sınırı', timeTitle: 'MatchApp Ai KIDS’te günlük süre', timeText: 'Bu cihazda MatchApp Ai KIDS’te geçen süreyi sayar. Süre dolunca dostça bir mola ekranı açılır.', off: 'Kapalı', min: '{n} dk', save: 'Kaydet', upTitle: 'Bugünlük bu kadar!', upText: 'Mola zamanı — oyna, oku ya da dinlen. Bir yetişkin daha fazla süre ekleyebilir.', unlock: 'Yetişkinler: +15 dakika' },
+    'ru': { gateTitle: 'Только для взрослых', cancel: 'Отмена', timeBtn: 'Лимит времени', timeTitle: 'Время в MatchApp Ai KIDS в день', timeText: 'Считает время в MatchApp Ai KIDS на этом устройстве. Когда оно закончится, появится дружелюбный экран перерыва.', off: 'Выкл.', min: '{n} мин', save: 'Сохранить', upTitle: 'На сегодня хватит!', upText: 'Пора сделать перерыв — поиграть, почитать или отдохнуть. Взрослый может добавить время.', unlock: 'Взрослым: +15 минут' },
+    'ar': { gateTitle: 'للكبار فقط', cancel: 'إلغاء', timeBtn: 'حد الوقت', timeTitle: 'الوقت اليومي في MatchApp Ai KIDS', timeText: 'يحسب الوقت المستغرق في MatchApp Ai KIDS على هذا الجهاز. عند انتهائه تظهر شاشة استراحة لطيفة.', off: 'إيقاف', min: '{n} دقيقة', save: 'حفظ', upTitle: 'يكفي لهذا اليوم!', upText: 'حان وقت الاستراحة — العب أو اقرأ أو استرح. يمكن لشخص بالغ إضافة المزيد من الوقت.', unlock: 'للكبار: +15 دقيقة' },
+    'hi': { gateTitle: 'केवल बड़ों के लिए', cancel: 'रद्द करें', timeBtn: 'समय सीमा', timeTitle: 'MatchApp Ai KIDS में रोज़ का समय', timeText: 'इस डिवाइस पर MatchApp Ai KIDS में बिताया समय गिनता है। समय पूरा होने पर एक प्यारी ब्रेक स्क्रीन दिखती है।', off: 'बंद', min: '{n} मिनट', save: 'सेव करें', upTitle: 'आज के लिए इतना काफ़ी है!', upText: 'ब्रेक का समय — खेलें, पढ़ें या आराम करें। कोई बड़ा और समय जोड़ सकता है।', unlock: 'बड़ों के लिए: +15 मिनट' },
+    'id': { gateTitle: 'Khusus orang dewasa', cancel: 'Batal', timeBtn: 'Batas waktu', timeTitle: 'Waktu harian di MatchApp Ai KIDS', timeText: 'Menghitung waktu menjelajah MatchApp Ai KIDS di perangkat ini. Saat habis, layar istirahat yang ramah akan muncul.', off: 'Mati', min: '{n} mnt', save: 'Simpan', upTitle: 'Cukup untuk hari ini!', upText: 'Waktunya istirahat — bermain, membaca, atau beristirahat. Orang dewasa bisa menambah waktu.', unlock: 'Orang dewasa: +15 menit' },
+    'ja': { gateTitle: '保護者の方へ', cancel: 'キャンセル', timeBtn: '利用時間', timeTitle: 'MatchApp Ai KIDS の1日の利用時間', timeText: 'この端末でMatchApp Ai KIDSを見ている時間を数えます。時間になると、やさしい休憩画面が表示されます。', off: 'オフ', min: '{n}分', save: '保存', upTitle: '今日はここまで！', upText: '休憩の時間です。遊んだり、本を読んだり、ひと休みしましょう。保護者の方は時間を追加できます。', unlock: '保護者：15分追加' },
+    'ko': { gateTitle: '보호자 전용', cancel: '취소', timeBtn: '이용 시간', timeTitle: 'MatchApp Ai KIDS 하루 이용 시간', timeText: '이 기기에서 MatchApp Ai KIDS를 둘러본 시간을 셉니다. 시간이 다 되면 친근한 휴식 화면이 나타나요.', off: '끄기', min: '{n}분', save: '저장', upTitle: '오늘은 여기까지!', upText: '쉬는 시간이에요. 놀거나 책을 읽거나 쉬어요. 보호자가 시간을 더 줄 수 있어요.', unlock: '보호자: 15분 추가' },
+    'zh': { gateTitle: '仅限家长', cancel: '取消', timeBtn: '时间限制', timeTitle: '每天在 MatchApp Ai KIDS 的时间', timeText: '统计在这台设备上浏览 MatchApp Ai KIDS 的时间。时间到了会出现友好的休息画面。', off: '关闭', min: '{n} 分钟', save: '保存', upTitle: '今天就到这里！', upText: '休息一下吧——玩耍、读书或歇一歇。家长可以增加时间。', unlock: '家长：增加 15 分钟' }
   };
 
   const AUTH_COPY = {
@@ -34,6 +34,7 @@
       holdAria: 'Hold for 3 seconds to start parent verification',
       checking: 'Checking parent verification…',
       pinLabel: 'Parent PIN',
+      pinStorage: 'Allow this site to save the parent PIN in this browser, then try again.',
       pinGo: 'Unlock',
       pinWrong: 'That PIN is not correct.',
       setupTitle: 'Set up parent unlock',
@@ -51,6 +52,7 @@
       holdAria: 'Segure por 3 segundos para iniciar a verificação do responsável',
       checking: 'Verificando o responsável…',
       pinLabel: 'PIN do responsável',
+      pinStorage: 'Permita que este site salve o PIN do responsável no navegador e tente de novo.',
       pinGo: 'Desbloquear',
       pinWrong: 'Esse PIN não está correto.',
       setupTitle: 'Configure o acesso do responsável',
@@ -64,6 +66,25 @@
       bioFailed: 'A verificação biométrica não foi concluída.'
     }
   };
+  // The web PIN must stay understandable when entering Kids in another language.
+  const pinKeys = ['pinLabel','pinGo','pinWrong','setupTitle','setupText','pinCreate','pinConfirm','pinSave','pinMismatch','pinStorage'];
+  const pinCopy = {
+    es: ['PIN del adulto','Desbloquear','PIN incorrecto.','Configurar el PIN','Un adulto debe crear un PIN para continuar.','Crea un PIN de 4 dígitos','Confirma el PIN','Guardar PIN','Escribe el mismo PIN de 4 dígitos dos veces.','Permite que este sitio guarde el PIN en el navegador e inténtalo de nuevo.'],
+    fr: ['Code parental','Déverrouiller','Code incorrect.','Configurer le code parental','Un adulte doit créer un code pour continuer.','Créer un code à 4 chiffres','Confirmer le code','Enregistrer','Saisissez deux fois le même code à 4 chiffres.','Autorisez ce site à enregistrer le code dans le navigateur et réessayez.'],
+    de: ['Eltern-PIN','Entsperren','Falsche PIN.','Eltern-PIN festlegen','Ein Erwachsener muss zuerst eine PIN festlegen.','Vierstellige PIN erstellen','PIN bestätigen','PIN speichern','Gib zweimal dieselbe vierstellige PIN ein.','Erlaube dieser Seite, die PIN im Browser zu speichern, und versuche es erneut.'],
+    it: ['PIN genitore','Sblocca','PIN errato.','Configura il PIN','Un adulto deve creare un PIN per continuare.','Crea un PIN di 4 cifre','Conferma PIN','Salva PIN','Inserisci due volte lo stesso PIN di 4 cifre.','Consenti al sito di salvare il PIN nel browser e riprova.'],
+    tr: ['Ebeveyn PIN kodu','Kilidi aç','PIN yanlış.','Ebeveyn PIN kodu oluştur','Devam etmek için bir yetişkin PIN oluşturmalı.','4 haneli PIN oluştur','PIN kodunu doğrula','PIN kodunu kaydet','Aynı 4 haneli PIN kodunu iki kez gir.','Sitenin PIN kodunu tarayıcıya kaydetmesine izin verip yeniden dene.'],
+    ru: ['Родительский ПИН-код','Разблокировать','Неверный ПИН-код.','Настройка ПИН-кода','Чтобы продолжить, взрослый должен создать ПИН-код.','Придумайте ПИН-код из 4 цифр','Подтвердите ПИН-код','Сохранить','Дважды введите одинаковый ПИН-код из 4 цифр.','Разрешите сайту сохранить ПИН-код в браузере и повторите попытку.'],
+    ar: ['رمز ولي الأمر','فتح القفل','الرمز غير صحيح.','إعداد رمز ولي الأمر','يجب أن يُنشئ شخص بالغ رمزًا للمتابعة.','أنشئ رمزًا من 4 أرقام','أكّد الرمز','حفظ الرمز','أدخل الرمز نفسه من 4 أرقام مرتين.','اسمح للموقع بحفظ الرمز في المتصفح وحاول مجددًا.'],
+    hi: ['अभिभावक का पिन','अनलॉक करें','गलत पिन।','अभिभावक का पिन बनाएँ','आगे बढ़ने के लिए किसी बड़े को पिन बनाना होगा।','4 अंकों का पिन बनाएँ','पिन फिर से डालें','पिन सेव करें','वही 4 अंकों का पिन दो बार डालें।','साइट को ब्राउज़र में पिन सेव करने की अनुमति दें और फिर कोशिश करें।'],
+    id: ['PIN orang tua','Buka kunci','PIN salah.','Atur PIN orang tua','Orang dewasa perlu membuat PIN untuk melanjutkan.','Buat PIN 4 angka','Konfirmasi PIN','Simpan PIN','Masukkan PIN 4 angka yang sama dua kali.','Izinkan situs menyimpan PIN di peramban dan coba lagi.'],
+    ja: ['保護者用暗証番号','解除','暗証番号が違います。','保護者用暗証番号の設定','保護者が暗証番号を設定してください。','4桁の暗証番号を作成','暗証番号の確認','保存','同じ4桁の暗証番号を2回入力してください。','ブラウザへの保存を許可してからもう一度お試しください。'],
+    ko: ['보호자 PIN','잠금 해제','PIN이 올바르지 않습니다.','보호자 PIN 설정','계속하려면 보호자가 PIN을 설정해야 합니다.','4자리 PIN 만들기','PIN 확인','PIN 저장','같은 4자리 PIN을 두 번 입력하세요.','이 사이트가 브라우저에 PIN을 저장하도록 허용한 후 다시 시도하세요.'],
+    zh: ['家长 PIN 码','解锁','PIN 码不正确。','设置家长 PIN 码','继续前请家长先设置 PIN 码。','创建 4 位数字 PIN 码','确认 PIN 码','保存 PIN 码','请两次输入相同的 4 位数字 PIN 码。','请允许此网站在浏览器中保存 PIN 码后重试。']
+  };
+  for (const [locale, values] of Object.entries(pinCopy)) {
+    AUTH_COPY[locale] = Object.fromEntries(pinKeys.map((key, i) => [key, values[i]]));
+  }
   function authText(key) {
     const pack = AUTH_COPY[lang()] || AUTH_COPY.en;
     return pack[key] || AUTH_COPY.en[key] || '';
@@ -201,6 +222,8 @@
     const salt = bytesToB64Url(randomBytes(16));
     const digest = await pinDigest(pin, salt);
     write(PIN_KEY, JSON.stringify({ v: 1, salt, digest }));
+    const saved = pinRecord();
+    if (!saved || saved.salt !== salt || saved.digest !== digest) return false;
     write(AUTH_PREF_KEY, 'pin');
     return true;
   }
@@ -314,6 +337,7 @@
   }
   function finishGate(ok) {
     stopHold();
+    if (gate) gate.querySelector('#kids-gate-pin').value = '';
     authPending = false;
     if (gatePinResolve) {
       const pinResolve = gatePinResolve;
@@ -411,8 +435,9 @@
     form.addEventListener('submit', e => {
       e.preventDefault();
       if (!gatePinResolve) return;
+      const pending = gatePinResolve;
       verifyPin(input.value).then(ok => {
-        if (!gatePinResolve) return;
+        if (gatePinResolve !== pending) return;
         if (ok) {
           const done = gatePinResolve;
           gatePinResolve = null;
@@ -446,9 +471,9 @@
     const pinChoice = node('button', 'kids-parent-pin-choice', authText('setupPin')); pinChoice.type = 'button';
     const form = node('form', 'kids-parent-pin-setup'); form.hidden = true;
     const label1 = node('label', '', authText('pinCreate')); label1.setAttribute('for', 'kids-parent-pin-one');
-    const one = node('input'); one.id = 'kids-parent-pin-one'; one.type = 'password'; one.inputMode = 'numeric'; one.autocomplete = 'new-password'; one.maxLength = 4; one.pattern = '[0-9]{4}';
+    const one = node('input'); one.id = 'kids-parent-pin-one'; one.type = 'password'; one.inputMode = 'numeric'; one.autocomplete = 'off'; one.maxLength = 4; one.pattern = '[0-9]{4}';
     const label2 = node('label', '', authText('pinConfirm')); label2.setAttribute('for', 'kids-parent-pin-two');
-    const two = node('input'); two.id = 'kids-parent-pin-two'; two.type = 'password'; two.inputMode = 'numeric'; two.autocomplete = 'new-password'; two.maxLength = 4; two.pattern = '[0-9]{4}';
+    const two = node('input'); two.id = 'kids-parent-pin-two'; two.type = 'password'; two.inputMode = 'numeric'; two.autocomplete = 'off'; two.maxLength = 4; two.pattern = '[0-9]{4}';
     const save = node('button', 'kids-parent-pin-save', authText('pinSave')); save.type = 'submit';
     form.append(label1, one, label2, two, save);
     const msg = node('p', 'kids-gate-msg'); msg.setAttribute('role', 'status'); msg.setAttribute('aria-live', 'polite');
@@ -467,10 +492,14 @@
         two.value = '';
         return;
       }
+      if (save.disabled) return;
+      save.disabled = true;
       savePin(first).then(ok => {
-        if (!ok) { msg.textContent = authText('pinMismatch'); return; }
+        if (!ok) { msg.textContent = authText('pinStorage'); return; }
+        one.value = two.value = '';
         completeSetup(true);
-      }).catch(() => { msg.textContent = authText('pinMismatch'); });
+      }).catch(() => { msg.textContent = authText('pinStorage'); })
+        .finally(() => { save.disabled = false; });
     });
     bio.addEventListener('click', async () => {
       bio.disabled = true;
@@ -507,54 +536,35 @@
     d.querySelector('.kids-gate-msg').textContent = '';
     const form = d.querySelector('.kids-parent-pin-setup');
     const pinChoice = d.querySelector('.kids-parent-pin-choice');
-    form.hidden = !isDesktopGate();
-    pinChoice.hidden = isDesktopGate();
+    const canUseNative = !isDesktopGate() && nativeBridge();
+    form.hidden = !!canUseNative;
+    pinChoice.hidden = !canUseNative;
     d.querySelector('#kids-parent-pin-one').value = '';
     d.querySelector('#kids-parent-pin-two').value = '';
     const bio = d.querySelector('.kids-parent-bio');
-    bio.hidden = true;
-    if (!isDesktopGate()) {
-      try { bio.hidden = !(nativeBridge() || await platformAuthenticatorAvailable()); } catch (_) { bio.hidden = true; }
-    }
+    bio.hidden = !canUseNative;
     setupPromise = new Promise(resolve => { setupResolve = resolve; });
     openDialog(d);
-    if (isDesktopGate()) {
+    if (!canUseNative) {
       try { d.querySelector('#kids-parent-pin-one').focus({ preventScroll: true }); } catch (_) {}
     }
     return setupPromise;
   }
   async function ensureGuardianSetup() {
-    if (isDesktopGate()) {
-      if (pinRecord()) return true;
-      return openSetup();
-    }
-    const pref = read(AUTH_PREF_KEY) || '';
-    if (pref === 'native' && nativeBridge()) return true;
-    if (pref === 'webauthn' && credentialRecord()) return true;
-    if (pref === 'pin' && pinRecord()) return true;
     if (pinRecord()) return true;
+    const pref = read(AUTH_PREF_KEY);
+    if (pref === 'native' || pref === 'webauthn') return true;
     return openSetup();
   }
 
   async function askGrownUp() {
-    // Direct parent authentication. Avoid the legacy gate entirely.
-    // Mobile: use an already configured native/WebAuthn credential first.
-    // Otherwise show the explicit parent setup dialog; configured PINs get
-    // the PIN form directly.
-    if (!isDesktopGate()) {
-      const pref = read(AUTH_PREF_KEY) || '';
-      if (pref === 'native' && nativeBridge()) {
-        const ok = await nativeAuthenticate().catch(() => false);
-        if (ok) return true;
-      }
-      if (pref === 'webauthn' && credentialRecord()) {
-        const ok = await verifyPlatformCredential().catch(() => false);
-        if (ok) return true;
-      }
-    }
-
+    // Never offer re-enrollment after a cancelled or unavailable verification.
+    // Existing WebAuthn-only families must authenticate before adding a PIN.
+    const pref = read(AUTH_PREF_KEY);
     if (!pinRecord()) {
-      return !!(await openSetup().catch(() => false));
+      if (pref === 'native') return nativeBridge() ? nativeAuthenticate() : false;
+      if (pref === 'webauthn' && !(await verifyPlatformCredential())) return false;
+      if (!(await openSetup().catch(() => false)) || !pinRecord()) return false;
     }
 
     return new Promise(resolve => {
@@ -571,6 +581,7 @@
       if (hold) hold.hidden = true;
       if (form) form.hidden = false;
       if (msg) msg.textContent = '';
+      gate.querySelector('label').textContent = authText('pinLabel');
       gate.querySelector('.kids-gate-go').textContent = authText('pinGo');
       gate.querySelector('.kids-gate-cancel').textContent = t('cancel');
       stopHold();
@@ -590,7 +601,7 @@
     if (!link) return;
     e.preventDefault();
     e.stopImmediatePropagation();
-    const href = link.getAttribute('href') || '/';
+    const href = link.id === 'kids-exit' ? '/' : '/pricing/pricing.html?focus=kids';
     askGrownUp().then(ok => {
       if (!ok) return;
       if (link.id === 'kids-exit') {

@@ -76,6 +76,8 @@
         'Fitness & Wellness', 'Music & Concerts', 'music artist', 'Apple Music playlist'
     ]);
 
+    // A budget belongs to this viewing session. Restore only on an explicit same-criteria retry.
+    let maxMinutes = null, renderBudget;
     const state = Object.create(null);
     FIELDS.forEach(f => { state[f.key] = []; });
 
@@ -100,6 +102,7 @@
     window.getMatchCriteria = function () {
         const out = Object.create(null);
         FIELDS.forEach(f => { out[f.key] = state[f.key].slice(); });
+        if (maxMinutes !== null) out.maxMinutes = maxMinutes;
         return out;
     };
 
@@ -108,6 +111,7 @@
        saved preset, the Together flow). */
     window.setMatchCriteria = function (patch) {
         if (!patch) return;
+        if ('maxMinutes' in patch && renderBudget) maxMinutes = window.MatchAppWatchTime.limit(patch.maxMinutes);
         const before=focusGroup(state.cat);
         // When a deep link provides category AND platform in one patch, clear
         // only stale filters first; never erase the platform explicitly supplied.
@@ -481,6 +485,7 @@
                 renderField(sel, f.key); syncSelect(sel, f.key);
             }
         });
+        renderBudget?.(maxMinutes);
         if (changed) save();
         syncTopicQuick();
     }
@@ -563,10 +568,19 @@
 
     function init() {
         load();
+        renderBudget = window.MatchAppWatchTime?.mount(document.getElementById('watch-budget'), value => {
+            maxMinutes = value;
+            renderBudget(value);
+            window.clearMatchRecovery?.();
+            document.dispatchEvent(new CustomEvent('matchapp:criteriachange', {detail:window.getMatchCriteria()}));
+        });
     const rematch = new URLSearchParams(location.search).get('rematch');
     if (rematch === 'new') FIELDS.forEach(f => { state[f.key]=[]; });
     if (rematch === 'same') {
-        try { const previous=JSON.parse(localStorage.getItem('match_rematch_criteria') || '{}');FIELDS.forEach(f=>{if(Array.isArray(previous[f.key]))state[f.key]=previous[f.key];}); } catch (_) {}
+        try { const previous=JSON.parse(localStorage.getItem('match_rematch_criteria') || '{}');
+            FIELDS.forEach(f=>{if(Array.isArray(previous[f.key]))state[f.key]=previous[f.key];});
+            if (renderBudget) maxMinutes = window.MatchAppWatchTime.limit(previous.maxMinutes);
+        } catch (_) {}
     }
     if (rematch) { const form=document.getElementById('questionnaire-box');if(form){form.style.display='block';if(window.MatchAppScrollGate?.canAutoScroll?.())window.MatchAppActivatedScroll?.toStart(form,{initial:true}) ?? form.scrollIntoView({behavior:'auto',block:'start'});} }
         normalizeCategories();

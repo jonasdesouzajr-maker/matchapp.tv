@@ -131,7 +131,14 @@
       const slot=d.getElementById('one-match-app-slot');if(slot&&eligible())slot.hidden=false;
       d.addEventListener('matchapp:newmatch',()=>{
         if (!eligible() || typeof w.getMatchCriteria!=='function') return;
-        invitation=serialize(w.getMatchCriteria());stayed=false;reveal();
+        // Older app links carry exactly seven fields. Never promise a partial restore.
+        const choices=w.getMatchCriteria();
+        if (choices.maxMinutes != null) {
+          invitation='';
+          if(slot){slot.replaceChildren();slot.hidden=true;}
+          return;
+        }
+        invitation=serialize(choices);stayed=false;reveal();
       });
       d.addEventListener('matchapp:langchange',()=>{restorePrompt();reveal();});
     };
