@@ -332,13 +332,14 @@ async function aiQuestion(page,question,expected,label){
       sponsor.found&&sponsor.follows&&sponsor.sameLockedContainer&&sponsor.adjacent&&sponsor.header&&sponsor.onScreenOrder&&
       sponsor.responsive&&sponsor.format==='auto'&&sponsor.manualCount===5,JSON.stringify(sponsor));
     const browserAds=await page.evaluate(()=>({
-      placements:document.querySelectorAll('[data-browser-banner]').length,
+      placements:[...document.querySelectorAll('[data-browser-banner]')].map(el=>el.dataset.browserBanner),
       engines:document.querySelectorAll('script[src*="googlesyndication.com/pagead"],script[src^="/ads-init.js"]').length,
       requestsBeforeConsent:document.querySelectorAll('[data-browser-banner] iframe').length,
       visibleLegacy:[...document.querySelectorAll('.premium-ad-frame')].filter(el=>el.getClientRects().length>0).length
     }));
     record('Home browser banner placements before consent '+device.name,
-      browserAds.placements===3&&browserAds.engines===0&&browserAds.visibleLegacy===0&&browserAds.requestsBeforeConsent===0,JSON.stringify(browserAds));
+      JSON.stringify(browserAds.placements)==='["","match","adaptive","footer"]'&&
+      browserAds.engines===0&&browserAds.visibleLegacy===0&&browserAds.requestsBeforeConsent===0,JSON.stringify(browserAds));
     const signature=await page.locator('#mh-topbox [data-ma-brand-ai]').first().evaluate(ai=>
       [null,'::before','::after'].map(pseudo=>getComputedStyle(ai,pseudo).animationName));
     record('Static browser signature '+device.name,
