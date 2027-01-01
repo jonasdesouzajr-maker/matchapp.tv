@@ -570,3 +570,20 @@ test('RTDN envelopes bind package and subscription and reject mixed or oversized
   assert.throws(() => p.rtdnEnvelope(envelope(notice), 'projects/other/subscriptions/other', now));
   assert.throws(() => p.rtdnEnvelope({ subscription, message: { messageId: '1', data: 'A'.repeat(24_001) } }, subscription, now));
 });
+
+test('annual upgrade requires a verified owned monthly source, an open catalog and no overlapping provider',async()=>{
+  const {createAnnualUpgrade}=await load('billing-core.mjs');
+  const state={ok:true,pro:{active:true,expiresAt:now+3600000},entitlements:[],adFree:true};
+  const f=await fixture({state});
+  const plans={...config,basePlanIds:['monthly','yearly']};
+  const quote=await createAnnualUpgrade(user,token,plans,f.dependencies);
+  assert.deepEqual(quote.basePlanIds,['yearly']);
+  assert.equal(quote.sourcePurchaseTokenHash,f.hash);
+  assert.equal(quote.hasActiveEntitlement,true);
+  await assert.rejects(()=>createAnnualUpgrade(other,token,plans,f.dependencies));
+  await assert.rejects(()=>createAnnualUpgrade(user,token,{...plans,purchasesEnabled:false},f.dependencies));
+  f.dependencies.canStartPurchase=async()=>false;
+  await assert.rejects(()=>createAnnualUpgrade(user,token,plans,f.dependencies));
+  const annual=await fixture({state,purchase:p=>{p.lineItems[0].offerDetails.basePlanId='yearly';}});
+  await assert.rejects(()=>createAnnualUpgrade(user,token,plans,annual.dependencies));
+});

@@ -166,7 +166,23 @@ Deno.serve(async(req:Request)=>{
  if(!text||text.length>650||/[\u0000-\u0008\u000b\u000e-\u001f]/.test(text))return result({error:"invalid_text"},400,origin);
  const bearer=String(req.headers.get("authorization")||"").replace(/^Bearer\s+/i,"").trim();
  let userId="";
- if(bearer&&bearer.length<4096){
+ // A project key identifies the app, never a signed-in user. Keep the guest quota
+ // and skip the user lookup for public project keys. Only Auth can verify a user.
+ const projectKey=bearer===Deno.env.get("SUPABASE_ANON_KEY")||bearer.startsWith("sb_publishable_");
+ // The gateway can forward a different anonymous JWT. Decoding is only
+ // a negative filter. A user bucket still requires a verified Auth response.
+ let mayBeUser=false;
+ if(bearer&&bearer.length<4096&&!projectKey){
+  const parts=bearer.split(".");
+  if(parts.length===3){
+   try{
+    const payload=parts[1].replace(/-/g,"+").replace(/_/g,"/");
+    const claims=JSON.parse(atob(payload));
+    mayBeUser=claims?.role!=="anon"&&typeof claims?.sub==="string"&&claims.sub.length>0;
+   }catch{ /* malformed tokens remain on the guest quota */ }
+  }
+ }
+ if(mayBeUser){
   try{const {data}=await admin.auth.getUser(bearer);userId=data.user?.id||"";}catch{}
  }
  // Server-enforced cost caps, including anonymous requests. No browser flag
