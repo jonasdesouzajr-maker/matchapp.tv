@@ -17,6 +17,15 @@ function apply(raw){
 const params=new URLSearchParams(location.search);const initial=params.get('q')||'';function showMatches(){
  if(!status.textContent)return;
  // Keep the count and first title between the fixed header and bottom dock.
- status.scrollIntoView?.({block:'center',behavior:'instant'});
+ const center=()=>status.scrollIntoView?.({block:'center',behavior:'instant'});
+ center();
+ // Android can restore the old scroll offset after dismissing the keyboard.
+ // Correct that once only when the result would still sit behind the dock.
+ const query=input.value;
+ window.setTimeout(()=>{
+  if(input.value!==query||document.activeElement===input||!status.textContent)return;
+  const first=nav.querySelector('a:not([hidden])')||status;
+  if(first.getBoundingClientRect().bottom>window.innerHeight-108)center();
+ },450);
 }
 if(initial){input.value=initial;apply(initial);window.addEventListener('load',showMatches,{once:true});}form.addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim();const url=new URL(location.href);if(q)url.searchParams.set('q',q);else url.searchParams.delete('q');history.replaceState(null,'',url.pathname+url.search);apply(q);if(document.activeElement===input)input.blur();showMatches();});input.addEventListener('input',()=>apply(input.value));})();
