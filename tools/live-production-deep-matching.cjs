@@ -6,7 +6,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const {chromium}=require('playwright');
 const {fetchDeploymentMarker}=require('./deployment-marker.cjs');
 const BASE=process.env.MATCHAPP_TEST_BASE||'https://matchapp.tv';
-const out=path.resolve('artifacts/deep-match-smoke');fs.mkdirSync(out,{recursive:true});
+const out=path.resolve('artifacts/deep-match-smoke');
 const results=[],notes=[],errors=[];
 const record=(name,ok,detail='')=>{results.push({name,ok,detail});console.log((ok?'PASS ':'FAIL ')+name+' '+detail);if(!ok)errors.push(name+': '+detail);};
 const warn=(name,message)=>{notes.push({name,message});console.log('UNVERIFIED '+name+' '+message);};
@@ -65,7 +65,73 @@ async function guarded(browser,label,fn){
  catch(e){record(label,false,String(e.message||e).slice(0,430));await page.screenshot({path:path.join(out,label.replace(/[^a-z0-9]/gi,'-')+'-failure.png'),timeout:8000}).catch(()=>{});}
  finally{await context.close();}
 }
-(async()=>{
+// The existing Ads visit tag uses the same host as display inventory. Report its
+// measurement separately, keeping all banner requests (even removed frames) blocking.
+function isVisitMeasurement(raw){
+ const {origin,pathname}=new URL(raw);
+ return origin==='https://googleads.g.doubleclick.net'&&pathname==='/pagead/viewthroughconversion/16532998474/';
+}
+function isAdRequest(raw){
+ if(isVisitMeasurement(raw))return false;
+ const {hostname,pathname}=new URL(raw);
+ return /(^|\.)(bancadeltempoidea\.org|googlesyndication\.com|googleads\.g\.doubleclick\.net)$/i.test(hostname)||
+  pathname==='/ads-init.js';
+}
+function desktopInventory(){
+ const hosts=[...document.querySelectorAll('[data-browser-banner]')];
+ const scripts=[...document.querySelectorAll('script[src]')].map(s=>new URL(s.src));
+ const loaders=scripts.filter(s=>s.pathname==='/browser-banner.js');
+ const legacy=[...document.querySelectorAll('ins.adsbygoogle')];
+ const rails=[...document.querySelectorAll('.sidebar-ad-left,.sidebar-ad-right')];
+ return {
+  viewport:innerWidth,scrollWidth:document.documentElement.scrollWidth,
+  adsEmpty:document.documentElement.classList.contains('ads-empty'),
+  placements:hosts.map(el=>el.dataset.browserBanner),
+  loaders:loaders.length,localLoader:loaders[0]?.origin===location.origin,
+  // The loader deliberately exits early on the isolated PR preview server.
+  initialized:hosts[0]?.dataset.initialized==='1',production:location.origin==='https://matchapp.tv',
+  optedIn:localStorage.getItem('ma_adsterra_consent_v1')==='allow',
+  frames:document.querySelectorAll('[data-browser-banner] iframe,.premium-ad-frame iframe').length,
+  legacyEngines:document.querySelectorAll('script[src*="googlesyndication.com/"],script[src*="/ads-init.js"]').length,
+  legacyCount:legacy.length,
+  legacyIntact:legacy.every((ins,i)=>{
+   const host=ins.closest('.premium-ad-frame');
+   return host&&getComputedStyle(host).display==='none'&&!host.getClientRects().length&&
+    !ins.getClientRects().length&&!ins.children.length&&!ins.matches('[data-adsbygoogle-status],[data-ad-status]')&&
+    ins.dataset.adClient==='ca-pub-9541435081010948'&&ins.dataset.adSlot==='2595698117'&&
+    ins.dataset.fullWidthResponsive==='true'&&ins.dataset.adFormat===(i<2?'vertical':'auto')&&
+    (i>=2||host===rails[i]);
+  }),
+  units:rails.map(host=>{
+   const ins=host.querySelector('ins.adsbygoogle');
+   return {side:host.classList.contains('sidebar-ad-left')?'left':'right',
+    outerWidth:Math.round(host.getBoundingClientRect().width),
+    usableWidth:Math.round(ins?.getBoundingClientRect().width||0),
+    displayed:!!ins?.getClientRects().length};
+  })
+ };
+}
+function auditDesktopInventory(rail,requests,record,warn){
+ // Any signal of the current inventory requires the whole contract. Never infer paid fill.
+ const browserBanners=rail.adsEmpty||rail.placements.length>0||rail.loaders>0;
+ if(browserBanners){
+  record('LIVE narrow desktop Adsterra placements and pre-consent isolation',
+   rail.viewport===1180&&rail.scrollWidth<=rail.viewport&&rail.adsEmpty&&
+   JSON.stringify(rail.placements)==='["","match","adaptive","footer"]'&&
+   rail.loaders===1&&rail.localLoader&&rail.initialized===rail.production&&
+   rail.legacyCount===5&&rail.legacyIntact&&rail.legacyEngines===0&&
+   rail.units.length===2&&rail.units[0].side==='left'&&rail.units[1].side==='right'&&
+   rail.units.every(x=>!x.displayed&&x.outerWidth===0&&x.usableWidth===0)&&
+   !rail.optedIn&&rail.frames===0&&requests===0,JSON.stringify({...rail,requests}));
+ }
+ if(rail.units.every(x=>x.displayed)){
+  record('LIVE narrow desktop side rails provide Google-safe usable width',
+   rail.viewport===1180&&rail.units.length===2&&rail.units.every(x=>x.usableWidth>=120),JSON.stringify(rail));
+ }else if(!browserBanners)warn('LIVE narrow desktop rail inventory unavailable',JSON.stringify(rail));
+}
+module.exports={isAdRequest,isVisitMeasurement,desktopInventory,auditDesktopInventory};
+if(require.main===module)(async()=>{
+ fs.mkdirSync(out,{recursive:true});
  let browser;
  try{
   const sha=await fetchDeploymentMarker(BASE);
@@ -124,21 +190,17 @@ async function guarded(browser,label,fn){
    page.on('response',response=>{const url=imageSource(response.url());if(url&&response.request().resourceType()==='image')network.push({url,status:response.status()});});
    page.on('requestfailed',request=>{const url=imageSource(request.url());if(url&&request.resourceType()==='image')network.push({url,error:request.failure()?.errorText});});
    await page.addInitScript(()=>localStorage.setItem('match_user_country','US'));
+   let adRequests=0,visitMeasurements=0;
+   const countAdRequest=request=>{
+    if(isAdRequest(request.url()))adRequests++;
+    else if(isVisitMeasurement(request.url()))visitMeasurements++;
+   };
+   page.on('request',countAdRequest);
    await open(page,'/');await consent(page);
-   // 1180px is the narrowest locked desktop breakpoint: audit *usable* ad
-   // width before exercising the same audiobook path that exposed 116px.
-   const rail=await page.evaluate(()=>({viewport:innerWidth,adsEmpty:document.documentElement.classList.contains('ads-empty'),
-    units:[...document.querySelectorAll('.sidebar-ad-left,.sidebar-ad-right')].map(host=>{
-      const ins=host.querySelector('ins.adsbygoogle');
-      return {side:host.classList.contains('sidebar-ad-left')?'left':'right',
-        outerWidth:Math.round(host.getBoundingClientRect().width),
-        usableWidth:Math.round(ins?.getBoundingClientRect().width||0),
-        displayed:!!ins?.getClientRects().length};
-    })}));
-   if(rail.units.every(x=>x.displayed)){
-     record('LIVE narrow desktop side rails provide Google-safe usable width',
-       rail.viewport===1180&&rail.units.length===2&&rail.units.every(x=>x.usableWidth>=120),JSON.stringify(rail));
-   }else warn('LIVE narrow desktop rail inventory unavailable',JSON.stringify(rail));
+   const rail=await page.evaluate(desktopInventory);
+   page.off('request',countAdRequest);
+   rail.visitMeasurements=visitMeasurements;
+   auditDesktopInventory(rail,adRequests,record,warn);
    await open(page,'/ebooks/#ebook-matcher-root');
    const root=page.locator('#ebook-matcher-root');
    const fold=root.locator('details.ebook-fold');await fold.waitFor({state:'attached',timeout:23000});
