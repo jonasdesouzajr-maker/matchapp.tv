@@ -93,12 +93,14 @@
                 .catch(() => ({data:null,error:true})).then(result => {
                     // Another device on the same network can exhaust the bucket.
                     // Pause queued artwork until reset, preserving explicit Match retries.
-                    if (result?.error?.context?.status === 429 && !job.priority) {
+                    if (result?.error?.context?.status === 429 && !job.priority && (requests.length || activeRequests > 1)) {
                         syncBudget();
                         if (minute === started) { paused = true; saveBudget(); }
                     }
+                    activeRequests--; pendingRequests.delete(key);
                     resolve(result);
-                }).finally(() => {activeRequests--;pendingRequests.delete(key);pumpRequests();});
+                    pumpRequests();
+                });
         }
     }
     window.requestTMDB = (body, opts) => {

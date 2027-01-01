@@ -56,3 +56,12 @@ test('private browsing retains local limits and deduplication without storage',a
     const queued=ask({id:45}); await flush(); assert.equal(f.calls.length,44);
     f.next(); await queued; assert.equal(f.calls.length,45);
 });
+
+test('an isolated throttled lookup can recover immediately on the next call',async()=>{
+    const f=fixture();
+    let first=true;
+    const ask=f.tab(()=>{ if(!first) return ok; first=false; return {error:{context:{status:429}}}; });
+    assert.ok((await ask({id:9})).error);
+    assert.equal((await ask({id:9})).error,null);
+    assert.equal(f.calls.length,2);
+});
