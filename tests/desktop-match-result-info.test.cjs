@@ -96,7 +96,10 @@ test('a second tablet lookup immediately discards stale media and provider links
     api.renderAvailability(panel, {availability:{BR:{stream:['Amazon Prime Video','Netflix','HBO Max Amazon Channel']}}},
       {title:'YES DAY',region:'BR'});
     assert.equal(panel.querySelectorAll('.matchapp-provider-actions a').length,1);
-    assert.match(panel.querySelector('.matchapp-provider-actions a').href,/primevideo\.com/);
+    const prime=new URL(panel.querySelector('.matchapp-provider-actions a').href);
+    assert.equal(prime.origin,'https://www.primevideo.com');
+    assert.equal(prime.pathname,'/search');
+    assert.equal(prime.searchParams.get('phrase'),'YES DAY');
     api.renderPreview(player,{preview_kind:'video',preview_embed_url:'https://www.youtube-nocookie.com/embed/abcdEFGH123'},{title:'YES DAY'});
     assert.ok(player.querySelector('iframe'));
     w.globalMatchTitle='Second movie';
