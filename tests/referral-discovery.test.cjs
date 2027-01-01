@@ -19,4 +19,37 @@ const fs=require('fs');const assert=require('assert');const read=p=>fs.readFileS
  assert.strictEqual((en.match(/<item>/g)||[]).length,6); assert.strictEqual((pt.match(/<item>/g)||[]).length,6);
  assert(home.includes('type="application/rss+xml"')); assert(home.includes('application/opensearchdescription+xml'));
 }
+require('node:test')('Where to Watch surfaces filtered titles and restores the directory when cleared',()=>{
+ const {JSDOM}=require('jsdom');
+ const {window:w}=new JSDOM(read('where-to-watch/index.html'),{
+  url:'https://matchapp.tv/where-to-watch/?src=guide&q=Dune+Part+Two',runScripts:'outside-only'
+ });
+ try{
+  const doc=w.document,input=doc.getElementById('w2w-title-search'),status=doc.getElementById('w2w-search-status');
+  const list=doc.querySelector('nav[aria-label="Title availability guides"]');
+  const original=list.previousElementSibling,guide=doc.querySelector('#watch-by-country').closest('section');
+  const visible=()=>Array.from(list.querySelectorAll('a:not([hidden])'),a=>a.textContent.trim());
+  const titles=visible();
+  w.eval(read('where-to-watch/search.js'));
+  assert.strictEqual(status.nextElementSibling,list);
+  assert.deepStrictEqual(visible(),['Dune: Part Two']);
+  input.focus();input.value='no such title qxz';
+  input.dispatchEvent(new w.Event('input'));
+  assert.strictEqual(doc.activeElement,input);
+  assert.strictEqual(status.textContent,'0 titles found');
+  assert.deepStrictEqual(visible(),[]);
+  input.value='The Bear';
+  input.form.dispatchEvent(new w.Event('submit',{cancelable:true}));
+  assert.notStrictEqual(doc.activeElement,input);
+  assert.strictEqual(status.textContent,'1 title found');
+  assert.deepStrictEqual(visible(),['The Bear']);
+  assert.strictEqual(new URL(w.location.href).searchParams.get('src'),'guide');
+  assert.strictEqual(new URL(w.location.href).searchParams.get('q'),'The Bear');
+  input.value='';input.dispatchEvent(new w.Event('input'));
+  assert.strictEqual(list.previousElementSibling,original);
+  assert.strictEqual(guide.isConnected,true);
+  assert.strictEqual(status.textContent,'');
+  assert.deepStrictEqual(visible(),titles);
+ }finally{w.close();}
+});
 console.log('referral discovery checks passed');
