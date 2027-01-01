@@ -1,5 +1,5 @@
 import { importPKCS8, SignJWT } from 'npm:jose@6.1.0';
-import { PLAY_PACKAGE, PlayValidationError, object, validProductId, validPurchaseToken } from './play-policy.mjs';
+import { LIFETIME_PRODUCT, PLAY_PACKAGE, PlayValidationError, object, validProductId, validPurchaseToken } from './play-policy.mjs';
 
 const TOKEN_URL = 'https://oauth2.googleapis.com/token';
 const PLAY_BASE = `https://androidpublisher.googleapis.com/androidpublisher/v3/applications/${PLAY_PACKAGE}`;
@@ -102,6 +102,18 @@ export class GooglePlayPublisher {
   async acknowledge(productId: string, purchaseToken: string, signal: AbortSignal): Promise<void> {
     if (!validProductId(productId) || !validPurchaseToken(purchaseToken)) throw new PlayValidationError('invalid_request');
     const response = await this.request(`/purchases/subscriptions/${encodeURIComponent(productId)}/tokens/${encodeURIComponent(purchaseToken)}:acknowledge`, 'POST', signal);
+    if (!response.ok) { await response.body?.cancel(); throw new PlayProviderError(response.status); }
+    await response.body?.cancel();
+  }
+
+  async getProduct(purchaseToken: string, signal: AbortSignal): Promise<unknown> {
+    if (!validPurchaseToken(purchaseToken)) throw new PlayValidationError('invalid_request');
+    return readJson(await this.request(`/purchases/productsv2/tokens/${encodeURIComponent(purchaseToken)}`, 'GET', signal));
+  }
+
+  async acknowledgeLifetime(purchaseToken: string, signal: AbortSignal): Promise<void> {
+    if (!validPurchaseToken(purchaseToken)) throw new PlayValidationError('invalid_request');
+    const response = await this.request(`/purchases/products/${LIFETIME_PRODUCT}/tokens/${encodeURIComponent(purchaseToken)}:acknowledge`, 'POST', signal);
     if (!response.ok) { await response.body?.cancel(); throw new PlayProviderError(response.status); }
     await response.body?.cancel();
   }

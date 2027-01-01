@@ -2,10 +2,12 @@ import { createClient } from 'npm:@supabase/supabase-js@2.105.0';
 import { createRemoteJWKSet, jwtVerify } from 'npm:jose@6.1.0';
 import Stripe from 'https://esm.sh/stripe@17.7.0?target=denonext';
 import { verifiedLegacySubscription } from '../_shared/pro-legacy.mjs';
-import { createBillingSession, createRetentionSession, verifyPlayPurchase } from './billing-core.mjs';
+import { createBillingSession, createRetentionSession, createAnnualUpgrade, verifyPlayPurchase } from './billing-core.mjs';
+import { createLifetimeSession, verifyLifetimePurchase } from './lifetime-core.mjs';
 import { GooglePlayPublisher, PlayProviderError, serviceCredentials } from './google-play.ts';
-import { PlayValidationError, playConfiguration, playSalesAllowed, requestBody, rtdnEnvelope, validUserId } from './play-policy.mjs';
+import { LIFETIME_PRODUCT, PlayValidationError, playConfiguration, playSalesAllowed, requestBody, rtdnEnvelope, validUserId } from './play-policy.mjs';
 
+declare const EdgeRuntime: { waitUntil(task:Promise<unknown>):void };
 const CANONICAL_ORIGIN = 'https://matchapp.tv';
 const GOOGLE_JWKS = createRemoteJWKSet(new URL('https://www.googleapis.com/oauth2/v3/certs'), {
   timeoutDuration: 5000, cooldownDuration: 30_000, cacheMaxAge: 3_600_000
@@ -112,7 +114,17 @@ Deno.serve(async (req: Request) => {
       return response.data;
     };
     const currentPublisher = publisher;
+    const recordOrder=(values: Record<string,unknown>)=>rpc('record_matchapp_play_order',values);
+    const capture=async (task:Promise<unknown>)=>{
+      const tracked=task.catch(()=>{
+        console.warn(JSON.stringify({event:'play_order_history_sync_pending'}));
+        if(rtdn) throw new PlayValidationError('order_history_sync_pending',503);
+      });
+      if (rtdn || typeof EdgeRuntime==='undefined') await tracked;
+      else EdgeRuntime.waitUntil(tracked);
+    };
     const dependencies = {
+      captureLifetime:(values:Record<string,unknown>)=>capture(recordOrder(values)),
       now: Date.now,
       getState: (userId: string) => rpc('get_pro_billing_state', { p_user_id: userId }),
       canStartPurchase: async (userId: string) => {
@@ -128,7 +140,23 @@ Deno.serve(async (req: Request) => {
       redeemOffer: (values: Record<string, unknown>) => rpc('redeem_play_pro_offer', values),
       upsert: (values: Record<string, unknown>) => rpc('upsert_pro_entitlement', values),
       getSubscription: (token: string) => currentPublisher.getSubscription(token, controller.signal),
-      acknowledge: (product: string, token: string) => currentPublisher.acknowledge(product, token, controller.signal)
+      acknowledge: (product: string, token: string) => currentPublisher.acknowledge(product, token, controller.signal),
+      getProduct: (token: string) => currentPublisher.getProduct(token, controller.signal),
+      acknowledgeLifetime: (token: string) => currentPublisher.acknowledgeLifetime(token, controller.signal),
+      getLifetime: (hash: string) => rpc('get_play_lifetime_purchase', { p_token_hash: hash }),
+      ownsLifetime: (userId: string) => rpc('owns_play_lifetime_adfree', { p_user_id: userId }),
+      recordLifetime: (hash: string, userId: string, state: string, testPurchase: boolean) =>
+        rpc('record_play_lifetime_purchase', { p_token_hash: hash, p_user_id: userId, p_state: state, p_test_purchase: testPurchase }),
+      lifetimeQaStatus: (userId: string) => rpc('get_play_lifetime_qa_status', { p_user_id: userId }),
+      canStartLifetime: async (userId: string) => {
+        if (!rtdnConfig) return false;
+        const qaStatus = await rpc('get_play_lifetime_qa_status', { p_user_id: userId });
+        if (qaStatus !== "none") return qaStatus === "open" && config.lifetimeQaEnabled && config.qaEnabled && config.testUserIds.includes(userId);
+        const settings = await rpc('get_matchapp_user_monetization_config', { p_user_id: userId });
+        return playSalesAllowed(userId, { ...config, productId: LIFETIME_PRODUCT,
+          purchasesEnabled: config.purchasesEnabled && config.lifetimeEnabled,
+          qaEnabled: config.qaEnabled && config.lifetimeQaEnabled }, settings, Date.now(), rtdnConfig !== null);
+      }
     };
 
     if (rtdn) {
@@ -153,7 +181,9 @@ Deno.serve(async (req: Request) => {
         return reply({ ok: true, test: notice.kind === 'test', ignored: notice.kind === 'ignored' });
       }
       try {
-        const result = await verifyPlayPurchase({ purchaseToken: notice.purchaseToken,
+        const result = notice.kind === 'lifetime' ?
+          await verifyLifetimePurchase({ purchaseToken: notice.purchaseToken, voided: notice.voided, config }, dependencies) :
+          await verifyPlayPurchase({ purchaseToken: notice.purchaseToken,
           providerEventTime: notice.eventTime, config }, dependencies);
         if (result.entitled && !result.acknowledged) return reply({ ok: false, error: 'acknowledgement_pending' }, 503);
         rememberDelivery(deliveryKey);
@@ -183,6 +213,18 @@ Deno.serve(async (req: Request) => {
       return reply(await createBillingSession(user.id, { ...config,
         purchasesEnabled: (config.purchasesEnabled || (config.qaEnabled && config.testUserIds.includes(user.id))) &&
           rtdnConfig !== null }, dependencies));
+    }
+    if (body.action === 'lifetime_session') {
+      return reply(await createLifetimeSession(user.id, config, dependencies));
+    }
+    if (body.action === 'verify_lifetime') {
+      return reply(await verifyLifetimePurchase({ purchaseToken: body.purchaseToken, expectedUserId: user.id,
+        config }, dependencies));
+    }
+    if (body.action === 'upgrade_session') {
+      return reply(await createAnnualUpgrade(user.id,body.purchaseToken,{...config,
+        purchasesEnabled:(config.purchasesEnabled || (config.qaEnabled && config.testUserIds.includes(user.id))) && rtdnConfig!==null
+      },dependencies));
     }
     if (body.action === 'retention_session') {
       return reply(await createRetentionSession(user.id, body.purchaseToken, { ...config,

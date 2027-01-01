@@ -35,7 +35,8 @@ test('phone profile links a verified number to existing Google account, requires
  assert.deepEqual(calls.update,['+5521999998888']);
  assert.equal(w.document.getElementById('pf-phone-code-row').hidden,false);
  assert.equal(calls.rpc[0][0],'can_link_phone_for_profile');
- const code=w.document.getElementById('pf-phone-code');code.value='123456';w.document.getElementById('pf-phone-verify').click();await flush();
+ const code=w.document.getElementById('pf-phone-code');code.value='12345678';code.dispatchEvent(new w.Event('input'));w.document.getElementById('pf-phone-verify').click();await flush();
+ assert.equal(calls.verify[0].token,'12345678');
  assert.equal(calls.verify[0].type,'phone_change');
  assert.equal(calls.verify[0].phone,'+5521999998888');
  assert.equal(w.document.getElementById('pf-sms-consent').disabled,false);

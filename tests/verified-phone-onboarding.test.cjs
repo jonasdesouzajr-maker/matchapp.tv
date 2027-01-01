@@ -68,12 +68,12 @@ test('SMS link opens verification step and accepts original code without sending
   ctx.byId('phone-auth-have-code').click();
   assert.equal(ctx.byId('phone-auth-code-step').hidden,false);
   assert.equal(ctx.calls.sent.length,0);
-  ctx.byId('phone-auth-code').value='123456';
+  ctx.byId('phone-auth-code').value='12345678';
   let successes=0;
   ctx.w.document.addEventListener('matchapp:phoneauthsuccess',()=>successes++);
   await ctx.w.MatchAppPhoneAuth.verifyCode();
   assert.equal(ctx.calls.verified.length,1);
-  assert.deepEqual(JSON.parse(JSON.stringify(ctx.calls.verified[0])),{phone:'+5521999999999',token:'123456',type:'sms'});
+  assert.deepEqual(JSON.parse(JSON.stringify(ctx.calls.verified[0])),{phone:'+5521999999999',token:'12345678',type:'sms'});
   assert.equal(ctx.calls.validated,1);
   assert.equal(successes,1);
   assert.match(ctx.byId('phone-auth-status').textContent,/verified/i);

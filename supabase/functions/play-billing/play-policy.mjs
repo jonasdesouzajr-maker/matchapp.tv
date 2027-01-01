@@ -1,5 +1,6 @@
 // Pure validation shared by the Play endpoint and executable Node regression tests.
 export const PLAY_PACKAGE = 'com.jonas.papercup';
+export const LIFETIME_PRODUCT = 'matchapp_adfree_lifetime';
 export const validUserId = value => typeof value === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(value);
 export const validHash = value => typeof value === 'string' && /^[0-9a-f]{64}$/.test(value);
 export const validProductId = value => typeof value === 'string' && /^[a-z][a-z0-9._]{0,149}$/.test(value);
@@ -33,6 +34,8 @@ export function playConfiguration(env) {
   return { productId, basePlanIds, offerIds, testUserIds, accountSecret,
     purchasesEnabled: env('PLAY_BILLING_ENABLED') === 'true',
     qaEnabled: env('PLAY_BILLING_QA_ENABLED') === 'true',
+    lifetimeEnabled: env('PLAY_LIFETIME_ADFREE_ENABLED') === 'true',
+    lifetimeQaEnabled: env('PLAY_LIFETIME_ADFREE_QA_ENABLED') === 'true',
     retentionOfferId: retentionConfigured ? retentionOfferId : null,
     retentionBasePlanId: retentionConfigured ? retentionBasePlanId : null,
     retentionEnabled: retentionConfigured && env('PLAY_RETENTION_ENABLED') === 'true' };
@@ -41,8 +44,12 @@ export function playConfiguration(env) {
 export function requestBody(value, productId) {
   if (!object(value)) throw new PlayValidationError('invalid_request');
   const keys = Object.keys(value);
-  if (value.action === 'session' && keys.length === 1) return { action: 'session' };
-  if (['verify', 'retention_session'].includes(value.action) && keys.length === 3 && keys.every(key => ['action', 'productId', 'purchaseToken'].includes(key)) &&
+  if (['session', 'lifetime_session'].includes(value.action) && keys.length === 1) return { action: value.action };
+  if (value.action === 'verify_lifetime' && keys.length === 3 &&
+      value.productId === LIFETIME_PRODUCT && validPurchaseToken(value.purchaseToken)) {
+    return { action: value.action, productId: LIFETIME_PRODUCT, purchaseToken: value.purchaseToken };
+  }
+  if (['verify', 'retention_session', 'upgrade_session'].includes(value.action) && keys.length === 3 && keys.every(key => ['action', 'productId', 'purchaseToken'].includes(key)) &&
       value.productId === productId && validPurchaseToken(value.purchaseToken)) {
     return { action: value.action, productId, purchaseToken: value.purchaseToken };
   }
@@ -180,9 +187,22 @@ export function rtdnEnvelope(body, subscription, now) {
   if (present.length !== 1 || !object(notice[present[0]])) throw new PlayValidationError('invalid_notification');
   const kind = present[0];
   if (kind === 'testNotification') return { kind: 'test', eventTime, messageId: body.message.messageId };
-  if (kind === 'oneTimeProductNotification' || kind === 'pendingRefundReviewNotification') return { kind: 'ignored', eventTime, messageId: body.message.messageId };
+  if (kind === 'pendingRefundReviewNotification') return { kind: 'ignored', eventTime, messageId: body.message.messageId };
   const payload = notice[kind];
+  if (kind === 'oneTimeProductNotification' && payload.sku !== LIFETIME_PRODUCT) {
+    return { kind: 'ignored', eventTime, messageId: body.message.messageId };
+  }
   if (!validPurchaseToken(payload.purchaseToken)) throw new PlayValidationError('invalid_notification');
+  if (kind === 'oneTimeProductNotification') {
+    if (![1, 2].includes(payload.notificationType)) throw new PlayValidationError('invalid_notification');
+    return { kind: 'lifetime', eventTime, purchaseToken: payload.purchaseToken,
+      voided: payload.notificationType === 2, messageId: body.message.messageId };
+  }
+  if (kind === 'voidedPurchaseNotification' && payload.productType === 2) {
+    if (![1, 2].includes(payload.refundType)) throw new PlayValidationError('invalid_notification');
+    return { kind: 'lifetime', eventTime, purchaseToken: payload.purchaseToken,
+      voided: payload.refundType === 1, messageId: body.message.messageId };
+  }
   if (kind === 'voidedPurchaseNotification' && payload.productType !== 1) return { kind: 'ignored', eventTime, messageId: body.message.messageId };
   if (kind === 'subscriptionNotification' && (!Number.isSafeInteger(payload.notificationType) || payload.notificationType <= 0)) {
     throw new PlayValidationError('invalid_notification');
