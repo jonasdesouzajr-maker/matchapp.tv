@@ -57,3 +57,17 @@ test('only changed local resources receive new URLs, with independent Kids versi
  const a=stage();write('home.css','b');const b=stage();
  assert.equal(a.kids,b.kids);assert.notEqual(a.home,b.home);
 });
+test('staging respects script boundaries and does not rewrite embedded markup',t=>{
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'launch-parse-'));
+ t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ const script='<script src="/launch-sync.js?v=1"></script>';
+ const inline='<script>const markup=\'<link href="/theme.css">\';</script\t data-old>';
+ fs.writeFileSync(path.join(root,'index.html'),'<head>'+inline+script+'<!-- <link href="/theme.css"> --></head>');
+ fs.writeFileSync(path.join(root,'theme.css'),'body{}');
+ fs.writeFileSync(path.join(root,'launch-sync.js'),'');
+ stampLaunchAssets(root);
+ const staged=fs.readFileSync(path.join(root,'index.html'),'utf8');
+ assert.ok(staged.includes(inline));
+ assert.match(staged,/launch-sync\.js\?v=1&amp;maRev=/);
+ assert.equal((staged.match(/maRev=/g)||[]).length,1);
+});
