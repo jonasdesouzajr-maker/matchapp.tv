@@ -267,11 +267,15 @@
   const woodyChannels={pt:'https://www.youtube.com/channel/UCiFg-2CjsG_xcSsHNjDeLpw',es:'https://www.youtube.com/channel/UCHtZ2_7hd1zy9aCqrrcaqcQ',en:'https://www.youtube.com/channel/UCB2aeGGPNj7l5Z71bYNqX-Q'};
   const isWoody=item=>item.title.includes('Woody Woodpecker');
   let backupArtwork={};
-  const backupArtworkReady=(typeof fetch==='function'?fetch('/kids/artwork.json?v=5'):Promise.resolve(null)).then(r=>r?.ok?r.json():null).then(data=>{backupArtwork=data?.titles||{};}).catch(()=>{});
+  const backupArtworkReady=(typeof fetch==='function'?fetch('/kids/artwork.json?v=5',window.MatchLaunch?{cache:'no-cache'}:undefined):Promise.resolve(null)).then(r=>r?.ok?r.json():null).then(data=>{backupArtwork=data?.titles||{};
+    window.MatchLaunch?.done('art',Object.keys(backupArtwork).length>0);
+  }).catch(()=>window.MatchLaunch?.done('art',false));
   let watchLinks = {};
   let currentWatchItem = null;
   let watchOpener = null;
-  (typeof fetch==='function'?fetch('/kids/watch-links.json?v=5'):Promise.resolve(null)).then(r=>r?.ok?r.json():null).then(data=>{watchLinks=data?.titles||{};if(currentWatchItem)renderWatchLinks();updateDirectLinks();}).catch(()=>{});
+  (typeof fetch==='function'?fetch('/kids/watch-links.json?v=5',window.MatchLaunch?{cache:'no-cache'}:undefined):Promise.resolve(null)).then(r=>r?.ok?r.json():null).then(data=>{watchLinks=data?.titles||{};if(currentWatchItem)renderWatchLinks();updateDirectLinks();
+    window.MatchLaunch?.done('links',Object.keys(watchLinks).length>0);
+  }).catch(()=>window.MatchLaunch?.done('links',false));
   function watchFallback(item) { return 'https://www.google.com/search?q='+encodeURIComponent('where to watch '+item.title+' '+item.year+' '+(document.getElementById('kids-watch-region')?.value==='BR'?'Brasil':'United States')); }
   function watchUrl(item) {
     if(isWoody(item))return woodyChannels[document.getElementById('kids-watch-dub')?.value] || woodyChannels.en;

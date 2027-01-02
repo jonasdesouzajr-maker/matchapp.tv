@@ -20,7 +20,9 @@ function confirmedNumber(phone){
  return typeof phone==='string' && /^\+?[1-9]\d{7,14}$/.test(phone)?'+'+phone.replace(/^\+/,''):null;
 }
 function resetPending(){pending=null;$('pf-phone-code-row').hidden=true;}
+let syncPassword;
 function render(){
+ syncPassword?.();
  const logged=!!uid,hasPhone=!!verified;
  $('pf-phone-entry').hidden=!logged;
  $('pf-phone-signedout').hidden=logged;
@@ -133,7 +135,7 @@ async function confirm(){
   if(data?.user && data.user.id!==saved.uid)throw Error('account');
   const checked=await auth().getUser();
   if(checked.error||checked.data?.user?.id!==saved.uid ||confirmedNumber(checked.data.user.phone)!==saved.phone||!checked.data.user.phone_confirmed_at)throw Error('account');
-  verified=saved.phone;resetPending();status('verified');
+  verified=saved.phone;resetPending();$('pf-phone-code').value='';$('pf-phone-number').value='';status('verified');
  }catch(error){status(error.message==='account'?'wrong':'failed',true);}
  finally{busy=false;render();}
 }
@@ -164,6 +166,7 @@ async function consent(){
 }
 function boot(){
  if(!$('pf-phone-entry'))return;
+ syncPassword=window.MatchVerifiedAccess?.bindProfile(()=>!busy&&!pending&&uid&&verified?{uid,phone:verified}:null);
  countries();
  $('pf-phone-country').addEventListener('change',()=>{resetPending();render();});
  $('pf-phone-number').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,18);resetPending();render();});

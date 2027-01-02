@@ -33,6 +33,8 @@ function stagePages(root, output) {
         });
     }
 
+    require('./launch-assets.cjs').stampLaunchAssets(output);
+
     for (const file of ['index.html', 'CNAME', '.nojekyll', 'sitemap.xml', 'robots.txt',
         'deployment-sha.txt', 'together.html', 'together.js', 'jonas/jonas.js', 'sw.js']) {
         if (!fs.statSync(path.join(output, file)).isFile()) throw new Error('Missing ' + file);
