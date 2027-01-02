@@ -78,6 +78,10 @@ function normalizePhone(value){
   if(v.startsWith('00'))v='+'+v.slice(2);
   return /^\+[1-9]\d{7,14}$/.test(v)?v:'';
 }
+// Supabase Auth can serialize a confirmed E.164 phone without the leading plus.
+function confirmedNumber(phone){
+  return typeof phone==='string' && /^\+?[1-9]\d{7,14}$/.test(phone)?'+'+phone.replace(/^\+/,''):'';
+}
 function setStep(step){
   const number=el('phone-auth-number-step');
   const code=el('phone-auth-code-step');
@@ -169,7 +173,7 @@ async function verifyCode(){
   const t=lang(),sb=client();
   if(!sb||!activePhone)return;
   const token=String(el('phone-auth-code')?.value||'').replace(/\D/g,'');
-  if(!/^\d{6,10}$/.test(token)){setStatus(t.badCode,'error');el('phone-auth-code')?.focus();return;}
+  if(!/^(?:\d{6}|\d{8})$/.test(token)){setStatus(t.badCode,'error');el('phone-auth-code')?.focus();return;}
 
   const btn=el('phone-auth-verify');
   if(btn)btn.disabled=true;
@@ -183,7 +187,7 @@ async function verifyCode(){
     const confirmed=await sb.auth.getUser();
     if(confirmed.error||!confirmed.data?.user||
        confirmed.data.user.id!==session.user.id||
-       normalizePhone(confirmed.data.user.phone)!==activePhone||
+       confirmedNumber(confirmed.data.user.phone)!==activePhone||
        !confirmed.data.user.phone_confirmed_at){
       throw new Error('Your phone session could not be validated. Please sign in again.');
     }

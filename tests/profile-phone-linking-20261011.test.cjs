@@ -12,7 +12,7 @@ const html=`<!doctype html><body>
 <input id="pf-sms-consent" type="checkbox" /><span id="pf-phone-sms-label"></span><p id="pf-phone-sms-help"></p></div>
 <p id="pf-phone-status"></p></body>`;
 const flush=()=>new Promise(r=>setTimeout(r,25));
-test('phone profile links a verified number to existing Google account, requires consent',async()=>{
+for(const digitsOnly of [false,true])test('phone profile verifies ownership and consent with digitsOnly='+digitsOnly,async()=>{
  const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://matchapp.tv/profile/'});
  const {window:w}=dom;w.libphonenumber=lib;w.MATCH_LANG='pt-BR';w.matchProfileState={country:'BR'};
  const user={id:'google-owner-1',email:'user@example.org',email_confirmed_at:'2026-10-01T00:00:00Z',phone:null,phone_confirmed_at:null};
@@ -25,7 +25,7 @@ test('phone profile links a verified number to existing Google account, requires
   getUser:async()=>({data:{user:{...user}},error:null}),
   onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}}),
   updateUser:async({phone})=>{calls.update.push(phone);return {error:null}},
-  verifyOtp:async(args)=>{calls.verify.push(args);user.phone=args.phone;user.phone_confirmed_at='2026-10-11T00:00:00Z';return {data:{user:{...user}},error:null}},
+  verifyOtp:async(args)=>{calls.verify.push(args);user.phone=digitsOnly?args.phone.slice(1):args.phone;user.phone_confirmed_at='2026-10-11T00:00:00Z';return {data:{user:{...user}},error:null}},
   resend:async()=>({error:null})
  },rpc:async(name,args)=>{calls.rpc.push([name,args]);return {data:true,error:null}},from:()=>profileDb};
  w.supabaseClient=client;w.eval(phoneJS);w.document.dispatchEvent(new w.Event('DOMContentLoaded'));await flush();
