@@ -39,7 +39,8 @@ test('every PR, queue, main push and publisher dispatch runs all six real jobs o
     if (job === 'matching') assert.ok(caller.includes("release_candidate: ${{ github.event_name != 'push' || github.ref != 'refs/heads/main' }}"));
   }
   const supabase = gate.split('\n  supabase:\n')[1].split('\n  website:\n')[0];
-  assert.doesNotMatch(supabase, /^\s*(?:needs|if|continue-on-error):|secrets\./m);
+  assert.doesNotMatch(supabase, /^\s*(?:needs|if|continue-on-error):/m);
+  assert.doesNotMatch(supabase, /secrets\./);
   assert.match(supabase, /run: python3 tools\/check-supabase\.py/);
   assert.match(supabase, /run: node --test tests\/catalog-vibe-lab\.test\.cjs/);
   const website = gate.split('\n  website:\n')[1].split('\n  validate:\n')[0];
