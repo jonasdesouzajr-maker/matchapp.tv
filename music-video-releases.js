@@ -35,8 +35,10 @@
         if (!inventory) inventory = fetch('/data/music-video-releases.json?day='+new Date().toISOString().slice(0,10), {cache:'no-store',signal:AbortSignal.timeout(6500)}).then(r => {
             if (!r.ok) throw Error('Music inventory unavailable'); return r.json();
         }).then(data => { featuredIds=data.featuredIds; return data.items.filter(r => /^[\w-]{11}$/.test(r.id) && r.url === 'https://www.youtube.com/watch?v='+r.id && r.thumbnail === 'https://i.ytimg.com/vi/'+r.id+'/hqdefault.jpg' && r.poster === '/assets/music-videos/'+r.id+'.jpg' && Date.parse(r.publishedAt) <= Date.now()); });
-        return await inventory;
-        } catch (_) { inventory = null; return []; }
+        const rows=await inventory;
+            window.MatchLaunch?.done('music',rows.length>0);
+            return rows;
+        } catch (_) { inventory = null; window.MatchLaunch?.done('music',false); return []; }
     }
     const normalize = value => String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
     const artistNames = value => [value,...String(value||'').split(/\s+(?:&|feat\.?|ft\.?)\s+/i)];
