@@ -156,3 +156,31 @@ test('exact Funny + Series + Max accepts only source-verified direct streaming i
   details=null;
   assert.ok(await find(requested),'verified provider-filtered discover may survive temporary details outage');
 });
+
+test('Reels reject long cuts, missing runtimes, wrong IDs and unverified results',async()=>{
+  const source=fs.readFileSync(path.join(__dirname,'../supabase/functions/tmdb-proxy/index.ts'),'utf8');
+  const helper=fs.readFileSync(path.join(__dirname,'../supabase/functions/_shared/watch-minutes.ts'),'utf8').replaceAll('export function','function');
+  const slice=source.slice(source.indexOf('const shortRuntimeCache'),source.indexOf('function providerNames('));
+  const code=require('node:module').stripTypeScriptTypes(helper+'\n'+slice);
+  const verify=require('node:vm').runInNewContext(code+'\n;verifiedShortFilms',{});
+  const movie=tmdbId=>({tmdbId,kind:'movie'});
+  const rows=[961651,1422,550988,2048,5,6,7,8,9,10,11,12,13].map(movie);
+  const seen=[];
+  const load=async id=>{
+    seen.push(id);
+    if(id===10)return null;
+    const runtime=({961651:30,1422:151,550988:114,2048:114,5:39,6:40,7:0,8:3,9:5,11:1})[id];
+    return {id:id===8?12:id,runtime,adult:id===9};
+  };
+  const checked=await verify([{tmdbId:18,kind:'tv'},movie(961651),...rows],39,load);
+  assert.deepEqual(Array.from(checked.results,r=>[r.tmdbId,r.runtimeMinutes]),[[961651,30],[5,39],[11,1]]);
+  assert.equal(checked.failed,1);
+  assert.equal(seen.length,12);
+  assert.equal(seen.includes(13),false);
+  const narrow=await verify([movie(5),movie(11)],20,async()=>assert.fail('expected a cached runtime'));
+  assert.deepEqual(Array.from(narrow.results,r=>r.tmdbId),[11]);
+  const outage=await verify([20,21,22,23,24,25].map(movie),39,async()=>null);
+  assert.equal(outage.results.length,0);
+  assert.equal(outage.failed,4);
+  assert.match(source,/verifiedShortFilms\(out, cap,/);
+});
