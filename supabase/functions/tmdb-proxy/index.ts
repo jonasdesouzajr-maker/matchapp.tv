@@ -133,11 +133,25 @@ function normalise(r: Record<string, unknown>, kind: "movie" | "tv"): Record<str
     originalLanguage: r.original_language ?? null,
     voteCount: Number.isFinite(Number(r.vote_count)) ? Number(r.vote_count) : 0,
     // Preserve source genre IDs so the client can enforce verified mood/genre fit.
-    genreIds: Array.isArray(r.genre_ids) ? (r.genre_ids as unknown[]).map(Number).filter((n)=>Number.isSafeInteger(n)&&n>0) : [],
+    // Search/discover returns IDs. The movie and TV detail endpoints return objects.
+    genreIds: (Array.isArray(r.genre_ids) && r.genre_ids.length
+      ? r.genre_ids
+      : Array.isArray(r.genres) ? r.genres.map((g) => g?.id) : [])
+      .filter((id) => typeof id === "number" || (typeof id === "string" && /^\d+$/.test(id)))
+      .map(Number).filter((n) => Number.isSafeInteger(n) && n > 0),
     // TMDB's own adult flag. MatchApp filters again on the client with its own
     // rules, but discarding what the source already tells us would be careless.
     adult: r.adult === true,
   };
+}
+
+// Keep a comedy-only movie selection focused when enough alternatives exist.
+// Mixed moods, other formats and direct title lookups keep their original data.
+function comedyCandidates(rows: Record<string, unknown>[], kind: unknown, format: string, genreIds: number[]) {
+  if (kind !== "movie" || format !== "movie" || genreIds.length !== 1 || genreIds[0] !== 35) return rows;
+  const focused = rows.filter(({ genreIds: ids }) =>
+    Array.isArray(ids) && ids.includes(35) && !ids.includes(53) && !ids.includes(27));
+  return focused.length >= 3 ? focused : rows;
 }
 
 function providerNames(rows: unknown): string[] {
@@ -554,7 +568,8 @@ Deno.serve(async (req: Request) => {
       }
       out.sort((a,b)=>(Number(b.popularity)||0)-(Number(a.popularity)||0));
       if(!out.length&&upstreamFailures)return json({error:"Verified discovery source temporarily unavailable",results:[]},503);
-      return json({results:out.slice(0,400),total_pages:totalPages,page_start:pageStart,pages},200,true);
+      const matched = comedyCandidates(out, d.kind, format, genreIds);
+      return json({results:matched.slice(0,400),total_pages:totalPages,page_start:pageStart,pages},200,true);
     }
 
     if (!query) return json({ error: "query is required" }, 400);
