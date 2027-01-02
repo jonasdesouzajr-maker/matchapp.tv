@@ -12,10 +12,10 @@ const ref = 'refs/heads/main';
 const claims = {repository, repository_id:'1335327466', ref, event_name:'workflow_dispatch',
   workflow_ref:repository + '/.github/workflows/catalog-vibe-lab.yml@' + ref};
 
-async function invoke({method='POST', token=true, identity=claims, key='fixture', replies=[]}={}) {
+async function invoke({method='POST', token=true, identity=claims, key='fixture', replies=[], script=code}={}) {
   let handler;
   const calls = [], warnings = [];
-  runInNewContext(code, {
+  runInNewContext(script, {
     URL, Response, AbortSignal, setTimeout:fn=>fn(),
     console:{warn:message=>warnings.push(message)},
     createRemoteJWKSet:()=>({}),
@@ -94,14 +94,60 @@ test('provider rejections are visible without disclosing upstream data or retryi
   }
 });
 
-test('a retired endpoint fails at the correct stage without retry or provider details',async ()=>{
-  for (const [stage, prefix] of [['passage',[]],['query',[null]]]) {
-    const response = new Response('private provider message',{status:410});
-    const r = await invoke({replies:[...prefix,response]});
+test('degraded or retired models trigger a fresh comparison without mixing vectors',async ()=>{
+  for (const [status,body,reason] of [[400,'private id: DEGRADED function cannot be invoked','service degraded'],[410,'private text','model retired']]) {
+    const issue=()=>new Response(body,{status});
+    const r=await invoke({replies:[issue()]});
+    assert.equal(r.status,200);
+    assert.equal(r.report.model,'nvidia/nemotron-3.5-embed-8b');
+    assert.equal(r.report.retried,true);
+    assert.deepEqual([...r.report.outages],['nvidia/nemotron-3.5-embed-1b passage: NVIDIA HTTP '+status+' ('+reason+')']);
+    assert.deepEqual(r.calls.map(c=>c.body.model),['nvidia/nemotron-3.5-embed-1b',r.report.model,r.report.model]);
+    assert.deepEqual(r.calls.map(c=>c.body.input_type),['passage','passage','query']);
+    assert.deepEqual(r.calls[0].body.input,r.calls[1].body.input);
+    const failed=await invoke({replies:[issue(),issue()]});
+    assert.equal(failed.calls.length,2);
+    assert.ok(failed.report.model.includes('TF-IDF'));
+    assert.equal(failed.report.outages.length,2);
+    assert.doesNotMatch(JSON.stringify([failed.report,failed.warnings]),/private/);
+    const query=await invoke({replies:[null,issue()]});
+    assert.equal(query.calls.length,2);
+    assert.match(query.report.outages[0],/query: NVIDIA HTTP/);
+    assert.equal(query.report.model,failed.report.model);
+    assert.equal(JSON.stringify(query.report.briefs),JSON.stringify(failed.report.briefs));
+  }
+});
+
+test('outages run an independent text comparison of the original bilingual briefs',async ()=>{
+  const degraded=()=>new Response('DEGRADED function cannot be invoked',{status:400});
+  const r=await invoke({replies:[degraded(),degraded()]});
+  assert.equal(r.status,200);
+  assert.equal(r.report.works,7);
+  assert.equal(r.report.localizedNotes,true);
+  assert.match(r.report.model,/NVIDIA unavailable/);
+  assert.equal(r.report.briefs.flatMap(b=>b.results).length,5);
+  assert.ok(r.report.briefs.flatMap(b=>b.results).every(b=>b.bothExpected));
+});
+
+test('the baseline rejects a wrong target and cannot resolve empty evidence by catalog order',async ()=>{
+  const degraded=()=>new Response('DEGRADED function cannot be invoked',{status:400});
+  const wrong=code.replace('screen:"The Playlist"','screen:"Unrelated film"');
+  const empty=code.replace(/Take me inside[^"]+/, 'Unrelated vocabulary');
+  for(const script of [wrong,empty]) {
+    assert.notEqual(script,code);
+    const r=await invoke({replies:[degraded(),degraded()],script});
     assert.equal(r.status,502);
-    assert.equal(r.calls.length,prefix.length+1);
-    assert.equal(r.report.error,stage+': NVIDIA HTTP 410 (model retired)');
-    assert.deepEqual(r.warnings,[r.report.error]);
+    assert.match(r.report.error,/Local comparison missed target|No unique local match|Invalid norm/);
+  }
+});
+
+test('transient retries and a model change share one budget',async ()=>{
+  const degraded=()=>new Response('DEGRADED function cannot be invoked',{status:400});
+  const transient=()=>new Response('',{status:503});
+  for(const replies of [[transient(),degraded()],[degraded(),transient()]]) {
+    const r=await invoke({replies});
+    assert.equal(r.status,replies[0].status===503?200:502);
+    assert.equal(r.calls.length,2);
   }
 });
 
