@@ -16,6 +16,9 @@ const t=k=>(text[locale()]||text[locale().split('-')[0]]||text.en)[k]||text.en[k
 let uid=null,verified=null,pending=null,busy=false,epoch=0,lastSent=0;
 const status=(k,bad=false)=>{const x=$('pf-phone-status');if(x){x.textContent=t(k);x.dataset.state=bad?'error':'info';x.setAttribute('data-ma-error',String(bad));window.MatchAppErrors?.sync(x);}};
 const masked=p=>p?String(p).slice(0,Math.max(0,p.length-4)).replace(/\d/g,'•')+String(p).slice(-4):'';
+function confirmedNumber(phone){
+ return typeof phone==='string' && /^\+?[1-9]\d{7,14}$/.test(phone)?'+'+phone.replace(/^\+/,''):null;
+}
 function resetPending(){pending=null;$('pf-phone-code-row').hidden=true;}
 function render(){
  const logged=!!uid,hasPhone=!!verified;
@@ -79,7 +82,7 @@ async function refresh(){
   const next=user?.id||null;
   if(uid!==next)resetPending();
   uid=next;
-  verified=(uid && user.phone_confirmed_at && user.phone)?user.phone:null;
+  verified=(uid && user.phone_confirmed_at && user.phone)?confirmedNumber(user.phone):null;
   $('pf-sms-consent').checked=false;
   if(uid){
    const result=await sb().from('profiles').select('sms_communications_opt_in').eq('id',uid).maybeSingle();
@@ -129,7 +132,7 @@ async function confirm(){
   if(error)throw error;
   if(data?.user && data.user.id!==saved.uid)throw Error('account');
   const checked=await auth().getUser();
-  if(checked.error||checked.data?.user?.id!==saved.uid ||checked.data.user.phone!==saved.phone||!checked.data.user.phone_confirmed_at)throw Error('account');
+  if(checked.error||checked.data?.user?.id!==saved.uid ||confirmedNumber(checked.data.user.phone)!==saved.phone||!checked.data.user.phone_confirmed_at)throw Error('account');
   verified=saved.phone;resetPending();status('verified');
  }catch(error){status(error.message==='account'?'wrong':'failed',true);}
  finally{busy=false;render();}
@@ -152,7 +155,7 @@ async function consent(){
  busy=true;render();status('saving');
  try {
   const current=await auth().getUser();
-  if(current.error||current.data?.user?.id!==uid||current.data.user.phone!==verified||!current.data.user.phone_confirmed_at)throw Error('account');
+  if(current.error||current.data?.user?.id!==uid||confirmedNumber(current.data.user.phone)!==verified||!current.data.user.phone_confirmed_at)throw Error('account');
   const {data,error}=await sb().from('profiles').update({sms_communications_opt_in:checked,sms_communications_updated_at:new Date().toISOString()}).eq('id',uid).select('id').maybeSingle();
   if(error||!data?.id)throw Error('failed');
   status('saved');

@@ -563,6 +563,7 @@ body.matchapp-profile #account-details #save-profile-btn,body.matchapp-profile #
                     <p id="pf-phone-intro">Add your number to this signed-in account. Select a country instead of typing a plus sign or international code.</p>
                     <p id="pf-phone-signedout" role="status">Checking your account…</p>
                     <div id="pf-phone-entry" hidden>
+                      <p id="phone-safety-note" dir="auto" data-phone-safety>Enter your code only in MatchApp. We’ll never ask you to share it or pay to verify your number. Ignore unexpected codes.</p>
                       <p id="pf-phone-current" class="pf-phone-current" hidden></p>
                       <div class="pf-phone-grid">
                         <label><span id="pf-phone-country-label">Country</span><select id="pf-phone-country" autocomplete="tel-country-code" aria-label="Country calling code"></select></label>
@@ -571,7 +572,7 @@ body.matchapp-profile #account-details #save-profile-btn,body.matchapp-profile #
                       <button type="button" id="pf-phone-send" class="passkey-button">Send verification SMS</button>
                       <div id="pf-phone-code-row" hidden>
                         <label for="pf-phone-code">SMS code</label>
-                        <input id="pf-phone-code" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="one-time-code" maxlength="8" placeholder="SMS code">
+                        <input id="pf-phone-code" aria-describedby="phone-safety-note" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="one-time-code" maxlength="8" placeholder="SMS code">
                         <div class="pf-phone-buttons"><button type="button" id="pf-phone-verify">Confirm number</button><button type="button" id="pf-phone-resend">Resend SMS</button></div>
                       </div>
                       <label class="pf-phone-consent"><input id="pf-sms-consent" type="checkbox" disabled><span id="pf-phone-sms-label">Allow optional SMS communications from MatchApp Ai</span></label>
@@ -643,7 +644,7 @@ body.matchapp-profile #account-details #save-profile-btn,body.matchapp-profile #
     <script src="/tv.js?v=187"></script>
 <script src="/passkeys.js?v=20261011-session1&amp;dialogs=20261020-1&amp;errors=20261027-2&amp;locale71=1"></script>
 <script src="/libphonenumber-max-1.12.25.js?v=1"></script>
-<script defer src="/profile-phone-20261011.js?v=20261011-phone1&amp;errors=20261027-2&amp;otp=20270101"></script>
+<script defer src="/phone-safety.js?v=20270102"></script><script defer src="/profile-phone-20261011.js?v=20261011-phone1&amp;errors=20261027-2&amp;otp=20270102"></script>
 <script src="/app-updates.js?v=202&amp;installfix=20260930-1&amp;brand=20261001-canonicalai1&amp;androidqa=20261021-1&amp;locale71=1"></script>
 <script src="/title-captions.js?v=20260929-avatar1&amp;profilestate=20261026-1&amp;profilelang=20261018-1&amp;portfolio=20261018-1&amp;posters=20261020-1&amp;accountphoto=20261020-1&amp;registry=20261026-1&amp;locale71=1"></script><script defer src="/page-shell.js?v=20261011-brandlock1&amp;approvedlogo=20261014" data-page-shell="1"></script>
 <script id="profile-hub-actions">document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-profile-target]').forEach(btn=>btn.addEventListener('click',()=>{const el=document.getElementById(btn.dataset.profileTarget);if(!el)return;const opening=el.hidden;document.querySelectorAll('.profile-hub-target').forEach(x=>{x.hidden=true;x.classList.remove('profile-hub-open')});if(opening){el.hidden=false;el.classList.add('profile-hub-open');requestAnimationFrame(()=>window.MatchAppActivatedScroll?.toStart(el) ?? el.scrollIntoView({behavior:'auto',block:'start'}))}}));});</script><script id="verified-email-profile-entry">
