@@ -57,11 +57,12 @@ test('only two fixed batches go to NVIDIA and unordered vectors map back by inde
   const {status,report,calls}=await invoke();
   assert.equal(status,200);
   assert.equal(report.retried,false);
+  assert.equal(report.model,'nvidia/nemotron-3.5-embed-1b');
   assert.deepEqual(calls.map(c=>[c.body.input_type,c.body.input.length]),[['passage',7],['query',4]]);
   for (const {url,body,redirect} of calls) {
     assert.equal(url,'https://integrate.api.nvidia.com/v1/embeddings');
     assert.equal(redirect,'error');
-    assert.equal(body.model,'nvidia/nemotron-3-embed-1b');
+    assert.equal(body.model,'nvidia/nemotron-3.5-embed-1b');
     assert.deepEqual(Object.keys(body).sort(),['input','input_type','model']);
     assert.ok(body.input.every(text=>typeof text==='string' && text.length>0));
   }
@@ -89,6 +90,17 @@ test('provider rejections are visible without disclosing upstream data or retryi
     assert.equal(r.status,502);
     assert.equal(r.calls.length,1);
     assert.equal(r.report.error,'passage: NVIDIA HTTP '+status+' (input type)');
+    assert.deepEqual(r.warnings,[r.report.error]);
+  }
+});
+
+test('a retired endpoint fails at the correct stage without retry or provider details',async ()=>{
+  for (const [stage, prefix] of [['passage',[]],['query',[null]]]) {
+    const response = new Response('private provider message',{status:410});
+    const r = await invoke({replies:[...prefix,response]});
+    assert.equal(r.status,502);
+    assert.equal(r.calls.length,prefix.length+1);
+    assert.equal(r.report.error,stage+': NVIDIA HTTP 410 (model retired)');
     assert.deepEqual(r.warnings,[r.report.error]);
   }
 });

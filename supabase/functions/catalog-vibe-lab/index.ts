@@ -3,7 +3,7 @@ import { createRemoteJWKSet, jwtVerify } from "npm:jose@6.1.0";
 const issuer = "https://token.actions.githubusercontent.com";
 const keys = createRemoteJWKSet(new URL(issuer + "/.well-known/jwks"));
 const repo = "jonasdesouzajr-maker/matchapp.tv";
-const model = "nvidia/nemotron-3-embed-1b";
+const model = "nvidia/nemotron-3.5-embed-1b";
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), {status, headers: {"content-type":"application/json", "cache-control":"no-store"}});
 
@@ -44,6 +44,10 @@ const pause = () => new Promise(resolve => setTimeout(resolve, 600));
 
 async function rejection(response: Response): Promise<string> {
   // Never forward an upstream message. Classify only known, actionable hints.
+  if (response.status === 410) {
+    await response.body?.cancel().catch(() => {});
+    return "model retired";
+  }
   const detail = (await response.text().catch(() => "")).slice(0, 4096);
   if (/batch size|too many inputs|maximum items/i.test(detail)) return "batch limit";
   if (/input_type/i.test(detail)) return "input type";
@@ -122,7 +126,7 @@ Deno.serve(async (req:Request)=>{
   } catch(error) {
     // Only controlled diagnostics can leave the function; never log headers, vectors or upstream bodies.
     const msg = error instanceof Error ? error.message : "";
-    const reason = /^(NVIDIA HTTP \d{3} \((batch limit|input type|model routing|provider limit|request rejected)\)|Provider timeout|Invalid provider JSON|Invalid embedding|Invalid norm|Incomplete embeddings|Inconsistent dimensions)$/.test(msg) ? msg : "Provider unavailable";
+    const reason = /^(NVIDIA HTTP \d{3} \((batch limit|input type|model routing|model retired|provider limit|request rejected)\)|Provider timeout|Invalid provider JSON|Invalid embedding|Invalid norm|Incomplete embeddings|Inconsistent dimensions)$/.test(msg) ? msg : "Provider unavailable";
     const diagnostic = stage + ": " + reason + (budget.retried ? " (retry used)" : "");
     console.warn(diagnostic);
     return json({error:diagnostic},502);
