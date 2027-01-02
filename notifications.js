@@ -4,7 +4,8 @@
 if(window.__MATCHAPP_NOTIFICATIONS_V2)return;
 window.__MATCHAPP_NOTIFICATIONS_V2=true;
 const VAPID_PUBLIC='BKGucCWkS-YsS6g4HnM9DYTmm1Thj-PxxVkz9hM09tGs29uABDXQgYbnF0Zooi7AnHFv7KlbPSbPErE4J76MOZs';
-let state={notifications:[],unread:0,preferences:{inApp:true,device:false,email:false,releases:true,purchases:true,friends:true,availability:true,suggestions:true,timezone:'UTC'},watches:[]};
+const emptyInbox=()=>({notifications:[],unread:0,preferences:{inApp:true,device:false,email:false,releases:true,purchases:true,friends:true,availability:true,suggestions:true,timezone:'UTC'},watches:[]});
+let state=emptyInbox(),accountEpoch=0,refreshEpoch=0,interacted=false;
 let button=null,panel=null,poll=null,busy=false,markingRead=false,deletingAll=false,localItems=[];
 let notificationReturnFocus=null,notificationFallbackBackdrop=null,notificationInert=[];
 let notificationAudio=null,notificationSoundUnlocked=false,knownUnreadKeys=null,arrivalPulseTimer=null;
@@ -12,6 +13,47 @@ const desktopHover=()=>!!window.matchMedia?.('(hover: hover) and (pointer: fine)
 const $=s=>document.querySelector(s);
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const signed=()=>window.isUserLoggedIn===true;
+const rangThisPage=new Set();
+const giftCopy={
+  en:['Happy 2027! 🎁','We’ve added 30 free Ask Jonas credits to your account. Try a book recommendation or compare two products.'],
+  'pt-BR':['Feliz 2027! 🎁','Você ganhou 30 créditos grátis para perguntar ao Jonas. Peça uma indicação de livro ou compare dois produtos.'],
+  es:['¡Feliz 2027! 🎁','Tienes 30 créditos gratis para preguntarle a Jonas. Pídele que te recomiende un libro o compare dos productos.'],
+  fr:['Bonne année 2027 ! 🎁','Vous avez reçu 30 crédits gratuits pour poser vos questions à Jonas. Demandez-lui de vous conseiller un livre ou de comparer deux produits.'],
+  de:['Frohes neues Jahr 2027! 🎁','Du hast 30 kostenlose Guthabenpunkte für Frag Jonas erhalten. Lass dir ein Buch empfehlen oder zwei Produkte vergleichen.'],
+  it:['Buon 2027! 🎁','Hai ricevuto 30 crediti gratuiti per Chiedi a Jonas. Chiedigli di consigliarti un libro o di confrontare due prodotti.'],
+  tr:['Mutlu yıllar 2027! 🎁','Jonas’a Sor için hesabına 30 ücretsiz kredi ekledik. Bir kitap önerisi iste veya iki ürünü karşılaştır.'],
+  ru:['С Новым 2027 годом! 🎁','Мы добавили 30 бесплатных кредитов для вопросов Йонасу. Попросите его порекомендовать книгу или сравнить два товара.'],
+  ar:['عام 2027 سعيد! 🎁','أضفنا إلى حسابك 30 رصيدًا مجانيًا لسؤال جوناس. اطلب منه أن يرشّح لك كتابًا أو يقارن بين منتجين.'],
+  hi:['नया साल 2027 मुबारक हो! 🎁','हमने आपके खाते में जोनास से सवाल पूछने के लिए 30 मुफ़्त क्रेडिट जोड़े हैं। कोई किताब सुझाने या दो उत्पादों की तुलना करने को कहें।'],
+  id:['Selamat Tahun Baru 2027! 🎁','Kami menambahkan 30 kredit gratis untuk Tanya Jonas ke akunmu. Minta rekomendasi buku atau bandingkan dua produk.'],
+  ja:['2027年、あけましておめでとうございます！🎁','「Jonasに質問」で使える無料クレジットを30追加しました。おすすめの本を聞いたり、2つの商品を比較したりしてみましょう。'],
+  ko:['2027년 새해 복 많이 받으세요! 🎁','계정에 Jonas에게 질문할 수 있는 무료 크레딧 30개를 추가했어요. 책을 추천받거나 두 제품을 비교해 보세요.'],
+  zh:['2027 年新年快乐！🎁','你的账户已获赠 30 个免费提问点数。试试让 Jonas 推荐一本书，或比较两款商品。'],
+  'zh-TW':['2027 年新年快樂！🎁','你的帳戶已獲贈 30 點免費提問點數。試試看請 Jonas 推薦一本書，或比較兩項商品。']
+};
+function isGift(item){
+  return item?.kind==='account'&&!item.localOnly&&!item.localKey&&!item.localRelease&&
+    item.payload?.campaign==='jonas_new_year_2027'&&item.payload.credits===30&&
+    /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(item.id);
+}
+function giftText(){
+  const lang=String(window.MATCH_LANG||document.documentElement.lang||'en').replace('_','-');
+  if(/^pt\b/i.test(lang))return giftCopy['pt-BR'];
+  if(/^zh-(TW|Hant|HK)/i.test(lang))return giftCopy['zh-TW'];
+  const base=lang.split('-')[0].toLowerCase();
+  return Object.hasOwn(giftCopy,base)?giftCopy[base]:giftCopy.en;
+}
+function ringGift(){
+  if(!interacted||!button||!signed()||document.hidden||state.preferences?.inApp===false||state.preferences?.purchases===false)return false;
+  const gift=state.notifications.find(n=>isGift(n)&&!n.readAt);
+  if(!gift||rangThisPage.has(gift.id))return false;
+  if(notificationSoundAllowed()&&(window.AudioContext||window.webkitAudioContext)&&!notificationSoundUnlocked)return false;
+  const key='match_notification_rang_'+gift.id;
+  rangThisPage.add(gift.id);
+  try{if(localStorage.getItem(key)==='1')return false;localStorage.setItem(key,'1');}catch(_){}
+  signalNotificationArrival();
+  return true;
+}
 function notificationKey(item){return String(item?.id||item?.localKey||item?.version||'');}
 function visibleNotifications(){
   return (state.notifications||[]).filter(n=>categoryEnabled(n.kind)&&!isExpiredSuggestion(n));
@@ -23,13 +65,18 @@ function notificationSoundAllowed(){
   try{return localStorage.getItem('match_soundEnabled')!=='false';}catch(_){return true;}
 }
 function unlockNotificationSound(){
-  if(notificationSoundUnlocked)return;
+  interacted=true;
+  if(notificationSoundUnlocked&&notificationAudio?.state==='running'){ringGift();return;}
   const AudioContextCtor=window.AudioContext||window.webkitAudioContext;
-  if(!AudioContextCtor)return;
+  if(!AudioContextCtor||!notificationSoundAllowed()){ringGift();return;}
   try{
+    const epoch=accountEpoch;
     notificationAudio=notificationAudio||new AudioContextCtor();
     const resumed=notificationAudio.state==='suspended'?notificationAudio.resume():Promise.resolve();
-    Promise.resolve(resumed).then(()=>{notificationSoundUnlocked=notificationAudio?.state==='running';}).catch(()=>{});
+    Promise.resolve(resumed).then(()=>{
+      notificationSoundUnlocked=notificationAudio?.state==='running';
+      if(epoch===accountEpoch)ringGift();
+    }).catch(()=>{});
   }catch(_){}
 }
 function playNotificationSound(){
@@ -56,7 +103,8 @@ function playNotificationSound(){
   }catch(_){return false;}
 }
 function signalNotificationArrival(){
-  if(button){
+  const reduce=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  if(button&&!reduce){
     button.classList.remove('notification-arrived');
     void button.offsetWidth;
     button.classList.add('notification-arrived');
@@ -64,18 +112,22 @@ function signalNotificationArrival(){
     arrivalPulseTimer=setTimeout(()=>button?.classList.remove('notification-arrived'),1250);
   }
   playNotificationSound();
-  try{if(!document.hidden&&typeof navigator.vibrate==='function')navigator.vibrate([45,35,80]);}catch(_){}
+  try{if(!reduce&&notificationSoundAllowed()&&!document.hidden&&typeof navigator.vibrate==='function')navigator.vibrate([45,35,80]);}catch(_){}
 }
 function syncArrivalSignal(){
+  const gifted=ringGift();
   if(knownUnreadKeys===null)return;
   const next=unreadKeys();
-  const added=[...next].some(key=>!knownUnreadKeys.has(key));
+  const added=visibleNotifications().some(item=>item.payload?.campaign!=='jonas_new_year_2027'&&
+    next.has(notificationKey(item))&&!knownUnreadKeys.has(notificationKey(item)));
   knownUnreadKeys=next;
-  if(added)signalNotificationArrival();
+  if(added&&!gifted)signalNotificationArrival();
 }
 async function rpc(action,payload={}){
+  const epoch=accountEpoch;
   const sb=window.supabaseClient;if(!sb||!signed())throw new Error('Sign in required');
   const {data,error}=await sb.rpc('notifications_action',{p_action:action,p_payload:payload});
+  if(epoch!==accountEpoch||!signed())throw new Error('Account changed');
   if(error)throw error;return data||{};
 }
 function releaseSeenKey(v){return 'match_notification_release_seen_'+String(v||'');}
@@ -134,8 +186,8 @@ function mount(){
   panel.querySelector('[data-notify-read-all]').addEventListener('click',()=>{void markAllRead();});
   panel.querySelector('[data-notify-delete-all]').addEventListener('click',()=>{void deleteAll();});
   document.addEventListener('click',e=>{if(!panel.hidden&&!panel.contains(e.target)&&!button.contains(e.target))close();});
-  document.addEventListener('pointerdown',unlockNotificationSound,{once:true,capture:true});
-  document.addEventListener('keydown',unlockNotificationSound,{once:true,capture:true});
+  document.addEventListener('pointerdown',unlockNotificationSound,{capture:true});
+  document.addEventListener('keydown',unlockNotificationSound,{capture:true});
   render();
 }
 function open(){
@@ -183,6 +235,7 @@ function isExpiredSuggestion(item){
 }
 async function markAllRead(){
  if(markingRead||state.unread<=0)return;
+ const epoch=accountEpoch;
  markingRead=true;
  const previous=state.notifications;
  const now=new Date().toISOString();
@@ -198,6 +251,7 @@ async function markAllRead(){
      state={...state,...data};
    }
  }catch(_){
+   if(epoch!==accountEpoch)return;
    // If persistence fails, restore the previous local state and refresh from server.
    state.notifications=previous;
    try{await refresh();}catch(__){render();}
@@ -222,6 +276,7 @@ async function clickItem(item){
 }
 async function deleteItem(item){
  if(!item)return;
+ const epoch=accountEpoch;
  if(item.localRelease||item.localKey){
    localMark(item);
    localItems=localItems.filter(n=>String(n?.id)!==String(item.id));
@@ -237,6 +292,7 @@ async function deleteItem(item){
    const data=await rpc('delete',{id:item.id});
    state={...state,...data};
  }catch(_){
+   if(epoch!==accountEpoch)return;
    state.notifications=previous;
    window.showToast?.('Could not remove that notification right now.',true);
  }
@@ -244,6 +300,7 @@ async function deleteItem(item){
 }
 async function deleteAll(){
  if(deletingAll)return false;
+ const epoch=accountEpoch;
  const current=state.notifications||[];
  if(!current.length)return false;
  const ok=window.confirm?.('Delete all notifications? This cannot be undone.');
@@ -260,12 +317,14 @@ async function deleteAll(){
      const sb=window.supabaseClient;
      if(!sb)throw new Error('Notification service unavailable');
      const {error}=await sb.rpc('notifications_delete_all');
+     if(epoch!==accountEpoch)return false;
      if(error)throw error;
    }
    knownUnreadKeys=new Set();
    window.showToast?.('Notifications deleted.');
    return true;
  }catch(_){
+   if(epoch!==accountEpoch)return false;
    localItems=previousLocalItems;
    state.notifications=previousNotifications;
    try{await refresh();}catch(__){render();}
@@ -297,6 +356,10 @@ function render(){
  const list=panel.querySelector('.matchapp-notification-list');list.replaceChildren();
  if(!visible.length){const empty=document.createElement('p');empty.className='matchapp-notification-empty';empty.textContent=signed()?'You’re all caught up.':'Sign in to follow titles, purchases and Match Together invitations.';list.appendChild(empty);}
  visible.forEach(item=>{
+   if(isGift(item)){
+     const [title,body]=giftText();
+     item={...item,title,body};
+   }
    const row=document.createElement('article');row.dataset.notificationKey=notificationKey(item);
    row.className='matchapp-notification-item'+(((item.localRelease||item.localKey)?!localSeen(item):!item.readAt)?' is-unread':'')+(item.kind==='suggestion'?' is-suggestion':'');
    const openBtn=document.createElement('button');openBtn.type='button';openBtn.className='matchapp-notification-open';
@@ -377,16 +440,19 @@ async function change(action,payload,rerender=true){
 }
 async function refresh(){
  mount();
+ const request=++refreshEpoch;
  let server={notifications:[],unread:0,preferences:state.preferences,watches:[]};
  if(signed()){
    try{
      server=await rpc('list',{});
+     if(request!==refreshEpoch)return;
      const tz=currentTimezone();
      if(tz&&server?.preferences?.timezone!==tz){
        server=await rpc('preferences',{timezone:tz});
      }
    }catch(_){}
  }
+ if(request!==refreshEpoch)return;
  state={...state,...server};
  const queuedLocal=localItems.filter(item=>!localSeen(item));
  if(queuedLocal.length){
@@ -394,6 +460,7 @@ async function refresh(){
    state.notifications=[...queuedLocal,...(state.notifications||[]).filter(item=>!ids.has(String(item?.id)))];
  }
  const release=await releaseItem();
+ if(request!==refreshEpoch)return;
  if(release){
    const already=(state.notifications||[]).some(n=>String(n?.payload?.version||'')===String(release.version));
    if(!already)state.notifications=[release,...(state.notifications||[])];
@@ -425,9 +492,18 @@ function pushLocal(item){
  render();
  return true;
 }
-function authChanged(){knownUnreadKeys=null;refresh();if(poll)clearInterval(poll);poll=setInterval(()=>{if(!document.hidden)refresh();},60000);}
+function authChanged(){
+  ++accountEpoch;knownUnreadKeys=null;interacted=false;
+  state=emptyInbox();render();
+  if(arrivalPulseTimer)clearTimeout(arrivalPulseTimer);
+  button?.classList.remove('notification-arrived');
+  void refresh();
+  if(poll)clearInterval(poll);
+  poll=setInterval(()=>{if(!document.hidden)refresh();},60000);
+}
 window.MatchNotifications={refresh,open,close,followTitle,enableDevice,savePrefs,markAllRead,deleteItem,deleteAll,pushLocal,playNotificationSound};
 document.addEventListener('matchapp:authchange',authChanged);
+document.addEventListener('matchapp:langchange',render);
 document.addEventListener('matchapp:tastechange',()=>{if(signed())void refresh();});
 document.addEventListener('matchapp:historychange',()=>{if(signed())void refresh();});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
