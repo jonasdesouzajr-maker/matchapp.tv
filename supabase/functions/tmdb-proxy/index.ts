@@ -133,11 +133,65 @@ function normalise(r: Record<string, unknown>, kind: "movie" | "tv"): Record<str
     originalLanguage: r.original_language ?? null,
     voteCount: Number.isFinite(Number(r.vote_count)) ? Number(r.vote_count) : 0,
     // Preserve source genre IDs so the client can enforce verified mood/genre fit.
-    genreIds: Array.isArray(r.genre_ids) ? (r.genre_ids as unknown[]).map(Number).filter((n)=>Number.isSafeInteger(n)&&n>0) : [],
+    // Search/discover returns IDs. The movie and TV detail endpoints return objects.
+    genreIds: (Array.isArray(r.genre_ids) && r.genre_ids.length
+      ? r.genre_ids
+      : Array.isArray(r.genres) ? r.genres.map((g) => g?.id) : [])
+      .filter((id) => typeof id === "number" || (typeof id === "string" && /^\d+$/.test(id)))
+      .map(Number).filter((n) => Number.isSafeInteger(n) && n > 0),
     // TMDB's own adult flag. MatchApp filters again on the client with its own
     // rules, but discarding what the source already tells us would be careless.
     adult: r.adult === true,
   };
+}
+
+// Keep a comedy-only movie selection focused when enough alternatives exist.
+// Mixed moods, other formats and direct title lookups keep their original data.
+function comedyCandidates(rows: Record<string, unknown>[], kind: unknown, format: string, genreIds: number[]) {
+  if (kind !== "movie" || format !== "movie" || genreIds.length !== 1 || genreIds[0] !== 35) return rows;
+  const focused = rows.filter(({ genreIds: ids }) =>
+    Array.isArray(ids) && ids.includes(35) && !ids.includes(53) && !ids.includes(27));
+  return focused.length >= 3 ? focused : rows;
+}
+
+// TMDB discovery can match a short alternate cut of a feature film. Reels
+// must use the exact movie's main runtime, even when a page claims a match.
+const shortRuntimeCache = new Map<string, { minutes: number; until: number }>();
+async function verifiedShortFilms(
+  rows: Record<string, unknown>[], cap: number,
+  load: (id: number) => Promise<Record<string, unknown> | null>, language = "en-US",
+) {
+  const seen = new Set<number>();
+  const candidates = rows.filter(row => {
+    const id = Number(row.tmdbId);
+    if (row.kind !== "movie" || row.adult === true || !Number.isSafeInteger(id) || id < 1 || seen.has(id)) return false;
+    seen.add(id);
+    return true;
+  }).slice(0, 12);
+  const results: Record<string, unknown>[] = [];
+  let failed = 0;
+  // Bound upstream traffic regardless of page count. Keep the discovery ranking.
+  for (let i = 0; i < candidates.length && results.length < 8; i += 4) {
+    const group = await Promise.all(candidates.slice(i, i + 4).map(async row => {
+      const id = Number(row.tmdbId);
+      const key = language + ":" + id;
+      const cached = shortRuntimeCache.get(key);
+      let minutes = cached && cached.until > Date.now() ? cached.minutes : null;
+      if (minutes === null) {
+        const movie = await load(id);
+        if (!movie) { failed++; return null; }
+        if (movie.id !== id || movie.adult === true) return null;
+        minutes = watchRuntime(movie, "movie");
+        if (minutes === null) return null;
+        if (shortRuntimeCache.size >= 512) shortRuntimeCache.delete(shortRuntimeCache.keys().next().value!);
+        shortRuntimeCache.set(key, { minutes, until: Date.now() + 3_600_000 });
+      }
+      return minutes <= Math.min(39, cap) ? { ...row, runtimeMinutes: minutes } : null;
+    }));
+    for (const row of group) if (row) results.push(row);
+    if (failed === 4 && i === 0) break;
+  }
+  return { results, failed };
 }
 
 function providerNames(rows: unknown): string[] {
@@ -260,9 +314,9 @@ function detailMetadata(record: Record<string, unknown>, kind: "movie" | "tv"): 
   };
 }
 
-async function tmdbFetch(path: string, token: string): Promise<Record<string, unknown> | null> {
+async function tmdbFetch(path: string, token: string, timeoutMs = TIMEOUT_MS): Promise<Record<string, unknown> | null> {
   const ac = new AbortController();
-  const timer = setTimeout(() => ac.abort(), TIMEOUT_MS);
+  const timer = setTimeout(() => ac.abort(), timeoutMs);
   try {
     const res = await fetch(`${TMDB_BASE}${path}`, {
       signal: ac.signal,
@@ -526,6 +580,7 @@ Deno.serve(async (req: Request) => {
           if(format==="reality show"&&k==="tv")params.set("with_genres","10764");
           if(["novela brasileira","telenovela"].includes(format)&&k==="tv")params.set("with_genres","10766");
           const cap = discoverCap(d.max_minutes, format === "short film" && k === "movie");
+          if (format === "short film" && k === "movie") params.set("with_runtime.gte", "1");
           if (cap !== null) params.set("with_runtime.lte", String(cap));
           if(standupKeyword&&k==="movie")params.set("with_keywords",String(standupKeyword));
           if (Number.isSafeInteger(decade) && decade >= 1900 && decade <= 2100) {
@@ -554,7 +609,14 @@ Deno.serve(async (req: Request) => {
       }
       out.sort((a,b)=>(Number(b.popularity)||0)-(Number(a.popularity)||0));
       if(!out.length&&upstreamFailures)return json({error:"Verified discovery source temporarily unavailable",results:[]},503);
-      return json({results:out.slice(0,400),total_pages:totalPages,page_start:pageStart,pages},200,true);
+      if (format === "short film") {
+        const cap = discoverCap(d.max_minutes, true) ?? 39;
+        const { results, failed } = await verifiedShortFilms(out, cap, id => tmdbFetch("/movie/" + id + "?language=" + encodeURIComponent(lang), token, 1600), lang);
+        if (!results.length && failed) return json({error:"Short film runtimes temporarily unavailable",results:[]},503);
+        return json({results,total_pages:totalPages,page_start:pageStart,pages},200,!failed);
+      }
+      const matched = comedyCandidates(out, d.kind, format, genreIds);
+      return json({results:matched.slice(0,400),total_pages:totalPages,page_start:pageStart,pages},200,true);
     }
 
     if (!query) return json({ error: "query is required" }, 400);

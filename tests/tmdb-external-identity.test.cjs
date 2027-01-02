@@ -108,10 +108,28 @@ test('discovery sends the chosen runtime to the provider and preserves shorter f
   const s=server(fixture(kind));
   const answer=await s.call({discover:{kind,max_minutes,format}});
   assert.equal(answer.status,200);
-  assert.equal(s.requests.length,1);
+  assert.equal(s.requests.filter(u=>u.pathname.startsWith('/3/discover/')).length,1);
+  assert.equal(s.requests.length,format==='short film'?2:1);
+  if(format==='short film'){
+   assert.equal(s.requests[0].searchParams.get('with_runtime.gte'),'1');
+   assert.equal(s.requests[1].pathname,'/3/movie/42');
+   assert.equal(s.requests[1].searchParams.get('language'),'en-US');
+   assert.deepEqual(answer.data.results,[],'100-minute movie must not appear under Reels');
+  }
   assert.equal(s.requests[0].pathname,'/3/discover/'+kind);
   assert.equal(s.requests[0].searchParams.get('with_runtime.lte'),expected);
  }
+});
+test('Reels include a verified localized runtime and honor tighter requested caps',async()=>{
+ const s=server({...fixture(),runtime:29});
+ const discover={kind:'movie',format:'short film'};
+ const result=await s.call({discover,lang:'pt-BR'});
+ assert.equal(result.status,200);
+ assert.equal(result.data.results[0].runtimeMinutes,29);
+ assert.equal(s.requests[1].searchParams.get('language'),'pt-BR');
+ const shorter=await s.call({discover:{...discover,max_minutes:28},lang:'pt-BR'});
+ assert.deepEqual(shorter.data.results,[]);
+ assert.equal(s.requests.length,3,'reuse the localized runtime for the second search');
 });
 test('details cannot understate movie or episode durations',async()=>{
  for(const [kind,fields,expected] of [
