@@ -28,6 +28,22 @@ jobs:
   adsense:
     uses: ./.github/workflows/adsense-lock.yml
 
+  supabase:
+    name: Supabase offline validation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Check Supabase config, migration versions and Edge Function syntax
+        run: python3 tools/check-supabase.py
+      - name: Test private catalog, billing, rewards and release checks offline
+        run: node --test tests/catalog-vibe-lab.test.cjs tests/play-billing.test.cjs tests/reward-ssv.test.cjs tests/required-release-checks.test.cjs
+
   website:
     name: Website tests and build
     runs-on: ubuntu-24.04
@@ -56,12 +72,12 @@ jobs:
   validate:
     name: MatchApp website release checks
     if: always()
-    needs: [website, matching, android, codeql, adsense]
+    needs: [website, matching, android, codeql, adsense, supabase]
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
-      - name: Require success from all five checks
+      - name: Require success from all six checks
         env:
           CHECK_RESULTS: ${{ toJSON(needs) }}
         run: node tools/verify-release-checks.cjs

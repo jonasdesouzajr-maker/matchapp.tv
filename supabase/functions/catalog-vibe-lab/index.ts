@@ -37,17 +37,58 @@ async function authorized(req: Request) {
       p.workflow_ref === repo + "/.github/workflows/catalog-vibe-lab.yml@" + ref;
   } catch { return false; }
 }
-async function embeddings(apiKey: string, input: string[], type: "passage" | "query"): Promise<number[][]> {
-  const response = await fetch("https://integrate.api.nvidia.com/v1/embeddings", {
-    method:"POST", redirect:"error", signal:AbortSignal.timeout(35000),
-    headers:{authorization:"Bearer " + apiKey, "content-type":"application/json"},
-    body:JSON.stringify({model,input,input_type:type,encoding_format:"float",truncate:"NONE"})
-  });
-  if(!response.ok) throw Error("NVIDIA HTTP " + response.status);
-  const {data} = await response.json();
+// Keep the wire format minimal. The model defaults to float and no truncation.
+// One retry across both stages, only for transient failures within the job deadline.
+type Budget = { deadline: number; retried: boolean };
+const pause = () => new Promise(resolve => setTimeout(resolve, 600));
+
+async function rejection(response: Response): Promise<string> {
+  // Never forward an upstream message. Classify only known, actionable hints.
+  const detail = (await response.text().catch(() => "")).slice(0, 4096);
+  if (/batch size|too many inputs|maximum items/i.test(detail)) return "batch limit";
+  if (/input_type/i.test(detail)) return "input type";
+  if (/model not found|unknown model|function (?:id )?not found|no active (?:version|function)/i.test(detail)) return "model routing";
+  if (/quota|credits exhausted|rate limit/i.test(detail)) return "provider limit";
+  return "request rejected";
+}
+
+async function requestVectors(apiKey: string, input: string[], type: "passage" | "query", budget: Budget) {
+  const body = JSON.stringify({model, input, input_type:type});
+  for (;;) {
+    const remaining = budget.deadline - Date.now();
+    if (remaining <= 0) throw Error("Provider timeout");
+    const signal = AbortSignal.timeout(Math.min(35000, remaining));
+    let response: Response;
+    try {
+      response = await fetch("https://integrate.api.nvidia.com/v1/embeddings", {
+        method:"POST", redirect:"error", signal,
+        headers:{authorization:"Bearer " + apiKey, "content-type":"application/json", accept:"application/json"},
+        body
+      });
+    } catch {
+      if (signal.aborted) throw Error("Provider timeout");
+      throw Error("Provider unavailable");
+    }
+    if (response.ok) {
+      try { return await response.json(); }
+      catch { throw Error(signal.aborted ? "Provider timeout" : "Invalid provider JSON"); }
+    }
+    if ([502,503,504].includes(response.status) && !response.headers.has("retry-after") &&
+        !budget.retried && budget.deadline - Date.now() > 6000) {
+      budget.retried = true;
+      await response.body?.cancel().catch(() => {});
+      await pause();
+      continue;
+    }
+    throw Error("NVIDIA HTTP " + response.status + " (" + await rejection(response) + ")");
+  }
+}
+
+async function embeddings(apiKey: string, input: string[], type: "passage" | "query", budget: Budget): Promise<number[][]> {
+  const data = (await requestVectors(apiKey, input, type, budget))?.data;
   if(!Array.isArray(data) || data.length !== input.length) throw Error("Incomplete embeddings");
   const vectors = Array.from({length:input.length},(_,index)=>{
-    const row=data.find(item=>item.index===index);
+    const row=data.find(item=>item?.index===index);
     if(!Array.isArray(row?.embedding)||!row.embedding.length||!row.embedding.every(Number.isFinite))throw Error("Invalid embedding");
     const norm=Math.hypot(...row.embedding);
     if(!Number.isFinite(norm)||!norm)throw Error("Invalid norm");
@@ -61,9 +102,13 @@ Deno.serve(async (req:Request)=>{
   if(!await authorized(req))return json({error:"Private evaluation"},403);
   const key=Deno.env.get("NVIDIA_API_KEY");
   if(!key)return json({error:"NVIDIA_API_KEY unavailable"},503);
+  const budget = {deadline:Date.now()+73000, retried:false};
+  let stage = "passage";
   try {
-    const catalog=await embeddings(key, works.map(w=>w.title+". "+w.note), "passage");
-    const queries=await embeddings(key,briefs.flatMap(b=>[b.en,b.pt]),"query");
+    const catalog=await embeddings(key, works.map(w=>w.title+". "+w.note), "passage",budget);
+    stage = "query";
+    const queries=await embeddings(key,briefs.flatMap(b=>[b.en,b.pt]),"query",budget);
+    stage = "ranking";
     if(catalog[0].length!==queries[0].length)throw Error("Inconsistent dimensions");
     const results=briefs.map((b,i)=>Object.entries(b.expected).map(([format,expected])=>{
       const ranked=[0,1].map(lang=>{
@@ -73,10 +118,13 @@ Deno.serve(async (req:Request)=>{
       });
       return {format,expected,en:ranked[0],ptBR:ranked[1],agree:ranked[0]===ranked[1],bothExpected:ranked.every(t=>t===expected)};
     }));
-    return json({model,works:works.length,briefs:briefs.map((b,i)=>({en:b.en,ptBR:b.pt,results:results[i]}))});
+    return json({model,retried:budget.retried,works:works.length,briefs:briefs.map((b,i)=>({en:b.en,ptBR:b.pt,results:results[i]}))});
   } catch(error) {
     // Only controlled diagnostics can leave the function; never log headers, vectors or upstream bodies.
     const msg = error instanceof Error ? error.message : "";
-    return json({error:/^(NVIDIA HTTP \d{3}|Invalid embedding|Invalid norm|Incomplete embeddings|Inconsistent dimensions)$/.test(msg)?msg:"Provider unavailable"},502);
+    const reason = /^(NVIDIA HTTP \d{3} \((batch limit|input type|model routing|provider limit|request rejected)\)|Provider timeout|Invalid provider JSON|Invalid embedding|Invalid norm|Incomplete embeddings|Inconsistent dimensions)$/.test(msg) ? msg : "Provider unavailable";
+    const diagnostic = stage + ": " + reason + (budget.retried ? " (retry used)" : "");
+    console.warn(diagnostic);
+    return json({error:diagnostic},502);
   }
 });

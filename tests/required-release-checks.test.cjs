@@ -10,7 +10,7 @@ function readWorkflow(name) {
   return fs.readFileSync(path.join(__dirname, '../.github/workflows', name + '.yml'), 'utf8').replace(/\r\n/g, '\n');
 }
 
-test('every PR, queue, main push and publisher dispatch runs all five real jobs once', () => {
+test('every PR, queue, main push and publisher dispatch runs all six real jobs once', () => {
   const gate = readWorkflow('site-validation');
   const triggered = gate.split('permissions:')[0];
   assert.match(triggered, /  push:\n    branches: \[main,/);
@@ -38,9 +38,14 @@ test('every PR, queue, main push and publisher dispatch runs all five real jobs 
     if (job === 'android') assert.ok(caller.includes('release_candidate: true'));
     if (job === 'matching') assert.ok(caller.includes("release_candidate: ${{ github.event_name != 'push' || github.ref != 'refs/heads/main' }}"));
   }
+  const supabase = gate.split('\n  supabase:\n')[1].split('\n  website:\n')[0];
+  assert.doesNotMatch(supabase, /^\s*(?:needs|if|continue-on-error):/m);
+  assert.doesNotMatch(supabase, /secrets\./);
+  assert.match(supabase, /run: python3 tools\/check-supabase\.py/);
+  assert.match(supabase, /run: node --test tests\/catalog-vibe-lab\.test\.cjs/);
   const website = gate.split('\n  website:\n')[1].split('\n  validate:\n')[0];
   assert.doesNotMatch(website, /^    (?:needs|if|continue-on-error):/m);
-  assert.match(gate, /if: always\(\)\n    needs: \[website, matching, android, codeql, adsense\]/);
+  assert.match(gate, /if: always\(\)\n    needs: \[website, matching, android, codeql, adsense, supabase\]/);
   assert.match(gate, /CHECK_RESULTS: \$\{\{ toJSON\(needs\) \}\}/);
   const matching = readWorkflow('matching-ai-triple-audit');
   assert.match(matching, /CANDIDATE_SITE: .*inputs\.release_candidate \|\| startsWith/);
@@ -49,8 +54,8 @@ test('every PR, queue, main push and publisher dispatch runs all five real jobs 
   assert.ok(matching.includes('MATCHAPP_TEST_BASE=http://127.0.0.1:8899'));
 });
 
-test('a release requires five successes and fails on missed, skipped, cancelled or red checks', () => {
-  const jobs = ['website', 'matching', 'android', 'codeql', 'adsense'];
+test('a release requires six successes and fails on missed, skipped, cancelled or red checks', () => {
+  const jobs = ['website', 'matching', 'android', 'codeql', 'adsense', 'supabase'];
   const good = Object.fromEntries(jobs.map(job => [job, {result: 'success'}]));
   assert.doesNotThrow(() => verifyReleaseChecks(good));
   for (const job of jobs) {
