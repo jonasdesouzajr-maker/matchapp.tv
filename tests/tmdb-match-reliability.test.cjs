@@ -179,6 +179,8 @@ test('Reels reject long cuts, missing runtimes, wrong IDs and unverified results
   assert.equal(seen.includes(13),false);
   const narrow=await verify([movie(5),movie(11)],20,async()=>assert.fail('expected a cached runtime'));
   assert.deepEqual(Array.from(narrow.results,r=>r.tmdbId),[11]);
+  const localized=await verify([movie(5)],39,async id=>({id,runtime:40}),'pt-BR');
+  assert.equal(localized.results.length,0,'localized cuts must not reuse the default runtime');
   const outage=await verify([20,21,22,23,24,25].map(movie),39,async()=>null);
   assert.equal(outage.results.length,0);
   assert.equal(outage.failed,4);

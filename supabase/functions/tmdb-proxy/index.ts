@@ -156,10 +156,10 @@ function comedyCandidates(rows: Record<string, unknown>[], kind: unknown, format
 
 // TMDB discovery can match a short alternate cut of a feature film. Reels
 // must use the exact movie's main runtime, even when a page claims a match.
-const shortRuntimeCache = new Map<number, { minutes: number; until: number }>();
+const shortRuntimeCache = new Map<string, { minutes: number; until: number }>();
 async function verifiedShortFilms(
   rows: Record<string, unknown>[], cap: number,
-  load: (id: number) => Promise<Record<string, unknown> | null>,
+  load: (id: number) => Promise<Record<string, unknown> | null>, language = "en-US",
 ) {
   const seen = new Set<number>();
   const candidates = rows.filter(row => {
@@ -174,7 +174,8 @@ async function verifiedShortFilms(
   for (let i = 0; i < candidates.length && results.length < 8; i += 4) {
     const group = await Promise.all(candidates.slice(i, i + 4).map(async row => {
       const id = Number(row.tmdbId);
-      const cached = shortRuntimeCache.get(id);
+      const key = language + ":" + id;
+      const cached = shortRuntimeCache.get(key);
       let minutes = cached && cached.until > Date.now() ? cached.minutes : null;
       if (minutes === null) {
         const movie = await load(id);
@@ -183,7 +184,7 @@ async function verifiedShortFilms(
         minutes = watchRuntime(movie, "movie");
         if (minutes === null) return null;
         if (shortRuntimeCache.size >= 512) shortRuntimeCache.delete(shortRuntimeCache.keys().next().value!);
-        shortRuntimeCache.set(id, { minutes, until: Date.now() + 3_600_000 });
+        shortRuntimeCache.set(key, { minutes, until: Date.now() + 3_600_000 });
       }
       return minutes <= Math.min(39, cap) ? { ...row, runtimeMinutes: minutes } : null;
     }));
@@ -610,7 +611,7 @@ Deno.serve(async (req: Request) => {
       if(!out.length&&upstreamFailures)return json({error:"Verified discovery source temporarily unavailable",results:[]},503);
       if (format === "short film") {
         const cap = discoverCap(d.max_minutes, true) ?? 39;
-        const { results, failed } = await verifiedShortFilms(out, cap, id => tmdbFetch("/movie/" + id, token, 1600));
+        const { results, failed } = await verifiedShortFilms(out, cap, id => tmdbFetch("/movie/" + id + "?language=" + encodeURIComponent(lang), token, 1600), lang);
         if (!results.length && failed) return json({error:"Short film runtimes temporarily unavailable",results:[]},503);
         return json({results,total_pages:totalPages,page_start:pageStart,pages},200,!failed);
       }
