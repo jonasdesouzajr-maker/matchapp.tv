@@ -39,7 +39,16 @@
     input.style.cssText=email.style.cssText;input.style.marginBottom='15px';
     email.before(input);
     email.required=true;email.autocomplete='email';$('#reg-password')?.setAttribute('required','');$('#reg-password')?.setAttribute('autocomplete','new-password');
-    const note=document.createElement('p');note.className='audit-auth-note';note.textContent='Your email and full name belong to your account and follow you across devices.';input.after(note);
+    const note=document.createElement('p');note.className='audit-auth-note';input.after(note);
+    function updateSignupNote(){
+      const language=String(window.MATCH_LANG || document.documentElement.lang || 'en').toLowerCase().split(/[-_]/)[0];
+      note.textContent=({pt:'Seu nome completo e e-mail fazem parte da sua conta e acompanham você em todos os dispositivos.',
+        es:'Tu nombre completo y correo pertenecen a tu cuenta y te acompañan en todos tus dispositivos.'})[language]
+        || 'Your email and full name belong to your account and follow you across devices.';
+    }
+    updateSignupNote();
+    document.addEventListener('matchapp:langchange',updateSignupNote);
+    window.addEventListener('matchapp:languagechange',updateSignupNote);
 
     window.handleEmailSignup=async function(){
       const name=safeName(input.value),mail=String(email.value||'').trim(),password=$('#reg-password')?.value||'',sb=window.supabaseClient;

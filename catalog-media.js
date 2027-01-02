@@ -538,6 +538,16 @@
     document.dispatchEvent(new CustomEvent('matchapp:optionspruned'));
   }
 
+  // One bounded read per timed match. Never infer a runtime from a title string alone.
+  async function watchTimes(){
+    const sb=window.supabaseClient;
+    if(!sb)return [];
+    const {data,error}=await sb.from(TABLE)
+      .select('normalized_title,year,media_kind,tmdb_id,runtime_minutes')
+      .eq('is_catalog_title',true).in('media_kind',['movie','tv']).limit(5000);
+    return !error && Array.isArray(data) ? data : [];
+  }
+
   async function titleKeysForGenres(genres){
     const wanted=[...new Set((Array.isArray(genres)?genres:[genres]).map(g=>String(g||'').trim().toLowerCase()).filter(Boolean))];
     if(!wanted.length)return null;
@@ -1203,7 +1213,15 @@
   function renderAvailability(host,meta,{title='',kids=false,region=''}={}){
     if(!host)return;host.replaceChildren();host.hidden=true;
     if(!meta||(kids&&meta.kids_approved!==true))return;
-    const actualTitle=title||meta.title||'',a=availability(meta,region),links=providerLinks(meta,actualTitle,a.region);
+    const actualTitle=title||meta.title||'';
+    const identity=window.currentMatchIdentity;
+    const selected=host.id==='matchapp-main-availability' && !kids &&
+      identity?.title===actualTitle && identity.watchProviders;
+    const wanted=Array.isArray(selected) && selected.length>0;
+    const matches=name=>!wanted || selected.some(service=>typeof canonicalProviderName==='function'
+      ? canonicalProviderName(name)===canonicalProviderName(service) : name===service);
+    const a=availability(meta,region),links=providerLinks(meta,actualTitle,a.region).filter(link=>matches(link.provider));
+    const streaming=a.streams.some(matches);
     const genres=(Array.isArray(meta.genres)?meta.genres:[]).filter(Boolean);
     const wrap=document.createElement('div');wrap.className='matchapp-title-availability';
     if(genres.length){
@@ -1217,10 +1235,10 @@
       const choose=document.createElement('a');choose.href='/#matchapp-viewer-country';
       paintResultCopy(choose,'chooseCountry');status.appendChild(choose);
     }
-    else if(a.streams.length)paintResultCopy(status,'streamingNow',{region:a.region},kids);
+    else if(streaming)paintResultCopy(status,'streamingNow',{region:a.region},kids);
     else if(a.inCinemas)paintResultCopy(status,'cinemaNoStream',{region:a.region},kids);
     else paintResultCopy(status,'notStreaming',{region:a.region},kids);
-    wrap.appendChild(status);
+    if(!wanted || streaming || !a.region)wrap.appendChild(status);
     if(links.length){
       const row=document.createElement('div');row.className='matchapp-provider-actions';
       const label=document.createElement('strong');paintResultCopy(label,'watchOptions',{region:a.region},kids);row.appendChild(label);
@@ -1231,14 +1249,14 @@
       });
       wrap.appendChild(row);
     }
-    if(a.cinemaDate||a.inCinemas){
+    if(a.inCinemas || (a.cinemaDate && !wanted)){
       const row=document.createElement('div');row.className='matchapp-cinema-actions';
       const when=document.createElement('span');paintResultCopy(when,a.inCinemas?'cinemaNow':'cinemaRelease',{date:a.inCinemas?(a.cinemaDate?' · '+a.cinemaDate:''):a.cinemaDate},kids);row.appendChild(when);
       const nearby=document.createElement('a');nearby.href=showtimesUrl(actualTitle);nearby.target='_blank';nearby.rel='noopener noreferrer';paintResultCopy(nearby,a.inCinemas?'nearby':'showtimes',{},kids);row.appendChild(nearby);
       if(!kids&&a.inCinemas&&!/^\/kids(?:\/|$)/.test(location.pathname)&&!document.documentElement.classList.contains('kids-mode'))bindNearbyCinema(nearby,actualTitle);
       wrap.appendChild(row);
     }
-    if(!a.streams.length){
+    if(!wanted&&!a.streams.length){
       const elsewhere=streamingElsewhere(meta,a.region);
       if(elsewhere.length){
         const row=document.createElement('div');row.className='matchapp-other-countries';
@@ -1315,6 +1333,8 @@
       host.appendChild(row);
     }
     if(cast.length){
+      const interim=kids?null:document.getElementById('res-cast');
+      if(interim){interim.replaceChildren();interim.style.display='none';}
       const row=document.createElement('div');
       row.className='matchapp-title-fact-row';
       const label=document.createElement('strong');
@@ -1348,7 +1368,7 @@
       if(!existing)badge.insertAdjacentElement('afterend',el);
     }else existing?.remove();
 
-    if(desktopResultInfo()){
+    if(desktopResultInfo() || (Number(meta.tmdb_id)>0 && ['movie','tv'].includes(meta.media_kind))){
       const bar=document.getElementById('res-factbar');
       if(bar){
         // The exact TMDB identity wins over the matcher's interim hints.
@@ -1457,13 +1477,20 @@
     // phone, tablet and Android WebView.
     const synopsis=document.getElementById('res-synopsis');
     const desktopInfo=desktopResultInfo()&&!!synopsis;
-    const anchor=(desktopInfo&&synopsis)||document.getElementById('res-platform-badge')||synopsis||document.getElementById('res-actions')||titleEl;
+    // A late availability panel must not split the title from its watch action.
+    const browserResult = resultRoot.querySelector?.('.res-info-col #res-direct-link')?.closest?.('.res-media-row');
+    const anchor=(desktopInfo&&synopsis)||browserResult||document.getElementById('res-platform-badge')||synopsis||document.getElementById('res-actions')||titleEl;
     const availabilityHost=ensurePlayerHost(anchor,'matchapp-main-availability');
     const host=ensurePlayerHost(availabilityHost||anchor,'matchapp-main-preview');
     if(desktopInfo&&availabilityHost&&availabilityHost.previousElementSibling!==synopsis)
       synopsis.insertAdjacentElement('afterend',availabilityHost);
     if(desktopInfo&&host&&availabilityHost&&host.previousElementSibling!==availabilityHost)
       availabilityHost.insertAdjacentElement('afterend',host);
+
+    // A failed or mismatched lookup must not leave the previous work playable.
+    applyDetails(null);
+    renderAvailability(availabilityHost,null,{title});
+    renderPreview(host,null,{title});
 
     const identity=(window.currentMatchIdentity&&normalise(window.currentMatchIdentity.title)===normalise(title))
       ? window.currentMatchIdentity:{};
@@ -1655,7 +1682,7 @@
       queueKidsEnrich();
     });
   }
-  window.MatchAppCatalogMedia=Object.freeze({hardenWithin,localizeResultFacts,localizeResultLabels,resultFact,recoverAdultPoster,posterVariants,lookup,lookupLive,refreshExact,resolvePoster,normalise,localPoster,enrichMain,enrichKids,enrichTrendingRail,renderPreview,renderApplePreviewCredit,renderAvailability,availability,streamingElsewhere,viewingTarget,providerLinks,providerSearch,showtimesUrl,sourcePage,regionCode,resolveCountryCode,countryName,titleKeysForGenres,availableGenres,syncGenreFilter});
+  window.MatchAppCatalogMedia=Object.freeze({hardenWithin,localizeResultFacts,localizeResultLabels,resultFact,recoverAdultPoster,posterVariants,lookup,lookupLive,refreshExact,resolvePoster,normalise,localPoster,enrichMain,enrichKids,enrichTrendingRail,renderPreview,renderApplePreviewCredit,renderAvailability,availability,streamingElsewhere,viewingTarget,providerLinks,providerSearch,showtimesUrl,sourcePage,regionCode,resolveCountryCode,countryName,watchTimes,titleKeysForGenres,availableGenres,syncGenreFilter});
   document.dispatchEvent(new Event('matchapp:catalog-media-ready'));
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
 })();

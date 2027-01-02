@@ -92,3 +92,7 @@ verify_jwt = false
 # Private catalog evaluation validates the dedicated GitHub workflow OIDC token in the handler.
 [functions.catalog-vibe-lab]
 verify_jwt = false
+
+# Auth Send SMS hook verifies a signed Standard Webhooks request before delivery.
+[functions.matchapp-sms]
+verify_jwt = false

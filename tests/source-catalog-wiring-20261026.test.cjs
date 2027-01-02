@@ -3,7 +3,13 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 const app=fs.readFileSync('app.js','utf8'),proxy=fs.readFileSync('supabase/functions/tmdb-proxy/index.ts','utf8');
 const fn=name=>app.match(new RegExp('function '+name+'\\([\\s\\S]*?\\n}\\n'))[0];
 const dir=fs.mkdtempSync(path.join(os.tmpdir(),'source-wiring-')),file=path.join(dir,'proxy.cts');let install;
-try{fs.writeFileSync(file,'module.exports=function install(createClient,Deno,fetch){\n'+proxy.replace(/^import[^\n]+\n/m,'')+'\n}');install=require(file)}finally{fs.rmSync(dir,{recursive:true,force:true})}
+try{
+ fs.writeFileSync(file,'module.exports = function install(createClient, Deno, fetch) {\n'+
+  proxy.replace('import { watchRuntime, discoverCap } from "../_shared/watch-minutes.ts";',
+   'const {watchRuntime, discoverCap} = require('+JSON.stringify(require.resolve('../supabase/functions/_shared/watch-minutes.ts'))+');')
+   .replace(/^import\s+\{ createClient \}[^\n]+\n/m,'')+'\n};\n');
+ install=require(file);
+}finally{fs.rmSync(dir,{recursive:true,force:true});}
 function backend({genres=[35],providerRows=[{provider_id:8,provider_name:'Netflix'}],total=30,details={}}={}){
  let handler;const requests=[];
  install(()=>({rpc:async()=>({data:{allowed:true}})}),{env:{get:()=> 'test'},serve:f=>handler=f},async url=>{

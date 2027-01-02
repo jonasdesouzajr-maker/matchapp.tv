@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25T11:44:49.912Z",
+  "updated_at": "2027-01-01T13:06:23.564Z",
   "source_policy": "Authorized publisher RSS/Atom; directly linked canonical URLs, no article-body/image republication and no betting guides",
   "items": [
     {
-      "id": "1556f911",
-      "title": "The incoming gender equity policy that may change Aussie sport",
-      "url": "https://theconversation.com/the-incoming-gender-equity-policy-that-may-change-aussie-sport-292234",
+      "id": "2e30f6a9",
+      "title": "Dans les salles de sport, la qualité de l’air n’est pas toujours bonne, mais des solutions existent",
+      "url": "https://theconversation.com/dans-les-salles-de-sport-la-qualite-de-lair-nest-pas-toujours-bonne-mais-des-solutions-existent-295193",
       "source": "The Conversation",
       "source_domain": "theconversation.com",
       "source_home": "https://theconversation.com",
@@ -13,7 +13,7 @@
       "category": "sports",
       "sport": "Sports",
       "event_type": "Sports",
-      "published_at": "2026-12-24T20:01:52.000Z",
+      "published_at": "2026-12-31T09:13:30.000Z",
       "timestamp_kind": "published",
       "discovery_source": "Authorized publisher RSS/Atom",
       "image": null

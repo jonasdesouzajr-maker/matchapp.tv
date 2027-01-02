@@ -90,5 +90,14 @@ test('the actual Home result links to the viewer country before optional metadat
     platform:'any',year:2024,_tmdbId:321,_tmdbKind:'movie',_meta:{tmdbId:321,kind:'movie',artwork:'https://image.tmdb.org/t/p/w780/exact-film.jpg'}});
    assert.equal(w.document.getElementById('res-direct-link').href,expected,country||'unknown');
   }
+  vm.runInContext(['canonicalProviderName','platformSearchUrl'].map(fn).join('\n'),ctx);
+  ctx.PLATFORMS['Prime Video']={search:title=>'https://www.primevideo.com/search?phrase='+encodeURIComponent(title)};
+  w.__matchappMatchRunId++;
+  w.lastMatchCriteria={plat:['Prime Video','Netflix']};
+  await ctx.renderResult({title:'Verified Film',synopsis:'An exact film.',synopsisLang:'en',cats:['movie'],
+    platform:'Amazon Prime Video',platformVerified:true,year:2025,_tmdbId:322,_tmdbKind:'movie',
+    _meta:{tmdbId:322,kind:'movie',artwork:'https://image.tmdb.org/t/p/w780/exact-film.jpg'}});
+  assert.equal(w.document.getElementById('res-direct-link').href,'https://www.primevideo.com/search?phrase=Verified%20Film');
+  assert.deepEqual([...w.currentMatchIdentity.watchProviders],['Prime Video','Netflix']);
  }finally{dom.window.close();}
 });

@@ -4,6 +4,7 @@
   const form = document.getElementById('watch-plan');
   const field = name => form.elements.namedItem(name);
   const result = document.getElementById('plan-result');
+  const matchLink = document.getElementById('plan-match');
   const share = document.getElementById('share-plan');
   const manualLink = document.getElementById('share-url');
   const status = document.getElementById('share-status');
@@ -51,10 +52,32 @@
     return 'p=' + [plan.start, plan.end, plan.buffer, plan.runtime, Number(plan.mode === 'episodes')].join('.');
   }
 
+  function clockLabel(minutes) {
+    const date = new Date(Date.UTC(2000, 0, 1, 0, minutes));
+    const offset = minutes < 0 ? strings.previousDay : minutes >= day ? strings.nextDay : '';
+    return clock.format(date) + (offset ? ' ' + offset : '');
+  }
+
+  function updateMatchLink(minutes) {
+    if (!matchLink) return;
+    matchLink.hidden = !(minutes > 0);
+    if (matchLink.hidden) {
+      matchLink.removeAttribute('href');
+      return;
+    }
+    // Pass just the available viewing budget. Never send clock times or share parameters.
+    const query = new URLSearchParams();
+    if (locale === 'pt-BR') query.set('lang', locale);
+    query.set('minutes', String(minutes));
+    matchLink.href = '/?' + query + '#matcher';
+    matchLink.textContent = matchLink.dataset.label.replace('{minutes}', number.format(minutes));
+  }
+
   function render() {
     manualLink.hidden = true;
     status.textContent = '';
     const plan = readPlan();
+    updateMatchLink(plan.minutes);
     share.disabled = Boolean(plan.error);
     languageLink.hash = plan.error ? '' : planHash(plan);
     if (plan.error) {
@@ -66,13 +89,20 @@
     const count = episodes ? Math.floor(minutes / runtime) : 1;
     const remaining = minutes - count * runtime;
     const end = start + buffer + count * runtime;
-    const finish = clock.format(new Date(Date.UTC(2000, 0, 1, 0, end))) +
-      (end >= day ? ' ' + strings.nextDay : '');
+    const finish = clockLabel(end);
+    // Subtract the full movie and all breaks from the cutoff, including across midnight.
+    const latest = clockLabel(start + minutes - runtime);
     const values = { minutes, runtime, buffer, count, remaining: Math.max(0, remaining), over: Math.max(0, runtime - minutes) };
     const template = episodes ? (count ? strings.episodes : strings.noneFit) :
       (remaining >= 0 ? strings.filmFits : strings.filmOver);
-    result.textContent = template.replace(/\{(minutes|runtime|buffer|count|remaining|over|finish)\}/g,
-      (_, key) => key === 'finish' ? finish : number.format(values[key]));
+    const parts = template.replace(/\{(minutes|runtime|buffer|count|remaining|over|latest)\}/g,
+      (_, key) => key === 'latest' ? latest : number.format(values[key])).split('{finish}');
+    result.textContent = parts[0];
+    if (parts.length > 1) {
+      const time = document.createElement('strong');
+      time.textContent = finish;
+      result.append(time, parts[1]);
+    }
   }
 
   // Shared fragments contain only five bounded numbers, never personal or account data.
@@ -119,6 +149,11 @@
     status.textContent = strings.copyManually;
   });
 
+  document.getElementById('start-now')?.addEventListener('click', () => {
+    const now = new Date();
+    field('start').value = clockInput(now.getHours() * 60 + now.getMinutes());
+    render();
+  });
   form.addEventListener('input', render);
   form.addEventListener('submit', event => {
     event.preventDefault();

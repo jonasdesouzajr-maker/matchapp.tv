@@ -35,11 +35,11 @@ function localizeStatus(){
   const current=String(node.textContent||'');
   const exact={
     'Sending code…':t.sending,
-    'We sent a 6-digit code by SMS.':t.sent,
+    'We sent a code by SMS.':t.sent,
     'Checking code…':t.verifying,
     'Phone verified. You’re signed in.':t.success,
     'Enter a valid mobile number with country code, starting with +.':t.badPhone,
-    'Enter the 6-digit code from the SMS.':t.badCode
+    'Enter the code from the SMS.':t.badCode
   };
   const next=exact[current];if(next&&next!==current)node.textContent=next;
 }

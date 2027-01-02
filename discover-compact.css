@@ -1,6 +1,15 @@
 /* Adult Discover conversation density. Original artwork retains its natural ratio. */
 /* History must remain tappable below the shared responsive header. */
 html body.ai-chat-page :is(.ai-sidebar-toggle,.ai-sidebar,.ai-sidebar-scrim){top:var(--ai-sidebar-top,140px)!important}
+/* Keep the desktop sidebar ad gutter out of the conversation history. */
+@media(min-width:1024px){
+ #ai-sidebar, #ai-sidebar .ai-sidebar-head, #ai-sidebar .ai-sidebar-head > *, #ai-sidebar .ai-sidebar-section-title{margin-right:0!important}
+}
+/* Related titles arrive asynchronously. Reserve the entire first row for a
+   single main title so its player keeps the same width when they appear. */
+#chat-log .chat-results-grid > .discover-card:first-child:is(:only-child,:has(+ .discover-related-head)){
+ grid-column:1 / -1;
+}
 body.ai-chat-page .discover-speak svg{display:block;width:24px;height:24px;overflow:visible}
 body.ai-chat-page .discover-poster{height:auto;align-self:flex-start}
 body.ai-chat-page .discover-poster img{width:100%;height:auto;object-fit:contain}

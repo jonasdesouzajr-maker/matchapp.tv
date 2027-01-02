@@ -15,8 +15,8 @@
 <link rel="preload" as="style" data-cinema-preload="critical-style" href="/patches/premium-type-20261014.css?v=type3">
 <link rel="preload" as="style" data-cinema-preload="critical-style" href="/patches/premium-touch-motion-20261014.css?v=touch1">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>What Time Will My Movie End? Free End-Time Calculator | MatchApp Ai</title>
-  <meta name="description" content="Enter the start time, runtime and breaks — get the exact finish time, even after midnight. Free, no sign-up. Plan your movie night in seconds.">
+  <title>Movie End Time Calculator with Breaks | MatchApp Ai</title>
+  <meta name="description" content="Enter the start time, runtime and breaks — get the exact finish time, the latest time to start or how many episodes fit before bed. Free, no sign-up.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://matchapp.tv/watch-night/">
   <link rel="alternate" hreflang="en" href="https://matchapp.tv/watch-night/">
@@ -27,15 +27,15 @@
   <meta property="og:site_name" content="MatchApp Ai">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="pt_BR">
-  <meta property="og:title" content="What Time Will My Movie End? Free End-Time Calculator | MatchApp Ai">
-  <meta property="og:description" content="Enter the start time, runtime and breaks — get the exact finish time, even after midnight. Free, no sign-up. Plan your movie night in seconds.">
+  <meta property="og:title" content="Movie End Time Calculator with Breaks | MatchApp Ai">
+  <meta property="og:description" content="Enter the start time, runtime and breaks — get the exact finish time, the latest time to start or how many episodes fit before bed. Free, no sign-up.">
   <meta property="og:image" content="https://matchapp.tv/watch-night/share-en.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="A movie night from 8:00 PM to 9:45 PM, with a 95-minute film and a 10-minute break.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="What Time Will My Movie End? Free End-Time Calculator | MatchApp Ai">
-  <meta name="twitter:description" content="Enter the start time, runtime and breaks — get the exact finish time, even after midnight. Free, no sign-up. Plan your movie night in seconds.">
+  <meta name="twitter:title" content="Movie End Time Calculator with Breaks | MatchApp Ai">
+  <meta name="twitter:description" content="Enter the start time, runtime and breaks — get the exact finish time, the latest time to start or how many episodes fit before bed. Free, no sign-up.">
   <meta name="twitter:image" content="https://matchapp.tv/watch-night/share-en.png">
   <meta name="twitter:image:alt" content="A movie night from 8:00 PM to 9:45 PM, with a 95-minute film and a 10-minute break.">
 <link rel="icon" href="/assets/brand/matchapp-ai-favicon.ico" sizes="any">
@@ -43,12 +43,12 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/matchapp-ai-favicon-32.png">
 <link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/matchapp-ai-favicon-48.png">
   <link rel="stylesheet" href="/tokens.css">
-  <link rel="stylesheet" href="/watch-night/planner.css">
+  <link rel="stylesheet" href="/watch-night/planner.css?v=20261231-time">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "What Time Will My Movie End? Free End-Time Calculator | MatchApp Ai",
-  "description": "Enter the start time, runtime and breaks — get the exact finish time, even after midnight. Free, no sign-up. Plan your movie night in seconds.",
+  "name": "Movie End Time Calculator with Breaks | MatchApp Ai",
+  "description": "Enter the start time, runtime and breaks — get the exact finish time, the latest time to start or how many episodes fit before bed. Free, no sign-up.",
   "url": "https://matchapp.tv/watch-night/",
   "inLanguage": "en",
   "isPartOf": {
@@ -66,11 +66,12 @@
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Web browser",
     "isAccessibleForFree": true,
-    "description": "Enter the start time, runtime and breaks — get the exact finish time, even after midnight. Free, no sign-up. Plan your movie night in seconds.",
+    "description": "Enter the start time, runtime and breaks — get the exact finish time, the latest time to start or how many episodes fit before bed. Free, no sign-up.",
     "featureList": [
       "Movie end time calculation",
       "Whole episode count",
       "Break allowance",
+      "Latest start time for a movie",
       "Share a timing plan"
     ]
   }
@@ -79,17 +80,18 @@
   "invalid": "Enter both times, a running time from 1 to 600 minutes and a break total from 0 to 240 minutes. Use whole minutes.",
   "sameTime": "Choose different start and finish times so we know how long you have.",
   "bufferTooLong": "Your breaks take up more than the full window. Shorten them or choose a later finish time.",
-  "filmFits": "You have {minutes} minutes of viewing time. With breaks, your film ends at {finish}. Time to spare: {remaining} min.",
-  "filmOver": "You have {minutes} minutes of viewing time. With breaks, your film ends at {finish}, missing your cutoff by {over} min.",
-  "episodes": "Whole episodes that fit: {count}. With breaks, you finish at {finish}. Time to spare: {remaining} min.",
+  "filmFits": "Your movie ends at {finish}. You have {minutes} min of viewing time and {remaining} min to spare. You can start as late as {latest}.",
+  "filmOver": "Your movie ends at {finish}, missing your cutoff by {over} min. To finish on time, start by {latest}.",
+  "episodes": "Your session ends at {finish}. Whole episodes that fit: {count}. Time to spare: {remaining} min.",
   "noneFit": "No full episode fits. You have {minutes} minutes of viewing time after breaks, but one episode takes {runtime} minutes.",
   "nextDay": "next day",
   "shared": "Plan shared.",
   "copied": "Plan link copied.",
-  "copyManually": "Select and copy the plan link below."
+  "copyManually": "Select and copy the plan link below.",
+  "previousDay": "previous day"
 }</script>
   <noscript><style>.watch-night #watch-plan { display: none; }</style></noscript>
-  <script defer src="/watch-night/planner.js?v=20261102-presets"></script>
+  <script defer src="/watch-night/planner.js?v=20261231-time"></script>
 <link rel="stylesheet" href="/brand.css?v=20261018-nativeheader1&amp;frame=20261020-borderless1&amp;fastart=20261020-1">
 <script defer src="/patches/jonas-adult-page.js?v=header20261018-1&amp;resize=20261022-1&amp;stellar=20261020-1&amp;headerface=20261020-1&amp;ui=20261024-1&amp;repair=20261023-1&amp;masthead=20261025-1&amp;refined=20261025-4&amp;account=20261101-2&amp;subtle=20261101-4"></script>
 <script defer src="/patches/immersive-feedback-20261014.js?v=immersive1&amp;dock=20261020-1&amp;cinemasound=20261020-1"></script>
@@ -98,6 +100,11 @@
 <link rel="stylesheet" href="/patches/reference-pages.css?v=20261020-review1&amp;premium=20261020-2&amp;androidqa=20261021-1">
 <script defer src="/patches/reference-system.js?v=20261020-review1&amp;dialogs=20261020-1&amp;pills=20261020-1&amp;headernav=20261020-1&amp;polish=20261020-ui1&amp;launcher=20261020-1&amp;androidqa=20261021-1&amp;masthead=20261025-1&amp;perf=20261027-1"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"How do I calculate a movie’s end time?","acceptedAnswer":{"@type":"Answer","text":"Add the listed running time and your total breaks to the start time. A film starting at 8:00 PM with a 95-minute runtime and 10 minutes of breaks ends at 9:45 PM."}},{"@type":"Question","name":"How many episodes can I watch before bed?","acceptedAnswer":{"@type":"Answer","text":"Subtract your total breaks from the time available, divide by one episode’s length, and round down to whole episodes."}},{"@type":"Question","name":"Can we use this plan to watch together?","acceptedAnswer":{"@type":"Answer","text":"Share plan sends the same timing choices to your partner or friend. Match Together helps compare viewing preferences and find a title."}}]}</script>
+<link rel="stylesheet" href="/browser-banner.css?v=20261215-compact1">
+<script defer src="/browser-banner.js?v=20270101-guides1"></script>
+<link rel="stylesheet" href="/patches/browser-benefits.css?v=20270101-1">
+<script defer src="/patches/browser-benefits.js?v=20270101-1"></script>
+
 </head>
 <body class="watch-night">
   <header class="wn-wrap wn-top">
@@ -107,36 +114,56 @@
   <main class="wn-wrap">
     <header class="wn-hero">
       <p class="wn-kicker">Free movie night planner</p>
-      <h1>Movie end time calculator: when will your movie finish?</h1>
-      <p class="wn-intro">Wondering what time your movie will end? Enter your start time, the movie’s runtime and any breaks to calculate the finish time. You can also plan how many full TV episodes fit before bedtime, including after midnight, and share your watch plan.</p>
+      <h1>Movie end time calculator</h1>
+      <p class="wn-intro">See when your movie ends, when to start to finish on time, or how many episodes fit before bed.</p>
     </header>
-    <section class="wn-card" aria-labelledby="wn-calc" id="p=1170.1365.10.171.0">
-      <h2 id="wn-calc">Calculate your watch time</h2>
-      <p>Enter the running time from the listing for your film or episode. Use local clock times. A finish time earlier than the start means the following day.</p>
-      <form id="watch-plan" action="/watch-night/">
-        <div class="wn-fields">
-          <label for="start-time">Start watching at<input id="start-time" type="time" name="start" value="20:00" required></label>
-          <label for="finish-time">Finish by<input id="finish-time" type="time" name="end" value="22:30" required></label>
-          <label for="watch-mode">What are you watching?<select id="watch-mode" name="mode"><option value="film">One movie</option><option value="episodes">Episodes of a series</option></select></label>
-          <label for="running-time">Movie or episode length (minutes)<input type="number" id="running-time" name="runtime" inputmode="numeric" min="1" max="600" step="1" value="95" required></label>
-          <label for="break-minutes">Total time for breaks (minutes)<input type="number" id="break-minutes" name="buffer" inputmode="numeric" min="0" max="240" step="1" value="10" required></label>
+    <aside data-browser-banner hidden></aside>
+<section class="wn-card" aria-labelledby="wn-calc" id="p=1170.1365.10.171.0">
+      <h2 id="wn-calc">Plan your watch time</h2>
+      <p class="wn-field-note">Use local times. An earlier cutoff means the next day.</p>
+      <div class="wn-tool">
+        <form id="watch-plan" action="/watch-night/">
+          <div class="wn-fields">
+            <label for="start-time">Start watching at<input id="start-time" type="time" name="start" value="20:00" required></label>
+            <label for="finish-time">Finish by<input id="finish-time" type="time" name="end" value="22:30" required></label>
+            <label for="watch-mode">What are you watching?<select id="watch-mode" name="mode"><option value="film">One movie</option><option value="episodes">Episodes of a series</option></select></label>
+            <label for="running-time">Runtime (min)<input type="number" id="running-time" name="runtime" inputmode="numeric" min="1" max="600" step="1" value="95" required></label>
+            <label for="break-minutes">Breaks &amp; trailers (min)<input type="number" id="break-minutes" name="buffer" inputmode="numeric" min="0" max="240" step="1" value="10" required></label>
+          </div>
+          <p class="wn-field-note">Use one movie or episode’s runtime. Count breaks and trailers once for the whole session.</p>
+          <div class="wn-actions"><button type="submit" class="wn-pill wn-primary">Calculate</button><button type="button" class="wn-pill" id="start-now">Start now</button><button type="button" class="wn-pill" id="share-plan">Share plan</button></div>
+        </form>
+        <div class="wn-summary">
+          <output class="wn-result" id="plan-result" aria-live="polite" aria-atomic="true">The example runs from 8:00 PM to 10:30 PM. A 95-minute movie and 10 minutes of breaks finish at 9:45 PM, with 45 minutes to spare.</output>
+          <a id="plan-match" class="wn-pill wn-primary" data-label="Find a match within {minutes} min" hidden></a>
+          <span id="share-status" role="status"></span>
+          <input type="text" id="share-url" aria-label="Link to this plan" readonly hidden>
+          <noscript><p>Turn on JavaScript to change the calculation or share a plan. The worked examples below also show how to plan by hand.</p></noscript>
         </div>
-        <p class="wn-field-note">Include all pauses, setup or expected ads in the break total. For episodes of different lengths, use the longest one for a conservative estimate.</p>
-        <div class="wn-actions"><button type="submit" class="wn-pill wn-primary">Calculate</button><button type="button" class="wn-pill" id="share-plan">Share plan</button></div>
-      </form>
-      <output class="wn-result" id="plan-result" aria-live="polite" aria-atomic="true">The example runs from 8:00 PM to 10:30 PM. A 95-minute movie and 10 minutes of breaks finish at 9:45 PM, with 45 minutes to spare.</output>
-      <span id="share-status" role="status"></span>
-      <input type="text" id="share-url" aria-label="Link to this plan" readonly hidden>
-      <noscript><p>Turn on JavaScript to change the calculation or share a plan. The worked examples below also show how to plan by hand.</p></noscript>
+      </div>
     </section>
-    <section class="wn-section" aria-labelledby="wn-examples-title">
+    <aside data-browser-banner="match" hidden></aside>
+<section class="wn-section" aria-labelledby="wn-examples-title">
       <h2 id="wn-examples-title">Try the movie and TV marathon calculator</h2>
       <div class="wn-examples">
         <article class="wn-card" id="p=1185.1290.15.90.0"><h3>Date night with an early finish</h3><p>Dinner wraps up at 7:45 PM and you need to finish by 9:30 PM. That&#x27;s 105 minutes. Set aside 15 for dessert and you can choose a film up to 90 minutes long. Two 42-minute episodes would leave six minutes spare.</p><a class="wn-pill" href="#p=1185.1290.15.90.0">Try the 90-minute movie plan</a></article>
         <article class="wn-card" id="p=1420.75.10.40.1"><h3>One more episode after midnight?</h3><p>Starting at 11:40 PM with a 1:15 AM cutoff gives you 95 minutes. After a 10-minute break, two 40-minute episodes finish at 1:10 AM. A 90-minute film would finish five minutes late.</p><a class="wn-pill" href="#p=1420.75.10.40.1">Calculate two episodes after midnight</a></article>
       </div>
     </section>
-    <section class="wn-section" aria-labelledby="wn-next-title">
+    <div data-ma-benefits data-ma-pill-exclude hidden>
+  <div data-ma-join hidden>
+    <span data-benefit-text="0"></span>
+    <strong data-benefit-text="1"></strong>
+    <span data-benefit-text="2"></span>
+    <a href="/?openAuth=1" data-benefit-text="3"></a>
+  </div>
+  <div data-ma-play hidden>
+    <strong data-benefit-text="4"></strong>
+    <span data-benefit-text="5"></span>
+    <a href="https://play.google.com/store/apps/details?id=com.jonas.papercup" rel="noopener noreferrer" target="_blank" data-benefit-text="6"></a>
+  </div>
+</div>
+<section class="wn-section" aria-labelledby="wn-next-title">
       <h2 id="wn-next-title">You have a time. Now pick a title.</h2><p>Choosing with someone else? Compare tastes in Match Together. If you already have a film in mind, check where it streams in your country. Availability and running times can differ by edition.</p>
       <nav class="wn-links" aria-label="Find your next title"><a class="wn-pill" href="/#search-box">Find a movie by mood</a><a class="wn-pill" href="/together.html">Choose together</a><a class="wn-pill" href="/halloween/">20 Halloween movies and where to watch</a><a class="wn-pill" href="/where-to-watch/">Find where to watch</a><a class="wn-pill" href="/us/">See the US streaming guide</a><a class="wn-pill" href="/android/?lang=en">Get MatchApp Ai for Android</a></nav>
     </section>
@@ -149,7 +176,8 @@
       <h3>Can we use this plan to watch together?</h3>
       <p>Share plan sends the same timing choices to your partner or friend. Match Together helps compare viewing preferences and find a title. Neither tool synchronizes video playback: open the title through its official viewing service and check access in each viewer’s country.</p>
     </section>
-  </main>
+  <aside data-browser-banner="footer" hidden></aside>
+</main>
   <footer class="wn-wrap"><nav class="wn-links" aria-label="Planner navigation"><a class="wn-pill" href="/">MatchApp Ai home</a><a class="wn-pill" href="https://news.matchapp.tv/">MatchApp Ai News</a><a class="wn-pill" href="/accessibility/">Accessibility</a><a class="wn-pill" href="/privacy.html">Privacy</a></nav></footer>
 </body>
 </html>

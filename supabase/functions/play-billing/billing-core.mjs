@@ -77,6 +77,24 @@ export async function createBillingSession(userId, config, dependencies) {
   };
 }
 
+export async function createAnnualUpgrade(userId, purchaseToken, config, dependencies) {
+  if (!config.purchasesEnabled || !config.basePlanIds.includes('yearly')) throw new PlayValidationError('upgrade_unavailable',409);
+  const verified = await verifyPlayPurchase({ purchaseToken, expectedUserId:userId, config, includeSource:true },dependencies);
+  const source = verified.verifiedSource;
+  if (!verified.entitled || !verified.acknowledged || !source?.paid || source.basePlanId!=='monthly' ||
+      source.inGracePeriod || source.expiresAt<=dependencies.now()+90000 || !(await dependencies.canStartPurchase(userId))) {
+    throw new PlayValidationError('upgrade_unavailable',409);
+  }
+  const state=billingState(await dependencies.getState(userId));
+  if (!state.pro.active || state.entitlements.some(row=>row.provider!=='play' && activeStoredEntitlement(row,dependencies.now()))) {
+    throw new PlayValidationError('upgrade_unavailable',409);
+  }
+  const accountId=await obfuscatedAccountId(userId,config.accountSecret);
+  return {ok:true,userId,productId:config.productId,obfuscatedAccountId:accountId,
+    hasActiveEntitlement:true,purchasesEnabled:true,expiresAt:dependencies.now()+600000,
+    basePlanIds:['yearly'],offerIds:[],purpose:'annual_upgrade',sourcePurchaseTokenHash:verified.purchaseTokenHash};
+}
+
 /** A distinct, optional quote for an already owned, currently paid monthly Play subscription. */
 export async function createRetentionSession(userId, purchaseToken, config, dependencies) {
   if (!validUserId(userId) || !validPurchaseToken(purchaseToken)) throw new PlayValidationError('invalid_request');

@@ -22,7 +22,8 @@
   });
  }
  function openLibraryMatch(book,rows){
-  const docs=(Array.isArray(rows)?rows:[]).filter(d=>
+  const identity=root?.MatchAppBookCoverIdentity;
+  const docs=(Array.isArray(rows)?rows:[]).filter(d=>identity?.exactWork?identity.exactWork(book,d):
    equal(book.title,d?.title)&&Array.isArray(d?.author_name)&&
    d.author_name.some(name=>authorMatch(book.author,name)));
   return docs.sort((a,b)=>Number(!!b.cover_i)-Number(!!a.cover_i))[0]||null;
@@ -30,7 +31,7 @@
  function cleanCover(url){
   try {
    const u=new URL(url);
-   if(u.protocol!=='https:')return null;
+   if(u.protocol!=='https:'||u.username||u.password||u.port)return null;
    if(u.hostname==='covers.openlibrary.org'&&/^\/b\/id\/\d+-[ML]\.jpg$/.test(u.pathname))return u.href;
    if(['books.google.com','books.googleusercontent.com'].includes(u.hostname)&&
       /^\/books\/content/.test(u.pathname))return u.href;
@@ -58,7 +59,7 @@
  let verifiedIndexPromise=null;
  async function fromVerifiedIndex(book){
   if(typeof window==='undefined')return null;
-  if(!verifiedIndexPromise)verifiedIndexPromise=getJSON('/ebooks/verified-book-index-20261011.json?v=20261011-a2')
+  if(!verifiedIndexPromise)verifiedIndexPromise=getJSON('/ebooks/verified-book-index-20261011.json?v=20261231-b1')
    .then(data=>Array.isArray(data?.entries)?data.entries:[]).catch(()=>{verifiedIndexPromise=null;return[]});
   const rows=await verifiedIndexPromise;
   const match=rows.find(entry=>equal(entry?.title,book.title)&&equal(entry?.author,book.author));
@@ -74,8 +75,8 @@
     if(typeof match.url!=='string')return null;
     try{
      const u=new URL(match.url);
-     if(u.protocol!=='https:')return null;
-     if(match.source==='Open Library'&&u.hostname==='openlibrary.org'&&/^\/works\/OL\d+W$/.test(u.pathname))return u.href;
+     if(u.protocol!=='https:'||u.username||u.password||u.port)return null;
+     if(match.source==='Open Library'&&u.hostname==='openlibrary.org'&&/^\/(?:works\/OL\d+W|books\/OL\d+M)$/.test(u.pathname))return u.href;
      if(match.source==='Apple Books'&&u.hostname==='books.apple.com'&&/^\/(?:br|us)\/book\/[^/]+\/id\d+$/.test(u.pathname))return u.href;
     }catch(_){}
     return null;
@@ -140,20 +141,29 @@
   return a;
  }
  function injectMeta(host,data,kind,canonicalYear){
-  const copy=host.querySelector('.ebook-top-copy,.ebook-result-copy');
+  const copy=host.querySelector(host.classList?.contains('reading-book-card')?'.reading-book-copy':'.ebook-top-copy,.ebook-result-copy');
   if(!copy||!data)return;
   let box=host.querySelector('[data-book-verified-meta]');
-  if(!box){box=document.createElement('div');box.className='ebook-verified-meta';box.dataset.bookVerifiedMeta='1'; const actions=copy.querySelector('.ebook-top-actions,.ebook-source-groups,.ebook-why');if(actions)actions.before(box);else copy.append(box);}
+  if(!box){box=document.createElement('div');box.className='ebook-verified-meta';box.dataset.bookVerifiedMeta='1'; const actions=copy.querySelector('.ebook-top-actions,.ebook-source-groups,.ebook-why,.reading-ai-links');if(actions)actions.before(box);else copy.append(box);}
   box.replaceChildren();
-  const lines=label(data,kind,canonicalYear);
-  if(!lines.length){box.hidden=true;return}
+  const lines=label(data,kind,canonicalYear).filter(([key])=>!copy.classList?.contains('reading-book-copy')||key!=='detail.noRating');
+  if(!lines.length&&!data.url){box.hidden=true;return}
   box.hidden=false;
   for(const [key,params,fallback] of lines){const span=document.createElement('span');bindCopy(span,key,params,fallback);box.append(span)}
   const source=document.createElement('small');source.className='ebook-meta-source';
   const sourceName=['Google Books','Apple Books'].includes(data.source)?data.source:'Open Library';
   const sourceKey=data.url?(sourceName==='Apple Books'?'detail.sourceEdition':'detail.sourceWork'):'detail.sourceSearch';
   const sourceFallback='Source: '+sourceName+(data.url?(sourceName==='Apple Books'?' · verified store edition':' · work-level metadata'):' · bibliographic search');
-  if(data.url){const a=document.createElement('a');a.href=data.url;a.rel='noopener noreferrer';a.target='_blank';bindCopy(a,sourceKey,{source:sourceName},sourceFallback);box.append(a)}
+  if(data.url){const a=document.createElement('a');a.href=data.url;a.rel='noopener noreferrer';a.target='_blank';bindCopy(a,sourceKey,{source:sourceName},sourceFallback);box.append(a);
+   if(data.source==='Apple Books' && kind!=='audiobook'){
+    const link=document.createElement('a'),badge=document.createElement('img');
+    link.href=data.url;link.target='_blank';link.rel='noopener noreferrer';
+    badge.src='https://tools.applemediaservices.com/api/badges/get-it-on-apple-books/badge/en-us?size=250x83';
+    badge.alt='Apple Books';badge.width=141;badge.height=40;badge.decoding='async';
+    badge.addEventListener('error',()=>link.remove(),{once:true});
+    link.append(badge);box.append(link);
+   }
+  }
   else {bindCopy(source,sourceKey,{source:sourceName},sourceFallback);box.append(source)}
  }
  // Both cover owners share provenance on the existing image. Pixel dimensions
@@ -171,7 +181,7 @@
  }
  function setCover(host,data,book){
   const url=cleanCover(data?.cover);if(!url)return;
-  const frame=host.querySelector('.ebook-top-cover,.ebook-cover');if(!frame)return;
+  const frame=host.querySelector(host.classList?.contains('reading-book-card')?'.reading-source-art':'.ebook-top-cover,.ebook-cover');if(!frame)return;
   const existing=frame.querySelector('img'),img=existing||document.createElement('img');
   const fallback=frame.querySelector('[data-top-fallback],[data-ebook-cover-fallback],.ebook-cover-fallback');
   if(!existing){img.hidden=true;frame.prepend(img)}
@@ -182,6 +192,7 @@
    state.verified=url;state.pending=null;
    if(img.dataset){img.dataset.bookCoverVerified=url;delete img.dataset.bookCoverPending;delete img.dataset.maFallback}
    img.style.opacity='1';img.hidden=false;if(fallback)fallback.hidden=true;
+   if(img.hasAttribute?.('data-reading-cover')){frame.hidden=false;host.classList.add('reading-has-art');}
   };
   if(coverURL(img)===url&&img.complete&&img.naturalWidth>30&&img.dataset?.maFallback!=='1'){onLoad();return}
   // An independent owner already requested this exact verified asset.

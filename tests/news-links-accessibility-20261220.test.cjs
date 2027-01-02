@@ -66,7 +66,7 @@ test('/watch/ forwards to the movie night planner', () => {
 
 test('watch-night CTR titles and FAQ schema match the visible copy', () => {
   const en = read('watch-night/index.html');
-  assert.ok(en.includes('<title>What Time Will My Movie End? Free End-Time Calculator | MatchApp Ai</title>'));
+  assert.ok(en.includes('<title>Movie End Time Calculator with Breaks | MatchApp Ai</title>'));
   assert.ok(en.includes('Enter the start time, runtime and breaks — get the exact finish time'));
   assert.ok(en.includes(`href="${NEWS}">MatchApp Ai News</a>`));
 

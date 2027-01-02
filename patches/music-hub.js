@@ -2,6 +2,19 @@
 (async function(){
  'use strict';
  var host=document.getElementById('music-sections');if(!host)return;
+ // Handle both the initial markup and publisher replacements. Connect only
+ // the official artist/playlist requested by opening its own disclosure.
+ host.addEventListener('toggle',function(event){
+  const fold=event.target;
+  if(!fold.open||!fold.matches?.('#swifties-spotify .swifties-player-block > details.ma-density-player-fold'))return;
+  const frame=fold.querySelector(':scope > iframe.swifties-embed[data-src]');
+  if(!frame||frame.hasAttribute('src'))return;
+  let url;
+  try{url=new URL(frame.dataset.src);}catch(_){return;}
+  if(url.origin!=='https://open.spotify.com'||url.username||url.password||
+     !/^\/embed\/(?:artist|playlist)\/[a-zA-Z0-9]{22}$/.test(url.pathname))return;
+  frame.src=url.href;
+ },true);
  try{
   var response=await fetch('/?music-source=1',{cache:'no-store',signal:AbortSignal.timeout(8000)});
   if(!response.ok)return;

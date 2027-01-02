@@ -1,0 +1,116 @@
+/* Adult browser only. Keep the existing mobile header, ad slots and match controls. */
+@layer ma-browser-presentation {
+  html.ma-plain-browser body.page-home #ma-concierge #questionnaire-box {
+    border-radius: 18px !important;
+    border: 1px solid color-mix(in srgb,var(--cinema-gold,#eac779) 38%,var(--cinema-panel,#19131e)) !important;
+    gap: 12px !important;
+    padding: clamp(16px,2vw,24px) !important;
+  }
+  html.ma-plain-browser body.page-home #ma-concierge #questionnaire-box > :is(h1,h2) {
+    font-size:clamp(1.4rem,2.4vw,2rem) !important;
+    letter-spacing:-.025em !important;
+    padding-bottom:4px !important;
+  }
+  html.ma-plain-browser body.page-home #ma-concierge #questionnaire-box .q-grid--primary > div,
+  html.ma-plain-browser body.page-home #ma-concierge #questionnaire-box .match-more-filters,
+  html.ma-plain-browser body.page-home #ma-concierge #questionnaire-box button[data-i18n="q.submit"]{
+    border-radius:11px !important;
+  }
+  html.ma-plain-browser body.page-home #ma-concierge #questionnaire-box button[data-i18n="q.submit"]{
+    background:#f6cc74 !important;
+    color:#241703 !important;
+    padding:12px !important;
+    letter-spacing:0 !important;
+    text-transform:none !important;
+  }
+  html.ma-plain-browser body.page-home #ma-concierge #questionnaire-box button[data-i18n="q.submit"]:hover {
+    background:#ffdf9e !important;
+  }
+  html.ma-plain-browser body.page-home #questionnaire-box #matcher:not([hidden]){
+    grid-column:1/-1 !important;
+    order:20 !important;
+    display:grid !important;
+    min-width:0 !important;
+    gap:6px;
+    width:100%;
+    scroll-margin-block-start:calc(var(--ma-reference-header-height,164px) + 12px);
+    text-align:start;
+    color:var(--cinema-text,#f8f3ff);
+    font:500 15px/1.4 system-ui,sans-serif;
+  }
+  #questionnaire-box #matcher[hidden]{display:none!important}
+  #questionnaire-box #matcher .pick-question{
+    display:flex !important;
+    align-items:center;
+    min-width:0;
+    margin:0;
+    padding:4px 4px 4px 14px;
+    gap:10px;
+    background:var(--cinema-surface,#0f0b15) !important;
+    border:1px solid #9285b0 !important;
+    border-radius:13px !important;
+  }
+  #questionnaire-box #matcher .pick-question:focus-within{outline:2px solid #ba9cf9;outline-offset:2px}
+  #questionnaire-box #matcher input[type="search"]{
+    flex:1 1 12em;
+    padding:0 !important;
+    min-height:44px !important;
+    min-width:0 !important;
+    width:0 !important;
+    margin:0 !important;
+    font:400 16px/1.4 system-ui,sans-serif !important;
+    border:0 !important;
+    outline:none !important;
+    background:transparent !important;
+    color:inherit !important;
+  }
+  #questionnaire-box #matcher input::placeholder{color:var(--cinema-muted,#cec3db)!important;opacity:1}
+  #questionnaire-box #matcher .pick-question > svg{color:var(--cinema-gold,#eaca83);flex:none}
+  #questionnaire-box #matcher button{
+    display:inline-flex!important;
+    align-items:center;
+    justify-content:center;
+    gap:9px;
+    background:#dac9ff!important;
+    color:#201336!important;
+    font:700 .96rem/1.2 system-ui,sans-serif!important;
+    letter-spacing:0!important;
+    text-transform:none!important;
+    min-height:44px!important;
+    width:auto!important;
+    max-width:49%;
+    padding:8px 18px!important;
+    border-radius:9px!important;
+    border:0!important;
+    cursor:pointer;
+  }
+  #questionnaire-box #matcher button:hover{background:#efe6ff!important}
+  #questionnaire-box #matcher .pick-paths{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}
+  #questionnaire-box #matcher .pick-paths a{
+    display:inline-flex!important;align-items:center;gap:7px;min-height:44px;
+    text-decoration:none!important;color:inherit!important;font:550 .875rem/1.3 system-ui,sans-serif!important;
+  }
+  #questionnaire-box #matcher .pick-paths svg{width:18px;height:18px;stroke:var(--cinema-gold,#ebc575);fill:none;stroke-width:1.7}
+  #questionnaire-box #matcher .pick-paths a:is(:focus-visible,:hover) span{text-decoration:underline;text-underline-offset:4px}
+  #questionnaire-box #matcher :is(a,button):focus-visible{outline:3px solid #ad92f9!important;outline-offset:2px}
+  [dir=rtl] #matcher button svg{transform:rotate(180deg)}
+  @media(max-width:599px){
+    html.ma-plain-browser body.page-home #ma-concierge #questionnaire-box{padding:12px!important;gap:8px!important;border-radius:14px!important}
+    #questionnaire-box #matcher .pick-question{padding-inline-start:10px;gap:6px}
+    #questionnaire-box #matcher .pick-question > svg,#questionnaire-box #matcher button svg{display:none!important}
+    #questionnaire-box #matcher button{padding:8px 11px!important;font-size:.875rem!important}
+    #questionnaire-box #matcher .pick-paths{gap:0 14px;justify-content:space-between}
+    #questionnaire-box #matcher .pick-paths a{font-size:.8125rem!important;gap:5px;flex:0 1 auto}
+    #questionnaire-box #matcher .pick-paths svg{width:15px;height:15px}
+  }
+  @media(forced-colors:active){#questionnaire-box #matcher button{border:1px solid ButtonText!important}}
+}
+
+@layer ma-browser-presentation {
+ @media(max-width:599px) {
+  html.ma-plain-browser body.page-home #questionnaire-box #matcher .pick-paths{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+  html.ma-plain-browser body.page-home #questionnaire-box #matcher .pick-paths a{display:flex!important;justify-content:center;overflow-wrap:anywhere;text-align:center;padding:3px 0!important}
+  html.ma-plain-browser body.page-home #questionnaire-box #matcher .pick-paths a span{flex:0 1 auto!important;width:auto!important}
+  html.ma-plain-browser body.page-home #questionnaire-box #matcher .pick-paths a svg{flex-shrink:0}
+ }
+}
