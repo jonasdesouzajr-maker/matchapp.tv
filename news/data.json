@@ -1,10 +1,1886 @@
 {
-  "generated_at": "2027-01-01T13:07:02.477Z",
-  "feed_version": "5ab70ca1",
+  "generated_at": "2027-01-02T11:43:27.944Z",
+  "feed_version": "b6895ea0",
   "sports_updated_at": "2027-01-01T13:06:23.564Z",
   "source_policy": "direct-trusted-publisher-rss+google-trends-keyword-signals",
   "seo_policy": "rebuilt per check; modification dates advance only with content + source citation + stable archive",
   "items": [
+    {
+      "id": "01c5e061",
+      "title": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã",
+      "url": "https://g1.globo.com/mundo/ao-vivo/eua-ataque-ira.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2027-01-02T11:36:38.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/jj0GJyRSCBPRxYsZZ3L8v4zS_0o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/F/e/fkTOxuS0GQFDUPBNp4SQ/2027-01-01t232355z-156052137-rc2zjpapc5t5-rtrmadp-3-iran-crisis-usa-israel.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/siga-eua-e-israel-retomam-ataques-de-larga-escala-contra-o-ira-01c5e0/",
+      "landing_url": "https://matchapp.tv/?news=01c5e061#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2027-01-02",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "siga",
+          "eua",
+          "israel",
+          "retomam",
+          "ataques",
+          "larga"
+        ],
+        "long_tail": [
+          "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã 2027-01-02",
+          "notícias mundiais janeiro 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "siga",
+          "eua",
+          "israel",
+          "retomam",
+          "ataques",
+          "larga"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "SIGA: EUA e Israel retomam ataques de larga escala contra…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-02. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2027-01-02",
+          "notícias do mundo",
+          "notícias internacionais",
+          "siga",
+          "eua",
+          "israel",
+          "retomam",
+          "ataques",
+          "larga",
+          "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã 2027-01-02",
+          "notícias mundiais janeiro 2027",
+          "2027-01-02",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "41f7a903",
+      "title": "Países relatam mortes após retomada de ataques de EUA e Israel contra o Irã",
+      "url": "https://g1.globo.com/mundo/noticia/2027/01/02/paises-relatam-mortes-apos-retomada-de-ataques-de-eua-e-israel-contra-o-ira.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2027-01-02T11:30:02.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/UdTWlaxZirkaTxxXTTW_Hs1a3Bs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/S/N/wWhKcbT8GMatvqpl24tA/2027-01-02t081908z-902207699-rc28kpagurdz-rtrmadp-3-iran-crisis-iraq.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/paises-relatam-mortes-apos-retomada-de-ataques-de-eua-e-israel-contra-o-ira-41f7a9/",
+      "landing_url": "https://matchapp.tv/?news=41f7a903#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2027-01-02",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "paises",
+          "relatam",
+          "mortes",
+          "apos",
+          "retomada",
+          "ataques"
+        ],
+        "long_tail": [
+          "Países relatam mortes após retomada de ataques de EUA e Israel contra o Irã 2027-01-02",
+          "notícias mundiais janeiro 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "paises",
+          "relatam",
+          "mortes",
+          "apos",
+          "retomada",
+          "ataques"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Países relatam mortes após retomada de ataques de EUA e…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-02. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2027-01-02",
+          "notícias do mundo",
+          "notícias internacionais",
+          "paises",
+          "relatam",
+          "mortes",
+          "apos",
+          "retomada",
+          "ataques",
+          "Países relatam mortes após retomada de ataques de EUA e Israel contra o Irã 2027-01-02",
+          "notícias mundiais janeiro 2027",
+          "2027-01-02",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "f70dbbbf",
+      "title": "Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100",
+      "url": "https://g1.globo.com/economia/noticia/2027/01/02/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2027-01-02T11:25:23.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/8mGL6GvTXMl10z4Aun2eqzBcTng=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/u/rlmCAFSxiTrpbUjXJ5cA/2026-03-18t214048z-1013148856-rc2mwja0qpho-rtrmadp-3-iran-crisis-funds.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100-f70dbb/",
+      "landing_url": "https://matchapp.tv/?news=f70dbbbf#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2027-01-02",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "nova",
+          "ofensiva",
+          "eua",
+          "israel",
+          "contra",
+          "ira"
+        ],
+        "long_tail": [
+          "Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100 2027-01-02",
+          "notícias mundiais janeiro 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "nova",
+          "ofensiva",
+          "eua",
+          "israel",
+          "contra",
+          "ira"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Nova ofensiva de EUA e Israel contra o Irã reacende temor…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-02. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2027-01-02",
+          "notícias do mundo",
+          "notícias internacionais",
+          "nova",
+          "ofensiva",
+          "eua",
+          "israel",
+          "contra",
+          "ira",
+          "Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100 2027-01-02",
+          "notícias mundiais janeiro 2027",
+          "2027-01-02",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "19b5a6ab",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2027-01-02T11:21:44.000Z",
+      "discovered_at": "2027-01-01T13:07:02.477Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "Storm Eric",
+      "description": "World news reported by BBC Science on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/storm-eric-brings-snow-and-ice-for-parts-of-the-uk-19b5a6/",
+      "landing_url": "https://matchapp.tv/?news=19b5a6ab#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2027-01-02",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "storm",
+          "eric",
+          "brings",
+          "snow",
+          "ice",
+          "parts"
+        ],
+        "long_tail": [
+          "Storm Eric brings snow and ice for parts of the UK 2027-01-02",
+          "world news January 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "storm",
+          "eric",
+          "brings",
+          "snow",
+          "ice",
+          "parts"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "BBC Science"
+        ],
+        "meta_title": "Storm Eric brings snow and ice for parts of the UK | World…",
+        "meta_description": "World report published by BBC Science on 2027-01-02. Open the original report for full context.",
+        "keywords": [
+          "world news 2027-01-02",
+          "world news",
+          "global headlines",
+          "storm",
+          "eric",
+          "brings",
+          "snow",
+          "ice",
+          "parts",
+          "Storm Eric brings snow and ice for parts of the UK 2027-01-02",
+          "world news January 2027",
+          "2027-01-02",
+          "BBC Science"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "2dd1755a",
+      "title": "US and Israel launch fresh attacks on Iran",
+      "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2027-01-02T11:15:04.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC World on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png",
+      "matchapp_url": "https://matchapp.tv/news/articles/us-and-israel-launch-fresh-attacks-on-iran-2dd175/",
+      "landing_url": "https://matchapp.tv/?news=2dd1755a#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2027-01-02",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "israel",
+          "launch",
+          "fresh",
+          "attacks",
+          "iran"
+        ],
+        "long_tail": [
+          "US and Israel launch fresh attacks on Iran 2027-01-02",
+          "world news January 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "israel",
+          "launch",
+          "fresh",
+          "attacks",
+          "iran"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "US and Israel launch fresh attacks on Iran | World News |…",
+        "meta_description": "World report published by BBC World on 2027-01-02. Open the original report for full context.",
+        "keywords": [
+          "world news 2027-01-02",
+          "world news",
+          "global headlines",
+          "israel",
+          "launch",
+          "fresh",
+          "attacks",
+          "iran",
+          "US and Israel launch fresh attacks on Iran 2027-01-02",
+          "world news January 2027",
+          "2027-01-02",
+          "BBC World"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "0c5681c9",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2027-01-02T11:13:58.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC World on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/what-we-know-about-us-and-israel-s-latest-strikes-on-iran-0c5681/",
+      "landing_url": "https://matchapp.tv/?news=0c5681c9#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2027-01-02",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "what",
+          "know",
+          "about",
+          "israel",
+          "latest",
+          "strikes"
+        ],
+        "long_tail": [
+          "What we know about US and Israel's latest strikes on Iran 2027-01-02",
+          "world news January 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "what",
+          "know",
+          "about",
+          "israel",
+          "latest",
+          "strikes"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "What we know about US and Israel's latest strikes on Iran…",
+        "meta_description": "World report published by BBC World on 2027-01-02. Open the original report for full context.",
+        "keywords": [
+          "world news 2027-01-02",
+          "world news",
+          "global headlines",
+          "what",
+          "know",
+          "about",
+          "israel",
+          "latest",
+          "strikes",
+          "What we know about US and Israel's latest strikes on Iran 2027-01-02",
+          "world news January 2027",
+          "2027-01-02",
+          "BBC World"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "d9c4eea5",
+      "title": "Quem são os líderes iranianos mortos em ataque dos EUA e de Israel",
+      "url": "https://g1.globo.com/mundo/noticia/2027/01/02/quem-sao-os-lideres-iranianos-mortos-em-ataque-dos-eua-e-de-israel.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2027-01-02T11:06:32.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/N5-rtb4H3P0f78IuILeCiQrL2HE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/F/w/qSHAQ0TDA5F5ky4lROYQ/2027-01-02t024439z-479283381-rc22kpav470w-rtrmadp-3-iran-crisis-saeed-jalili-death.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/quem-sao-os-lideres-iranianos-mortos-em-ataque-dos-eua-e-de-israel-d9c4ee/",
+      "landing_url": "https://matchapp.tv/?news=d9c4eea5#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2027-01-02",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "quem",
+          "sao",
+          "lideres",
+          "iranianos",
+          "mortos",
+          "ataque"
+        ],
+        "long_tail": [
+          "Quem são os líderes iranianos mortos em ataque dos EUA e de Israel 2027-01-02",
+          "notícias mundiais janeiro 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "quem",
+          "sao",
+          "lideres",
+          "iranianos",
+          "mortos",
+          "ataque"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Quem são os líderes iranianos mortos em ataque dos EUA e…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-02. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2027-01-02",
+          "notícias do mundo",
+          "notícias internacionais",
+          "quem",
+          "sao",
+          "lideres",
+          "iranianos",
+          "mortos",
+          "ataque",
+          "Quem são os líderes iranianos mortos em ataque dos EUA e de Israel 2027-01-02",
+          "notícias mundiais janeiro 2027",
+          "2027-01-02",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "26dfb886",
+      "title": "Manifestante joga tinta vermelha no quadro 'A Noite Estrelada', de Van Gogh, em Nova York",
+      "url": "https://g1.globo.com/mundo/noticia/2027/01/02/manifestante-joga-tinta-vermelha-no-quadro-a-noite-estrelada-de-van-gogh-em-nova-york.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2027-01-02T10:49:50.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/S5QsdwIbStBuy1tYhuCOKnk91FM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/q/L/BMGnoLQXaQkpyRvVADnA/bombou-no-g1-2024-6-.png",
+      "matchapp_url": "https://matchapp.tv/news/articles/manifestante-joga-tinta-vermelha-no-quadro-a-noite-estrelada-de-van-gogh-em-nova-26dfb8/",
+      "landing_url": "https://matchapp.tv/?news=26dfb886#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2027-01-02",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "manifestante",
+          "joga",
+          "tinta",
+          "vermelha",
+          "quadro",
+          "noite"
+        ],
+        "long_tail": [
+          "Manifestante joga tinta vermelha no quadro 'A Noite Estrelada', de Van Gogh, em Nova York 2027-01-02",
+          "notícias mundiais janeiro 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "manifestante",
+          "joga",
+          "tinta",
+          "vermelha",
+          "quadro",
+          "noite"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Manifestante joga tinta vermelha no quadro 'A Noite…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-02. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2027-01-02",
+          "notícias do mundo",
+          "notícias internacionais",
+          "manifestante",
+          "joga",
+          "tinta",
+          "vermelha",
+          "quadro",
+          "noite",
+          "Manifestante joga tinta vermelha no quadro 'A Noite Estrelada', de Van Gogh, em Nova York 2027-01-02",
+          "notícias mundiais janeiro 2027",
+          "2027-01-02",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "a56585e1",
+      "title": "VÍDEO: repórter de TV é atingida por bombardeio durante entrada ao vivo no Iraque",
+      "url": "https://g1.globo.com/mundo/noticia/2027/01/02/video-reporter-atingida-bombardeio-iraque.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2027-01-02T10:34:47.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/oqZ6noNX5DJMCsgruJZmnCVHgsI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/y/u/UDM9FpQ6KjPlNG8ygdbw/captura-de-tela-2027-01-02-080941.png",
+      "matchapp_url": "https://matchapp.tv/news/articles/video-reporter-de-tv-e-atingida-por-bombardeio-durante-entrada-ao-vivo-no-iraque-a56585/",
+      "landing_url": "https://matchapp.tv/?news=a56585e1#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2027-01-02",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "video",
+          "reporter",
+          "atingida",
+          "bombardeio",
+          "durante",
+          "entrada"
+        ],
+        "long_tail": [
+          "VÍDEO: repórter de TV é atingida por bombardeio durante entrada ao vivo no Iraque 2027-01-02",
+          "notícias mundiais janeiro 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "video",
+          "reporter",
+          "atingida",
+          "bombardeio",
+          "durante",
+          "entrada"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "VÍDEO: repórter de TV é atingida por bombardeio durante…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-02. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2027-01-02",
+          "notícias do mundo",
+          "notícias internacionais",
+          "video",
+          "reporter",
+          "atingida",
+          "bombardeio",
+          "durante",
+          "entrada",
+          "VÍDEO: repórter de TV é atingida por bombardeio durante entrada ao vivo no Iraque 2027-01-02",
+          "notícias mundiais janeiro 2027",
+          "2027-01-02",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "b6f61e59",
+      "title": "Ofensiva de Trump contra o Irã expõe fragilidade política do presidente diante da perda do Congresso, dizem especialistas",
+      "url": "https://g1.globo.com/mundo/noticia/2027/01/02/ofensiva-de-trump-contra-o-ira-expoe-fragilidade-politica-do-presidente-diante-da-perda-de-controle-do-congresso-dizem-especialistas.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2027-01-02T10:19:56.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/ghZTYzfgcDFv9clAvU27suGRLhY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/P/TPvsCUSray9myiS64LTg/imagem-cortada-84-.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/ofensiva-de-trump-contra-o-ira-expoe-fragilidade-politica-do-presidente-diante-d-b6f61e/",
+      "landing_url": "https://matchapp.tv/?news=b6f61e59#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2027-01-02",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "ofensiva",
+          "trump",
+          "contra",
+          "ira",
+          "expoe",
+          "fragilidade"
+        ],
+        "long_tail": [
+          "Ofensiva de Trump contra o Irã expõe fragilidade política do presidente diante da perda do Congresso, dizem especialistas 2027-01-02",
+          "notícias mundiais janeiro 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "ofensiva",
+          "trump",
+          "contra",
+          "ira",
+          "expoe",
+          "fragilidade"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Ofensiva de Trump contra o Irã expõe fragilidade política…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-02. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2027-01-02",
+          "notícias do mundo",
+          "notícias internacionais",
+          "ofensiva",
+          "trump",
+          "contra",
+          "ira",
+          "expoe",
+          "fragilidade",
+          "Ofensiva de Trump contra o Irã expõe fragilidade política do presidente diante da perda do Congresso, dizem especialistas 2027-01-02",
+          "notícias mundiais janeiro 2027",
+          "2027-01-02",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "35686b5c",
+      "title": "Smokejumping and other unusual career paths to new US Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2027-01-02T08:45:58.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC World on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png",
+      "matchapp_url": "https://matchapp.tv/news/articles/smokejumping-and-other-unusual-career-paths-to-new-us-congress-35686b/",
+      "landing_url": "https://matchapp.tv/?news=35686b5c#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2027-01-02",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "smokejumping",
+          "other",
+          "unusual",
+          "career",
+          "paths",
+          "new"
+        ],
+        "long_tail": [
+          "Smokejumping and other unusual career paths to new US Congress 2027-01-02",
+          "world news January 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "smokejumping",
+          "other",
+          "unusual",
+          "career",
+          "paths",
+          "new"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "Smokejumping and other unusual career paths to new US…",
+        "meta_description": "World report published by BBC World on 2027-01-02. Open the original report for full context.",
+        "keywords": [
+          "world news 2027-01-02",
+          "world news",
+          "global headlines",
+          "smokejumping",
+          "other",
+          "unusual",
+          "career",
+          "paths",
+          "new",
+          "Smokejumping and other unusual career paths to new US Congress 2027-01-02",
+          "world news January 2027",
+          "2027-01-02",
+          "BBC World"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "75babf9f",
+      "title": "Embaixadas dos EUA no Iraque e na Arábia Saudita são alvos de ataques com drones, dizem agências",
+      "url": "https://g1.globo.com/mundo/noticia/2027/01/02/embaixadas-dos-eua-no-iraque-e-na-arabia-saudita-sao-alvos-de-ataques-com-drones-dizem-agencias.ghtml",
+      "source": "G1 Mundo",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "GLOBAL",
+      "language": "pt",
+      "published_at": "2027-01-02T08:02:33.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by G1 Mundo on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://s2-g1.glbimg.com/jj0GJyRSCBPRxYsZZ3L8v4zS_0o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/F/e/fkTOxuS0GQFDUPBNp4SQ/2027-01-01t232355z-156052137-rc2zjpapc5t5-rtrmadp-3-iran-crisis-usa-israel.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/embaixadas-dos-eua-no-iraque-e-na-arabia-saudita-sao-alvos-de-ataques-com-drones-75babf/",
+      "landing_url": "https://matchapp.tv/?news=75babf9f#latest-news",
+      "seo": {
+        "primary_keyword": "notícias do mundo 2027-01-02",
+        "short_tail": [
+          "notícias do mundo",
+          "notícias internacionais",
+          "embaixadas",
+          "eua",
+          "iraque",
+          "arabia",
+          "saudita",
+          "sao"
+        ],
+        "long_tail": [
+          "Embaixadas dos EUA no Iraque e na Arábia Saudita são alvos de ataques com drones, dizem agências 2027-01-02",
+          "notícias mundiais janeiro 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "embaixadas",
+          "eua",
+          "iraque",
+          "arabia",
+          "saudita",
+          "sao"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "G1 Mundo"
+        ],
+        "meta_title": "Embaixadas dos EUA no Iraque e na Arábia Saudita são alvos…",
+        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-02. Abra a fonte original para o contexto completo.",
+        "keywords": [
+          "notícias do mundo 2027-01-02",
+          "notícias do mundo",
+          "notícias internacionais",
+          "embaixadas",
+          "eua",
+          "iraque",
+          "arabia",
+          "saudita",
+          "sao",
+          "Embaixadas dos EUA no Iraque e na Arábia Saudita são alvos de ataques com drones, dizem agências 2027-01-02",
+          "notícias mundiais janeiro 2027",
+          "2027-01-02",
+          "G1 Mundo"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "dade0528",
+      "title": "Four new year wildlife walks in Lincolnshire",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2027-01-02T07:25:34.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC Science on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45a3/live/ae7b1c40-fedc-11f1-b462-6bbda1ac84cb.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/four-new-year-wildlife-walks-in-lincolnshire-dade05/",
+      "landing_url": "https://matchapp.tv/?news=dade0528#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2027-01-02",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "four",
+          "new",
+          "year",
+          "wildlife",
+          "walks",
+          "lincolnshire"
+        ],
+        "long_tail": [
+          "Four new year wildlife walks in Lincolnshire 2027-01-02",
+          "world news January 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "four",
+          "new",
+          "year",
+          "wildlife",
+          "walks",
+          "lincolnshire"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "BBC Science"
+        ],
+        "meta_title": "Four new year wildlife walks in Lincolnshire | World News…",
+        "meta_description": "World report published by BBC Science on 2027-01-02. Open the original report for full context.",
+        "keywords": [
+          "world news 2027-01-02",
+          "world news",
+          "global headlines",
+          "four",
+          "new",
+          "year",
+          "wildlife",
+          "walks",
+          "lincolnshire",
+          "Four new year wildlife walks in Lincolnshire 2027-01-02",
+          "world news January 2027",
+          "2027-01-02",
+          "BBC Science"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "e60b0ab2",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2027-01-02T06:53:12.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC World on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/watch-moment-strikes-hit-iran-sending-clouds-of-smoke-into-sky-e60b0a/",
+      "landing_url": "https://matchapp.tv/?news=e60b0ab2#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2027-01-02",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "watch",
+          "moment",
+          "strikes",
+          "hit",
+          "iran",
+          "sending"
+        ],
+        "long_tail": [
+          "Watch: Moment strikes hit Iran, sending clouds of smoke into sky 2027-01-02",
+          "world news January 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "watch",
+          "moment",
+          "strikes",
+          "hit",
+          "iran",
+          "sending"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "Watch: Moment strikes hit Iran, sending clouds of smoke…",
+        "meta_description": "World report published by BBC World on 2027-01-02. Open the original report for full context.",
+        "keywords": [
+          "world news 2027-01-02",
+          "world news",
+          "global headlines",
+          "watch",
+          "moment",
+          "strikes",
+          "hit",
+          "iran",
+          "sending",
+          "Watch: Moment strikes hit Iran, sending clouds of smoke into sky 2027-01-02",
+          "world news January 2027",
+          "2027-01-02",
+          "BBC World"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "89c51589",
+      "title": "Turbulent times for farming and environment - but what's ahead?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2027-01-02T06:50:25.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "",
+      "description": "World news reported by BBC Science on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6d3/live/563c48a0-fad7-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/turbulent-times-for-farming-and-environment-but-what-s-ahead-89c515/",
+      "landing_url": "https://matchapp.tv/?news=89c51589#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2027-01-02",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "turbulent",
+          "times",
+          "farming",
+          "environment",
+          "but",
+          "what"
+        ],
+        "long_tail": [
+          "Turbulent times for farming and environment - but what's ahead? 2027-01-02",
+          "world news January 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "turbulent",
+          "times",
+          "farming",
+          "environment",
+          "but",
+          "what"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "BBC Science"
+        ],
+        "meta_title": "Turbulent times for farming and environment - but what's…",
+        "meta_description": "World report published by BBC Science on 2027-01-02. Open the original report for full context.",
+        "keywords": [
+          "world news 2027-01-02",
+          "world news",
+          "global headlines",
+          "turbulent",
+          "times",
+          "farming",
+          "environment",
+          "but",
+          "what",
+          "Turbulent times for farming and environment - but what's ahead? 2027-01-02",
+          "world news January 2027",
+          "2027-01-02",
+          "BBC Science"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "e1569df8",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GLOBAL",
+      "language": "en",
+      "published_at": "2027-01-02T06:01:22.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "World",
+      "category": "world",
+      "person": "David Miliband",
+      "description": "World news reported by BBC World on 2027-01-02. MatchApp links to the original report for its complete context and ongoing updates.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/david-miliband-warns-of-dangerous-2027-for-world-with-no-one-really-in-charge-e1569d/",
+      "landing_url": "https://matchapp.tv/?news=e1569df8#latest-news",
+      "seo": {
+        "primary_keyword": "world news 2027-01-02",
+        "short_tail": [
+          "world news",
+          "global headlines",
+          "david",
+          "miliband",
+          "warns",
+          "dangerous",
+          "2027",
+          "world"
+        ],
+        "long_tail": [
+          "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge' 2027-01-02",
+          "world news January 2027"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "david",
+          "miliband",
+          "warns",
+          "dangerous",
+          "2027",
+          "world"
+        ],
+        "freshness_keywords": [
+          "2027-01-02"
+        ],
+        "source_keywords": [
+          "BBC World"
+        ],
+        "meta_title": "David Miliband warns of 'dangerous' 2027 for world with…",
+        "meta_description": "World report published by BBC World on 2027-01-02. Open the original report for full context.",
+        "keywords": [
+          "world news 2027-01-02",
+          "world news",
+          "global headlines",
+          "david",
+          "miliband",
+          "warns",
+          "dangerous",
+          "2027",
+          "world",
+          "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge' 2027-01-02",
+          "world news January 2027",
+          "2027-01-02",
+          "BBC World"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "36f683a0",
+      "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+      "url": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "source_domain": "bbc.co.uk",
+      "source_home": "https://www.bbc.co.uk",
+      "country": "GB",
+      "language": "en",
+      "published_at": "2027-01-02T05:27:29.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "",
+      "description": "entertainment headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df0e/live/74773660-0665-11f2-857b-116d6e26972c.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/traitors-series-5-reviews-a-delightfully-chaotic-start-but-is-novelty-wearing-of-36f683/",
+      "landing_url": "https://matchapp.tv/?news=36f683a0#latest-news",
+      "seo": {
+        "primary_keyword": "traitors series reviews delightfully latest news",
+        "short_tail": [
+          "traitors series reviews delightfully",
+          "traitors series reviews delightfully news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "traitors series reviews delightfully latest news January 2027",
+          "traitors series reviews delightfully entertainment update 2027",
+          "traitors series reviews delightfully news 2027-01-02",
+          "latest entertainment news about traitors series reviews delightfully",
+          "traitors series reviews delightfully chaotic start latest update",
+          "BBC traitors series reviews delightfully entertainment",
+          "latest news about traitors series reviews delightfully January 2027",
+          "traitors series reviews delightfully entertainment news 2027-01-02",
+          "what happened with traitors series reviews delightfully"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "traitors",
+          "series",
+          "reviews",
+          "delightfully",
+          "chaotic",
+          "start",
+          "but",
+          "novelty"
+        ],
+        "freshness_keywords": [
+          "January 2027",
+          "2027-01-02",
+          "traitors series reviews delightfully 2027"
+        ],
+        "source_keywords": [
+          "BBC traitors series reviews delightfully",
+          "bbc.co.uk traitors series reviews delightfully",
+          "BBC entertainment news"
+        ],
+        "meta_title": "Traitors series 5 reviews: 'A delightfully chaotic start'…",
+        "meta_description": "Entertainment update reported by BBC on 2027-01-02. See verified context, publication time and the original source via MatchApp Ai.",
+        "keywords": [
+          "traitors series reviews delightfully latest news",
+          "traitors series reviews delightfully",
+          "traitors series reviews delightfully news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "traitors series reviews delightfully latest news January 2027",
+          "traitors series reviews delightfully entertainment update 2027",
+          "traitors series reviews delightfully news 2027-01-02",
+          "latest entertainment news about traitors series reviews delightfully",
+          "traitors series reviews delightfully chaotic start latest update",
+          "BBC traitors series reviews delightfully entertainment",
+          "latest news about traitors series reviews delightfully January 2027",
+          "traitors series reviews delightfully entertainment news 2027-01-02",
+          "what happened with traitors series reviews delightfully",
+          "traitors",
+          "series",
+          "reviews",
+          "delightfully",
+          "chaotic",
+          "start",
+          "but",
+          "novelty",
+          "January 2027",
+          "2027-01-02",
+          "traitors series reviews delightfully 2027",
+          "BBC traitors series reviews delightfully",
+          "bbc.co.uk traitors series reviews delightfully",
+          "BBC entertainment news"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "61adeac4",
+      "title": "Com feats com Mosquito e Domenico Lancellotti, Arthur Martins programa para abril a edição do álbum 'Dom'",
+      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/02/com-feats-com-mosquito-e-domenico-lancellotti-arthur-martins-programa-para-abril-a-edicao-do-album-dom.ghtml",
+      "source": "G1",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "BR",
+      "language": "pt",
+      "published_at": "2027-01-02T03:00:00.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "Music",
+      "category": "entertainment",
+      "person": "",
+      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
+      "image": "https://s2-g1.glbimg.com/rJVI9gNX6ncnMWWyad1KMQ2y5Ro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/H/X/dvIIjkReSXumBn3KKRMw/copy-of-gabrielaavilela-122.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/com-feats-com-mosquito-e-domenico-lancellotti-arthur-martins-programa-para-abril-61adea/",
+      "landing_url": "https://matchapp.tv/?news=61adeac4#latest-news",
+      "seo": {
+        "primary_keyword": "feats mosquito domenico lancellotti últimas notícias",
+        "short_tail": [
+          "feats mosquito domenico lancellotti",
+          "feats mosquito domenico lancellotti news",
+          "music",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje"
+        ],
+        "long_tail": [
+          "feats mosquito domenico lancellotti latest news January 2027",
+          "feats mosquito domenico lancellotti music update 2027",
+          "feats mosquito domenico lancellotti news 2027-01-02",
+          "latest music news about feats mosquito domenico lancellotti",
+          "feats mosquito domenico lancellotti arthur martins latest update",
+          "G1 feats mosquito domenico lancellotti music",
+          "últimas notícias sobre feats mosquito domenico lancellotti janeiro 2027",
+          "feats mosquito domenico lancellotti notícia de 2027-01-02",
+          "o que aconteceu com feats mosquito domenico lancellotti"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "feats",
+          "mosquito",
+          "domenico",
+          "lancellotti",
+          "arthur",
+          "martins",
+          "programa",
+          "abril"
+        ],
+        "freshness_keywords": [
+          "January 2027",
+          "2027-01-02",
+          "janeiro 2027",
+          "feats mosquito domenico lancellotti 2027"
+        ],
+        "source_keywords": [
+          "G1 feats mosquito domenico lancellotti",
+          "g1.globo.com feats mosquito domenico lancellotti",
+          "G1 entertainment news"
+        ],
+        "meta_title": "Com feats com Mosquito e Domenico Lancellotti, Arthur…",
+        "meta_description": "Notícia publicada por G1 em 2027-01-02. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
+        "keywords": [
+          "feats mosquito domenico lancellotti últimas notícias",
+          "feats mosquito domenico lancellotti",
+          "feats mosquito domenico lancellotti news",
+          "music",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje",
+          "feats mosquito domenico lancellotti latest news January 2027",
+          "feats mosquito domenico lancellotti music update 2027",
+          "feats mosquito domenico lancellotti news 2027-01-02",
+          "latest music news about feats mosquito domenico lancellotti",
+          "feats mosquito domenico lancellotti arthur martins latest update",
+          "G1 feats mosquito domenico lancellotti music",
+          "últimas notícias sobre feats mosquito domenico lancellotti janeiro 2027",
+          "feats mosquito domenico lancellotti notícia de 2027-01-02",
+          "o que aconteceu com feats mosquito domenico lancellotti",
+          "feats",
+          "mosquito",
+          "domenico",
+          "lancellotti",
+          "arthur",
+          "martins",
+          "programa",
+          "abril",
+          "January 2027",
+          "2027-01-02",
+          "janeiro 2027",
+          "feats mosquito domenico lancellotti 2027",
+          "G1 feats mosquito domenico lancellotti",
+          "g1.globo.com feats mosquito domenico lancellotti",
+          "G1 entertainment news"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "8e30c409",
+      "title": "The Most Anticipated Horror Movies of 2027",
+      "url": "https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases/",
+      "source": "The Hollywood Reporter",
+      "source_domain": "hollywoodreporter.com",
+      "source_home": "https://www.hollywoodreporter.com",
+      "country": "US",
+      "language": "en",
+      "published_at": "2027-01-01T23:00:16.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "The Most Anticipated Horror",
+      "description": "The Most Anticipated Horror: entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Play-House-The-Exorcist-Martyrs-Anything-But-Ghosts-and-River-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+      "matchapp_url": "https://matchapp.tv/news/articles/the-most-anticipated-horror-movies-of-2027-8e30c4/",
+      "landing_url": "https://matchapp.tv/?news=8e30c409#latest-news",
+      "seo": {
+        "primary_keyword": "The Most Anticipated Horror latest news",
+        "short_tail": [
+          "The Most Anticipated Horror",
+          "The Most Anticipated Horror news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "The Most Anticipated Horror latest news January 2027",
+          "The Most Anticipated Horror entertainment update 2027",
+          "The Most Anticipated Horror news 2027-01-01",
+          "latest entertainment news about The Most Anticipated Horror",
+          "most anticipated horror most anticipated horror latest update",
+          "The Hollywood Reporter The Most Anticipated Horror entertainment",
+          "latest news about The Most Anticipated Horror January 2027",
+          "The Most Anticipated Horror entertainment news 2027-01-01",
+          "what happened with The Most Anticipated Horror"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "The Most Anticipated Horror",
+          "most",
+          "anticipated",
+          "horror",
+          "movies",
+          "2027"
+        ],
+        "freshness_keywords": [
+          "January 2027",
+          "2027-01-01",
+          "The Most Anticipated Horror 2027"
+        ],
+        "source_keywords": [
+          "The Hollywood Reporter The Most Anticipated Horror",
+          "hollywoodreporter.com The Most Anticipated Horror",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "meta_title": "The Most Anticipated Horror Movies of 2027 | Entertainment…",
+        "meta_description": "The Most Anticipated Horror: Entertainment update reported by The Hollywood Reporter on 2027-01-01. See verified context, publication time and the original…",
+        "keywords": [
+          "The Most Anticipated Horror latest news",
+          "The Most Anticipated Horror",
+          "The Most Anticipated Horror news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "The Most Anticipated Horror latest news January 2027",
+          "The Most Anticipated Horror entertainment update 2027",
+          "The Most Anticipated Horror news 2027-01-01",
+          "latest entertainment news about The Most Anticipated Horror",
+          "most anticipated horror most anticipated horror latest update",
+          "The Hollywood Reporter The Most Anticipated Horror entertainment",
+          "latest news about The Most Anticipated Horror January 2027",
+          "The Most Anticipated Horror entertainment news 2027-01-01",
+          "what happened with The Most Anticipated Horror",
+          "most",
+          "anticipated",
+          "horror",
+          "movies",
+          "2027",
+          "January 2027",
+          "2027-01-01",
+          "The Most Anticipated Horror 2027",
+          "The Hollywood Reporter The Most Anticipated Horror",
+          "hollywoodreporter.com The Most Anticipated Horror",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "4bde4e64",
+      "title": "Tomb Raider, Final Fantasy: Os games e trends da indústria de jogos para ficar de olho em 2027",
+      "url": "https://g1.globo.com/pop-arte/games/noticia/2027/01/01/tomb-raider-final-fantasy-os-games-e-trends-da-industria-de-jogos-para-ficar-de-olho-em-2027.ghtml",
+      "source": "G1",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "BR",
+      "language": "pt",
+      "published_at": "2027-01-01T20:03:38.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "Tomb Raider",
+      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
+      "image": "https://s2-g1.glbimg.com/2NT0WSr8E_xaWbZUeoi8bXecDiM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/g/H/dLFBojR8Cij35dg8sVNg/games-2027.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/tomb-raider-final-fantasy-os-games-e-trends-da-industria-de-jogos-para-ficar-de--4bde4e/",
+      "landing_url": "https://matchapp.tv/?news=4bde4e64#latest-news",
+      "seo": {
+        "primary_keyword": "Tomb Raider últimas notícias",
+        "short_tail": [
+          "Tomb Raider",
+          "Tomb Raider news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje"
+        ],
+        "long_tail": [
+          "Tomb Raider latest news January 2027",
+          "Tomb Raider entertainment update 2027",
+          "Tomb Raider news 2027-01-01",
+          "latest entertainment news about Tomb Raider",
+          "tomb raider tomb raider final fantasy latest update",
+          "G1 Tomb Raider entertainment",
+          "últimas notícias sobre Tomb Raider janeiro 2027",
+          "Tomb Raider notícia de 2027-01-01",
+          "o que aconteceu com Tomb Raider"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "Tomb Raider",
+          "tomb",
+          "raider",
+          "final",
+          "fantasy",
+          "games",
+          "trends"
+        ],
+        "freshness_keywords": [
+          "January 2027",
+          "2027-01-01",
+          "janeiro 2027",
+          "Tomb Raider 2027"
+        ],
+        "source_keywords": [
+          "G1 Tomb Raider",
+          "g1.globo.com Tomb Raider",
+          "G1 entertainment news"
+        ],
+        "meta_title": "Tomb Raider, Final Fantasy: Os games e trends da indústria…",
+        "meta_description": "Tomb Raider: Notícia publicada por G1 em 2027-01-01. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
+        "keywords": [
+          "Tomb Raider últimas notícias",
+          "Tomb Raider",
+          "Tomb Raider news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje",
+          "Tomb Raider latest news January 2027",
+          "Tomb Raider entertainment update 2027",
+          "Tomb Raider news 2027-01-01",
+          "latest entertainment news about Tomb Raider",
+          "tomb raider tomb raider final fantasy latest update",
+          "G1 Tomb Raider entertainment",
+          "últimas notícias sobre Tomb Raider janeiro 2027",
+          "Tomb Raider notícia de 2027-01-01",
+          "o que aconteceu com Tomb Raider",
+          "tomb",
+          "raider",
+          "final",
+          "fantasy",
+          "games",
+          "trends",
+          "January 2027",
+          "2027-01-01",
+          "janeiro 2027",
+          "Tomb Raider 2027",
+          "G1 Tomb Raider",
+          "g1.globo.com Tomb Raider",
+          "G1 entertainment news"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "764c3e8a",
+      "title": "Mário Jorge Bruno, mestre na captação do som ouvido em discos de samba e de MPB, morre no Rio aos 72 anos",
+      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/01/mario-jorge-bruno-mestre-na-captacao-do-som-ouvido-em-discos-de-samba-e-de-mpb-morre-no-rio-aos-72-anos.ghtml",
+      "source": "G1",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "BR",
+      "language": "pt",
+      "published_at": "2027-01-01T20:00:08.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "Obituary",
+      "category": "entertainment",
+      "person": "Mário Jorge Bruno",
+      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
+      "image": "https://s2-g1.glbimg.com/OTMCD8EibUEuyE-5UQpHsYBxPUI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/5/Z/J5D7ubTKaOlWtCLU548w/mariojorgebruno.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/mario-jorge-bruno-mestre-na-captacao-do-som-ouvido-em-discos-de-samba-e-de-mpb-m-764c3e/",
+      "landing_url": "https://matchapp.tv/?news=764c3e8a#latest-news",
+      "seo": {
+        "primary_keyword": "Mário Jorge Bruno últimas notícias",
+        "short_tail": [
+          "Mário Jorge Bruno",
+          "Mário Jorge Bruno news",
+          "obituary",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje"
+        ],
+        "long_tail": [
+          "Mário Jorge Bruno latest news January 2027",
+          "Mário Jorge Bruno obituary update 2027",
+          "Mário Jorge Bruno news 2027-01-01",
+          "latest obituary news about Mário Jorge Bruno",
+          "mario jorge bruno mario jorge bruno latest update",
+          "G1 Mário Jorge Bruno obituary",
+          "últimas notícias sobre Mário Jorge Bruno janeiro 2027",
+          "Mário Jorge Bruno notícia de 2027-01-01",
+          "o que aconteceu com Mário Jorge Bruno"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "Mário Jorge Bruno",
+          "mario",
+          "jorge",
+          "bruno",
+          "mestre",
+          "captacao"
+        ],
+        "freshness_keywords": [
+          "January 2027",
+          "2027-01-01",
+          "janeiro 2027",
+          "Mário Jorge Bruno 2027"
+        ],
+        "source_keywords": [
+          "G1 Mário Jorge Bruno",
+          "g1.globo.com Mário Jorge Bruno",
+          "G1 entertainment news"
+        ],
+        "meta_title": "Mário Jorge Bruno, mestre na captação do som ouvido em…",
+        "meta_description": "Mário Jorge Bruno: Notícia publicada por G1 em 2027-01-01. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
+        "keywords": [
+          "Mário Jorge Bruno últimas notícias",
+          "Mário Jorge Bruno",
+          "Mário Jorge Bruno news",
+          "obituary",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje",
+          "Mário Jorge Bruno latest news January 2027",
+          "Mário Jorge Bruno obituary update 2027",
+          "Mário Jorge Bruno news 2027-01-01",
+          "latest obituary news about Mário Jorge Bruno",
+          "mario jorge bruno mario jorge bruno latest update",
+          "G1 Mário Jorge Bruno obituary",
+          "últimas notícias sobre Mário Jorge Bruno janeiro 2027",
+          "Mário Jorge Bruno notícia de 2027-01-01",
+          "o que aconteceu com Mário Jorge Bruno",
+          "mario",
+          "jorge",
+          "bruno",
+          "mestre",
+          "captacao",
+          "January 2027",
+          "2027-01-01",
+          "janeiro 2027",
+          "Mário Jorge Bruno 2027",
+          "G1 Mário Jorge Bruno",
+          "g1.globo.com Mário Jorge Bruno",
+          "G1 entertainment news"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "9fd5c130",
+      "title": "TV Premiere Dates 2027: The Complete Guide",
+      "url": "https://www.hollywoodreporter.com/lists/2027-tv-premiere-dates-calendar/",
+      "source": "The Hollywood Reporter",
+      "source_domain": "hollywoodreporter.com",
+      "source_home": "https://www.hollywoodreporter.com",
+      "country": "US",
+      "language": "en",
+      "published_at": "2027-01-01T15:30:00.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "Release",
+      "category": "entertainment",
+      "person": "TV Premiere Dates",
+      "description": "TV Premiere Dates: release headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/06/NUP_207957_00988-2.jpg?w=1296&h=730&crop=1",
+      "matchapp_url": "https://matchapp.tv/news/articles/tv-premiere-dates-2027-the-complete-guide-9fd5c1/",
+      "landing_url": "https://matchapp.tv/?news=9fd5c130#latest-news",
+      "seo": {
+        "primary_keyword": "TV Premiere Dates latest news",
+        "short_tail": [
+          "TV Premiere Dates",
+          "TV Premiere Dates news",
+          "release",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "TV Premiere Dates latest news January 2027",
+          "TV Premiere Dates release update 2027",
+          "TV Premiere Dates news 2027-01-01",
+          "latest release news about TV Premiere Dates",
+          "premiere dates premiere dates 2027 complete latest update",
+          "The Hollywood Reporter TV Premiere Dates release",
+          "latest news about TV Premiere Dates January 2027",
+          "TV Premiere Dates entertainment news 2027-01-01",
+          "what happened with TV Premiere Dates"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "TV Premiere Dates",
+          "premiere",
+          "dates",
+          "2027",
+          "complete",
+          "guide"
+        ],
+        "freshness_keywords": [
+          "January 2027",
+          "2027-01-01",
+          "TV Premiere Dates 2027"
+        ],
+        "source_keywords": [
+          "The Hollywood Reporter TV Premiere Dates",
+          "hollywoodreporter.com TV Premiere Dates",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "meta_title": "TV Premiere Dates 2027: The Complete Guide | Entertainment…",
+        "meta_description": "TV Premiere Dates: Release update reported by The Hollywood Reporter on 2027-01-01. See verified context, publication time and the original source via…",
+        "keywords": [
+          "TV Premiere Dates latest news",
+          "TV Premiere Dates",
+          "TV Premiere Dates news",
+          "release",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "TV Premiere Dates latest news January 2027",
+          "TV Premiere Dates release update 2027",
+          "TV Premiere Dates news 2027-01-01",
+          "latest release news about TV Premiere Dates",
+          "premiere dates premiere dates 2027 complete latest update",
+          "The Hollywood Reporter TV Premiere Dates release",
+          "latest news about TV Premiere Dates January 2027",
+          "TV Premiere Dates entertainment news 2027-01-01",
+          "what happened with TV Premiere Dates",
+          "premiere",
+          "dates",
+          "2027",
+          "complete",
+          "guide",
+          "January 2027",
+          "2027-01-01",
+          "TV Premiere Dates 2027",
+          "The Hollywood Reporter TV Premiere Dates",
+          "hollywoodreporter.com TV Premiere Dates",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "05986290",
+      "title": "The Most Anticipated Movies of 2027",
+      "url": "https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027/",
+      "source": "The Hollywood Reporter",
+      "source_domain": "hollywoodreporter.com",
+      "source_home": "https://www.hollywoodreporter.com",
+      "country": "US",
+      "language": "en",
+      "published_at": "2027-01-01T15:00:00.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "The Most Anticipated Movies",
+      "description": "The Most Anticipated Movies: entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/The-Summer-I-Turned-Pretty-Spider-Man-Beyond-the-Spider-Verse-The-Thomas-Crown-Affair-and-Spaceballs-The-New-One-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+      "matchapp_url": "https://matchapp.tv/news/articles/the-most-anticipated-movies-of-2027-059862/",
+      "landing_url": "https://matchapp.tv/?news=05986290#latest-news",
+      "seo": {
+        "primary_keyword": "The Most Anticipated Movies latest news",
+        "short_tail": [
+          "The Most Anticipated Movies",
+          "The Most Anticipated Movies news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
+        ],
+        "long_tail": [
+          "The Most Anticipated Movies latest news January 2027",
+          "The Most Anticipated Movies entertainment update 2027",
+          "The Most Anticipated Movies news 2027-01-01",
+          "latest entertainment news about The Most Anticipated Movies",
+          "most anticipated movies most anticipated movies latest update",
+          "The Hollywood Reporter The Most Anticipated Movies entertainment",
+          "latest news about The Most Anticipated Movies January 2027",
+          "The Most Anticipated Movies entertainment news 2027-01-01",
+          "what happened with The Most Anticipated Movies"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "The Most Anticipated Movies",
+          "most",
+          "anticipated",
+          "movies",
+          "2027"
+        ],
+        "freshness_keywords": [
+          "January 2027",
+          "2027-01-01",
+          "The Most Anticipated Movies 2027"
+        ],
+        "source_keywords": [
+          "The Hollywood Reporter The Most Anticipated Movies",
+          "hollywoodreporter.com The Most Anticipated Movies",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "meta_title": "The Most Anticipated Movies of 2027 | Entertainment News |…",
+        "meta_description": "The Most Anticipated Movies: Entertainment update reported by The Hollywood Reporter on 2027-01-01. See verified context, publication time and the original…",
+        "keywords": [
+          "The Most Anticipated Movies latest news",
+          "The Most Anticipated Movies",
+          "The Most Anticipated Movies news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "The Most Anticipated Movies latest news January 2027",
+          "The Most Anticipated Movies entertainment update 2027",
+          "The Most Anticipated Movies news 2027-01-01",
+          "latest entertainment news about The Most Anticipated Movies",
+          "most anticipated movies most anticipated movies latest update",
+          "The Hollywood Reporter The Most Anticipated Movies entertainment",
+          "latest news about The Most Anticipated Movies January 2027",
+          "The Most Anticipated Movies entertainment news 2027-01-01",
+          "what happened with The Most Anticipated Movies",
+          "most",
+          "anticipated",
+          "movies",
+          "2027",
+          "January 2027",
+          "2027-01-01",
+          "The Most Anticipated Movies 2027",
+          "The Hollywood Reporter The Most Anticipated Movies",
+          "hollywoodreporter.com The Most Anticipated Movies",
+          "The Hollywood Reporter entertainment news"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
+    {
+      "id": "cd550b33",
+      "title": "Banda A Cor do Som inicia a festa dos 50 anos como atração do Festival do Brasil na posse do presidente Lula",
+      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/01/banda-a-cor-do-som-inicia-a-festa-dos-50-anos-como-atracao-do-festival-do-brasil-na-posse-do-presidente-lula.ghtml",
+      "source": "G1",
+      "source_domain": "g1.globo.com",
+      "source_home": "https://g1.globo.com",
+      "country": "BR",
+      "language": "pt",
+      "published_at": "2027-01-01T14:38:54.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "Entertainment",
+      "category": "entertainment",
+      "person": "",
+      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
+      "image": "https://s2-g1.glbimg.com/CKTHiR7WfUV-pJ5V1W9R2APooVw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/V/7/dBu4J2T1iUfBXZY23b3Q/acordosom2027.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/banda-a-cor-do-som-inicia-a-festa-dos-50-anos-como-atracao-do-festival-do-brasil-cd550b/",
+      "landing_url": "https://matchapp.tv/?news=cd550b33#latest-news",
+      "seo": {
+        "primary_keyword": "banda cor som inicia últimas notícias",
+        "short_tail": [
+          "banda cor som inicia",
+          "banda cor som inicia news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje"
+        ],
+        "long_tail": [
+          "banda cor som inicia latest news January 2027",
+          "banda cor som inicia entertainment update 2027",
+          "banda cor som inicia news 2027-01-01",
+          "latest entertainment news about banda cor som inicia",
+          "banda cor som inicia festa anos latest update",
+          "G1 banda cor som inicia entertainment",
+          "últimas notícias sobre banda cor som inicia janeiro 2027",
+          "banda cor som inicia notícia de 2027-01-01",
+          "o que aconteceu com banda cor som inicia"
+        ],
+        "trend_keywords": [],
+        "entity_keywords": [
+          "banda",
+          "cor",
+          "som",
+          "inicia",
+          "festa",
+          "anos",
+          "como",
+          "atracao"
+        ],
+        "freshness_keywords": [
+          "January 2027",
+          "2027-01-01",
+          "janeiro 2027",
+          "banda cor som inicia 2027"
+        ],
+        "source_keywords": [
+          "G1 banda cor som inicia",
+          "g1.globo.com banda cor som inicia",
+          "G1 entertainment news"
+        ],
+        "meta_title": "Banda A Cor do Som inicia a festa dos 50 anos como atração…",
+        "meta_description": "Notícia publicada por G1 em 2027-01-01. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
+        "keywords": [
+          "banda cor som inicia últimas notícias",
+          "banda cor som inicia",
+          "banda cor som inicia news",
+          "entertainment",
+          "latest entertainment news",
+          "entertainment news",
+          "notícias de entretenimento",
+          "notícias hoje",
+          "banda cor som inicia latest news January 2027",
+          "banda cor som inicia entertainment update 2027",
+          "banda cor som inicia news 2027-01-01",
+          "latest entertainment news about banda cor som inicia",
+          "banda cor som inicia festa anos latest update",
+          "G1 banda cor som inicia entertainment",
+          "últimas notícias sobre banda cor som inicia janeiro 2027",
+          "banda cor som inicia notícia de 2027-01-01",
+          "o que aconteceu com banda cor som inicia",
+          "banda",
+          "cor",
+          "som",
+          "inicia",
+          "festa",
+          "anos",
+          "como",
+          "atracao",
+          "January 2027",
+          "2027-01-01",
+          "janeiro 2027",
+          "banda cor som inicia 2027",
+          "G1 banda cor som inicia",
+          "g1.globo.com banda cor som inicia",
+          "G1 entertainment news"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
+      }
+    },
     {
       "id": "a009a557",
       "title": "Netflix’s New Releases Coming in January 2027",
@@ -24,7 +1900,7 @@
       "matchapp_url": "https://matchapp.tv/news/articles/netflix-s-new-releases-coming-in-january-2027-a009a5/",
       "landing_url": "https://matchapp.tv/?news=a009a557#latest-news",
       "seo": {
-        "primary_keyword": "expected da from january 2027",
+        "primary_keyword": "Netflix’s New Releases Coming latest news",
         "short_tail": [
           "Netflix’s New Releases Coming",
           "Netflix’s New Releases Coming news",
@@ -32,8 +1908,7 @@
           "latest entertainment news",
           "entertainment news",
           "celebrity news",
-          "entertainment updates",
-          "expected da from january 2027"
+          "entertainment updates"
         ],
         "long_tail": [
           "Netflix’s New Releases Coming latest news January 2027",
@@ -46,9 +1921,7 @@
           "Netflix’s New Releases Coming entertainment news 2027-01-01",
           "what happened with Netflix’s New Releases Coming"
         ],
-        "trend_keywords": [
-          "expected da from january 2027"
-        ],
+        "trend_keywords": [],
         "entity_keywords": [
           "Netflix’s New Releases Coming",
           "netflix",
@@ -69,7 +1942,7 @@
         "meta_title": "Netflix’s New Releases Coming in January 2027 |…",
         "meta_description": "Netflix’s New Releases Coming: Entertainment update reported by The Hollywood Reporter on 2027-01-01. See verified context, publication time and the…",
         "keywords": [
-          "expected da from january 2027",
+          "Netflix’s New Releases Coming latest news",
           "Netflix’s New Releases Coming",
           "Netflix’s New Releases Coming news",
           "entertainment",
@@ -97,972 +1970,198 @@
           "hollywoodreporter.com Netflix’s New Releases Coming",
           "The Hollywood Reporter entertainment news"
         ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
       }
     },
     {
-      "id": "19b5a6ab",
-      "title": "Storm Eric brings snow and ice warnings for parts of UK",
-      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
+      "id": "a870604d",
+      "title": "Lana Del Rey reveals release date for two new albums",
+      "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "source_domain": "bbc.co.uk",
       "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
+      "country": "GB",
       "language": "en",
-      "published_at": "2027-01-01T12:47:33.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "Storm Eric",
-      "description": "World news reported by BBC Science on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ad6/live/9acf8c20-05d6-11f2-8284-810c579fb08b.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/storm-eric-brings-snow-and-ice-warnings-for-parts-of-uk-19b5a6/",
-      "landing_url": "https://matchapp.tv/?news=19b5a6ab#latest-news",
+      "published_at": "2027-01-01T11:19:42.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "Release",
+      "category": "entertainment",
+      "person": "Lana Del Rey",
+      "description": "Lana Del Rey: release headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1c9/live/4c599300-05cd-11f2-8bbd-7fc3ccdec2af.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/lana-del-rey-reveals-release-date-for-two-new-albums-a87060/",
+      "landing_url": "https://matchapp.tv/?news=a870604d#latest-news",
       "seo": {
-        "primary_keyword": "world news 2027-01-01",
+        "primary_keyword": "Lana Del Rey latest news",
         "short_tail": [
-          "world news",
-          "global headlines",
-          "storm",
-          "eric",
-          "brings",
-          "snow",
-          "ice",
-          "warnings"
+          "Lana Del Rey",
+          "Lana Del Rey news",
+          "release",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
         ],
         "long_tail": [
-          "Storm Eric brings snow and ice warnings for parts of UK 2027-01-01",
-          "world news January 2027"
+          "Lana Del Rey latest news January 2027",
+          "Lana Del Rey release update 2027",
+          "Lana Del Rey news 2027-01-01",
+          "latest release news about Lana Del Rey",
+          "lana del rey lana del rey latest update",
+          "BBC Lana Del Rey release",
+          "latest news about Lana Del Rey January 2027",
+          "Lana Del Rey entertainment news 2027-01-01",
+          "what happened with Lana Del Rey"
         ],
         "trend_keywords": [],
         "entity_keywords": [
-          "storm",
-          "eric",
-          "brings",
-          "snow",
-          "ice",
-          "warnings"
+          "Lana Del Rey",
+          "lana",
+          "del",
+          "rey",
+          "reveals",
+          "release"
         ],
         "freshness_keywords": [
-          "2027-01-01"
+          "January 2027",
+          "2027-01-01",
+          "Lana Del Rey 2027"
         ],
         "source_keywords": [
-          "BBC Science"
+          "BBC Lana Del Rey",
+          "bbc.co.uk Lana Del Rey",
+          "BBC entertainment news"
         ],
-        "meta_title": "Storm Eric brings snow and ice warnings for parts of UK |…",
-        "meta_description": "World report published by BBC Science on 2027-01-01. Open the original report for full context.",
+        "meta_title": "Lana Del Rey reveals release date for two new albums |…",
+        "meta_description": "Lana Del Rey: Release update reported by BBC on 2027-01-01. See verified context, publication time and the original source via MatchApp Ai.",
         "keywords": [
-          "world news 2027-01-01",
-          "world news",
-          "global headlines",
-          "storm",
-          "eric",
-          "brings",
-          "snow",
-          "ice",
-          "warnings",
-          "Storm Eric brings snow and ice warnings for parts of UK 2027-01-01",
-          "world news January 2027",
+          "Lana Del Rey latest news",
+          "Lana Del Rey",
+          "Lana Del Rey news",
+          "release",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "Lana Del Rey latest news January 2027",
+          "Lana Del Rey release update 2027",
+          "Lana Del Rey news 2027-01-01",
+          "latest release news about Lana Del Rey",
+          "lana del rey lana del rey latest update",
+          "BBC Lana Del Rey release",
+          "latest news about Lana Del Rey January 2027",
+          "Lana Del Rey entertainment news 2027-01-01",
+          "what happened with Lana Del Rey",
+          "lana",
+          "del",
+          "rey",
+          "reveals",
+          "January 2027",
           "2027-01-01",
-          "BBC Science"
+          "Lana Del Rey 2027",
+          "BBC Lana Del Rey",
+          "bbc.co.uk Lana Del Rey",
+          "BBC entertainment news"
         ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
       }
     },
     {
-      "id": "e0429e56",
-      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "id": "832073b3",
+      "title": "The Who to return with first album in nearly eight years in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "source_domain": "bbc.co.uk",
       "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
+      "country": "GB",
       "language": "en",
-      "published_at": "2027-01-01T12:16:53.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC World on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/a-flood-of-emotions-one-year-on-from-deadly-swiss-ski-resort-fire-e0429e/",
-      "landing_url": "https://matchapp.tv/?news=e0429e56#latest-news",
+      "published_at": "2027-01-01T09:40:46.000Z",
+      "discovered_at": "2027-01-02T11:43:27.944Z",
+      "event_type": "Music",
+      "category": "entertainment",
+      "person": "The Who",
+      "description": "The Who: music headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a71d/live/88e2b5a0-05c2-11f2-a0fd-d55129ceb920.jpg",
+      "matchapp_url": "https://matchapp.tv/news/articles/the-who-to-return-with-first-album-in-nearly-eight-years-in-2027-832073/",
+      "landing_url": "https://matchapp.tv/?news=832073b3#latest-news",
       "seo": {
-        "primary_keyword": "world news 2027-01-01",
+        "primary_keyword": "The Who latest news",
         "short_tail": [
-          "world news",
-          "global headlines",
-          "flood",
-          "emotions",
-          "one",
-          "year",
-          "deadly",
-          "swiss"
+          "The Who",
+          "The Who news",
+          "music",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates"
         ],
         "long_tail": [
-          "'A flood of emotions' - One year on from deadly Swiss ski resort fire 2027-01-01",
-          "world news January 2027"
+          "The Who latest news January 2027",
+          "The Who music update 2027",
+          "The Who news 2027-01-01",
+          "latest music news about The Who",
+          "who who return first album nearly latest update",
+          "BBC The Who music",
+          "latest news about The Who January 2027",
+          "The Who entertainment news 2027-01-01",
+          "what happened with The Who"
         ],
         "trend_keywords": [],
         "entity_keywords": [
-          "flood",
-          "emotions",
-          "one",
-          "year",
-          "deadly",
-          "swiss"
+          "The Who",
+          "who",
+          "return",
+          "first",
+          "album",
+          "nearly",
+          "eight",
+          "years"
         ],
         "freshness_keywords": [
-          "2027-01-01"
+          "January 2027",
+          "2027-01-01",
+          "The Who 2027"
         ],
         "source_keywords": [
-          "BBC World"
+          "BBC The Who",
+          "bbc.co.uk The Who",
+          "BBC entertainment news"
         ],
-        "meta_title": "'A flood of emotions' - One year on from deadly Swiss ski…",
-        "meta_description": "World report published by BBC World on 2027-01-01. Open the original report for full context.",
+        "meta_title": "The Who to return with first album in nearly eight years…",
+        "meta_description": "The Who: Music update reported by BBC on 2027-01-01. See verified context, publication time and the original source via MatchApp Ai.",
         "keywords": [
-          "world news 2027-01-01",
-          "world news",
-          "global headlines",
-          "flood",
-          "emotions",
-          "one",
-          "year",
-          "deadly",
-          "swiss",
-          "'A flood of emotions' - One year on from deadly Swiss ski resort fire 2027-01-01",
-          "world news January 2027",
+          "The Who latest news",
+          "The Who",
+          "The Who news",
+          "music",
+          "latest entertainment news",
+          "entertainment news",
+          "celebrity news",
+          "entertainment updates",
+          "The Who latest news January 2027",
+          "The Who music update 2027",
+          "The Who news 2027-01-01",
+          "latest music news about The Who",
+          "who who return first album nearly latest update",
+          "BBC The Who music",
+          "latest news about The Who January 2027",
+          "The Who entertainment news 2027-01-01",
+          "what happened with The Who",
+          "who",
+          "return",
+          "first",
+          "album",
+          "nearly",
+          "eight",
+          "years",
+          "January 2027",
           "2027-01-01",
-          "BBC World"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "9d6d53b1",
-      "title": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
-      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2027-01-01T12:05:13.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/p0TYDDaigbwCHl3n6j_Ipe2jiOk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/p/Bzb8ySRw6iSIzLlm7tlQ/afp-20261206-d9n36vx-v1-highres-italypoliticspartiesatreju.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia-9d6d53/",
-      "landing_url": "https://matchapp.tv/?news=9d6d53b1#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2027-01-01",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "ano",
-          "eleicoes",
-          "decisivas",
-          "pode",
-          "ter",
-          "profundo"
-        ],
-        "long_tail": [
-          "Ano de eleições decisivas pode ter profundo impacto na União Europeia 2027-01-01",
-          "notícias mundiais janeiro 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "ano",
-          "eleicoes",
-          "decisivas",
-          "pode",
-          "ter",
-          "profundo"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Ano de eleições decisivas pode ter profundo impacto na…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-01. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2027-01-01",
-          "notícias do mundo",
-          "notícias internacionais",
-          "ano",
-          "eleicoes",
-          "decisivas",
-          "pode",
-          "ter",
-          "profundo",
-          "Ano de eleições decisivas pode ter profundo impacto na União Europeia 2027-01-01",
-          "notícias mundiais janeiro 2027",
-          "2027-01-01",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "17438539",
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2027-01-01T11:53:42.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC World on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/more-than-40-dead-and-dozens-missing-in-kashmir-avalanche-that-buried-village-174385/",
-      "landing_url": "https://matchapp.tv/?news=17438539#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2027-01-01",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "more",
-          "than",
-          "dead",
-          "dozens",
-          "missing",
-          "kashmir"
-        ],
-        "long_tail": [
-          "More than 40 dead and dozens missing in Kashmir avalanche that buried village 2027-01-01",
-          "world news January 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "more",
-          "than",
-          "dead",
-          "dozens",
-          "missing",
-          "kashmir"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "BBC World"
-        ],
-        "meta_title": "More than 40 dead and dozens missing in Kashmir avalanche…",
-        "meta_description": "World report published by BBC World on 2027-01-01. Open the original report for full context.",
-        "keywords": [
-          "world news 2027-01-01",
-          "world news",
-          "global headlines",
-          "more",
-          "than",
-          "dead",
-          "dozens",
-          "missing",
-          "kashmir",
-          "More than 40 dead and dozens missing in Kashmir avalanche that buried village 2027-01-01",
-          "world news January 2027",
-          "2027-01-01",
-          "BBC World"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "794e4c35",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2027-01-01T11:47:07.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC World on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/in-pictures-world-rings-in-new-year-with-spectacular-celebrations-794e4c/",
-      "landing_url": "https://matchapp.tv/?news=794e4c35#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2027-01-01",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "pictures",
-          "world",
-          "rings",
-          "new",
-          "year",
-          "spectacular"
-        ],
-        "long_tail": [
-          "In pictures: World rings in new year with spectacular celebrations 2027-01-01",
-          "world news January 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "pictures",
-          "world",
-          "rings",
-          "new",
-          "year",
-          "spectacular"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "BBC World"
-        ],
-        "meta_title": "In pictures: World rings in new year with spectacular…",
-        "meta_description": "World report published by BBC World on 2027-01-01. Open the original report for full context.",
-        "keywords": [
-          "world news 2027-01-01",
-          "world news",
-          "global headlines",
-          "pictures",
-          "world",
-          "rings",
-          "new",
-          "year",
-          "spectacular",
-          "In pictures: World rings in new year with spectacular celebrations 2027-01-01",
-          "world news January 2027",
-          "2027-01-01",
-          "BBC World"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "91adff2c",
-      "title": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
-      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/por-que-trump-assinou-lei-que-proibe-venda-de-carros-chineses-nos-eua-ate-2042.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2027-01-01T11:14:41.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/4G7etaWjA3KDVww7XERc-WJ8Cvg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/r/h/1AcsPzTNWU3KBKs0dBOA/carrochina.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/por-que-trump-assinou-lei-que-proibe-venda-de-carros-chineses-nos-eua-ate-2042-91adff/",
-      "landing_url": "https://matchapp.tv/?news=91adff2c#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2027-01-01",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "que",
-          "trump",
-          "assinou",
-          "lei",
-          "que",
-          "proibe"
-        ],
-        "long_tail": [
-          "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042 2027-01-01",
-          "notícias mundiais janeiro 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "que",
-          "trump",
-          "assinou",
-          "lei",
-          "que",
-          "proibe"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Por que Trump assinou lei que proíbe venda de carros…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-01. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2027-01-01",
-          "notícias do mundo",
-          "notícias internacionais",
-          "que",
-          "trump",
-          "assinou",
-          "lei",
-          "proibe",
-          "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042 2027-01-01",
-          "notícias mundiais janeiro 2027",
-          "2027-01-01",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "0f1d1b94",
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2027-01-01T11:03:29.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC World on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/israeli-strikes-kill-13-palestinians-in-gaza-rescuers-say-0f1d1b/",
-      "landing_url": "https://matchapp.tv/?news=0f1d1b94#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2027-01-01",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "israeli",
-          "strikes",
-          "kill",
-          "palestinians",
-          "gaza",
-          "rescuers"
-        ],
-        "long_tail": [
-          "Israeli strikes kill 13 Palestinians in Gaza, rescuers say 2027-01-01",
-          "world news January 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "israeli",
-          "strikes",
-          "kill",
-          "palestinians",
-          "gaza",
-          "rescuers"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "BBC World"
-        ],
-        "meta_title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say…",
-        "meta_description": "World report published by BBC World on 2027-01-01. Open the original report for full context.",
-        "keywords": [
-          "world news 2027-01-01",
-          "world news",
-          "global headlines",
-          "israeli",
-          "strikes",
-          "kill",
-          "palestinians",
-          "gaza",
-          "rescuers",
-          "Israeli strikes kill 13 Palestinians in Gaza, rescuers say 2027-01-01",
-          "world news January 2027",
-          "2027-01-01",
-          "BBC World"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "cee965ff",
-      "title": "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana",
-      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/equipes-de-resgate-buscam-sobreviventes-avalanche-himalaia-caxemira.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2027-01-01T11:03:07.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/ayOF4o6AY_0RT4EZPTBwkprdCro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/E/q/hOhDz6QimZlB11DxAg3Q/ap27001267986779.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/equipes-de-resgate-buscam-sobreviventes-apos-avalanche-soterrar-vilarejo-na-caxe-cee965/",
-      "landing_url": "https://matchapp.tv/?news=cee965ff#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2027-01-01",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "equipes",
-          "resgate",
-          "buscam",
-          "sobreviventes",
-          "apos",
-          "avalanche"
-        ],
-        "long_tail": [
-          "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana 2027-01-01",
-          "notícias mundiais janeiro 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "equipes",
-          "resgate",
-          "buscam",
-          "sobreviventes",
-          "apos",
-          "avalanche"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Equipes de resgate buscam sobreviventes após avalanche…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-01. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2027-01-01",
-          "notícias do mundo",
-          "notícias internacionais",
-          "equipes",
-          "resgate",
-          "buscam",
-          "sobreviventes",
-          "apos",
-          "avalanche",
-          "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana 2027-01-01",
-          "notícias mundiais janeiro 2027",
-          "2027-01-01",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "bc1ca09a",
-      "title": "EUA tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria; Brasil está na lista",
-      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/o-historico-de-intervencoes-dos-eua-na-america-latina.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2027-01-01T10:45:52.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/vZ4f5YgEtY-k3e_Vs28dNPgop_4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/z/upw9gzSUeizZTsUjMrBg/2026-01-05t144707z-376216995-rc22viaq2nv6-rtrmadp-3-usa-venezuela-maduro-new-york.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/eua-tentaram-derrubar-governos-23-vezes-na-america-latina-durante-a-guerra-fria--bc1ca0/",
-      "landing_url": "https://matchapp.tv/?news=bc1ca09a#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2027-01-01",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "eua",
-          "tentaram",
-          "derrubar",
-          "governos",
-          "vezes",
-          "america"
-        ],
-        "long_tail": [
-          "EUA tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria; Brasil está na lista 2027-01-01",
-          "notícias mundiais janeiro 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "eua",
-          "tentaram",
-          "derrubar",
-          "governos",
-          "vezes",
-          "america"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "EUA tentaram derrubar governos 23 vezes na América Latina…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-01. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2027-01-01",
-          "notícias do mundo",
-          "notícias internacionais",
-          "eua",
-          "tentaram",
-          "derrubar",
-          "governos",
-          "vezes",
-          "america",
-          "EUA tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria; Brasil está na lista 2027-01-01",
-          "notícias mundiais janeiro 2027",
-          "2027-01-01",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "e683747a",
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2027-01-01T10:41:37.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "Raúl Castro",
-      "description": "World news reported by BBC World on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/raul-castro-says-cuba-will-overcome-obstacles-as-trump-says-castros-could-leave--e68374/",
-      "landing_url": "https://matchapp.tv/?news=e683747a#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2027-01-01",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "raul",
-          "castro",
-          "says",
-          "cuba",
-          "will",
-          "overcome"
-        ],
-        "long_tail": [
-          "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country 2027-01-01",
-          "world news January 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "raul",
-          "castro",
-          "says",
-          "cuba",
-          "will",
-          "overcome"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "BBC World"
-        ],
-        "meta_title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump…",
-        "meta_description": "World report published by BBC World on 2027-01-01. Open the original report for full context.",
-        "keywords": [
-          "world news 2027-01-01",
-          "world news",
-          "global headlines",
-          "raul",
-          "castro",
-          "says",
-          "cuba",
-          "will",
-          "overcome",
-          "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country 2027-01-01",
-          "world news January 2027",
-          "2027-01-01",
-          "BBC World"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "73567f0e",
-      "title": "Ataques de Israel matam 12 pessoas em Gaza, entre elas duas crianças, dizem autoridades palestinas",
-      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/ataques-de-israel-matam-12-pessoas-em-gaza-entre-elas-duas-criancas-dizem-autoridades-palestinas.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2027-01-01T10:30:01.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by G1 Mundo on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/YsXE3_oiI1vW_9kSjQYyrdc26kc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/R/G/2deStKS0ivQ1kOIbvibQ/2027-01-01t093314z-1973887034-rc2ijpahaxqz-rtrmadp-3-israel-palestinians-gaza.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/ataques-de-israel-matam-12-pessoas-em-gaza-entre-elas-duas-criancas-dizem-autori-73567f/",
-      "landing_url": "https://matchapp.tv/?news=73567f0e#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2027-01-01",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "ataques",
-          "israel",
-          "matam",
-          "pessoas",
-          "gaza",
-          "entre"
-        ],
-        "long_tail": [
-          "Ataques de Israel matam 12 pessoas em Gaza, entre elas duas crianças, dizem autoridades palestinas 2027-01-01",
-          "notícias mundiais janeiro 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "ataques",
-          "israel",
-          "matam",
-          "pessoas",
-          "gaza",
-          "entre"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Ataques de Israel matam 12 pessoas em Gaza, entre elas…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-01. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2027-01-01",
-          "notícias do mundo",
-          "notícias internacionais",
-          "ataques",
-          "israel",
-          "matam",
-          "pessoas",
-          "gaza",
-          "entre",
-          "Ataques de Israel matam 12 pessoas em Gaza, entre elas duas crianças, dizem autoridades palestinas 2027-01-01",
-          "notícias mundiais janeiro 2027",
-          "2027-01-01",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "2415c1b8",
-      "title": "Papa Leão XIV alerta contra a 'adoração do poder' em missa de Ano Novo",
-      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/papa-leao-xiv-alerta-contra-a-adoracao-do-poder-em-missa-de-ano-novo.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2027-01-01T10:22:54.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "Papa Leão XIV",
-      "description": "World news reported by G1 Mundo on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/MW1LekpSzgVSbydJemqKuJM7uIQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/T/v/RtoZBbSiWXrneQm3PQSw/2027-01-01t100749z-1830612922-rc2mjpa3y460-rtrmadp-3-pope-peace.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/papa-leao-xiv-alerta-contra-a-adoracao-do-poder-em-missa-de-ano-novo-2415c1/",
-      "landing_url": "https://matchapp.tv/?news=2415c1b8#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2027-01-01",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "papa",
-          "leao",
-          "xiv",
-          "alerta",
-          "contra",
-          "adoracao"
-        ],
-        "long_tail": [
-          "Papa Leão XIV alerta contra a 'adoração do poder' em missa de Ano Novo 2027-01-01",
-          "notícias mundiais janeiro 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "papa",
-          "leao",
-          "xiv",
-          "alerta",
-          "contra",
-          "adoracao"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Papa Leão XIV alerta contra a 'adoração do poder' em missa…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-01. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2027-01-01",
-          "notícias do mundo",
-          "notícias internacionais",
-          "papa",
-          "leao",
-          "xiv",
-          "alerta",
-          "contra",
-          "adoracao",
-          "Papa Leão XIV alerta contra a 'adoração do poder' em missa de Ano Novo 2027-01-01",
-          "notícias mundiais janeiro 2027",
-          "2027-01-01",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "71c9730a",
-      "title": "Ano Novo 2027: veja a virada no Brasil e no mundo",
-      "url": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2027-01-01T10:21:51.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "Ano Novo",
-      "description": "World news reported by G1 Mundo on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/yozUnTWqwIQ2ZSHtLFGrKXFuFWI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/o/B/BAWWhDR82EYsPFLcFj4g/01riotur2.jpeg",
-      "matchapp_url": "https://matchapp.tv/news/articles/ano-novo-2027-veja-a-virada-no-brasil-e-no-mundo-71c973/",
-      "landing_url": "https://matchapp.tv/?news=71c9730a#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2027-01-01",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "ano",
-          "novo",
-          "2027",
-          "veja",
-          "virada",
-          "brasil"
-        ],
-        "long_tail": [
-          "Ano Novo 2027: veja a virada no Brasil e no mundo 2027-01-01",
-          "notícias mundiais janeiro 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "ano",
-          "novo",
-          "2027",
-          "veja",
-          "virada",
-          "brasil"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Ano Novo 2027: veja a virada no Brasil e no mundo |…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-01. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2027-01-01",
-          "notícias do mundo",
-          "notícias internacionais",
-          "ano",
-          "novo",
-          "2027",
-          "veja",
-          "virada",
-          "brasil",
-          "Ano Novo 2027: veja a virada no Brasil e no mundo 2027-01-01",
-          "notícias mundiais janeiro 2027",
-          "2027-01-01",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "df589225",
-      "title": "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações",
-      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
-      "source": "G1 Mundo",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "GLOBAL",
-      "language": "pt",
-      "published_at": "2027-01-01T10:13:34.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "Reino Unido",
-      "description": "World news reported by G1 Mundo on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://s2-g1.glbimg.com/iBBgcsrZ1BfEwMIlYZJgqYSpAiM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/a/3/02XcQ0TjipnvTxqLAYHw/foto-1-projeto-facu.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/reino-unido-e-o-primeiro-pais-da-europa-a-proibir-venda-de-cigarros-para-as-nova-df5892/",
-      "landing_url": "https://matchapp.tv/?news=df589225#latest-news",
-      "seo": {
-        "primary_keyword": "notícias do mundo 2027-01-01",
-        "short_tail": [
-          "notícias do mundo",
-          "notícias internacionais",
-          "reino",
-          "unido",
-          "primeiro",
-          "pais",
-          "europa",
-          "proibir"
-        ],
-        "long_tail": [
-          "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações 2027-01-01",
-          "notícias mundiais janeiro 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "reino",
-          "unido",
-          "primeiro",
-          "pais",
-          "europa",
-          "proibir"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "G1 Mundo"
-        ],
-        "meta_title": "Reino Unido é o primeiro país da Europa a proibir venda de…",
-        "meta_description": "Notícia internacional publicada por G1 Mundo em 2027-01-01. Abra a fonte original para o contexto completo.",
-        "keywords": [
-          "notícias do mundo 2027-01-01",
-          "notícias do mundo",
-          "notícias internacionais",
-          "reino",
-          "unido",
-          "primeiro",
-          "pais",
-          "europa",
-          "proibir",
-          "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações 2027-01-01",
-          "notícias mundiais janeiro 2027",
-          "2027-01-01",
-          "G1 Mundo"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
+          "The Who 2027",
+          "BBC The Who",
+          "bbc.co.uk The Who",
+          "BBC entertainment news"
+        ],
+        "seo_generated_at": "2027-01-02T11:43:27.944Z"
       }
     },
     {
@@ -1160,75 +2259,6 @@
       }
     },
     {
-      "id": "fea5adb0",
-      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2027-01-01T09:03:55.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "Storm Eric",
-      "description": "World news reported by BBC Science on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/storm-eric-brings-new-year-s-day-snow-and-wind-warnings-for-parts-of-uk-fea5ad/",
-      "landing_url": "https://matchapp.tv/?news=fea5adb0#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2027-01-01",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "storm",
-          "eric",
-          "brings",
-          "new",
-          "year",
-          "day"
-        ],
-        "long_tail": [
-          "Storm Eric brings New Year's Day snow and wind warnings for parts of UK 2027-01-01",
-          "world news January 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "storm",
-          "eric",
-          "brings",
-          "new",
-          "year",
-          "day"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "BBC Science"
-        ],
-        "meta_title": "Storm Eric brings New Year's Day snow and wind warnings…",
-        "meta_description": "World report published by BBC Science on 2027-01-01. Open the original report for full context.",
-        "keywords": [
-          "world news 2027-01-01",
-          "world news",
-          "global headlines",
-          "storm",
-          "eric",
-          "brings",
-          "new",
-          "year",
-          "day",
-          "Storm Eric brings New Year's Day snow and wind warnings for parts of UK 2027-01-01",
-          "world news January 2027",
-          "2027-01-01",
-          "BBC Science"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
       "id": "404c9b9c",
       "title": "Elon Musk Misses His Own Deadline to Release a Full-Length AI ‘Odyssey’ Movie",
       "url": "https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/",
@@ -1315,171 +2345,6 @@
           "Elon Musk Misses His 2027",
           "The Hollywood Reporter Elon Musk Misses His",
           "hollywoodreporter.com Elon Musk Misses His",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "1cb010cc",
-      "title": "Trust hopes to return wild beavers to county in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GLOBAL",
-      "language": "en",
-      "published_at": "2027-01-01T07:14:50.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "World",
-      "category": "world",
-      "person": "",
-      "description": "World news reported by BBC Science on 2027-01-01. MatchApp links to the original report for its complete context and ongoing updates.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0af5/live/b2c33940-fad6-11f1-9a3b-5d1eca5dc5f4.png",
-      "matchapp_url": "https://matchapp.tv/news/articles/trust-hopes-to-return-wild-beavers-to-county-in-2027-1cb010/",
-      "landing_url": "https://matchapp.tv/?news=1cb010cc#latest-news",
-      "seo": {
-        "primary_keyword": "world news 2027-01-01",
-        "short_tail": [
-          "world news",
-          "global headlines",
-          "trust",
-          "hopes",
-          "return",
-          "wild",
-          "beavers",
-          "county"
-        ],
-        "long_tail": [
-          "Trust hopes to return wild beavers to county in 2027 2027-01-01",
-          "world news January 2027"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "trust",
-          "hopes",
-          "return",
-          "wild",
-          "beavers",
-          "county"
-        ],
-        "freshness_keywords": [
-          "2027-01-01"
-        ],
-        "source_keywords": [
-          "BBC Science"
-        ],
-        "meta_title": "Trust hopes to return wild beavers to county in 2027 |…",
-        "meta_description": "World report published by BBC Science on 2027-01-01. Open the original report for full context.",
-        "keywords": [
-          "world news 2027-01-01",
-          "world news",
-          "global headlines",
-          "trust",
-          "hopes",
-          "return",
-          "wild",
-          "beavers",
-          "county",
-          "Trust hopes to return wild beavers to county in 2027 2027-01-01",
-          "world news January 2027",
-          "2027-01-01",
-          "BBC Science"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "b228fe6a",
-      "title": "Alicia Keys to Return as Host of the 2027 Grammys",
-      "url": "https://www.hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2027-01-01T05:21:24.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "Awards",
-      "category": "entertainment",
-      "person": "Alicia Keys",
-      "description": "Alicia Keys: awards headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-1202162010.jpg?crop=0px%2C391px%2C4000px%2C2238px&resize=1440%2C810",
-      "matchapp_url": "https://matchapp.tv/news/articles/alicia-keys-to-return-as-host-of-the-2027-grammys-b228fe/",
-      "landing_url": "https://matchapp.tv/?news=b228fe6a#latest-news",
-      "seo": {
-        "primary_keyword": "Alicia Keys latest news",
-        "short_tail": [
-          "Alicia Keys",
-          "Alicia Keys news",
-          "awards",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "Alicia Keys latest news January 2027",
-          "Alicia Keys awards update 2027",
-          "Alicia Keys news 2027-01-01",
-          "latest awards news about Alicia Keys",
-          "alicia keys alicia keys return host latest update",
-          "The Hollywood Reporter Alicia Keys awards",
-          "latest news about Alicia Keys January 2027",
-          "Alicia Keys entertainment news 2027-01-01",
-          "what happened with Alicia Keys"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "Alicia Keys",
-          "alicia",
-          "keys",
-          "return",
-          "host",
-          "2027",
-          "grammys"
-        ],
-        "freshness_keywords": [
-          "January 2027",
-          "2027-01-01",
-          "Alicia Keys 2027"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter Alicia Keys",
-          "hollywoodreporter.com Alicia Keys",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "Alicia Keys to Return as Host of the 2027 Grammys |…",
-        "meta_description": "Alicia Keys: Awards update reported by The Hollywood Reporter on 2027-01-01. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "Alicia Keys latest news",
-          "Alicia Keys",
-          "Alicia Keys news",
-          "awards",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "Alicia Keys latest news January 2027",
-          "Alicia Keys awards update 2027",
-          "Alicia Keys news 2027-01-01",
-          "latest awards news about Alicia Keys",
-          "alicia keys alicia keys return host latest update",
-          "The Hollywood Reporter Alicia Keys awards",
-          "latest news about Alicia Keys January 2027",
-          "Alicia Keys entertainment news 2027-01-01",
-          "what happened with Alicia Keys",
-          "alicia",
-          "keys",
-          "return",
-          "host",
-          "2027",
-          "grammys",
-          "January 2027",
-          "2027-01-01",
-          "Alicia Keys 2027",
-          "The Hollywood Reporter Alicia Keys",
-          "hollywoodreporter.com Alicia Keys",
           "The Hollywood Reporter entertainment news"
         ],
         "seo_generated_at": "2027-01-01T13:07:02.477Z"
@@ -1587,102 +2452,6 @@
       }
     },
     {
-      "id": "41010f95",
-      "title": "Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/critic-pulls-harry-potter-rotten-tomatoes-review-jk-rowling-1236788378/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2027-01-01T01:50:09.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "Music",
-      "category": "entertainment",
-      "person": "Critic Pulls",
-      "description": "Critic Pulls: music headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/FotoJet-2026-12-22T134439.718.jpg?w=1440&h=810&crop=1",
-      "matchapp_url": "https://matchapp.tv/news/articles/critic-pulls-harry-potter-rotten-tomatoes-review-following-backlash-for-not-watc-41010f/",
-      "landing_url": "https://matchapp.tv/?news=41010f95#latest-news",
-      "seo": {
-        "primary_keyword": "Critic Pulls latest news",
-        "short_tail": [
-          "Critic Pulls",
-          "Critic Pulls news",
-          "music",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "Critic Pulls latest news January 2027",
-          "Critic Pulls music update 2027",
-          "Critic Pulls news 2027-01-01",
-          "latest music news about Critic Pulls",
-          "critic pulls critic pulls harry potter latest update",
-          "The Hollywood Reporter Critic Pulls music",
-          "latest news about Critic Pulls January 2027",
-          "Critic Pulls entertainment news 2027-01-01",
-          "what happened with Critic Pulls"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "Critic Pulls",
-          "critic",
-          "pulls",
-          "harry",
-          "potter",
-          "rotten",
-          "tomatoes"
-        ],
-        "freshness_keywords": [
-          "January 2027",
-          "2027-01-01",
-          "Critic Pulls 2027"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter Critic Pulls",
-          "hollywoodreporter.com Critic Pulls",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review…",
-        "meta_description": "Critic Pulls: Music update reported by The Hollywood Reporter on 2027-01-01. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "Critic Pulls latest news",
-          "Critic Pulls",
-          "Critic Pulls news",
-          "music",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "Critic Pulls latest news January 2027",
-          "Critic Pulls music update 2027",
-          "Critic Pulls news 2027-01-01",
-          "latest music news about Critic Pulls",
-          "critic pulls critic pulls harry potter latest update",
-          "The Hollywood Reporter Critic Pulls music",
-          "latest news about Critic Pulls January 2027",
-          "Critic Pulls entertainment news 2027-01-01",
-          "what happened with Critic Pulls",
-          "critic",
-          "pulls",
-          "harry",
-          "potter",
-          "rotten",
-          "tomatoes",
-          "January 2027",
-          "2027-01-01",
-          "Critic Pulls 2027",
-          "The Hollywood Reporter Critic Pulls",
-          "hollywoodreporter.com Critic Pulls",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
       "id": "f5c3bd06",
       "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
       "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
@@ -1772,291 +2541,6 @@
           "BBC Actor Kiefer Sutherland",
           "bbc.co.uk Actor Kiefer Sutherland",
           "BBC entertainment news"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "3c406d4f",
-      "title": "‘Real Housewives’ Star Wendy Osefo’s Husband Says Netflix Should Make a Movie About Their “Story” After Legal Battle",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/real-housewives-wendy-osefo-husband-netflix-movie-legal-battle-1236788022/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2027-01-01T00:41:08.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "",
-      "description": "entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2213236057-H-2026.jpg?w=1296&h=730&crop=1",
-      "matchapp_url": "https://matchapp.tv/news/articles/real-housewives-star-wendy-osefo-s-husband-says-netflix-should-make-a-movie-abou-3c406d/",
-      "landing_url": "https://matchapp.tv/?news=3c406d4f#latest-news",
-      "seo": {
-        "primary_keyword": "real housewives star wendy latest news",
-        "short_tail": [
-          "real housewives star wendy",
-          "real housewives star wendy news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "real housewives star wendy latest news January 2027",
-          "real housewives star wendy entertainment update 2027",
-          "real housewives star wendy news 2027-01-01",
-          "latest entertainment news about real housewives star wendy",
-          "real housewives star wendy osefo husband latest update",
-          "The Hollywood Reporter real housewives star wendy entertainment",
-          "latest news about real housewives star wendy January 2027",
-          "real housewives star wendy entertainment news 2027-01-01",
-          "what happened with real housewives star wendy"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "real",
-          "housewives",
-          "star",
-          "wendy",
-          "osefo",
-          "husband",
-          "says",
-          "netflix"
-        ],
-        "freshness_keywords": [
-          "January 2027",
-          "2027-01-01",
-          "real housewives star wendy 2027"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter real housewives star wendy",
-          "hollywoodreporter.com real housewives star wendy",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "‘Real Housewives’ Star Wendy Osefo’s Husband Says Netflix…",
-        "meta_description": "Entertainment update reported by The Hollywood Reporter on 2027-01-01. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "real housewives star wendy latest news",
-          "real housewives star wendy",
-          "real housewives star wendy news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "real housewives star wendy latest news January 2027",
-          "real housewives star wendy entertainment update 2027",
-          "real housewives star wendy news 2027-01-01",
-          "latest entertainment news about real housewives star wendy",
-          "real housewives star wendy osefo husband latest update",
-          "The Hollywood Reporter real housewives star wendy entertainment",
-          "latest news about real housewives star wendy January 2027",
-          "real housewives star wendy entertainment news 2027-01-01",
-          "what happened with real housewives star wendy",
-          "real",
-          "housewives",
-          "star",
-          "wendy",
-          "osefo",
-          "husband",
-          "says",
-          "netflix",
-          "January 2027",
-          "2027-01-01",
-          "real housewives star wendy 2027",
-          "The Hollywood Reporter real housewives star wendy",
-          "hollywoodreporter.com real housewives star wendy",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "d326e921",
-      "title": "Kiefer Sutherland Charged in L.A. Ride-Share Driver Altercation",
-      "url": "https://www.hollywoodreporter.com/news/general-news/kiefer-sutherland-charged-l-a-ride-share-driver-altercation-1236788327/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2027-01-01T00:36:36.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "Kiefer Sutherland Charged",
-      "description": "Kiefer Sutherland Charged: entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Kiefer-Sutherland-getty-H-2026.png?w=1296&h=730&crop=1",
-      "matchapp_url": "https://matchapp.tv/news/articles/kiefer-sutherland-charged-in-l-a-ride-share-driver-altercation-d326e9/",
-      "landing_url": "https://matchapp.tv/?news=d326e921#latest-news",
-      "seo": {
-        "primary_keyword": "Kiefer Sutherland Charged latest news",
-        "short_tail": [
-          "Kiefer Sutherland Charged",
-          "Kiefer Sutherland Charged news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "Kiefer Sutherland Charged latest news January 2027",
-          "Kiefer Sutherland Charged entertainment update 2027",
-          "Kiefer Sutherland Charged news 2027-01-01",
-          "latest entertainment news about Kiefer Sutherland Charged",
-          "kiefer sutherland charged kiefer sutherland charged latest update",
-          "The Hollywood Reporter Kiefer Sutherland Charged entertainment",
-          "latest news about Kiefer Sutherland Charged January 2027",
-          "Kiefer Sutherland Charged entertainment news 2027-01-01",
-          "what happened with Kiefer Sutherland Charged"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "Kiefer Sutherland Charged",
-          "kiefer",
-          "sutherland",
-          "charged",
-          "ride",
-          "share"
-        ],
-        "freshness_keywords": [
-          "January 2027",
-          "2027-01-01",
-          "Kiefer Sutherland Charged 2027"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter Kiefer Sutherland Charged",
-          "hollywoodreporter.com Kiefer Sutherland Charged",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "Kiefer Sutherland Charged in L.A. Ride-Share Driver…",
-        "meta_description": "Kiefer Sutherland Charged: Entertainment update reported by The Hollywood Reporter on 2027-01-01. See verified context, publication time and the original…",
-        "keywords": [
-          "Kiefer Sutherland Charged latest news",
-          "Kiefer Sutherland Charged",
-          "Kiefer Sutherland Charged news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "Kiefer Sutherland Charged latest news January 2027",
-          "Kiefer Sutherland Charged entertainment update 2027",
-          "Kiefer Sutherland Charged news 2027-01-01",
-          "latest entertainment news about Kiefer Sutherland Charged",
-          "kiefer sutherland charged kiefer sutherland charged latest update",
-          "The Hollywood Reporter Kiefer Sutherland Charged entertainment",
-          "latest news about Kiefer Sutherland Charged January 2027",
-          "Kiefer Sutherland Charged entertainment news 2027-01-01",
-          "what happened with Kiefer Sutherland Charged",
-          "kiefer",
-          "sutherland",
-          "charged",
-          "ride",
-          "share",
-          "January 2027",
-          "2027-01-01",
-          "Kiefer Sutherland Charged 2027",
-          "The Hollywood Reporter Kiefer Sutherland Charged",
-          "hollywoodreporter.com Kiefer Sutherland Charged",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "cdc6b58e",
-      "title": "The Best Horror Movies of 2026",
-      "url": "https://www.hollywoodreporter.com/lists/the-best-horror-movies-2026/",
-      "source": "The Hollywood Reporter",
-      "source_domain": "hollywoodreporter.com",
-      "source_home": "https://www.hollywoodreporter.com",
-      "country": "US",
-      "language": "en",
-      "published_at": "2026-12-31T23:48:22.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "The Best Horror Movies",
-      "description": "The Best Horror Movies: entertainment headline reported by The Hollywood Reporter. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDTESE_K3001-H-2026.jpg?w=1296&h=730&crop=1",
-      "matchapp_url": "https://matchapp.tv/news/articles/the-best-horror-movies-of-2026-cdc6b5/",
-      "landing_url": "https://matchapp.tv/?news=cdc6b58e#latest-news",
-      "seo": {
-        "primary_keyword": "The Best Horror Movies latest news",
-        "short_tail": [
-          "The Best Horror Movies",
-          "The Best Horror Movies news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "The Best Horror Movies latest news December 2026",
-          "The Best Horror Movies entertainment update 2026",
-          "The Best Horror Movies news 2026-12-31",
-          "latest entertainment news about The Best Horror Movies",
-          "best horror movies best horror movies latest update",
-          "The Hollywood Reporter The Best Horror Movies entertainment",
-          "latest news about The Best Horror Movies December 2026",
-          "The Best Horror Movies entertainment news 2026-12-31",
-          "what happened with The Best Horror Movies"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "The Best Horror Movies",
-          "best",
-          "horror",
-          "movies",
-          "2026"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-31",
-          "The Best Horror Movies 2026"
-        ],
-        "source_keywords": [
-          "The Hollywood Reporter The Best Horror Movies",
-          "hollywoodreporter.com The Best Horror Movies",
-          "The Hollywood Reporter entertainment news"
-        ],
-        "meta_title": "The Best Horror Movies of 2026 | Entertainment News |…",
-        "meta_description": "The Best Horror Movies: Entertainment update reported by The Hollywood Reporter on 2026-12-31. See verified context, publication time and the original…",
-        "keywords": [
-          "The Best Horror Movies latest news",
-          "The Best Horror Movies",
-          "The Best Horror Movies news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "The Best Horror Movies latest news December 2026",
-          "The Best Horror Movies entertainment update 2026",
-          "The Best Horror Movies news 2026-12-31",
-          "latest entertainment news about The Best Horror Movies",
-          "best horror movies best horror movies latest update",
-          "The Hollywood Reporter The Best Horror Movies entertainment",
-          "latest news about The Best Horror Movies December 2026",
-          "The Best Horror Movies entertainment news 2026-12-31",
-          "what happened with The Best Horror Movies",
-          "best",
-          "horror",
-          "movies",
-          "2026",
-          "December 2026",
-          "2026-12-31",
-          "The Best Horror Movies 2026",
-          "The Hollywood Reporter The Best Horror Movies",
-          "hollywoodreporter.com The Best Horror Movies",
-          "The Hollywood Reporter entertainment news"
         ],
         "seo_generated_at": "2027-01-01T13:07:02.477Z"
       }
@@ -2937,102 +3421,6 @@
       }
     },
     {
-      "id": "22e4f852",
-      "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
-      "url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GB",
-      "language": "en",
-      "published_at": "2026-12-31T01:57:48.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "Claudia Winkleman",
-      "description": "Claudia Winkleman: entertainment headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d302/live/23a952f0-053d-11f2-83aa-1be806eb3ef7.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/claudia-winkleman-on-the-total-difference-between-civilian-and-celebrity-traitor-22e4f8/",
-      "landing_url": "https://matchapp.tv/?news=22e4f852#latest-news",
-      "seo": {
-        "primary_keyword": "Claudia Winkleman latest news",
-        "short_tail": [
-          "Claudia Winkleman",
-          "Claudia Winkleman news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "Claudia Winkleman latest news December 2026",
-          "Claudia Winkleman entertainment update 2026",
-          "Claudia Winkleman news 2026-12-31",
-          "latest entertainment news about Claudia Winkleman",
-          "claudia winkleman claudia winkleman total difference latest update",
-          "BBC Claudia Winkleman entertainment",
-          "latest news about Claudia Winkleman December 2026",
-          "Claudia Winkleman entertainment news 2026-12-31",
-          "what happened with Claudia Winkleman"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "Claudia Winkleman",
-          "claudia",
-          "winkleman",
-          "total",
-          "difference",
-          "between",
-          "civilian"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-31",
-          "Claudia Winkleman 2026"
-        ],
-        "source_keywords": [
-          "BBC Claudia Winkleman",
-          "bbc.co.uk Claudia Winkleman",
-          "BBC entertainment news"
-        ],
-        "meta_title": "Claudia Winkleman on the 'total difference' between…",
-        "meta_description": "Claudia Winkleman: Entertainment update reported by BBC on 2026-12-31. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "Claudia Winkleman latest news",
-          "Claudia Winkleman",
-          "Claudia Winkleman news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "Claudia Winkleman latest news December 2026",
-          "Claudia Winkleman entertainment update 2026",
-          "Claudia Winkleman news 2026-12-31",
-          "latest entertainment news about Claudia Winkleman",
-          "claudia winkleman claudia winkleman total difference latest update",
-          "BBC Claudia Winkleman entertainment",
-          "latest news about Claudia Winkleman December 2026",
-          "Claudia Winkleman entertainment news 2026-12-31",
-          "what happened with Claudia Winkleman",
-          "claudia",
-          "winkleman",
-          "total",
-          "difference",
-          "between",
-          "civilian",
-          "December 2026",
-          "2026-12-31",
-          "Claudia Winkleman 2026",
-          "BBC Claudia Winkleman",
-          "bbc.co.uk Claudia Winkleman",
-          "BBC entertainment news"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
       "id": "04835e28",
       "title": "'Como seguir em frente depois de perder a vida que amávamos?': o recomeço de dublê após grave acidente nas filmagens de 'Resident Evil 6'",
       "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/30/como-seguir-em-frente-depois-de-perder-a-vida-que-amavamos-o-recomeco-de-duble-apos-grave-acidente-nas-filmagens-de-resident-evil-6.ghtml",
@@ -3129,396 +3517,6 @@
           "G1 como seguir frente depois",
           "g1.globo.com como seguir frente depois",
           "G1 entertainment news"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "76293e78",
-      "title": "Roberta Sá apronta álbum de músicas inéditas para 2027",
-      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/30/roberta-sa-apronta-album-de-musicas-ineditas-para-2027.ghtml",
-      "source": "G1",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "BR",
-      "language": "pt",
-      "published_at": "2026-12-30T18:02:51.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "Music",
-      "category": "entertainment",
-      "person": "",
-      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
-      "image": "https://s2-g1.glbimg.com/-_URunOYsUAz1dI3GYdmM9wE6lw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/M/BjAKLVSbOp3A3H7WhMug/robertasa.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/roberta-sa-apronta-album-de-musicas-ineditas-para-2027-76293e/",
-      "landing_url": "https://matchapp.tv/?news=76293e78#latest-news",
-      "seo": {
-        "primary_keyword": "roberta apronta album musicas últimas notícias",
-        "short_tail": [
-          "roberta apronta album musicas",
-          "roberta apronta album musicas news",
-          "music",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje"
-        ],
-        "long_tail": [
-          "roberta apronta album musicas latest news December 2026",
-          "roberta apronta album musicas music update 2026",
-          "roberta apronta album musicas news 2026-12-30",
-          "latest music news about roberta apronta album musicas",
-          "roberta apronta album musicas ineditas 2027 latest update",
-          "G1 roberta apronta album musicas music",
-          "últimas notícias sobre roberta apronta album musicas dezembro 2026",
-          "roberta apronta album musicas notícia de 2026-12-30",
-          "o que aconteceu com roberta apronta album musicas"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "roberta",
-          "apronta",
-          "album",
-          "musicas",
-          "ineditas",
-          "2027"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-30",
-          "dezembro 2026",
-          "roberta apronta album musicas 2026"
-        ],
-        "source_keywords": [
-          "G1 roberta apronta album musicas",
-          "g1.globo.com roberta apronta album musicas",
-          "G1 entertainment news"
-        ],
-        "meta_title": "Roberta Sá apronta álbum de músicas inéditas para 2027 |…",
-        "meta_description": "Notícia publicada por G1 em 2026-12-30. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
-        "keywords": [
-          "roberta apronta album musicas últimas notícias",
-          "roberta apronta album musicas",
-          "roberta apronta album musicas news",
-          "music",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje",
-          "roberta apronta album musicas latest news December 2026",
-          "roberta apronta album musicas music update 2026",
-          "roberta apronta album musicas news 2026-12-30",
-          "latest music news about roberta apronta album musicas",
-          "roberta apronta album musicas ineditas 2027 latest update",
-          "G1 roberta apronta album musicas music",
-          "últimas notícias sobre roberta apronta album musicas dezembro 2026",
-          "roberta apronta album musicas notícia de 2026-12-30",
-          "o que aconteceu com roberta apronta album musicas",
-          "roberta",
-          "apronta",
-          "album",
-          "musicas",
-          "ineditas",
-          "2027",
-          "December 2026",
-          "2026-12-30",
-          "dezembro 2026",
-          "roberta apronta album musicas 2026",
-          "G1 roberta apronta album musicas",
-          "g1.globo.com roberta apronta album musicas",
-          "G1 entertainment news"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "c94bac1b",
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GB",
-      "language": "en",
-      "published_at": "2026-12-30T17:50:01.000Z",
-      "discovered_at": "2026-12-30T12:11:23.126Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "Judi Dench",
-      "description": "Judi Dench: entertainment headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f1/live/a5541d50-0473-11f2-922a-7dfd0ce134df.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/judi-dench-pays-tribute-to-remarkable-adoption-rights-campaigner-philomena-lee-c94bac/",
-      "landing_url": "https://matchapp.tv/?news=c94bac1b#latest-news",
-      "seo": {
-        "primary_keyword": "Judi Dench latest news",
-        "short_tail": [
-          "Judi Dench",
-          "Judi Dench news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "Judi Dench latest news December 2026",
-          "Judi Dench entertainment update 2026",
-          "Judi Dench news 2026-12-30",
-          "latest entertainment news about Judi Dench",
-          "judi dench judi dench pays tribute latest update",
-          "BBC Judi Dench entertainment",
-          "latest news about Judi Dench December 2026",
-          "Judi Dench entertainment news 2026-12-30",
-          "what happened with Judi Dench"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "Judi Dench",
-          "judi",
-          "dench",
-          "pays",
-          "tribute",
-          "remarkable",
-          "adoption"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-30",
-          "Judi Dench 2026"
-        ],
-        "source_keywords": [
-          "BBC Judi Dench",
-          "bbc.co.uk Judi Dench",
-          "BBC entertainment news"
-        ],
-        "meta_title": "Judi Dench pays tribute to 'remarkable' adoption rights…",
-        "meta_description": "Judi Dench: Entertainment update reported by BBC on 2026-12-30. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "Judi Dench latest news",
-          "Judi Dench",
-          "Judi Dench news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "Judi Dench latest news December 2026",
-          "Judi Dench entertainment update 2026",
-          "Judi Dench news 2026-12-30",
-          "latest entertainment news about Judi Dench",
-          "judi dench judi dench pays tribute latest update",
-          "BBC Judi Dench entertainment",
-          "latest news about Judi Dench December 2026",
-          "Judi Dench entertainment news 2026-12-30",
-          "what happened with Judi Dench",
-          "judi",
-          "dench",
-          "pays",
-          "tribute",
-          "remarkable",
-          "adoption",
-          "December 2026",
-          "2026-12-30",
-          "Judi Dench 2026",
-          "BBC Judi Dench",
-          "bbc.co.uk Judi Dench",
-          "BBC entertainment news"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "597c0f4e",
-      "title": "Tecladista que tocou com Chuck Berry e George Martin, Fernando Moura revê 50 anos de música em livro biográfico",
-      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/30/tecladista-que-tocou-com-chuck-berry-e-george-martin-fernando-moura-reve-50-anos-de-musica-em-livro-biografico.ghtml",
-      "source": "G1",
-      "source_domain": "g1.globo.com",
-      "source_home": "https://g1.globo.com",
-      "country": "BR",
-      "language": "pt",
-      "published_at": "2026-12-30T12:13:28.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "Music",
-      "category": "entertainment",
-      "person": "",
-      "description": "Notícia de entretenimento publicada por G1. O MatchApp preserva a fonte e o horário de publicação; abra a reportagem original para o contexto completo.",
-      "image": "https://s2-g1.glbimg.com/Qo5en5iOWDe0Jhjb-MXjnNQGJ8o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/M/DCPM1uTvOLX268S82F6w/fernandolivrocapa.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/tecladista-que-tocou-com-chuck-berry-e-george-martin-fernando-moura-reve-50-anos-597c0f/",
-      "landing_url": "https://matchapp.tv/?news=597c0f4e#latest-news",
-      "seo": {
-        "primary_keyword": "tecladista que tocou chuck últimas notícias",
-        "short_tail": [
-          "tecladista que tocou chuck",
-          "tecladista que tocou chuck news",
-          "music",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje"
-        ],
-        "long_tail": [
-          "tecladista que tocou chuck latest news December 2026",
-          "tecladista que tocou chuck music update 2026",
-          "tecladista que tocou chuck news 2026-12-30",
-          "latest music news about tecladista que tocou chuck",
-          "tecladista que tocou chuck berry george latest update",
-          "G1 tecladista que tocou chuck music",
-          "últimas notícias sobre tecladista que tocou chuck dezembro 2026",
-          "tecladista que tocou chuck notícia de 2026-12-30",
-          "o que aconteceu com tecladista que tocou chuck"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "tecladista",
-          "que",
-          "tocou",
-          "chuck",
-          "berry",
-          "george",
-          "martin",
-          "fernando"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-30",
-          "dezembro 2026",
-          "tecladista que tocou chuck 2026"
-        ],
-        "source_keywords": [
-          "G1 tecladista que tocou chuck",
-          "g1.globo.com tecladista que tocou chuck",
-          "G1 entertainment news"
-        ],
-        "meta_title": "Tecladista que tocou com Chuck Berry e George Martin,…",
-        "meta_description": "Notícia publicada por G1 em 2026-12-30. Veja a fonte, o horário de publicação e o contexto original no MatchApp Ai.",
-        "keywords": [
-          "tecladista que tocou chuck últimas notícias",
-          "tecladista que tocou chuck",
-          "tecladista que tocou chuck news",
-          "music",
-          "latest entertainment news",
-          "entertainment news",
-          "notícias de entretenimento",
-          "notícias hoje",
-          "tecladista que tocou chuck latest news December 2026",
-          "tecladista que tocou chuck music update 2026",
-          "tecladista que tocou chuck news 2026-12-30",
-          "latest music news about tecladista que tocou chuck",
-          "tecladista que tocou chuck berry george latest update",
-          "G1 tecladista que tocou chuck music",
-          "últimas notícias sobre tecladista que tocou chuck dezembro 2026",
-          "tecladista que tocou chuck notícia de 2026-12-30",
-          "o que aconteceu com tecladista que tocou chuck",
-          "tecladista",
-          "que",
-          "tocou",
-          "chuck",
-          "berry",
-          "george",
-          "martin",
-          "fernando",
-          "December 2026",
-          "2026-12-30",
-          "dezembro 2026",
-          "tecladista que tocou chuck 2026",
-          "G1 tecladista que tocou chuck",
-          "g1.globo.com tecladista que tocou chuck",
-          "G1 entertainment news"
-        ],
-        "seo_generated_at": "2027-01-01T13:07:02.477Z"
-      }
-    },
-    {
-      "id": "70992636",
-      "title": "Emma Watson completes Oxford Uni master's degree",
-      "url": "https://www.bbc.co.uk/news/articles/ck9884z04z56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "source_domain": "bbc.co.uk",
-      "source_home": "https://www.bbc.co.uk",
-      "country": "GB",
-      "language": "en",
-      "published_at": "2026-12-30T11:57:34.000Z",
-      "discovered_at": "2027-01-01T13:07:02.477Z",
-      "event_type": "Entertainment",
-      "category": "entertainment",
-      "person": "Emma Watson",
-      "description": "Emma Watson: entertainment headline reported by BBC. MatchApp verifies the publisher link and publication time; open the original report for full context.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bec/live/65b48800-0433-11f2-867a-3f6d23f2a099.jpg",
-      "matchapp_url": "https://matchapp.tv/news/articles/emma-watson-completes-oxford-uni-master-s-degree-709926/",
-      "landing_url": "https://matchapp.tv/?news=70992636#latest-news",
-      "seo": {
-        "primary_keyword": "Emma Watson latest news",
-        "short_tail": [
-          "Emma Watson",
-          "Emma Watson news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates"
-        ],
-        "long_tail": [
-          "Emma Watson latest news December 2026",
-          "Emma Watson entertainment update 2026",
-          "Emma Watson news 2026-12-30",
-          "latest entertainment news about Emma Watson",
-          "emma watson emma watson completes oxford latest update",
-          "BBC Emma Watson entertainment",
-          "latest news about Emma Watson December 2026",
-          "Emma Watson entertainment news 2026-12-30",
-          "what happened with Emma Watson"
-        ],
-        "trend_keywords": [],
-        "entity_keywords": [
-          "Emma Watson",
-          "emma",
-          "watson",
-          "completes",
-          "oxford",
-          "uni",
-          "master"
-        ],
-        "freshness_keywords": [
-          "December 2026",
-          "2026-12-30",
-          "Emma Watson 2026"
-        ],
-        "source_keywords": [
-          "BBC Emma Watson",
-          "bbc.co.uk Emma Watson",
-          "BBC entertainment news"
-        ],
-        "meta_title": "Emma Watson completes Oxford Uni master's degree |…",
-        "meta_description": "Emma Watson: Entertainment update reported by BBC on 2026-12-30. See verified context, publication time and the original source via MatchApp Ai.",
-        "keywords": [
-          "Emma Watson latest news",
-          "Emma Watson",
-          "Emma Watson news",
-          "entertainment",
-          "latest entertainment news",
-          "entertainment news",
-          "celebrity news",
-          "entertainment updates",
-          "Emma Watson latest news December 2026",
-          "Emma Watson entertainment update 2026",
-          "Emma Watson news 2026-12-30",
-          "latest entertainment news about Emma Watson",
-          "emma watson emma watson completes oxford latest update",
-          "BBC Emma Watson entertainment",
-          "latest news about Emma Watson December 2026",
-          "Emma Watson entertainment news 2026-12-30",
-          "what happened with Emma Watson",
-          "emma",
-          "watson",
-          "completes",
-          "oxford",
-          "uni",
-          "master",
-          "December 2026",
-          "2026-12-30",
-          "Emma Watson 2026",
-          "BBC Emma Watson",
-          "bbc.co.uk Emma Watson",
-          "BBC entertainment news"
         ],
         "seo_generated_at": "2027-01-01T13:07:02.477Z"
       }
