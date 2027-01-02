@@ -53,19 +53,54 @@
     // Share a browser-side budget between covers and localized captions.
     // The server's independent rate limit remains authoritative.
     const requests = [], pendingRequests = new Map();
-    let activeRequests = 0, requestCount = 0, windowStarted = Date.now(), requestTimer;
-    // Covers and captions share 44 of the ~60 requests per minute the server
-    // allows; a Match lookup jumps the queue and may use the reserve, so a
-    // page full of posters can never starve the Match itself.
+    let activeRequests = 0, requestTimer;
+    // Same calendar-minute window as the server. Keep only a counter and a
+    // background cooldown so a reload or second tab cannot restart a full batch.
     const BACKGROUND_BUDGET = 44, PRIORITY_BUDGET = 56;
-    const canStart = job => requestCount < (job.priority ? PRIORITY_BUDGET : BACKGROUND_BUDGET);
+    const budgetKey = 'matchapp:tmdb:minute:v1';
+    let minute = -1, count = 0, paused = false;
+    function syncBudget() {
+        const now = Math.floor(Date.now() / 60000);
+        if (minute !== now) { minute = now; count = 0; paused = false; }
+        try {
+            const saved = JSON.parse(window.localStorage.getItem(budgetKey));
+            if (saved && saved.minute === now && Number.isInteger(saved.count) &&
+                saved.count >= 0 && saved.count <= PRIORITY_BUDGET) {
+                count = Math.max(count, saved.count);
+                paused = paused || saved.paused === true;
+            }
+        } catch { /* Storage may be disabled. The in-memory limit still applies. */ }
+    }
+    function saveBudget() {
+        try { window.localStorage.setItem(budgetKey, JSON.stringify({minute, count, paused})); }
+        catch { /* Keep the in-memory budget. */ }
+    }
     function pumpRequests() {
-        if (Date.now() - windowStarted >= 60000) { windowStarted = Date.now(); requestCount = 0; }
-        if (requests.length && !canStart(requests[0]) && !requestTimer) requestTimer = setTimeout(() => { requestTimer = null; pumpRequests(); }, Math.max(1,60000-(Date.now()-windowStarted)));
-        while (activeRequests < 4 && requests.length && canStart(requests[0])) {
-            const {body,resolve,key} = requests.shift(); activeRequests++; requestCount++;
+        while (activeRequests < 4 && requests.length) {
+            syncBudget();
+            const job = requests[0];
+            if (job.priority ? count >= PRIORITY_BUDGET : paused || count >= BACKGROUND_BUDGET) {
+                if (!requestTimer) requestTimer = setTimeout(() => {
+                    requestTimer = null;
+                    pumpRequests();
+                }, Math.max(1, (minute + 1) * 60000 + 250 - Date.now()));
+                return;
+            }
+            const {body,resolve,key} = requests.shift();
+            const started = minute;
+            activeRequests++; count++; saveBudget();
             Promise.resolve().then(() => window.supabaseClient.functions.invoke('tmdb-proxy',{body}))
-                .catch(() => ({data:null,error:true})).then(resolve).finally(() => {activeRequests--;pendingRequests.delete(key);pumpRequests();});
+                .catch(() => ({data:null,error:true})).then(result => {
+                    // Another device on the same network can exhaust the bucket.
+                    // Pause queued artwork until reset, preserving explicit Match retries.
+                    if (result?.error?.context?.status === 429 && !job.priority && (requests.length || activeRequests > 1)) {
+                        syncBudget();
+                        if (minute === started) { paused = true; saveBudget(); }
+                    }
+                    activeRequests--; pendingRequests.delete(key);
+                    resolve(result);
+                    pumpRequests();
+                });
         }
     }
     window.requestTMDB = (body, opts) => {
@@ -74,7 +109,7 @@
         if(pendingRequests.has(key)){
             // Already queued as a background request: promote it for the Match.
             const at=priority?requests.findIndex(job=>job.key===key):-1;
-            if(at>0){const [job]=requests.splice(at,1);job.priority=true;requests.unshift(job);pumpRequests();}
+            if(at>=0){const [job]=requests.splice(at,1);job.priority=true;requests.unshift(job);pumpRequests();}
             return pendingRequests.get(key);
         }
         const p=new Promise(resolve=>{const job={body,resolve,key,priority};if(priority)requests.unshift(job);else requests.push(job);});

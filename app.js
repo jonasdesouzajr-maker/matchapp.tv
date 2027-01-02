@@ -2590,6 +2590,7 @@ window.dismissMatchResult = function () {
             box.classList.remove('is-revealed');
             box.style.display = 'none';
             box.setAttribute('aria-hidden', 'true');
+            document.getElementById('matchapp-main-preview')?.replaceChildren();
             const form = document.getElementById('questionnaire-box');
             if (form) form.style.removeProperty('display');
             const search = document.getElementById('search-box');
@@ -2657,6 +2658,7 @@ function goToQuestionnaire() {
     }
     const resultBox = document.getElementById('result-box');
     if (resultBox && resultBox.style.display !== 'none') resultBox.style.display = 'none';
+    document.getElementById('matchapp-main-preview')?.replaceChildren();
 
     // Align the section start below the current measured header, even when
     // the form is taller than the viewport or a fold changes the layout.
@@ -3580,6 +3582,7 @@ document.addEventListener('matchapp:countrychange',()=>{
         document.body.classList.remove('match-searching');
         const loader=document.getElementById('loading-box');if(loader)loader.style.display='none';
         const result=document.getElementById('result-box');if(result){result.hidden=true;result.style.display='none';}
+        document.getElementById('matchapp-main-preview')?.replaceChildren();
         ['questionnaire-box','search-box'].forEach(id=>{
             const form=document.getElementById(id);if(form)form.style.setProperty('display','block','important');
         });
@@ -3758,7 +3761,7 @@ function isBlockedText(text) {
 }
 window.isBlockedText = isBlockedText;
 
-async function discoverFromITunes(cat, mood, vibe, decade, rating) {
+async function discoverFromITunes(cat, mood, vibe, decade, rating, maxMinutes) {
     // iTunes takes ONE search term, so a multi-ticked field has to be reduced
     // to a single value here. The first ticked value wins rather than some
     // blend: a query built from "funny cozy nostalgic epic" matches nothing
@@ -3835,6 +3838,10 @@ async function discoverFromITunes(cat, mood, vibe, decade, rating) {
             // iTunes cannot prove a playlist, channel, country-specific drama,
             // anime origin, limited-series status or stand-up performance.
             return false;
+        });
+        if (maxMinutes != null) pool = pool.filter(r => {
+            const time = window.MatchAppWatchTime.apple(r);
+            return time && time.runtimeMinutes <= maxMinutes;
         });
         pool = pool.filter(r => !excluded.has(window.matchPolicy?.key(sourceTitle(r))));
         const ITUNES_GENRE = {
@@ -3950,6 +3957,7 @@ async function discoverFromITunes(cat, mood, vibe, decade, rating) {
             platformVerified: false,
             cats: cat&&cat!=='any'?[cat]:['movie'],
             source: 'itunes-live',
+            ...(maxMinutes != null ? window.MatchAppWatchTime.apple(r) : {}),
             _meta: {
                 artwork: upgradeArtwork(r.artworkUrl100),
                 preview: r.previewUrl || null,
@@ -4121,7 +4129,7 @@ async function discoverVerifiedExactTMDB(requested){
     // no exact fit. Keep source calls and UI wait bounded by the match deadline.
     const sourceStarted=Date.now(),MAX_EXACT_DETAILS=14;
     let exactDetails=0;
-    const cursorKey=JSON.stringify({cat:[...cat].sort(),mood:[...mood].sort(),genre:[...realGenres].sort(),
+    const cursorKey=JSON.stringify({maxMinutes:requested.maxMinutes,cat:[...cat].sort(),mood:[...mood].sort(),genre:[...realGenres].sort(),
         vibe:[...vibe].sort(),rating:[...rating].sort(),decade:[...decade].sort(),platform:[...platform].sort(),region});
     let cursors={};
     try{cursors=JSON.parse(window.localStorage?.getItem('match_source_cursors_v1')||'{}')||{};}catch(_){}
@@ -4139,6 +4147,7 @@ async function discoverVerifiedExactTMDB(requested){
       if(Date.now()-sourceStarted>46000||exactDetails>=MAX_EXACT_DETAILS)break;
       const candidates=await window.tmdbDiscover({
         kind,genre_ids:genreIds,original_language:queryCats.length===1?(queryCats[0]==='anime'?'ja':queryCats[0]==='Bollywood'?'hi':''):'',
+        ...(requested.maxMinutes != null ? {max_minutes:requested.maxMinutes} : {}),
         format:queryCats.length===1?queryCats[0]:'',min_votes:0,
         origin_countries:queryCats.length&&queryCats.every(c=>COUNTRY_CATEGORY_CODES[c])?[...new Set(queryCats.flatMap(c=>COUNTRY_CATEGORY_CODES[c]))]:[],
         decade_start:start||0,page_start:pageStart,pages:pageCount,provider,providers:platform.length>1?platform:[],region
@@ -4174,6 +4183,7 @@ async function discoverVerifiedExactTMDB(requested){
       if(baseGenres.length&&!moodFitsVerified(mood,baseGenres,base.overview||'',base.kind))continue;
       exactDetails++;
       const d=await window.tmdbDetails(base.tmdbId,base.kind,{priority:true});
+      if(requested.maxMinutes != null && !window.MatchAppWatchTime.detailFits(base,d,requested.maxMinutes))continue;
       const sourceProvesProvider=!!(provider&&base.providerFiltered===true&&base.verifiedRegion===region&&base.verifiedProvider===canonicalProviderName(provider));
       // A provider-filtered TMDB Discover result is already source proof that
       // this exact identity is on the selected service in this region. Detail
@@ -4215,6 +4225,7 @@ async function discoverVerifiedExactTMDB(requested){
         cats:cat.length?cat.filter(c=>categoryFitsVerified(base.kind,genres,countries,[c],d)):[base.kind==='movie'?'movie':'series'],
         moods:mood,vibes:vibe,ratings:rating,source:'tmdb-exact-live',
         _tmdbId:base.tmdbId,_tmdbKind:base.kind,
+        ...(requested.maxMinutes != null ? {runtimeMinutes:window.MatchAppWatchTime.minutes(d.runtimeMinutes)} : {}),
         // Discovery already returned artwork for this exact numeric TMDB
         // identity. Carry it into renderResult so the result never throws
         // that verified poster away and replaces it with a branded placeholder.
@@ -4258,6 +4269,7 @@ async function aiProposedVerifiedExact(requested){
     if(platform.length&&!region)return null;
     const prefs=currentPreferenceExclusions(),known=window.matchPolicy?.known?.()||new Set();
     const wants=[];
+    if(requested.maxMinutes != null)wants.push('movie or single episode at most '+requested.maxMinutes+' minutes');
     if(cat.length)wants.push('format: '+cat.join(' or '));
     if(realGenres.length)wants.push('genre: '+realGenres.join(' or '));
     if(mood.length)wants.push('mood: '+mood.join(' or '));
@@ -4280,6 +4292,7 @@ async function aiProposedVerifiedExact(requested){
         const base=await window.tmdbLookup(title,{year:Number(p.year)||'',kind:kindHint,cats:cat.length?cat:[kindHint==='tv'?'series':'movie'],lang:'en-US',priority:true});
         if(!base||!Number.isSafeInteger(base.tmdbId)||!['movie','tv'].includes(base.kind))continue;
         const d=await window.tmdbDetails(base.tmdbId,base.kind,{priority:true});if(!d)continue;
+        if(requested.maxMinutes != null && !window.MatchAppWatchTime.detailFits(base,d,requested.maxMinutes))continue;
         const finalKey=window.matchPolicy?.key?.(d.title||base.title)||key;
         if(known.has(finalKey)||window.matchPolicy?.excludes?.({...base,...d})||SESSION_SHOWN.has(String(d.title||base.title)))continue;
         const genres=Array.isArray(d.genres)?d.genres:[],countries=Array.isArray(d.originCountries)?d.originCountries:[];
@@ -4308,6 +4321,7 @@ async function aiProposedVerifiedExact(requested){
             cats:cat.length?cat.filter(c=>categoryFitsVerified(base.kind,genres,countries,[c],d)):[base.kind==='movie'?'movie':'series'],
             moods:mood,vibes:vibe,ratings:rating,source:'tmdb-exact-live',
             _tmdbId:base.tmdbId,_tmdbKind:base.kind,
+            ...(requested.maxMinutes != null ? {runtimeMinutes:window.MatchAppWatchTime.minutes(d.runtimeMinutes)} : {}),
             // This title has already been verified against this exact TMDB
             // numeric identity. Preserve its real artwork instead of throwing
             // that proof away and forcing renderResult to identify the work
@@ -4473,6 +4487,17 @@ async function verifyCuratedPlatform(selected,requested) {
     const platforms=normCriteria(requested?.plat);
     const region=window.MatchAppCountry?.regionCode?.()||window.MatchAppCatalogMedia?.regionCode?.()||'';
     let result={...selected,platformVerified:false};
+    if (requested.maxMinutes != null && selected._verifyWatchRuntime) {
+        // Indexed estimates may predate a correction. Verify the chosen identity
+        // even when no provider is selected. Only the selected row needs details.
+        const base = {tmdbId:selected._tmdbId, kind:selected._tmdbKind};
+        let detail;
+        try { detail = await window.tmdbDetails?.(base.tmdbId,base.kind,{priority:true}); }
+        catch (_) { return null; }
+        if (!window.MatchAppWatchTime.detailFits(base,detail,requested.maxMinutes)) return null;
+        if (detail.year && selected.year && Number(detail.year)!==Number(selected.year)) return null;
+        result.runtimeMinutes = window.MatchAppWatchTime.minutes(detail.runtimeMinutes);
+    }
     // Optional poster/identity lookups can stall when their service is down.
     // They must NEVER prevent an already-curated, filter-compatible title
     // from reaching the result card when no provider was demanded.
@@ -4484,6 +4509,8 @@ async function verifyCuratedPlatform(selected,requested) {
     let identity=null;
     try{if(typeof getCatalogTmdbIdentity==='function')identity=await getCatalogTmdbIdentity(selected.title);}catch(_){}
     if(identity){
+        if (requested.maxMinutes != null && selected._tmdbId &&
+            (Number(identity.tmdbId)!==Number(selected._tmdbId) || identity.kind!==selected._tmdbKind)) return null;
         result={...result,_tmdbId:identity.tmdbId,_tmdbKind:identity.kind,year:result.year||identity.year};
         let art=null;try{if(typeof getCuratedPoster==='function')art=await getCuratedPoster(selected.title);}catch(_){}
         result._meta={...(result._meta||{}),tmdbId:identity.tmdbId,kind:identity.kind,...(art?{artwork:art}:{})};
@@ -4503,12 +4530,20 @@ async function verifyCuratedPlatform(selected,requested) {
     const wanted=new Set(platforms.map(canonicalProviderName));
     const hit=providers.find(name=>wanted.has(canonicalProviderName(name)));
     if(!hit)return null;
+    if (requested.maxMinutes != null) {
+        if (selected._tmdbId && (Number(meta.tmdb_id)!==Number(selected._tmdbId) ||
+            meta.media_kind!==selected._tmdbKind)) return null;
+        if (selected.year && meta.year && Number(selected.year)!==Number(meta.year)) return null;
+        const liveMinutes = window.MatchAppWatchTime.minutes(meta.runtime_minutes);
+        if (liveMinutes != null) result.runtimeMinutes = Math.max(result.runtimeMinutes || 0, liveMinutes);
+        if (!window.MatchAppWatchTime.fits(result, requested.maxMinutes)) return null;
+    }
     return {...result,platform:hit,platformVerified:true,originalTitle:meta.originalTitle||meta.original_title||result.originalTitle||'',
         _tmdbId:Number(meta.tmdb_id),_tmdbKind:meta.media_kind,_catalogMedia:meta,
         _meta:{...(result._meta||{}),tmdbId:Number(meta.tmdb_id),kind:meta.media_kind,imdbId:meta.imdb_id||'',
             artwork:meta.poster_large_url||meta.poster_original_url||meta.poster_url||result._meta?.artwork||null}};
 }
-async function rankVerifiedCuratedMatch(requested) {
+async function rankVerifiedCuratedMatch(requested, catalog = CONTENT_CATALOG) {
     const policy=window.matchPolicy,ranker=window.MatchAppAIRank?.rank;
     if(!policy||typeof ranker!=='function')return null;
     const wantedFaith=normCriteria(requested.cat).includes('Gospel & Faith')||
@@ -4516,7 +4551,7 @@ async function rankVerifiedCuratedMatch(requested) {
     const criteria={cat:requested.cat,plat:requested.plat,mood:requested.mood,
        vibe:requested.vibe,rating:requested.rating,decade:requested.decade};
     // Mandatory checks are identical to those used by the ordinary shelf.
-    const eligible=CONTENT_CATALOG.filter(e=>policy.matches(e,criteria)&&
+    const eligible=catalog.filter(e=>policy.matches(e,criteria)&&
        (!window.__matchappGenreFilterActive||titlePassesRealGenre(e))&&
        entryPassesPreferenceExclusions(e)&&regionAvailabilityFits(e,criteria)&&!isBlockedEntry(e)&&
        !SESSION_SHOWN.has(e.title)&&
@@ -4561,7 +4596,7 @@ async function rankVerifiedCuratedMatch(requested) {
 // Source-backed curation runs before generative title proposals: the AI only
 // orders already eligible real titles. If that shelf is empty, the proposal
 // route still requires exact TMDB identity/genre/country/provider verification.
-function pickFromCatalog(cat, plat, mood, vibe, rating, decade) {
+function pickFromCatalog(cat, plat, mood, vibe, rating, decade, catalog = CONTENT_CATALOG) {
     try { if (typeof window !== 'undefined') window.lastMatchTasteBiased = false; } catch (_) {}
     const criteria = {cat, plat, mood, vibe, rating, decade: decade || window.getMatchCriteria?.().decade || []};
     const policy = window.matchPolicy;
@@ -4583,8 +4618,8 @@ function pickFromCatalog(cat, plat, mood, vibe, rating, decade) {
             : JSON.parse(localStorage.getItem('match_recentTitles') || '[]');
     } catch (e) { recentSource = []; }
     const recent = new Set(recentSource);
-    const fresh = CONTENT_CATALOG.filter(e => eligible(e) && !recent.has(e.title));
-    let pool = fresh.length ? fresh : CONTENT_CATALOG.filter(eligible);
+    const fresh = catalog.filter(e => eligible(e) && !recent.has(e.title));
+    let pool = fresh.length ? fresh : catalog.filter(eligible);
     if (!pool.length) return null;
     // Surprise Me with no taste-shaping choice (category, mood, vibe, genre):
     // let Taste DNA (taste.js) break the tie among titles that already pass
@@ -4606,7 +4641,8 @@ function pickFromCatalog(cat, plat, mood, vibe, rating, decade) {
 
 // Kept for callers using the former recovery name. Exhaustion never grants
 // permission to return a title already shown, saved or declined.
-function pickRecycledCatalog(cat, plat, mood, vibe, rating, decade) {
+function pickRecycledCatalog(cat, plat, mood, vibe, rating, decade, catalog) {
+    if (catalog !== undefined) return pickFromCatalog(cat, plat, mood, vibe, rating, decade, catalog);
     return pickFromCatalog(cat, plat, mood, vibe, rating, decade);
 }
 
@@ -4615,7 +4651,7 @@ function pickRecycledCatalog(cat, plat, mood, vibe, rating, decade) {
 // in a predictable order while keeping the selected category anchored as long
 // as the catalogue has an eligible title in that category. Watch Later and
 // Not For Me are always hard exclusions, including cloud-restored history.
-function pickGuaranteedCatalog(cat, plat, mood, vibe, rating, decade, freshOnly = true) {
+function pickGuaranteedCatalog(cat, plat, mood, vibe, rating, decade, freshOnly = true, catalog = CONTENT_CATALOG) {
     const policy = window.matchPolicy;
     if (!policy || typeof policy.matchesCriteria !== 'function') return null;
     const requested = {
@@ -4671,7 +4707,7 @@ function pickGuaranteedCatalog(cat, plat, mood, vibe, rating, decade, freshOnly 
         _relaxedStage: stage
     });
     const choose = (criteria, stage) => {
-        let candidates = CONTENT_CATALOG.filter(entry => allowed(entry) && policy.matchesCriteria(entry, criteria));
+        let candidates = catalog.filter(entry => allowed(entry) && policy.matchesCriteria(entry, criteria));
         if (!candidates.length) return null;
         const fresh = candidates.filter(entry => {
             const k = policy.key(entry.title);
@@ -4884,6 +4920,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
     const sBox = document.getElementById('search-box');
     const resultBox = document.getElementById('result-box');
     if (resultBox) { resultBox.style.display = 'none'; resultBox.hidden = true; }
+    document.getElementById('matchapp-main-preview')?.replaceChildren();
     // Match layout CSS keeps the chooser visible with !important; use the
     // same priority for the runtime hidden state while matching runs.
     if (qBox) qBox.style.setProperty('display','none','important');
@@ -4922,6 +4959,22 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         { at: 78, head: 'Pulling cover art & trailer…', sub: 'Fetching artwork in high resolution' },
         { at: 92, head: 'Finalising your match…', sub: 'Almost there' }
     ];
+    const stepCopy = {
+        pt:['Lendo suas preferências','Consultando as plataformas da sua região','Excluindo títulos que você já viu','Comparando clima, época e estilo','Buscando a capa e a prévia','Quase lá'],
+        es:['Leyendo tus preferencias','Consultando plataformas de tu región','Excluyendo títulos vistos','Comparando ánimo, época y estilo','Buscando portada y avance','Ya casi está'],
+        fr:['Lecture de vos préférences','Vérification des plateformes locales','Exclusion des titres déjà vus','Comparaison des ambiances et des époques','Recherche de l’affiche et de la bande-annonce','Presque terminé'],
+        de:['Vorlieben prüfen','Regionale Anbieter prüfen','Gesehene Titel ausschließen','Stimmung und Zeitraum vergleichen','Cover und Vorschau suchen','Fast fertig'],
+        it:['Lettura delle preferenze','Verifica delle piattaforme locali','Esclusione dei titoli già visti','Confronto di atmosfera ed epoca','Ricerca di copertina e anteprima','Ci siamo quasi'],
+        tr:['Tercihlerin okunuyor','Yerel platformlar kontrol ediliyor','İzlenenler çıkarılıyor','Ruh hali ve dönem karşılaştırılıyor','Afiş ve fragman aranıyor','Neredeyse hazır'],
+        ru:['Проверяем предпочтения','Проверяем местные сервисы','Исключаем просмотренное','Сравниваем настроение и эпоху','Ищем постер и трейлер','Почти готово'],
+        ar:['نراجع تفضيلاتك','نتحقق من منصات منطقتك','نستبعد ما شاهدته','نقارن الأجواء والفترة','نبحث عن الملصق والمعاينة','أوشكنا على الانتهاء'],
+        hi:['पसंद पढ़ रहे हैं','स्थानीय सेवाएँ जाँच रहे हैं','देखे गए शीर्षक हटा रहे हैं','मूड और दौर मिला रहे हैं','पोस्टर और झलक खोज रहे हैं','लगभग तैयार है'],
+        id:['Membaca preferensi','Memeriksa platform lokal','Menyisihkan yang sudah ditonton','Mencocokkan suasana dan era','Mencari poster dan pratinjau','Hampir selesai'],
+        ja:['好みを確認中','地域の配信サービスを確認中','視聴済みの作品を除外中','気分と年代を照合中','ポスターと予告編を検索中','まもなく完了'],
+        ko:['취향 확인 중','지역 서비스 확인 중','이미 본 작품 제외 중','분위기와 시대 비교 중','포스터와 예고편 검색 중','거의 완료되었습니다'],
+        zh:['正在读取偏好','正在核对本地平台','正在排除看过的作品','正在匹配心情和年代','正在查找海报和预告片','即将完成'],
+        'zh-TW':['正在讀取偏好','正在確認當地平台','正在排除看過的作品','正在比對心情和年代','正在尋找海報和預告片','即將完成']
+    };
     const updateMatchProgress = () => {
         const elapsed=Date.now()-startTime;
         const pct=elapsed<8000 ? 8+(elapsed/8000)*66
@@ -4931,7 +4984,16 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         const intensity = 0.35 + (pct / 100) * 0.65;
         eqBars.forEach((b) => { b.style.animationDuration = (1.15 - intensity * 0.55).toFixed(2) + 's'; b.style.opacity = (0.55 + intensity * 0.45).toFixed(2); });
         let next = -1; for (let i=0;i<STAGES.length;i++) if(pct>=STAGES[i].at) next=i;
-        if(next!==stageIdx&&next>=0){stageIdx=next;if(headline)headline.innerText=tSafe('match.loading',STAGES[next].head);if(substep){substep.innerText=STAGES[next].sub;substep.style.opacity='1';}}
+        if(next!==stageIdx && next>=0){
+            stageIdx=next;
+            if(headline)headline.innerText=tSafe('match.loading',STAGES[next].head);
+            if(substep){
+                const lang=String(window.MATCH_LANG||'en');
+                const steps=stepCopy[lang]||stepCopy[lang.split('-')[0]];
+                substep.innerText=steps?.[next]||STAGES[next].sub;
+                substep.style.opacity='1';
+            }
+        }
     };
     updateMatchProgress();
     let timerInterval = setInterval(updateMatchProgress, 100);
@@ -4943,13 +5005,30 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         ['Cooking & Recipes','Fitness & Wellness','Spotify playlist','Spotify single',
          'Apple Music playlist','music album','music artist','Music & Concerts',
          'Classical Music','podcast','audiobook','News','Sports'].includes(cat));
+    // Filter once before ranking. The same candidates and hard ceiling apply to
+    // fallback, relaxed preferences and claim retries. Typed title search is separate.
+    const cap = isSpecificSearch ? null : requested.maxMinutes;
+    // An omitted catalog uses the ordinary picker. An empty timed catalog must
+    // stay empty through recovery, even when no duration data is available.
+    let catalog;
+    if (cap != null) {
+        let rows;
+        try { rows = await withMatchSourceDeadline(() => window.MatchAppCatalogMedia?.watchTimes?.(), sourceMs(2000)); }
+        catch (_) { rows = []; }
+        const entries = typeof CONTENT_CATALOG === 'undefined' ? [] : CONTENT_CATALOG;
+        catalog = window.MatchAppWatchTime.catalog(entries, rows, cap) ?? [];
+    }
+    const fitsTime = item => cap == null || window.MatchAppWatchTime.fits(item, cap);
     let preflight = null;
     if(!isSpecificSearch && window.MatchAppAIRank?.rank){
-        try{preflight=await withMatchSourceDeadline(()=>rankVerifiedCuratedMatch(requested),sourceMs(8000));}
+        try {
+            if (cap == null) preflight=await withMatchSourceDeadline(()=>rankVerifiedCuratedMatch(requested),sourceMs(8000));
+            else preflight=await withMatchSourceDeadline(()=>rankVerifiedCuratedMatch(requested,catalog),sourceMs(8000));
+        }
         catch(_){preflight=null;}
     }
     if(!isSpecificSearch && !preflight){
-        preflight=pickFromCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade);
+        preflight=pickFromCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade,catalog);
     }
     if(preflight)preflight=await withMatchSourceDeadline(()=>verifyCuratedPlatform(preflight,requested),sourceMs(10000,35000));
     // Never recycle a previously shown title. If the curated exact pool is
@@ -4967,7 +5046,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
     // iTunes is a real-source fallback only when no third-party platform,
     // source genre or blocked-source filter needs verification.
     if (!isSpecificSearch && !preflight && !normCriteria(requested.plat).length && !wantedGenres.length && !blockedGenres.length && !blockedCountries.length) {
-        try { preflight = await withMatchSourceDeadline(()=>discoverFromITunes(requested.cat,requested.mood,requested.vibe,requested.decade,requested.rating),sourceMs(MATCH_SOURCE_DEADLINES.itunes)); }
+        try { preflight = await withMatchSourceDeadline(()=>discoverFromITunes(requested.cat,requested.mood,requested.vibe,requested.decade,requested.rating,cap),sourceMs(MATCH_SOURCE_DEADLINES.itunes)); }
         catch (_) { preflight = null; }
     }
     // An external result never gets to override a topic picked by the user.
@@ -4975,7 +5054,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
     // Legacy recovery entry points now obey the same fresh-title boundary.
     // Exhaustion must not silently repeat the card the viewer just dismissed.
     if (!isSpecificSearch && !preflight && typeof pickRecycledCatalog === 'function') {
-        try { preflight = pickRecycledCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade); } catch (_) { preflight = null; }
+        try { preflight = pickRecycledCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade,catalog); } catch (_) { preflight = null; }
         if(preflight)preflight=await withMatchSourceDeadline(()=>verifyCuratedPlatform(preflight,requested),sourceMs(8000));
     }
     // Recover a fresh, verified catalogue title under the hard category,
@@ -4983,7 +5062,9 @@ window.triggerMatch = async function(isSpecificSearch = false) {
     // Previously shown titles remain excluded even during recovery.
     if (!isSpecificSearch && !preflight && typeof pickGuaranteedCatalog === 'function') {
         try {
-            preflight = pickGuaranteedCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade,true);
+            preflight = cap == null
+                ? pickGuaranteedCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade,true)
+                : pickGuaranteedCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade,true,catalog);
             // A deliberately broadened provider is a discovery suggestion,
             // not a claim that the original service carries this title.
             // Re-verifying with the user's unavailable provider discarded
@@ -5000,6 +5081,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
     }
     if(matchRunId!==window.__matchappMatchRunId){clearInterval(timerInterval);return;}
     const typed = document.getElementById('specific-search-input')?.value || '';
+    if (!fitsTime(preflight)) preflight = null;
     if (!isSpecificSearch && !preflight) {
         ['questionnaire-box','search-box'].forEach(id=>{const el=document.getElementById(id);if(el)el.style.display='block';});
         ['loading-box','result-box'].forEach(id=>{const el=document.getElementById(id);if(el)el.style.display='none';});
@@ -5010,7 +5092,8 @@ window.triggerMatch = async function(isSpecificSearch = false) {
             ? 'Não encontramos um título verificado para essas escolhas agora. Suas escolhas foram mantidas e nenhum match foi consumido. Tente novamente ou ajuste Vibe, Época ou Plataforma.'
             : 'No verified exact title is available for these choices right now. Your choices are saved and no match was used. Please retry, or change Vibe, Era, or Platform.';
         const translated=window.t?.('polish.noFresh');
-        const message=translated&&translated!=='polish.noFresh'?translated:noExactMatchMessage;
+        const message=cap != null ? window.MatchAppWatchTime.noMatch(cap)
+            : translated&&translated!=='polish.noFresh'?translated:noExactMatchMessage;
         if(window.showMatchRecovery)window.showMatchRecovery(message);
         else window.showToast?.(message,true,{recovery:'empty'});
         return;
@@ -5037,6 +5120,8 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         return;
     }
     window.lastMatchWasSpecificSearch = isSpecificSearch;
+    // A direct title lookup is independent of the form. Keep its budget for the next match only.
+    if (isSpecificSearch && window.lastMatchCriteria?.maxMinutes != null) window.lastMatchCriteria = null;
     
     let promptText = "";
     if (isSpecificSearch) {
@@ -5120,6 +5205,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         // reads as arbitrary — especially after the taste-DNA tie-break, which
         // legitimately narrows things in ways the user didn't explicitly request.
         window.lastMatchCriteria = { cat, plat, genre, mood, vibe, rating, decade };
+        if (cap != null) window.lastMatchCriteria.maxMinutes = cap;
 
         matchResult = catalogPick;
         window.lastMatchRelaxation = matchResult?._relaxedStage || 'exact';
@@ -5157,10 +5243,11 @@ window.triggerMatch = async function(isSpecificSearch = false) {
     let titleClaimed=false;
     for(let attempt=0;!titleClaimed&&attempt<3;attempt++){
         if(matchRunId!==window.__matchappMatchRunId)break;
+        if(!fitsTime(matchResult))break;
         titleClaimed=await window.matchPolicy?.claim?.(matchResult)===true;
         if(titleClaimed)break;
         if(isSpecificSearch||!window.matchPolicy?.excludes?.(matchResult)||Date.now()>=sourceDeadline)break;
-        matchResult=pickFromCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade);
+        matchResult=pickFromCatalog(requested.cat,requested.plat,requested.mood,requested.vibe,requested.rating,requested.decade,catalog);
         if(matchResult)matchResult=await withMatchSourceDeadline(()=>verifyCuratedPlatform(matchResult,requested),sourceMs(8000));
         if(!matchResult)break;
         if(!matchResult.platformVerified)matchResult.platform='any';
@@ -5173,7 +5260,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         window.__matchappMatchPhase='idle';
         if(loadBox)loadBox.style.display='none';
         if(typeof window.goToQuestionnaire==='function')window.goToQuestionnaire();else if(qBox)qBox.style.display='block';
-        window.showToast?.(tSafe('polish.noFresh'),true);
+        window.showToast?.(cap != null ? window.MatchAppWatchTime.noMatch(cap) : tSafe('polish.noFresh'),true);
         return;
     }
     // Charge only after a fresh usable title has passed validation. Keep the
@@ -5212,6 +5299,7 @@ window.triggerMatch = async function(isSpecificSearch = false) {
         await window.MatchAppTokens?.noteUnconfirmed?.('one_match',matchRunId);
         return;
     }
+    if (cap != null) window.lastMatchCriteria.timeFit = window.MatchAppWatchTime.resultText(matchResult,cap);
     window.__matchappMatchPhase='result';
     try {
         await renderResult(matchResult, isSpecificSearch);
@@ -5286,6 +5374,7 @@ function renderMatchCriteria() {
         normCriteria(c[k]).forEach(v => parts.push(pretty(v,k)));
     });
 
+    if (c.timeFit) parts.push(c.timeFit);
     if (!parts.length) {
         chips.innerHTML = `<span>${window.t ? t('res.surpriseMe') : 'Surprise me — no filters set'}</span>`;
     } else {
@@ -5318,13 +5407,13 @@ async function hydrateTitleFacts(selected, hints) {
     if (!selected || !selected.title) return;
 
     hints = hints || {};
-    // Desktop results receive exact movie/TV identity and facts from the
-    // catalogue media layer. TVMaze can describe a same-named show (or an
-    // older work) and overwrite the verified film year, cast or synopsis.
-    // Keep the selected title's immediate hints, then let verified media
-    // replace them. Phone, tablet and Android result hydration is unchanged.
-    const desktopVerifiedFacts = window.matchMedia?.('(min-width: 1180px) and (hover: hover) and (pointer: fine)')?.matches
-        && !document.documentElement.classList.contains('matchapp-android');
+    // A name-only TV search must never replace a pinned identity or film.
+    const run = window.__matchappMatchRunId;
+    const generation = window.__matchappResultRenderGeneration;
+    const sourceOwnsFacts = hints.kind === 'movie' || selected._tmdbId || selected._meta?.tmdbId ||
+        (window.currentMatchIdentity?.title === selected.title && window.currentMatchIdentity.tmdbId) ||
+        (window.matchMedia?.('(min-width: 1180px) and (hover: hover) and (pointer: fine)')?.matches &&
+         !document.documentElement.classList.contains('matchapp-android'));
 
     // Show what the catalog already knows immediately, so the card is never
     // empty while the network call is in flight.
@@ -5348,11 +5437,13 @@ async function hydrateTitleFacts(selected, hints) {
         castEl.style.display = 'block';
     }
 
-    if (desktopVerifiedFacts) return;
+    if (sourceOwnsFacts) return;
 
     let meta = null;
     try { meta = await fetchTitleMeta(selected.title, hints); } catch (e) {}
-    if (!meta) return;
+    if (!meta || window.__matchappMatchRunId !== run ||
+        window.__matchappResultRenderGeneration !== generation ||
+        (window.currentMatchIdentity?.title === selected.title && window.currentMatchIdentity.tmdbId)) return;
 
     const merged = [];
     if (meta.year) merged.push(meta.year);
@@ -5471,6 +5562,13 @@ async function renderResult(selected, isSpecificSearch) {
         return;
     }
     window.lastMatchHistoryFallback = false;
+    // Match provider aliases against known routes without collapsing add-on
+    // channels into base subscriptions. Keep the source identity untouched.
+    if (selected.platformVerified && selected.platform && !PLATFORMS[selected.platform]) {
+        const provider = canonicalProviderName(selected.platform);
+        const route = Object.keys(PLATFORMS).find(key => canonicalProviderName(key) === provider);
+        if (route) selected = {...selected, platform: route};
+    }
     // This title was already proven fresh in triggerMatch. known() also
     // contains match_recentTitles, so re-checking here after a remember
     // skipped the result card, confetti, and left the premiere poster in view.
@@ -5560,6 +5658,10 @@ async function renderResult(selected, isSpecificSearch) {
         originalTitle:selected.originalTitle||selected._meta?.originalTitle||'',
         identityKeys:[...(window.matchPolicy?.identityKeys?.(selected)||[])],
         streamUrl:selected.watchUrl||'',
+        // Keep all and only the user's requested services. A result with no
+        // platform constraint still shows its complete regional availability.
+        watchProviders:!isSpecificSearch && selected.platformVerified
+            ? [window.lastMatchCriteria?.plat].flat().filter(name=>name && name!=='any') : [],
         year:selected.year||selected._meta?.year||'',
         country:selected.country||'',
         countryCode:selected.countryCode||'',
@@ -5679,6 +5781,80 @@ async function renderResult(selected, isSpecificSearch) {
     // "NEVER FAIL" COVER PULL + TRAILER METADATA (single lookup, cached)
     const posterEl = document.getElementById('res-poster-img');
     const categoryHint = matchHints.cats?.[0] || document.getElementById('q-category')?.value || '';
+
+    // DIRECT LINK SETUP — routed through the platform catalog so every service
+    // gets a real deep link into that service.
+    const directBtn = document.getElementById('res-direct-link');
+    const catIsAudio = isAudioCategory(categoryHint);
+    const pfEntry = PLATFORMS[selected.platform];
+    const audioPick = catIsAudio || (pfEntry && pfEntry.audio);
+
+    // A verified per-title deep link always wins over a platform search.
+    // Netflix (and most apps) reliably honour /title/<id> universal links, but
+    // frequently drop the ?q= parameter when a search URL hands off to the
+    // native app — the app opens on an EMPTY search screen and the user
+    // assumes the title doesn't exist. Direct links avoid that entirely.
+    if (selected.watchUrl) {
+        directBtn.href = selected.watchUrl;
+    } else if (selected.platform && selected.platform !== 'any' && pfEntry) {
+        directBtn.href = platformSearchUrl(selected.platform, selected.title);
+    } else if (audioPick) {
+        directBtn.href = `https://open.spotify.com/search/${encodeURIComponent(selected.title)}`;
+    } else {
+        const countryResolver=window.MatchAppCountry||window.MatchAppCatalogMedia;
+        const region=countryResolver?.regionCode?.()||'';
+        directBtn.href = region ? `https://www.justwatch.com/${region.toLowerCase()}/search?q=${encodeURIComponent(selected.title)}` : 'https://www.justwatch.com/';
+    }
+
+    if (audioPick) directBtn.innerText = window.t ? t('res.listennow') : '🎧 Listen Now';
+    else if (selected.platform && selected.platform !== 'any' && pfEntry) directBtn.innerText = tSafe('res.findwhere', 'Find where to watch')+' · '+selected.platform;
+    else directBtn.innerText = window.t ? t('res.findwhere') : '▶ Find Where To Stream';
+
+    // SAFETY NET for every link that isn't a verified per-title deep link.
+    // Two distinct failure modes are handled here:
+    //   1. Search URL exists, but the native app drops the ?q= on handoff and
+    //      opens a blank search screen (confirmed with Netflix).
+    //   2. The platform exposes no URL-based search at all — ShortMax,
+    //      GoodShort and FlexTV search entirely client-side, so any link can
+    //      only ever land on their homepage.
+    // We can't change how a third-party app parses a link, but we can make it
+    // a paste instead of retyping the title from memory.
+    const usesSearchUrl = !selected.watchUrl;
+    const pfSearchable = !pfEntry || pfEntry.searchable !== false;
+    directBtn.onclick = usesSearchUrl ? function() {
+        try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(selected.title);
+                if (window.showToast) {
+                    showToast(pfSearchable
+                        ? `📋 "${selected.title}" copied — paste it if the app's search opens empty.`
+                        : `📋 "${selected.title}" copied — ${selected.platform} has no direct search link, so paste it into the app's search box.`);
+                }
+            }
+        } catch (e) { /* clipboard blocked; the link still opens normally */ }
+    } : null;
+
+    // Optional presentation reads the completed route; the existing href,
+    // clipboard handoff and all portfolio/rematch handlers stay authoritative.
+    try { window.MatchAppResultExperience?.present?.(selected, {audioPick}); } catch (_) {}
+
+    // Keep the save/seen buttons worded for the medium being shown.
+    applyAudioModeLabels(audioPick);
+
+    // A separate YouTube search remains available even without a verified embed.
+    const trailerContainer = document.getElementById('res-trailer-container');
+    const ytLink = document.getElementById('yt-trailer-link');
+    const ytLabel = ytLink ? ytLink.querySelector('span') : null;
+
+    trailerContainer.style.display = 'block';
+
+    const wantsAudio = isAudioCategory(categoryHint);
+    const queryTerm = wantsAudio ? `${selected.title} official audio` : `${selected.title} official trailer`;
+    ytLink.href = `https://www.youtube.com/results?search_query=${encodeURIComponent(queryTerm)}`;
+    if (ytLabel) {
+        const key = wantsAudio ? 'res.listenyt' : 'res.watchtrailer';
+        ytLabel.textContent = window.t ? t(key) : (wantsAudio ? 'Listen on YouTube' : 'Watch Trailer on YouTube');
+    }
 
     // Vertical micro-dramas (ReelShort, DramaBox, ShortMax, Globoplay's line)
     // live entirely inside proprietary apps with no public catalog anywhere —
@@ -5802,88 +5978,6 @@ async function renderResult(selected, isSpecificSearch) {
         probe.src = realCover;
     }
 
-    // DIRECT LINK SETUP — routed through the platform catalog so every service
-    // gets a real deep link into that service.
-    const directBtn = document.getElementById('res-direct-link');
-    const catIsAudio = isAudioCategory(categoryHint);
-    const pfEntry = PLATFORMS[selected.platform];
-    const audioPick = catIsAudio || (pfEntry && pfEntry.audio);
-
-    // A verified per-title deep link always wins over a platform search.
-    // Netflix (and most apps) reliably honour /title/<id> universal links, but
-    // frequently drop the ?q= parameter when a search URL hands off to the
-    // native app — the app opens on an EMPTY search screen and the user
-    // assumes the title doesn't exist. Direct links avoid that entirely.
-    if (selected.watchUrl) {
-        directBtn.href = selected.watchUrl;
-    } else if (selected.platform && selected.platform !== 'any' && pfEntry) {
-        directBtn.href = platformSearchUrl(selected.platform, selected.title);
-    } else if (audioPick) {
-        directBtn.href = `https://open.spotify.com/search/${encodeURIComponent(selected.title)}`;
-    } else {
-        const countryResolver=window.MatchAppCountry||window.MatchAppCatalogMedia;
-        const region=countryResolver?.regionCode?.()||'';
-        directBtn.href = region ? `https://www.justwatch.com/${region.toLowerCase()}/search?q=${encodeURIComponent(selected.title)}` : 'https://www.justwatch.com/';
-    }
-
-    if (audioPick) directBtn.innerText = window.t ? t('res.listennow') : '🎧 Listen Now';
-    else if (selected.platform && selected.platform !== 'any' && pfEntry) directBtn.innerText = tSafe('res.findwhere', 'Find where to watch')+' · '+selected.platform;
-    else directBtn.innerText = window.t ? t('res.findwhere') : '▶ Find Where To Stream';
-
-    // SAFETY NET for every link that isn't a verified per-title deep link.
-    // Two distinct failure modes are handled here:
-    //   1. Search URL exists, but the native app drops the ?q= on handoff and
-    //      opens a blank search screen (confirmed with Netflix).
-    //   2. The platform exposes no URL-based search at all — ShortMax,
-    //      GoodShort and FlexTV search entirely client-side, so any link can
-    //      only ever land on their homepage.
-    // We can't change how a third-party app parses a link, but we can make it
-    // a paste instead of retyping the title from memory.
-    const usesSearchUrl = !selected.watchUrl;
-    const pfSearchable = !pfEntry || pfEntry.searchable !== false;
-    directBtn.onclick = usesSearchUrl ? function() {
-        try {
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(selected.title);
-                if (window.showToast) {
-                    showToast(pfSearchable
-                        ? `📋 "${selected.title}" copied — paste it if the app's search opens empty.`
-                        : `📋 "${selected.title}" copied — ${selected.platform} has no direct search link, so paste it into the app's search box.`);
-                }
-            }
-        } catch (e) { /* clipboard blocked; the link still opens normally */ }
-    } : null;
-
-    // Optional presentation reads the completed route; the existing href,
-    // clipboard handoff and all portfolio/rematch handlers stay authoritative.
-    try { window.MatchAppResultExperience?.present?.(selected, {audioPick}); } catch (_) {}
-
-    // Keep the save/seen buttons worded for the medium being shown.
-    applyAudioModeLabels(audioPick);
-
-    // ----------------------------------------------------
-    // TRAILER — always a link to YouTube, never an embedded player.
-    // An embedded clip used to play here, sourced from the SAME iTunes
-    // record used for the cover art. When that record was mismatched (the
-    // core bug just fixed above), the "trailer" played the WRONG title's
-    // clip too — compounding the damage rather than just showing a bad
-    // poster. A YouTube search link carries none of that risk: it always
-    // opens, and lets the user's own eyes confirm it's the right title,
-    // which a small embedded thumbnail never really achieved anyway.
-    // ----------------------------------------------------
-    const trailerContainer = document.getElementById('res-trailer-container');
-    const ytLink = document.getElementById('yt-trailer-link');
-    const ytLabel = ytLink ? ytLink.querySelector('span') : null;
-
-    trailerContainer.style.display = 'block';
-
-    const wantsAudio = isAudioCategory(categoryHint);
-    const queryTerm = wantsAudio ? `${selected.title} official audio` : `${selected.title} official trailer`;
-    ytLink.href = `https://www.youtube.com/results?search_query=${encodeURIComponent(queryTerm)}`;
-    if (ytLabel) {
-        const key = wantsAudio ? 'res.listenyt' : 'res.watchtrailer';
-        ytLabel.textContent = window.t ? t(key) : (wantsAudio ? 'Listen on YouTube' : 'Watch Trailer on YouTube');
-    }
 
     updateActionButtonStates();
 }

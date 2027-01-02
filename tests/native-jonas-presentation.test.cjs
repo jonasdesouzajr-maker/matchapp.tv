@@ -27,7 +27,7 @@ function envelope(payload){return {candidates:[{content:{parts:[{text:JSON.strin
 function handler(provider,{reply={answer:rawAnswer,results},rateAllowed=true,slotAllowed=true}={}){
  let serve;
  const requests=[],rpc=[],auth=[],errors=[];
- const env={RATE_LIMIT_SALT:'unit-test-salt',[{openrouter:'OPENROUTER_API_KEY',openai:'OPENAI_API_KEY',gemini:'GEMINI_FREE_API_KEY',groq:'GROQ_API_KEY'}[provider]]:'unit-only-provider-key'};
+ const env={RATE_LIMIT_SALT:'unit-test-salt',[{openrouter:'OPENROUTER_API_KEY',openai:'OPENAI_2027_API_KEY',gemini:'GEMINI_FREE_API_KEY',groq:'GROQ_API_KEY'}[provider]]:'unit-only-provider-key'};
  const c=vm.createContext({
   ...presentation,...language,...latency,...exclusions,...selection,
   Request,Response,Headers,URL,AbortController,setTimeout,clearTimeout,TextEncoder,atob,Date,
@@ -40,7 +40,7 @@ function handler(provider,{reply={answer:rawAnswer,results},rateAllowed=true,slo
   }),
   fetch:async(url,options)=>{
    const payload=JSON.parse(options.body);requests.push({url:String(url),payload});
-   if(String(url).startsWith('https://api.openai.com/'))return new Response(JSON.stringify({status:'completed',output:[{type:'message',content:[{type:'output_text',text:JSON.stringify(reply)}]}]}));
+   if(String(url).startsWith('https://api.openai.com/'))return new Response(JSON.stringify({status:'completed',output:[{type:'web_search_call',status:'completed',action:{type:'search',sources:[{type:'url',url:sourceUrl}]}},{type:'message',content:[{type:'output_text',text:JSON.stringify(reply)}]}]}));
    if(String(url).startsWith('https://generativelanguage.googleapis.com/'))return new Response(JSON.stringify(envelope(reply)));
    if(String(url).startsWith('https://openrouter.ai/')||String(url).startsWith('https://api.groq.com/'))return new Response(JSON.stringify({model:'unit-provider-model',choices:[{finish_reason:'stop',message:{content:JSON.stringify(reply)}}]}));
    throw new Error('Unexpected network destination: '+url);
@@ -160,7 +160,7 @@ for(const provider of ['openrouter','openai','gemini','groq'])for(const [surface
   const meter=h.rpc.filter(r=>r.name==='check_ai_rate_limit');assert.equal(meter.length,1);
   assert.equal(meter[0].args.p_limit,12);assert.match(meter[0].args.p_key,/^ip:[a-f0-9]{64}$/);assert.equal(h.auth.length,0);
   const slots=h.rpc.filter(r=>r.name==='claim_openai_primary_slot');assert.equal(slots.length,provider==='openai'?1:0);
-  if(provider==='openai')assert.equal(slots[0].args.p_limit,100);
+  if(provider==='openai')assert.equal(slots[0].args.p_limit,200);
  });
 }
 
@@ -225,7 +225,7 @@ test('all named guide actions match the frozen native v216 lookup contract in al
 
 for(const provider of ['openrouter','openai','gemini','groq']){
  test('Portuguese action names reach the real '+provider+' request after English history without rewriting titles',async()=>{
-  const reply={answer:'Use Ouvir para ouvir a resposta. Listen é o título do filme.',results:[
+  const reply={answer:'Use Ouvir para ouvir a resposta. Listen é o título do filme. '+sourceUrl,results:[
    {title:'Listen',year:'2020',type:'movie',platform:'',synopsis:'O título exato é Listen.'}
   ]};
   for(const [ua,native] of [[DALVIK,true],[CHROME,false]]){

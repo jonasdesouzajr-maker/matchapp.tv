@@ -28,7 +28,7 @@ function setup(url='https://matchapp.tv/',opts={}){
     getSession:async()=>({data:{session:{access_token:'real-session',user:{id:'user-1'}}}}),
     getUser:async()=>{calls.validated++;return {data:{user:{
       id:opts.wrongUser?'other-user':'user-1',
-      phone:opts.wrongPhone?'+5511988877665':'+5521999999999',
+      phone:opts.wrongPhone?'+5511988877665':(opts.serverPhone??'+5521999999999'),
       phone_confirmed_at:opts.unconfirmed?null:'2026-09-26T18:00:00Z',
       user_metadata:opts.existing?{full_name:'Existing Member'}:{}
     }}};},
@@ -68,12 +68,12 @@ test('SMS link opens verification step and accepts original code without sending
   ctx.byId('phone-auth-have-code').click();
   assert.equal(ctx.byId('phone-auth-code-step').hidden,false);
   assert.equal(ctx.calls.sent.length,0);
-  ctx.byId('phone-auth-code').value='123456';
+  ctx.byId('phone-auth-code').value='12345678';
   let successes=0;
   ctx.w.document.addEventListener('matchapp:phoneauthsuccess',()=>successes++);
   await ctx.w.MatchAppPhoneAuth.verifyCode();
   assert.equal(ctx.calls.verified.length,1);
-  assert.deepEqual(JSON.parse(JSON.stringify(ctx.calls.verified[0])),{phone:'+5521999999999',token:'123456',type:'sms'});
+  assert.deepEqual(JSON.parse(JSON.stringify(ctx.calls.verified[0])),{phone:'+5521999999999',token:'12345678',type:'sms'});
   assert.equal(ctx.calls.validated,1);
   assert.equal(successes,1);
   assert.match(ctx.byId('phone-auth-status').textContent,/verified/i);
@@ -186,4 +186,36 @@ test('homepage loads versioned phone recovery UI but not in Kids',()=>{
   assert.match(home,/id="phone-auth-have-code"/);
   assert.match(home,/phone-auth\.js\?v=20261010-sms-errors49/);
   assert.doesNotMatch(read('kids/index.html'),/phone-auth-name/);
+});
+test('eight digit codes retain zeros and session checks require identical phone digits',async()=>{
+  for (const [serverPhone,ok] of [['5521999999999',1],['+5521999999999',1],['5521999999998',0],['5521999x999999',0]]) {
+    const ctx=setup(undefined,{serverPhone});await settle();
+    ctx.byId('phone-auth-number').value='+5521999999999';
+    ctx.w.MatchAppPhoneAuth.useExistingCode();
+    ctx.byId('phone-auth-code').value='01234567';
+    let successes=0;
+    ctx.w.document.addEventListener('matchapp:phoneauthsuccess',()=>successes++);
+    await ctx.w.MatchAppPhoneAuth.verifyCode();
+    assert.equal(ctx.calls.verified[0].token,'01234567');
+    assert.equal(successes,ok);
+    ctx.dom.window.close();
+  }
+});
+test('the same anti-fraud instructions accompany both code entry forms',()=>{
+  for(const file of ['index.html','profile/profile.html']){
+    const html=read(file);
+    assert.match(html,/data-phone-safety/);
+    assert.match(html,/aria-describedby="phone-safety-note"/);
+    assert.match(html,/phone-safety\.js\?v=/);
+  }
+  const dom=new JSDOM('<p data-phone-safety></p>',{runScripts:'outside-only'});
+  const w=dom.window;w.eval(read('phone-safety.js'));
+  const texts=new Set();
+  for(const lang of ['en','pt-BR','es','fr','de','it','tr','ru','ar','hi','id','ja','ko','zh','zh-TW']){
+    w.MATCH_LANG=lang;
+    w.document.dispatchEvent(new w.Event('matchapp:langchange'));
+    const msg=w.document.querySelector('p').textContent;
+    assert.match(msg,/MatchApp/);texts.add(msg);
+  }
+  assert.equal(texts.size,15);w.close();
 });

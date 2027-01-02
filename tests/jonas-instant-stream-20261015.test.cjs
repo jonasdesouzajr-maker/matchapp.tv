@@ -7,7 +7,7 @@ function service(upstream,allowed=true){
  let handler,reservations=0;const calls=[];
  const ctx={adultLanguageTag,Response,Request,ReadableStream,AbortSignal,TextEncoder,Uint8Array,DataView,atob,btoa,crypto:require('node:crypto').webcrypto,console:{error(){}},
   createClient:()=>({rpc:async()=>{reservations++;return{data:allowed,error:null}}}),
-  Deno:{env:{get:key=>({SUPABASE_URL:'https://example.test',SUPABASE_SERVICE_ROLE_KEY:'server-only',OPENAI_API_KEY:'test-openai',GEMINI_API_KEY:'test-gemini'})[key]},serve:fn=>handler=fn},
+  Deno:{env:{get:key=>({SUPABASE_URL:'https://example.test',SUPABASE_SERVICE_ROLE_KEY:'server-only',OPENAI_2027_API_KEY:'test-openai',GEMINI_API_KEY:'test-gemini'})[key]},serve:fn=>handler=fn},
   fetch:async(url,opts)=>{calls.push(JSON.parse(opts.body));return upstream(url)}};
  vm.runInNewContext(stripTypeScriptTypes(read('supabase/functions/jonas-speech/index.ts').replace(/^import .*;\s*$/gm,'')),ctx);
  return{calls,reservations:()=>reservations,request:(options={})=>handler(new Request('https://example.test',{method:'POST',headers:{Origin:'https://matchapp.tv','Content-Type':'application/json'},body:JSON.stringify({text:'A verified answer.',lang:'en',stream:true,...options})}))};

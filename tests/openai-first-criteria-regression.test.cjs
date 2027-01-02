@@ -9,7 +9,7 @@ const openai=read('supabase/functions/gemini-proxy/openai-primary.ts');
 const sql=read('supabase/security/openai-primary-daily-gate.sql');
 const app=read('app.js'),home=read('index.html');
 
-test('OpenRouter, OpenAI and Groq are eligible only for adult Ask AI or tagged adult match',()=>{
+test('OpenAI, OpenRouter and Groq are eligible only for adult Ask AI or tagged adult match',()=>{
   assert.match(proxy,/import \{ callOpenAIPrimary \} from "\.\/openai-primary\.ts"/);
   assert.match(proxy,/const openAiEligible = body\?\.kidsMode !== true/);
   assert.match(proxy,/isDiscoverMode \|\| isRankMode \|\| \(body\?\.adultMatch === true/);
@@ -24,12 +24,12 @@ test('OpenRouter, OpenAI and Groq are eligible only for adult Ask AI or tagged a
   }
   assert.match(openai,/store:false/);
   assert.match(openai,/model:OPENAI_MODEL/);
-  assert.match(openai,/OPENAI_MODEL = "gpt-5\.6-luna"/);
+  assert.match(openai,/OPENAI_MODEL = "gpt-6\.3-astra"/);
   const router=proxy.indexOf('const answer = await callOpenRouterFirst({');
   const groq=proxy.indexOf('const answer = await callGroqBackup({');
   const primary=proxy.indexOf('const answer = await callOpenAIPrimary({');
   const gemini=proxy.indexOf('const routes = [',primary);
-  assert(router>0 && primary>router && gemini>primary && groq>gemini,'OpenRouter, OpenAI, Gemini then Groq');
+  assert(primary>0 && router>primary && gemini>router && groq>gemini,'OpenAI, OpenRouter, Gemini then Groq');
 });
 
 test('the distinct AI candidate-list schema is used end-to-end, never legacy one-title schema',()=>{

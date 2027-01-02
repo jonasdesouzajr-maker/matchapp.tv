@@ -138,6 +138,8 @@
       if (typeof window.getMatchCriteria !== 'function' || !window.matchPolicy) { el.hidden = true; return; }
       if (typeof window.matchPolicy.ready === 'function') await window.matchPolicy.ready();
       const c = window.getMatchCriteria() || {};
+      // The shelf count cannot see verified runtimes available only during a search.
+      if (c.maxMinutes != null) { el.hidden = true; return; }
       const explicit = Object.keys(FIELDS).filter(f => vals(c[f]).length);
       if (!explicit.length) { el.hidden = true; return; }
       let genreKeys = null;
@@ -213,7 +215,7 @@
     const index = catalogIndex();
     const entry = index.get(title.toLowerCase()) || null;
     const c = window.lastMatchCriteria || {};
-    const n = Object.keys(FIELDS).reduce((sum, f) => sum + vals(c[f]).length, 0);
+    const n = Object.keys(FIELDS).reduce((sum, f) => sum + vals(c[f]).length, c.maxMinutes != null ? 1 : 0);
     const relaxed = window.lastMatchRelaxation && window.lastMatchRelaxation !== 'exact';
     const parts = [];
     if (n > 0 && !relaxed) parts.push(t('choices', { n }));

@@ -18,7 +18,7 @@
     "check:social": "node tools/sync-social-previews.cjs --check"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "0.6.3",
+    "@electric-sql/pglite": "0.6.4",
     "jsdom": "26.1.0",
     "parse5": "8.1.1",
     "playwright": "1.66.1"

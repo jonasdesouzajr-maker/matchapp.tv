@@ -1,7 +1,7 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const source=fs.readFileSync(path.join(__dirname,'../supabase/functions/gemini-proxy/index.ts'),'utf8');
-test('adult OpenRouter then OpenAI then Gemini then Groq; Kids retains Gemini key precedence',()=>{
+test('adult OpenAI then OpenRouter then Gemini then Groq; Kids retains Gemini key precedence',()=>{
   assert.match(source,/"OPENROUTER_API_KEY"/);
   assert.match(source,/"GEMINI_BACKUP_API_KEY_1"/);
   assert.match(source,/"GEMINI_BACKUP_API_KEY_2"/);
@@ -9,7 +9,7 @@ test('adult OpenRouter then OpenAI then Gemini then Groq; Kids retains Gemini ke
   const groq=source.indexOf('const answer = await callGroqBackup({');
   const open=source.indexOf('const answer = await callOpenAIPrimary({');
   const routing=source.indexOf('const routes = [');
-  assert.ok(router>=0&&open>router&&routing>open&&groq>routing);
+  assert.ok(open>=0&&router>open&&routing>router&&groq>routing);
   const fallback=source.slice(routing,source.indexOf('let freeProjectBlocked',routing));
   const free=fallback.indexOf('...(freeApiKey ? FREE_MODEL_CHAIN.map');
   const backup=fallback.indexOf('...backupPaidApiKeys.flatMap');
@@ -42,7 +42,7 @@ test('OpenAI daily ceiling is independent; Gemini is available if preceding tier
   const groq=source.indexOf('const answer = await callGroqBackup({');
   const primary=source.indexOf('const answer = await callOpenAIPrimary({');
   const route=source.indexOf('const routes = [');
-  assert.ok(router>=0&&primary>router&&route>primary&&groq>route);
+  assert.ok(primary>=0&&router>primary&&route>router&&groq>route);
   assert.match(source.slice(primary,route),/claim_openai_primary_slot/);
   assert.match(source.slice(primary,route),/if \(answer\) return guardedDiscover\(answer\)/);
   assert.match(source,/body\?\.kidsMode !== true/);

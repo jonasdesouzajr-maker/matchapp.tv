@@ -58,6 +58,36 @@ test('Home Explore CTA and description keep all fourteen authored languages',()=
  }
  w.close();
 });
+test('Portuguese Swifties captions survive a music refresh and restore each original source',()=>{
+ const {window:w}=new JSDOM(read('music.html'),{url:'https://matchapp.tv/music.html#swifties-spotify',runScripts:'outside-only'});
+ const doc=w.document, section=()=>doc.querySelector('#swifties-spotify-body');
+ const media=()=>Array.from(section().querySelectorAll('a,img,iframe'),el=>[el.getAttribute('href'),el.getAttribute('src'),el.getAttribute('data-src')]);
+ const language=value=>{w.MATCH_LANG=value;doc.dispatchEvent(new w.Event('matchapp:langchange'));};
+ try{
+  w.eval(read('patches/explore-locales.js'));
+  language('en');
+  for(const source of ['music.html','index.html']){
+   if(source==='index.html'){
+    const fresh=new w.DOMParser().parseFromString(read(source),'text/html').querySelector('#swifties-spotify-body');
+    section().replaceWith(fresh);
+   }
+   const original=section().innerHTML,links=media();
+   if(source==='music.html')language('pt-BR');
+   else doc.dispatchEvent(new w.Event('matchapp:music-rendered'));
+   const area=section();
+   assert.match(area.querySelector('.swifties-new-album small').textContent,/Ouvir no Spotify/);
+   assert.match(area.querySelector('img').alt,/Capa oficial/);
+   assert.match(area.querySelector('iframe').title,/Ouça Taylor Swift/);
+   assert.match(area.querySelector('.swifties-source-note').textContent,/país, a conta e a assinatura/);
+   assert.doesNotMatch(area.textContent,/New music|Premium viewers|Switch to video|control\. |Latest video titles/);
+   assert.deepEqual(media(),links);
+   language('en');
+   assert.equal(area.innerHTML,original);
+   language('pt-BR');
+  }
+ }finally{w.close();}
+});
+
 test('Music authored CTA is translated without altering its query context',()=>{
  const html='<html><body class="page-music"><a href="/discover.html?topic=music" data-music-ask>Ask Jonas about music</a><h1 data-hub-copy="6"></h1></body></html>';
  const d=new JSDOM(html,{url:'https://matchapp.tv/music.html',runScripts:'outside-only'}),w=d.window;

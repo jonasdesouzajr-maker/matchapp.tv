@@ -181,6 +181,12 @@
   };
   Object.entries(navigationCopy).forEach(([locale,values])=>navigationKeys.forEach((key,i)=>{UI[locale][key]=values[i]}));
   const discoveryControlCopy={"en":["Show more titles","No age-approved picks match this exact mood and format yet. Try another mood or format."],"pt-BR":["Mostrar mais títulos","Ainda não encontramos títulos aprovados com essa combinação. Tente outro humor ou formato."],"es":["Ver más títulos","Todavía no encontramos títulos aprobados con esa combinación. Prueba otro estado de ánimo o formato."],"fr":["Afficher plus de titres","Aucun titre approuvé pour cet âge ne correspond à cette envie et ce format. Essaie une autre envie ou un autre format."],"de":["Weitere Titel anzeigen","Für diese Stimmung und dieses Format gibt es keine altersgerechten Tipps. Wähle eine andere Stimmung oder ein anderes Format."],"it":["Mostra altri titoli","Nessun titolo approvato per questa età corrisponde a questa emozione e formato. Prova un’altra emozione o un altro formato."],"tr":["Daha fazla yapım göster","Bu ruh hâli ve biçim için yaşa uygun onaylı yapım bulunamadı. Başka bir ruh hâli veya biçim dene."],"ru":["Показать больше произведений","Для этого настроения и формата нет одобренных по возрасту вариантов. Выбери другое настроение или формат."],"ar":["اعرض المزيد من الأعمال","لا توجد اختيارات معتمدة لهذا العمر تطابق هذا المزاج والنوع. جرّب مزاجًا أو نوعًا آخر."],"hi":["और शीर्षक दिखाएँ","इस मूड और प्रारूप के लिए आयु-अनुमोदित विकल्प नहीं मिले। दूसरा मूड या प्रारूप चुनें।"],"id":["Tampilkan judul lainnya","Belum ada pilihan sesuai usia untuk suasana hati dan format ini. Coba suasana hati atau format lain."],"ja":["作品をもっと見る","この気分と種類に合う、年齢に承認された作品はありません。別の気分や種類を選んでください。"],"ko":["작품 더 보기","이 기분과 형식에 맞는 연령 승인 작품이 없어요. 다른 기분이나 형식을 골라 보세요."],"zh":["显示更多作品","此心情和类型暂无符合年龄要求的作品。请尝试其他心情或类型。"]};
+  const alternateEra = {
+    en:'Another decade','pt-BR':'Outra década',es:'Otra década',fr:'Autre décennie',de:'Anderes Jahrzehnt',
+    it:'Un altro decennio',tr:'Başka bir on yıl',ru:'Другое десятилетие',ar:'عقد آخر',hi:'दूसरा दशक',
+    id:'Dekade lain',ja:'別の年代',ko:'다른 연대',zh:'其他年代'
+  };
+  Object.entries(alternateEra).forEach(([locale,value])=>{UI[locale].otherDecade=value;});
   Object.entries(discoveryControlCopy).forEach(([locale,values])=>Object.assign(UI[locale],{moreTitles:values[0],refineMatch:values[1]}));
   const installStateCopy={en:['Update app','Installed'],'pt-BR':['Atualizar app','Instalado'],es:['Actualizar app','Instalada'],fr:['Mettre à jour','Installée'],de:['App aktualisieren','Installiert'],it:['Aggiorna app','Installata'],tr:['Uygulamayı güncelle','Yüklendi'],ru:['Обновить','Установлено'],ar:['تحديث التطبيق','مثبت'],hi:['ऐप अपडेट करें','इंस्टॉल है'],id:['Perbarui aplikasi','Terpasang'],ja:['アプリを更新','インストール済み'],ko:['앱 업데이트','설치됨'],zh:['更新应用','已安装']};
   Object.entries(installStateCopy).forEach(([locale,values])=>Object.assign(UI[locale],{updateApp:values[0],installedApp:values[1]}));
@@ -261,11 +267,15 @@
   const woodyChannels={pt:'https://www.youtube.com/channel/UCiFg-2CjsG_xcSsHNjDeLpw',es:'https://www.youtube.com/channel/UCHtZ2_7hd1zy9aCqrrcaqcQ',en:'https://www.youtube.com/channel/UCB2aeGGPNj7l5Z71bYNqX-Q'};
   const isWoody=item=>item.title.includes('Woody Woodpecker');
   let backupArtwork={};
-  const backupArtworkReady=(typeof fetch==='function'?fetch('/kids/artwork.json?v=5'):Promise.resolve(null)).then(r=>r?.ok?r.json():null).then(data=>{backupArtwork=data?.titles||{};}).catch(()=>{});
+  const backupArtworkReady=(typeof fetch==='function'?fetch('/kids/artwork.json?v=5',window.MatchLaunch?{cache:'no-cache'}:undefined):Promise.resolve(null)).then(r=>r?.ok?r.json():null).then(data=>{backupArtwork=data?.titles||{};
+    window.MatchLaunch?.done('art',Object.keys(backupArtwork).length>0);
+  }).catch(()=>window.MatchLaunch?.done('art',false));
   let watchLinks = {};
   let currentWatchItem = null;
   let watchOpener = null;
-  (typeof fetch==='function'?fetch('/kids/watch-links.json?v=5'):Promise.resolve(null)).then(r=>r?.ok?r.json():null).then(data=>{watchLinks=data?.titles||{};if(currentWatchItem)renderWatchLinks();updateDirectLinks();}).catch(()=>{});
+  (typeof fetch==='function'?fetch('/kids/watch-links.json?v=5',window.MatchLaunch?{cache:'no-cache'}:undefined):Promise.resolve(null)).then(r=>r?.ok?r.json():null).then(data=>{watchLinks=data?.titles||{};if(currentWatchItem)renderWatchLinks();updateDirectLinks();
+    window.MatchLaunch?.done('links',Object.keys(watchLinks).length>0);
+  }).catch(()=>window.MatchLaunch?.done('links',false));
   function watchFallback(item) { return 'https://www.google.com/search?q='+encodeURIComponent('where to watch '+item.title+' '+item.year+' '+(document.getElementById('kids-watch-region')?.value==='BR'?'Brasil':'United States')); }
   function watchUrl(item) {
     if(isWoody(item))return woodyChannels[document.getElementById('kids-watch-dub')?.value] || woodyChannels.en;
@@ -278,7 +288,9 @@
   function renderWatchLinks() {
     const item=currentWatchItem;if(!item||!allowedForAge(item,currentAge()))return;
     const link=document.getElementById('kids-watch-continue');link.href=watchUrl(item);link.textContent=tr(officialChannels[item.title]?'channel':new URL(link.href).origin==='https://www.justwatch.com'?'watchGuide':'watchFallback');
-    document.getElementById('kids-watch-fallback').href=watchFallback(item);
+    const fallback=document.getElementById('kids-watch-fallback');
+    fallback.href=watchFallback(item);
+    fallback.hidden=fallback.href===link.href;
     document.getElementById('kids-watch-note').textContent=item.note?tr(item.note):'';
   }
 
@@ -286,7 +298,7 @@
     const id = 'kid-' + slot + '-' + slug(item);
     const title = escapeHTML(item.title);
     const ages = item.ages.filter(a => a !== 'all').join(' · ');
-    return '<article class="kids-card" data-title="' + title + '"><button type="button" class="kids-card-poster" aria-label="' + title + '"><div class="kids-cover-underlay" aria-hidden="true"><span>' + icons[item.cats[0]] + '</span><strong>' + title + '</strong></div><img id="' + id + '" src="' + makePoster(item) + '" alt="' + title + '" width="600" height="900" loading="lazy" decoding="async"><span class="kids-card-badge">' + ages + '</span></button><div class="kids-card-body"><h3><a class="kids-title-link" data-title-watch="'+slug(item)+'" href="#kids-watch-dialog">' + title + '</a></h3><div class="kids-card-meta"><span>' + escapeHTML(tr(item.type)) + '</span><span>' + escapeHTML(item.year) + '</span><button class="kids-heart" type="button" data-save="'+slug(item)+'" aria-pressed="'+savedTitles.has(slug(item))+'" aria-label="'+escapeHTML(tr(savedTitles.has(slug(item))?'saved':'save')+': '+item.title)+'">'+(savedTitles.has(slug(item))?'♥':'♡')+'</button></div>' + (compact ? '' : '<p>' + escapeHTML(description(item)) + '</p>') + (item.note ? '<p class="kids-title-note">'+escapeHTML(tr(item.note))+'</p>' : '') + '<button class="kids-watch" type="button" data-watch="' + slug(item) + '" aria-label="' + escapeHTML(tr('watch') + ': ' + item.title) + '">' + escapeHTML(tr('watch')) + ' <span aria-hidden="true">↗</span></button></div></article>';
+    return '<article class="kids-card" data-title="' + title + '"><button type="button" class="kids-card-poster" aria-label="' + title + '"><div class="kids-cover-underlay" aria-hidden="true"><span>' + icons[item.cats[0]] + '</span><strong>' + title + '</strong></div><img id="' + id + '" src="' + makePoster(item) + '" alt="' + title + '" width="600" height="900" loading="lazy" decoding="async"><span class="kids-card-badge">' + ages + '</span></button><div class="kids-card-body"><h3><a class="kids-title-link" data-title-watch="'+slug(item)+'" href="#kids-watch-dialog">' + title + '</a></h3><div class="kids-card-meta"><span>' + escapeHTML(tr(item.type)) + '</span><span>' + escapeHTML(item.year) + '</span><button class="kids-heart" type="button" data-save="'+slug(item)+'" aria-pressed="'+savedTitles.has(slug(item))+'" aria-label="'+escapeHTML(tr(savedTitles.has(slug(item))?'saved':'save')+': '+item.title)+'">'+(savedTitles.has(slug(item))?'♥':'♡')+'</button></div>' + (item.otherDecade ? '<p class="kids-title-note kids-alternate-decade">'+escapeHTML(tr('otherDecade'))+'</p>' : '') + (compact ? '' : '<p>' + escapeHTML(description(item)) + '</p>') + (item.note ? '<p class="kids-title-note">'+escapeHTML(tr(item.note))+'</p>' : '') + '<button class="kids-watch" type="button" data-watch="' + slug(item) + '" aria-label="' + escapeHTML(tr('watch') + ': ' + item.title) + '">' + escapeHTML(tr('watch')) + ' <span aria-hidden="true">↗</span></button></div></article>';
   }
 
   const captionCallbacks = new WeakMap();
@@ -475,7 +487,7 @@
           !(window.KidsAccount?.known?.()||new Set()).has(window.KidsAccount?.key?.(item.title)||normalizeTitle(item.title))
         );
         const ranked=source.map(item=>({item,score:(previousMatch.includes(item.title)?0:2)+Math.random()})).sort((a,b)=>b.score-a.score);
-        for(const row of ranked){const key=slug(row.item);if(seen.has(key))continue;seen.add(key);chosen.push(row.item);if(chosen.length>=3)break;}
+        for(const row of ranked){const key=slug(row.item);if(seen.has(key))continue;seen.add(key);chosen.push(stage.era ? row.item : {...row.item,otherDecade:true});if(chosen.length>=3)break;}
         if(chosen.length>=3)break;
       }
       // Present the adventure as a choice game. A Kids match is spent only
@@ -671,7 +683,12 @@
   function highlightTitle(key) {
     const item = allowedLibrary(currentAge()).find(x => slug(x) === key);
     if (!item) return;
-    category='all';document.getElementById('kids-search').value='';document.getElementById('kids-era').value='all';renderChips();renderGrid();
+    // A shared title may be beyond the first browse batch. Use the same
+    // age-filtered search as a manual lookup, without spending a match.
+    category='all';
+    document.getElementById('kids-search').value=item.title;
+    document.getElementById('kids-era').value='all';
+    renderChips();renderGrid();
     const card = [...document.querySelectorAll('#kids-grid .kids-card')].find(el => el.dataset.title === item.title);
     card?.scrollIntoView({behavior:'auto', block:'center'});
     card?.querySelector('button')?.focus({preventScroll:true});
@@ -725,7 +742,11 @@
       const poster=document.getElementById('kid-detail-'+slug(item));
       await window.KidsAccount.remember({title:item.title,posterUrl:poster?.currentSrc||makePoster(item),streamUrl:watchUrl(item)},action,matchedUserId);
       status.textContent=tr('historySaved');document.getElementById('kids-rematch-actions').hidden=false;
-      if(action==='save'){savedTitles.add(slug(item));write(SAVED_KEY,JSON.stringify([...savedTitles]));renderSaved();notifyFavorites();}
+      if(action==='save'){
+        savedTitles.add(slug(item));
+        write(SAVED_KEY,JSON.stringify([...savedTitles]));
+        paintSavedButtons();renderSaved();notifyFavorites();
+      }
     }catch(_){status.textContent=tr('historyError');window.MatchAppErrors?.decorate(status,{code:'kids-history'});button.disabled=false;}
   }
   async function awardKidsShareReward(){
@@ -790,10 +811,6 @@
     if (ranked.length) { event.preventDefault(); ranked[0].el.focus({preventScroll:true}); ranked[0].el.scrollIntoView({block:'nearest',behavior:'auto'}); }
   }
 
-  function exitKids() {
-    write(MODE_KEY, 'false');
-  }
-
   function boot() {
     write(MODE_KEY, 'true');
     const params = new URLSearchParams(location.search);
@@ -809,7 +826,6 @@
       const label=event.target;
       if(label?.matches('.kids-install [data-k]'))label.textContent=tr(label.dataset.k);
     });
-    document.getElementById('kids-exit')?.addEventListener('click', exitKids);
     ageSelect?.addEventListener('change', () => { kidsBrowseVisible=KIDS_BROWSE_BATCH;write(AGE_KEY, ageSelect.value); clearChat();clearMatch(); document.getElementById('kids-watch-dialog')?.close?.(); renderChips();renderGrid(); renderFeatured();renderNostalgia();renderSaved(); });
     document.getElementById('kids-match-form').addEventListener('submit',event=>{event.preventDefault();makeKidsMatch();});
     document.querySelectorAll('#kids-match-form select').forEach(select=>select.addEventListener('change',clearMatch));
@@ -845,7 +861,13 @@
       await awardKidsShareReward();
     });
     document.getElementById('kids-rematch-same').addEventListener('click',()=>{document.getElementById('kids-watch-dialog').close();makeKidsMatch();});
-    document.getElementById('kids-rematch-new').addEventListener('click',()=>{document.getElementById('kids-watch-dialog').close();document.getElementById('kids-match-form').scrollIntoView({block:'center'});document.getElementById('kids-match-mood').focus();});
+    document.getElementById('kids-rematch-new').addEventListener('click',()=>{
+      watchOpener=null;
+      document.getElementById('kids-watch-dialog').close();
+      const target=document.getElementById('kids-quest')||document.getElementById('kids-match-form');
+      target.scrollIntoView({block:'start'});
+      target.querySelector('button,select')?.focus({preventScroll:true});
+    });
     window.KidsAccount?.prepare().catch(()=>{});
     const sharedTitle=params.get('title');if(sharedTitle)highlightTitle(sharedTitle);
     document.getElementById('kids-watch-dialog').addEventListener('close',()=>{clearKidsCelebrate();currentWatchItem=null;currentWatchShared=false;pendingKidsShareNetwork='';const confirm=document.getElementById('kids-share-confirm');if(confirm)confirm.hidden=true;watchOpener?.focus({preventScroll:true});});

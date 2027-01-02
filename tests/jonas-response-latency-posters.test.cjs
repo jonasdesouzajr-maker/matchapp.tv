@@ -37,7 +37,8 @@ test('adult discovery deadlines leave ordinary matching and Kids provider budget
  const main=read('supabase/functions/gemini-proxy/index.ts');
  assert.match(main,/isDiscoverMode \? 26_000 : isRankMode \|\| isProposalMode \? 43_000 : 58_000/);
  assert.match(main,/isDiscoverMode && body\?\.kidsMode !== true \? 8_000 : PER_MODEL_TIMEOUT_MS/);
- for(const f of ['openai-primary.ts','openrouter-backup.ts'])assert.match(read('supabase/functions/gemini-proxy/'+f),/mode==="discover"\?6_000:/);
+ assert.match(read('supabase/functions/gemini-proxy/openai-primary.ts'),/mode==="discover"\?\(lookup\?12_000:6_000\):/);
+ assert.match(read('supabase/functions/gemini-proxy/openrouter-backup.ts'),/mode==="discover"\?6_000:/);
  assert.match(read('supabase/functions/gemini-proxy/groq-backup.ts'),/if\(remaining<=0\)return null/);
 });
 

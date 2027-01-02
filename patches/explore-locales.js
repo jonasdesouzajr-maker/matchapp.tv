@@ -96,7 +96,58 @@ const discoveryMeta = {
     "按歌手或歌名查詢音樂影片，檢視標有日期的 Billboard Hot 100 精選，開啟官方音樂影片，或在 Spotify 收聽歌曲。"
   ]
 };
+// Localize only verified source phrases, leaving new editorial copy and media identities intact.
+const swiftiesPt=new Map([
+ ['New music, verified September 25, 2026:', 'Novidades confirmadas em 25 de setembro de 2026.'],
+ ["adds four songs to Taylor Swift's 2025 album. Explore the real releases on Spotify below.", 'traz mais quatro faixas para o álbum de 2025 de Taylor Swift. Confira os lançamentos no Spotify abaixo.'],
+ ['Latest album · September 25, 2026 · Listen on Spotify ↗', 'Álbum mais recente · 25 de setembro de 2026 · Ouvir no Spotify ↗'],
+ ["Open Taylor Swift's The Life of a Showgirl: The Encore album on Spotify", 'Abrir o álbum The Life of a Showgirl: The Encore, de Taylor Swift, no Spotify'],
+ ["Official Spotify album artwork for Taylor Swift's The Life of a Showgirl: The Encore", 'Capa oficial de The Life of a Showgirl: The Encore, de Taylor Swift, no Spotify'],
+ ['Taylor Swift latest verified music releases on Spotify', 'Lançamentos recentes de Taylor Swift confirmados no Spotify'],
+ ['Four new tracks from The Encore', 'Quatro faixas novas de The Encore'],
+ ['Spotify now carries Taylor Swift’s complete official music-video catalog:', 'O catálogo completo de clipes oficiais de Taylor Swift já está no Spotify. São'],
+ ['58 videos', '58 clipes'],
+ [', from', ', de'],
+ ['through the newest', 'até a fase mais recente de'],
+ ['era. Premium viewers in supported markets can use Spotify’s', '. Nos países onde o recurso está disponível, assinantes Premium podem escolher'],
+ ['Switch to video', 'Mudar para vídeo'],
+ ['control. Listen right here or open Spotify on your device.', 'no Spotify. Ouça aqui ou abra o Spotify no seu dispositivo.'],
+ ['control. Use the embedded Spotify player or open Spotify on your device. Playback depends on Spotify’s availability and account requirements.', 'no Spotify. Use o player abaixo ou abra o Spotify no seu dispositivo. A reprodução depende da disponibilidade do serviço e dos requisitos da conta.'],
+ ['Latest Taylor Swift video titles on Spotify', 'Clipes mais recentes de Taylor Swift no Spotify'],
+ ['Latest video titles', 'Clipes mais recentes'],
+ ['Open Taylor Swift - The Videos official Spotify playlist', 'Abrir a playlist oficial Taylor Swift – The Videos no Spotify'],
+ ['Official Spotify collection · all 58 music videos', 'Coletânea oficial do Spotify · todos os 58 clipes'],
+ ['Open Taylor Swift on Spotify', 'Abrir Taylor Swift no Spotify'],
+ ['Listen to Taylor Swift on Spotify', 'Ouça Taylor Swift no Spotify'],
+ ['All official Taylor Swift videos on Spotify', 'Todos os clipes oficiais de Taylor Swift no Spotify'],
+ ['Taylor Swift - The Videos on Spotify', 'Taylor Swift – The Videos no Spotify'],
+ ['Spotify availability, video playback and full-track playback vary by country, account and subscription.', 'A disponibilidade do Spotify e a reprodução de vídeos e músicas completas variam conforme o país, a conta e a assinatura.']
+]);
+const originalMusic=new WeakMap();
+function paintSwifties(){
+ const area=document.querySelector('body.page-music #swifties-spotify-body');
+ if(!area)return;
+ function localize(node){
+  const original=originalMusic.get(node)??node.nodeValue;
+  if(window.MATCH_LANG!=='pt-BR'){
+   if(originalMusic.delete(node))node.nodeValue=original;
+   return;
+  }
+  const key=original.trim().replace(/\s+/g,' ');
+  if(!swiftiesPt.has(key))return;
+  const value=original.replace(original.trim(),swiftiesPt.get(key)).replace(/^\s+\./,'.');
+  originalMusic.set(node,original);
+  if(node.nodeValue!==value)node.nodeValue=value;
+ }
+ const text=document.createTreeWalker(area,NodeFilter.SHOW_TEXT);
+ while(text.nextNode())localize(text.currentNode);
+ area.querySelectorAll('[aria-label],[alt],[title]').forEach(el=>{
+  for(const attr of el.attributes)if(['aria-label','alt','title'].includes(attr.name))localize(attr);
+ });
+}
+document.addEventListener('matchapp:music-rendered',paintSwifties);
 function paint(){var language=window.MATCH_LANG||'en',row=copy[language];if(!row)return;
+paintSwifties();
 document.querySelectorAll('[data-hub-copy]').forEach(function(el){el.textContent=row[Number(el.dataset.hubCopy)]});
 document.querySelectorAll('[data-music-ask]').forEach(function(el){el.textContent=musicAsk[language]});
 document.querySelectorAll('[data-hub-aria="menu"]').forEach(function(el){el.setAttribute('aria-label',menuLabel[language])});

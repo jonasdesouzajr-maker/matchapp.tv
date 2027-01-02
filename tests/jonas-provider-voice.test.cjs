@@ -5,7 +5,7 @@ const source=fs.readFileSync(require('node:path').join(__dirname,'../supabase/fu
 const {adultLanguageTag}=require('../supabase/functions/_shared/adult-language.mjs');
 function server(modernStatus=200,geminiStatus=200,elevenStatus=503,transcript='Olá, sou o Jonas.'){
  const calls=[];let handler;
- const env={SUPABASE_URL:'https://example.supabase.co',SUPABASE_SERVICE_ROLE_KEY:'test-service-role',OPENAI_API_KEY:'test-openai',GEMINI_API_KEY:'test-gemini',ELEVENLABS_API_KEY:'test-eleven'};
+ const env={SUPABASE_URL:'https://example.supabase.co',SUPABASE_SERVICE_ROLE_KEY:'test-service-role',OPENAI_2027_API_KEY:'test-openai',GEMINI_API_KEY:'test-gemini',ELEVENLABS_API_KEY:'test-eleven'};
  const context=vm.createContext({adultLanguageTag,Response,Request,AbortSignal,TextEncoder,Uint8Array,DataView,atob,btoa,crypto:require('node:crypto').webcrypto,console:{error(){}},
   createClient:()=>({rpc:async()=>({data:true,error:null})}),
   Deno:{env:{get:name=>env[name]},serve:fn=>handler=fn},

@@ -18,6 +18,12 @@ test('every supported Kids age, mood, format and era combination preserves hard 
    assert(titles.every(title=>pool.some(row=>row.title===title)),'age, mood and format must never broaden');
    const exact=pool.filter(row=>era==='all'||Math.floor(Number(row.year)/10)*10===Number(era));
    if(exact.length>=3)assert(titles.every(title=>exact.some(row=>row.title===title)),'available exact decades take priority');
+   for(const card of w.document.querySelectorAll('#kids-match-results .kids-card')){
+    const isExact=exact.some(row=>row.title===card.dataset.title);
+    const note=card.querySelector('.kids-alternate-decade');
+    assert.equal(!!note,!isExact,'Only broader decade picks must be marked');
+    if(note)assert.equal(note.textContent,'Another decade');
+   }
    combinations++;
   }
   t.diagnostic(combinations+' supported combinations exercised through the real Kids form handler.');

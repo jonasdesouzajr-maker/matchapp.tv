@@ -136,7 +136,10 @@ test('website advertising requires the approved adult-filtered banner formats',(
   assert.match(code,/68e9ac19651daed7b897389328f76cef/);
   assert.match(code,/7effbfde174b1397158b2c22b58ff883/);
   assert.match(code, /width: 300, height: 250, key: 'e095338695cef83d4822abc2a5d21a90'/);
-  assert.equal((code.match(/key: '[a-f0-9]{32}'/g)||[]).length,3);
+  // Owner approved Adsterra expansion only. All AdSense pins remain unchanged.
+  assert.match(code, /width: 468, height: 60, key: 'df87c6b2940b809cb0916fbf12f87017'/);
+  assert.match(code, /width: 300, height: 250, key: '6f619f14470d6f2914f1a31ef8de419d'/);
+  assert.equal((code.match(/key: '[a-f0-9]{32}'/g)||[]).length,5);
   assert.match(code,/frame\.src = 'data:text\/html;charset=utf-8,' \+ encodeURIComponent\(markup\)/);
   assert.doesNotMatch(code,/frame\.srcdoc\s*=|allow-top-navigation|window\.open\(/);
   assert.equal(read('ads.txt').trim(),'OWNERDOMAIN=matchapp.tv');

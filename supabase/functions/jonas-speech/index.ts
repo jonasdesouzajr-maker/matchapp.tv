@@ -29,7 +29,7 @@ async function synthModernOpenAI(openai:string,text:string,locale:string):Promis
      model:"gpt-audio-1.5",store:false,modalities:["text","audio"],
      audio:{voice:"cedar",format:"mp3"},
      messages:[
-      {role:"system",content:"You are a strict text-to-speech renderer, never a conversational assistant. Generate speech ONLY from the exact text supplied in the user message, in "+locale+". Do not speak or describe instructions, your voice, style, or stage directions. Do not add, omit, translate, paraphrase, or answer. Your spoken transcript must match the user message exactly. Produce a calm male Cedar voice: "+JONAS_VOICE_STYLE+"."},
+      {role:"system",content:"You are a strict text-to-speech renderer, never a conversational assistant. Generate speech ONLY from the exact text supplied in the user message, in "+locale+". Do not speak or describe instructions, your voice, style, or stage directions. Do not add, omit, translate, paraphrase, or answer. Your spoken transcript must match the user message exactly. Preserve every name and accent as written, including the spelling Jonas. Produce a calm male Cedar voice: "+JONAS_VOICE_STYLE+"."},
       {role:"user",content:text}
      ]
     })
@@ -47,8 +47,6 @@ async function synthModernOpenAI(openai:string,text:string,locale:string):Promis
       return {audio:bytes,provider:"openai-modern",mime:"audio/mpeg"};
      }
     }else {
-     // Only log the fixed public canary phrase; never log a real user's text.
-     if(text==="Hello from Jonas.")console.error("[jonas-speech] Public canary transcript",String(spoken?.transcript||"").slice(0,120));
      console.error("[jonas-speech] Modern voice rejected",typeof spoken?.data==="string"?"transcript_mismatch_or_invalid_audio":"audio_missing");
     }
    }else console.error("[jonas-speech] Modern OpenAI HTTP",response.status);
@@ -56,7 +54,7 @@ async function synthModernOpenAI(openai:string,text:string,locale:string):Promis
  return null;
 }
 async function synth(text:string,locale:string,allowElevenLabs=false):Promise<{audio:Uint8Array,provider:string,mime:string}|null>{
- const openai=Deno.env.get("OPENAI_API_KEY")?.trim();
+ const openai=Deno.env.get("OPENAI_2027_API_KEY")?.trim();
  // Modern Cedar (gpt-audio-1.5) is the primary voice for every client.
  if(openai){const modern=await synthModernOpenAI(openai,text,locale);if(modern)return modern;}
  // ElevenLabs is an opt-in, server-side fallback: never expose its key to browsers.
@@ -109,7 +107,7 @@ async function synth(text:string,locale:string,allowElevenLabs=false):Promise<{a
    } else console.error("[jonas-speech] Gemini TTS HTTP",response.status);
   }catch(error){console.error("[jonas-speech] Gemini TTS unavailable",String(error).slice(0,90));}
  }
- // Never substitute an unverified voice provider; fail closed. 
+ // Never substitute an unverified voice provider; fail closed.
  return null;
 }
 Deno.serve(async(req:Request)=>{
@@ -127,7 +125,23 @@ Deno.serve(async(req:Request)=>{
  if(!text||text.length>650||/[\u0000-\u0008\u000b\u000e-\u001f]/.test(text))return result({error:"invalid_text"},400,origin);
  const bearer=String(req.headers.get("authorization")||"").replace(/^Bearer\s+/i,"").trim();
  let userId="";
- if(bearer&&bearer.length<4096){
+ // A project key identifies the app, never a signed-in user. Keep the guest quota
+ // and skip the user lookup for public project keys. Only Auth can verify a user.
+ const projectKey=bearer===Deno.env.get("SUPABASE_ANON_KEY")||bearer.startsWith("sb_publishable_");
+ // The gateway can forward a different anonymous JWT. Decoding is only
+ // a negative filter. A user bucket still requires a verified Auth response.
+ let mayBeUser=false;
+ if(bearer&&bearer.length<4096&&!projectKey){
+  const parts=bearer.split(".");
+  if(parts.length===3){
+   try{
+    const payload=parts[1].replace(/-/g,"+").replace(/_/g,"/");
+    const claims=JSON.parse(atob(payload));
+    mayBeUser=claims?.role!=="anon"&&typeof claims?.sub==="string"&&claims.sub.length>0;
+   }catch{ /* malformed tokens remain on the guest quota */ }
+  }
+ }
+ if(mayBeUser){
   try{const {data}=await admin.auth.getUser(bearer);userId=data.user?.id||"";}catch{}
  }
  // Server-enforced cost caps, including anonymous requests. No browser flag

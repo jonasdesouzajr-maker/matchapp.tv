@@ -8,16 +8,21 @@ const sb=()=>window.supabaseClient;
 const tel=()=>window.libphonenumber;
 const locale=()=>String(window.MATCH_LANG||document.documentElement.lang||navigator.language||'en').toLowerCase();
 const text={
- en:{title:'Phone & SMS preferences',intro:'Add your mobile number to this signed-in account. Choose its country: you do not need to type + or the international prefix.',country:'Country',number:'Mobile number',send:'Send verification SMS',verify:'Confirm number',code:'6-digit SMS code',resend:'Resend SMS',waiting:'Checking your account…',signIn:'Sign in to link your phone to your existing account.',ready:'Enter a mobile number to receive a verification code.',sending:'Requesting a verification code…',sent:'Check your messages and enter the SMS code. Your number is not saved until verified.',verifying:'Checking your code…',verified:'Phone verified and linked to this account.',already:'Verified number',invalid:'Enter a valid mobile number for the selected country.',wrong:'We could not confirm this phone on your original account. No change was accepted.',failed:'Unable to verify this number. Please try again.',consent:'Allow optional SMS communications from MatchApp Ai',consentHelp:'Optional. This does not affect verification messages. You can turn it off any time. No marketing messages are sent just by saving a number.',saving:'Saving preference…',saved:'SMS preference saved to your account.',unavailable:'Phone validation is loading. Try again shortly.',wait:'Please wait before requesting another SMS.'},
- 'pt-br':{title:'Telefone e preferências de SMS',intro:'Adicione seu celular à mesma conta conectada. Escolha o país: não é necessário digitar + nem o DDI.',country:'País',number:'Número do celular',send:'Enviar SMS de verificação',verify:'Confirmar número',code:'Código SMS de 6 dígitos',resend:'Reenviar SMS',waiting:'Verificando sua conta…',signIn:'Entre na sua conta para vincular o celular.',ready:'Informe seu celular para receber o código.',sending:'Solicitando o código…',sent:'Digite o código recebido por SMS. Seu telefone só será vinculado depois da confirmação.',verifying:'Verificando o código…',verified:'Celular confirmado e vinculado a esta conta.',already:'Número confirmado',invalid:'Digite um celular válido para o país escolhido.',wrong:'Não foi possível confirmar este telefone na sua conta original. Nenhuma alteração foi aceita.',failed:'Não foi possível verificar. Tente novamente.',consent:'Autorizar comunicações opcionais por SMS da MatchApp Ai',consentHelp:'Opcional. Não afeta o SMS de verificação. Você pode desativar quando quiser. Salvar seu celular não ativa mensagens promocionais.',saving:'Salvando preferência…',saved:'Preferência salva na sua conta.',unavailable:'A validação está carregando. Tente novamente.',wait:'Aguarde antes de solicitar outro SMS.'},
- es:{title:'Teléfono y preferencias SMS',intro:'Vincula un móvil a tu misma cuenta. Selecciona el país, sin escribir + ni prefijo.',country:'País',number:'Número de móvil',send:'Enviar SMS',verify:'Confirmar número',code:'Código SMS de 6 dígitos',resend:'Reenviar SMS',waiting:'Comprobando tu cuenta…',signIn:'Inicia sesión para vincular el móvil.',ready:'Introduce el móvil para recibir un código.',sending:'Solicitando código…',sent:'Introduce el código SMS. El número no se vincula hasta que lo verifiques.',verifying:'Comprobando código…',verified:'Móvil verificado y vinculado a tu cuenta.',already:'Número verificado',invalid:'Introduce un móvil válido para el país.',wrong:'No se pudo verificar el móvil en tu cuenta original.',failed:'No se pudo verificar. Inténtalo de nuevo.',consent:'Permitir comunicaciones SMS opcionales de MatchApp Ai',consentHelp:'Opcional. No afecta al SMS de verificación. Puedes desactivarlo cuando quieras.',saving:'Guardando…',saved:'Preferencia guardada.',unavailable:'Cargando validación. Inténtalo de nuevo.',wait:'Espera antes de reenviar el código.'}
+ en:{title:'Phone & SMS preferences',intro:'Add your mobile number to this signed-in account. Choose its country: you do not need to type + or the international prefix.',country:'Country',number:'Mobile number',send:'Send verification SMS',verify:'Confirm number',code:'SMS code',resend:'Resend SMS',waiting:'Checking your account…',signIn:'Sign in to link your phone to your existing account.',ready:'Enter a mobile number to receive a verification code.',sending:'Requesting a verification code…',sent:'Check your messages and enter the SMS code. Your number is not saved until verified.',verifying:'Checking your code…',verified:'Phone verified and linked to this account.',already:'Verified number',invalid:'Enter a valid mobile number for the selected country.',wrong:'We could not confirm this phone on your original account. No change was accepted.',failed:'Unable to verify this number. Please try again.',consent:'Allow optional SMS communications from MatchApp Ai',consentHelp:'Optional. This does not affect verification messages. You can turn it off any time. No marketing messages are sent just by saving a number.',saving:'Saving preference…',saved:'SMS preference saved to your account.',unavailable:'Phone validation is loading. Try again shortly.',wait:'Please wait before requesting another SMS.'},
+ 'pt-br':{title:'Telefone e preferências de SMS',intro:'Adicione seu celular à mesma conta conectada. Escolha o país: não é necessário digitar + nem o DDI.',country:'País',number:'Número do celular',send:'Enviar SMS de verificação',verify:'Confirmar número',code:'Código SMS',resend:'Reenviar SMS',waiting:'Verificando sua conta…',signIn:'Entre na sua conta para vincular o celular.',ready:'Informe seu celular para receber o código.',sending:'Solicitando o código…',sent:'Digite o código recebido por SMS. Seu telefone só será vinculado depois da confirmação.',verifying:'Verificando o código…',verified:'Celular confirmado e vinculado a esta conta.',already:'Número confirmado',invalid:'Digite um celular válido para o país escolhido.',wrong:'Não foi possível confirmar este telefone na sua conta original. Nenhuma alteração foi aceita.',failed:'Não foi possível verificar. Tente novamente.',consent:'Autorizar comunicações opcionais por SMS da MatchApp Ai',consentHelp:'Opcional. Não afeta o SMS de verificação. Você pode desativar quando quiser. Salvar seu celular não ativa mensagens promocionais.',saving:'Salvando preferência…',saved:'Preferência salva na sua conta.',unavailable:'A validação está carregando. Tente novamente.',wait:'Aguarde antes de solicitar outro SMS.'},
+ es:{title:'Teléfono y preferencias SMS',intro:'Vincula un móvil a tu misma cuenta. Selecciona el país, sin escribir + ni prefijo.',country:'País',number:'Número de móvil',send:'Enviar SMS',verify:'Confirmar número',code:'Código SMS',resend:'Reenviar SMS',waiting:'Comprobando tu cuenta…',signIn:'Inicia sesión para vincular el móvil.',ready:'Introduce el móvil para recibir un código.',sending:'Solicitando código…',sent:'Introduce el código SMS. El número no se vincula hasta que lo verifiques.',verifying:'Comprobando código…',verified:'Móvil verificado y vinculado a tu cuenta.',already:'Número verificado',invalid:'Introduce un móvil válido para el país.',wrong:'No se pudo verificar el móvil en tu cuenta original.',failed:'No se pudo verificar. Inténtalo de nuevo.',consent:'Permitir comunicaciones SMS opcionales de MatchApp Ai',consentHelp:'Opcional. No afecta al SMS de verificación. Puedes desactivarlo cuando quieras.',saving:'Guardando…',saved:'Preferencia guardada.',unavailable:'Cargando validación. Inténtalo de nuevo.',wait:'Espera antes de reenviar el código.'}
 };
 const t=k=>(text[locale()]||text[locale().split('-')[0]]||text.en)[k]||text.en[k];
 let uid=null,verified=null,pending=null,busy=false,epoch=0,lastSent=0;
 const status=(k,bad=false)=>{const x=$('pf-phone-status');if(x){x.textContent=t(k);x.dataset.state=bad?'error':'info';x.setAttribute('data-ma-error',String(bad));window.MatchAppErrors?.sync(x);}};
 const masked=p=>p?String(p).slice(0,Math.max(0,p.length-4)).replace(/\d/g,'•')+String(p).slice(-4):'';
+function confirmedNumber(phone){
+ return typeof phone==='string' && /^\+?[1-9]\d{7,14}$/.test(phone)?'+'+phone.replace(/^\+/,''):null;
+}
 function resetPending(){pending=null;$('pf-phone-code-row').hidden=true;}
+let syncPassword;
 function render(){
+ syncPassword?.();
  const logged=!!uid,hasPhone=!!verified;
  $('pf-phone-entry').hidden=!logged;
  $('pf-phone-signedout').hidden=logged;
@@ -79,7 +84,7 @@ async function refresh(){
   const next=user?.id||null;
   if(uid!==next)resetPending();
   uid=next;
-  verified=(uid && user.phone_confirmed_at && user.phone)?user.phone:null;
+  verified=(uid && user.phone_confirmed_at && user.phone)?confirmedNumber(user.phone):null;
   $('pf-sms-consent').checked=false;
   if(uid){
    const result=await sb().from('profiles').select('sms_communications_opt_in').eq('id',uid).maybeSingle();
@@ -118,7 +123,7 @@ async function request(){
 async function confirm(){
  if(busy||!pending||pending.uid!==uid)return;
  const token=$('pf-phone-code').value.replace(/\D/g,'');
- if(!/^\d{6}$/.test(token)){status('failed',true);return;}
+ if(!/^(?:\d{6}|\d{8})$/.test(token)){status('failed',true);return;}
  const saved={...pending};busy=true;render();status('verifying');
  try{
   const before=await auth().getUser();
@@ -129,8 +134,8 @@ async function confirm(){
   if(error)throw error;
   if(data?.user && data.user.id!==saved.uid)throw Error('account');
   const checked=await auth().getUser();
-  if(checked.error||checked.data?.user?.id!==saved.uid ||checked.data.user.phone!==saved.phone||!checked.data.user.phone_confirmed_at)throw Error('account');
-  verified=saved.phone;resetPending();status('verified');
+  if(checked.error||checked.data?.user?.id!==saved.uid ||confirmedNumber(checked.data.user.phone)!==saved.phone||!checked.data.user.phone_confirmed_at)throw Error('account');
+  verified=saved.phone;resetPending();$('pf-phone-code').value='';$('pf-phone-number').value='';status('verified');
  }catch(error){status(error.message==='account'?'wrong':'failed',true);}
  finally{busy=false;render();}
 }
@@ -152,7 +157,7 @@ async function consent(){
  busy=true;render();status('saving');
  try {
   const current=await auth().getUser();
-  if(current.error||current.data?.user?.id!==uid||current.data.user.phone!==verified||!current.data.user.phone_confirmed_at)throw Error('account');
+  if(current.error||current.data?.user?.id!==uid||confirmedNumber(current.data.user.phone)!==verified||!current.data.user.phone_confirmed_at)throw Error('account');
   const {data,error}=await sb().from('profiles').update({sms_communications_opt_in:checked,sms_communications_updated_at:new Date().toISOString()}).eq('id',uid).select('id').maybeSingle();
   if(error||!data?.id)throw Error('failed');
   status('saved');
@@ -161,10 +166,11 @@ async function consent(){
 }
 function boot(){
  if(!$('pf-phone-entry'))return;
+ syncPassword=window.MatchVerifiedAccess?.bindProfile(()=>!busy&&!pending&&uid&&verified?{uid,phone:verified}:null);
  countries();
  $('pf-phone-country').addEventListener('change',()=>{resetPending();render();});
  $('pf-phone-number').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,18);resetPending();render();});
- $('pf-phone-code').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,6)});
+ $('pf-phone-code').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,8)});
  $('pf-phone-send').addEventListener('click',request);
  $('pf-phone-verify').addEventListener('click',confirm);
  $('pf-phone-resend').addEventListener('click',resend);

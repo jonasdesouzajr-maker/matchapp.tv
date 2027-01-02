@@ -123,10 +123,11 @@ test('browser Home ads stay outside the matcher and retain a separate lower-page
  t.after(()=>dom.window.close());
  const doc=dom.window.document;
  const slots=[...doc.querySelectorAll('[data-browser-banner]')];
- assert.deepEqual(slots.map(slot=>slot.dataset.browserBanner),['','match','footer']);
+ assert.deepEqual(slots.map(slot=>slot.dataset.browserBanner),['','match','adaptive','footer']);
  assert.equal(slots[0].previousElementSibling?.className,'home-hero');
  assert.equal(slots[1].previousElementSibling?.id,'result-box');
- assert.equal(slots[2].nextElementSibling,doc.querySelector('footer.seo-footer'));
+ assert.equal(slots[2].nextElementSibling?.id,'global-events');
+ assert.equal(slots[3].nextElementSibling,doc.querySelector('footer.seo-footer'));
  for(const slot of slots){
   assert.ok(slot.hidden,'the loader must evaluate consent, entitlements and device before showing a slot');
   assert.equal(slot.closest('#questionnaire-box,#result-box,#search-box,.tg-entry'),null,'ads must not cover or replace matching controls or results');
@@ -139,7 +140,7 @@ test('Explore and Events put ads at content breaks without replacing editorial c
   const dom=new JSDOM(read(file));
   t.after(()=>dom.window.close());
   const doc=dom.window.document;
-  assert.deepEqual([...doc.querySelectorAll('[data-browser-banner]')].map(slot=>slot.dataset.browserBanner),['','match','footer']);
+  assert.deepEqual([...doc.querySelectorAll('[data-browser-banner]')].map(slot=>slot.dataset.browserBanner),file==='explore.html'?['','adaptive','match','footer']:['','match','footer']);
   const rectangle=doc.querySelector('[data-browser-banner="match"]');
   const footer=doc.querySelector('[data-browser-banner="footer"]');
   assert.equal(rectangle.closest('article,a'),null,'an advertisement is independent of an editorial card or its link');
@@ -167,7 +168,9 @@ test('Discover ad slots stay outside the private conversation and input controls
  t.after(()=>dom.window.close());
  const doc=dom.window.document;
  const slots=[...doc.querySelectorAll('[data-browser-banner]')];
- assert.deepEqual(slots.map(slot=>slot.dataset.browserBanner),['','match']);
+ assert.deepEqual(slots.map(slot=>slot.dataset.browserBanner),['','match','footer']);
+ assert.equal(slots[2].previousElementSibling,doc.querySelector('[data-ma-benefits]'));
+ assert.equal(doc.querySelector('[data-ma-benefits]').previousElementSibling,doc.querySelector('.ma-discover-editorial'));
  assert.equal(slots[0].parentElement,doc.querySelector('main.wrap'));
  assert.equal(slots[0].nextElementSibling,doc.querySelector('.discover-head'));
  assert.equal(slots[1].parentElement,doc.querySelector('main.wrap'));

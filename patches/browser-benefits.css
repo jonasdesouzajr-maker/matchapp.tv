@@ -1,0 +1,72 @@
+/* Public-page invitation. It stays in normal reading order, separate from paid frames. */
+[data-ma-benefits], [data-ma-benefits] * { box-sizing: border-box; min-width:0; }
+[data-ma-benefits][hidden], [data-ma-benefits] [hidden] { display:none!important; }
+body [data-ma-benefits] {
+  display:grid; grid-column:1/-1; gap:16px; align-items:center; text-align:start;
+  width:min(100%,60rem); margin:clamp(20px,4vw,36px) auto; padding:clamp(16px,3vw,28px);
+  color:#fff9f1; border:1px solid #826343; border-radius:22px;
+  background:radial-gradient(ellipse at 94% -35%,#644060 0,transparent 65%),linear-gradient(128deg,#302043,#191123);
+  font:500 1rem/1.4 system-ui,sans-serif; overflow-wrap:anywhere;
+}
+[data-ma-benefits] > div { display:grid; gap:6px; justify-items:start; align-content:start; }
+[data-ma-benefits] > div + div { border-block-start:1px solid #ffffff36; padding-block-start:16px; }
+[data-ma-benefits] > div[hidden] + div { border:0; padding:0; }
+body [data-ma-benefits] strong { color:#fff8eb; font:750 clamp(1.12rem,2vw,1.38rem)/1.18 system-ui,sans-serif; }
+body [data-ma-benefits] span { font:500 .94rem/1.45 system-ui,sans-serif; color:#e6ddf3; }
+body [data-ma-benefits] [data-benefit-text="0"] { font-size:.75rem; font-weight:750; text-transform:uppercase; letter-spacing:.07em; color:#ffd882; }
+body [data-ma-benefits] div a[data-benefit-text] {
+  display:inline-flex; align-items:center; justify-content:center; position:static;
+  max-width:100%; height:auto; min-height:46px; white-space:normal; overflow-wrap:anywhere;
+  margin:6px 0 0; padding:10px 18px; text-align:center; text-decoration:none;
+  border:1px solid #ffda8a; border-radius:14px; color:#271631!important;
+  background:linear-gradient(110deg,#ffe7a7,#ffc465); font:750 1rem/1.3 system-ui,sans-serif;
+}
+body [data-ma-benefits] [data-ma-play] a[data-benefit-text] { color:#fff6e4!important; background:#271933; border-color:#bea1dc; }
+[data-ma-benefits] a:focus-visible { outline:3px solid #ffe6ac; outline-offset:4px; }
+[data-ma-benefits] a:hover { filter:brightness(1.1); }
+@media(min-width:760px) {
+  body [data-ma-benefits] { grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:24px; }
+  [data-ma-benefits] > div + div { border:0; padding-block-start:0; }
+}
+body main [data-browser-banner] { grid-column:1/-1; justify-self:center; }
+body main [data-browser-banner][data-stage="consent"] { padding:12px 6px; border-radius:14px; }
+body main [data-browser-banner] button { max-width:calc(100% - 8px); white-space:normal; height:auto; }
+body main [data-browser-banner][data-stage="banner"]:not(:empty) { margin-block:24px; }
+@media(min-width:320px) and (max-width:430px) {
+  body main [data-browser-banner][data-stage="banner"] { width:100vw; max-width:100vw; margin-inline:calc(50% - 50vw); }
+}
+
+@media (min-width:728px) and (max-width:850px) {
+  html.ma-plain-browser body.page-home .container > [data-browser-banner=""][data-stage="banner"],
+  html.ma-plain-browser body.page-explore #explore-main > [data-browser-banner=""][data-stage="banner"] {
+    width:min(728px,100vw)!important; max-width:100vw!important;
+    margin-inline:calc(50% - min(364px,50vw))!important;
+  }
+}
+
+/* Keep the full sign-up action in view on landscape tablets. The form still
+   scrolls when a keyboard or text zoom leaves too little space. */
+html.ma-plain-browser body.page-home #main-auth-modal .auth-tabs .auth-tab.active {
+  box-shadow:inset 0 -3px 0 #ffda86!important;
+  color:#ffe6ae!important;
+}
+@media (orientation:landscape) and (max-height:760px) {
+  html.ma-plain-browser body.page-home #main-auth-modal > .premium-card {
+    max-width: min(94vw,36rem)!important; max-height:94dvh!important;
+    padding-block:14px!important; overflow-y:auto!important; overscroll-behavior:contain;
+  }
+  html.ma-plain-browser body.page-home #main-auth-modal .premium-card > h3 {
+    margin:0 36px 12px!important; font-size:1.05rem!important; line-height:1.3!important;
+  }
+  html.ma-plain-browser body.page-home #main-auth-modal :is(.auth-divider,.auth-tabs) {
+    margin-block:8px!important;
+  }
+  html.ma-plain-browser body.page-home #main-auth-modal #form-signup input {
+    padding-block:10px!important; min-height:44px!important; margin-bottom:8px!important;
+  }
+  html.ma-plain-browser body.page-home #main-auth-modal #form-signup .audit-auth-note {
+    margin-block:2px 8px!important;
+  }
+}
+
+body > [data-ma-benefits] { width:min(calc(100% - 32px),60rem); }

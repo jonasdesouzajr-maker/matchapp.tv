@@ -36,6 +36,31 @@ const server = http.createServer((req,res) => {
         });
         const key=width+'-'+(route==='/'?'home':route.replace(/[^a-z0-9]+/gi,'-'));
         await page.screenshot({path:path.join(out,key+'.png')});
+        if(route==='/discover.html') {
+          // Local layout fixture. Exercise late recommendations without asking AI or loading media.
+          state.discover=await page.evaluate(()=>{
+            const sidebar=document.querySelector('#ai-sidebar');
+            const brand=sidebar.querySelector('.ai-sidebar-brand');
+            const fold=sidebar.querySelector('.ai-sidebar-fold');
+            const bubble=document.createElement('div');
+            bubble.className='chat-bubble chat-assistant';
+            bubble.innerHTML='<div class="chat-results-grid" style="display:grid"><article class="discover-card"><div class="discover-poster"></div><div class="discover-body"><div class="discover-card-preview"><iframe title="Preview"></iframe></div></div></article></div>';
+            document.querySelector('#chat-log').append(bubble);
+            const grid=bubble.firstElementChild,card=grid.firstElementChild,player=card.querySelector('iframe');
+            const before=player.offsetWidth;
+            const heading=document.createElement('h3');
+            heading.className='discover-related-head';
+            grid.append(heading,card.cloneNode(true),card.cloneNode(true));
+            const metrics={brand:brand.offsetWidth,fold:fold.offsetWidth,grid:grid.clientWidth,main:card.offsetWidth,before,after:player.offsetWidth};
+            bubble.remove();
+            return metrics;
+          });
+          const d=state.discover;
+          if(width>=1024&&(d.brand<130||d.fold<44))throw new Error('Compressed history header at '+width+' '+JSON.stringify(d));
+          if(!d.before||Math.abs(d.before-d.after)>2||Math.abs(d.grid-d.main)>2)
+            throw new Error('Discover player resized after related titles at '+width+' '+JSON.stringify(d));
+          console.log('Discover '+width+' '+JSON.stringify(d));
+        }
         if(route==='/explore.html') {await page.locator('#explore-topics').scrollIntoViewIfNeeded();await page.screenshot({path:path.join(out,key+'-cards.png')});}
         if(route==='/ebooks/') {
           const formats=page.locator('button[data-ebook-field="format"]');

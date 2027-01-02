@@ -426,6 +426,7 @@
       section.dataset.newsDetectedCountry=country;
       section.dataset.newsSelectedLanguage=language;
       const staticChoice=chooseItems(items,country,language,deep.requestedNewsId);
+      window.MatchLaunch?.done('news',staticChoice.combined.length>0);
       // Render the already verified locale snapshot before optional network enrichment.
       // A slow regional source must never hold these crawlable publisher links hostage.
       if(staticChoice.combined.length){
@@ -457,6 +458,7 @@
       signalStaticReady(country,language,'ready');
     }catch(_){
       panel.innerHTML='<div class="ma-news-error">Latest News is temporarily unavailable. The rest of MatchApp is unaffected.</div>';
+      window.MatchLaunch?.done('news',false);
       signalStaticReady('',selectedLanguage(),'error');
     }
   }

@@ -490,7 +490,7 @@ Deno.serve(async (req: Request) => {
     const backupPaidApiKeys = ["GEMINI_BACKUP_API_KEY_1", "GEMINI_BACKUP_API_KEY_2"]
       .map(name => Deno.env.get(name)?.trim() || "")
       .filter((key, index, keys) => !!key && key !== freeApiKey && key !== paidApiKey && keys.indexOf(key) === index);
-    const openAiApiKey = Deno.env.get("OPENAI_API_KEY")?.trim() || "";
+    const openAiApiKey = Deno.env.get("OPENAI_2027_API_KEY")?.trim() || "";
     const openRouterApiKey = Deno.env.get("OPENROUTER_API_KEY")?.trim() || "";
     const groqApiKey = Deno.env.get("GROQ_API_KEY")?.trim() || "";
     const apiKey = freeApiKey || backupPaidApiKeys[0] || paidApiKey || "";
@@ -727,7 +727,42 @@ Deno.serve(async (req: Request) => {
       !unsupportedReadingRefusal(String(body?.question||''),answer);
     // One strict adult request budget across all independent providers.
     const providerDeadline = openAiEligible ? Date.now() + (isDiscoverMode ? 26_000 : isRankMode || isProposalMode ? 43_000 : 58_000) : Number.POSITIVE_INFINITY;
-    const groqReserveMs = openAiEligible && groqApiKey ? 8_000 : 0;
+    // Two discovery timeouts (12s + 6s) must leave room for both Gemini and Groq.
+    const groqReserveMs = openAiEligible && groqApiKey && Deno.env.get("GROQ_DISABLED")!=="true"
+      ? (isDiscoverMode && apiKey ? 4_000 : 8_000) : 0;
+    if (openAiEligible && openAiApiKey && Date.now() < providerDeadline) {
+      const desiredLimit = Number(Deno.env.get("OPENAI_DAILY_CALL_LIMIT") || "200");
+      const dailyLimit = Number.isInteger(desiredLimit) && desiredLimit >= 1
+        ? Math.min(desiredLimit,200) : 100;
+      const answer = await callOpenAIPrimary({
+        req, prompt, key:openAiApiKey,system:systemIdentity,
+        webLookup:!isRankMode,
+        country:typeof body.country==="string"?body.country.toUpperCase():"",
+        mode:isDiscoverMode ? "discover" : isRankMode ? "rank_candidates" : isProposalMode ? "match_proposals" : "legacy",
+        allowedCandidateIds:rankCandidateIds,acceptDiscoverAnswer,
+        reserve:async () => {
+          // Reserve part of the existing, owner-configurable OpenAI daily ceiling
+          // for conversations and hard-to-find exact matches. Routine ranked
+          // ordering must not exhaust Ask AI's remaining production budget.
+          const cap = isRankMode ? Math.max(1,dailyLimit-Math.min(20,Math.floor(dailyLimit*.2))) : dailyLimit;
+          // The reservation is part of the deadline too. A timeout counts as
+          // denied even if the server eventually records the reservation.
+          let timer:ReturnType<typeof setTimeout>|undefined;
+          try {
+            return await Promise.race([
+              Promise.resolve(adminDb.rpc("claim_openai_primary_slot",{p_limit:cap}))
+                .then(({data,error})=>!error && data===true),
+              new Promise<boolean>(resolve=>{timer=setTimeout(()=>resolve(false),1500);})
+            ]);
+          } finally {clearTimeout(timer);}
+        },
+        cors:corsHeaders,
+        blockXXX:hasBlockedXXXDestination,
+        explicitXXX:(text:string) => EXPLICIT_XXX.test(text)
+      });
+      if (answer) return guardedDiscover(answer);
+    }
+
     if (openAiEligible && openRouterApiKey && Date.now() < providerDeadline) {
       const answer = await callOpenRouterFirst({
         req,prompt,key:openRouterApiKey,system:systemIdentity,
@@ -738,31 +773,8 @@ Deno.serve(async (req: Request) => {
       });
       if (answer) return guardedDiscover(answer);
     }
-    if (openAiEligible && openAiApiKey && Date.now() < providerDeadline) {
-      const desiredLimit = Number(Deno.env.get("OPENAI_DAILY_CALL_LIMIT") || "100");
-      const dailyLimit = Number.isInteger(desiredLimit) && desiredLimit >= 1
-        ? Math.min(desiredLimit,200) : 100;
-      const answer = await callOpenAIPrimary({
-        req, prompt, key:openAiApiKey,system:systemIdentity,
-        mode:isDiscoverMode ? "discover" : isRankMode ? "rank_candidates" : isProposalMode ? "match_proposals" : "legacy",
-        allowedCandidateIds:rankCandidateIds,acceptDiscoverAnswer,
-        reserve:async () => {
-          // Reserve part of the existing, owner-configurable OpenAI daily ceiling
-          // for conversations and hard-to-find exact matches. Routine ranked
-          // ordering must not exhaust Ask AI's remaining production budget.
-          const cap = isRankMode ? Math.max(1,dailyLimit-Math.min(20,Math.floor(dailyLimit*.2))) : dailyLimit;
-          const {data,error} = await adminDb.rpc("claim_openai_primary_slot",{p_limit:cap});
-          return !error && data === true;
-        },
-        cors:corsHeaders,
-        blockXXX:hasBlockedXXXDestination,
-        explicitXXX:(text:string) => EXPLICIT_XXX.test(text)
-      });
-      if (answer) return guardedDiscover(answer);
-    }
-
-    // OpenRouter, Groq and OpenAI were unavailable or at their separate limits.
-    // Owner-authorized Gemini acts as final fallback for adult traffic, too.
+    // OpenAI and OpenRouter were unavailable or at their separate limits.
+    // Gemini retains its existing key order before the last Groq attempt.
     // Free, backup-paid and original-paid Gemini routes retain their order.
     const routes = [
       ...(freeApiKey ? FREE_MODEL_CHAIN.map(model => ({model, key:freeApiKey, tier:"free"})) : []),

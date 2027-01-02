@@ -46,12 +46,42 @@ test('a failed details request is not cached; a real empty answer is',async()=>{
   }finally{dom.window.close();}
 });
 
+function proxyGenrePolicy(){
+  const source=fs.readFileSync(path.join(__dirname,'../supabase/functions/tmdb-proxy/index.ts'),'utf8');
+  const subset=source.slice(source.indexOf('function fullImage('),source.indexOf('function providerNames('));
+  const js=require('node:module').stripTypeScriptTypes(subset);
+  return require('node:vm').runInNewContext(js+'\n;({normalise,comedyCandidates})',{});
+}
+
 test('TMDB proxy preserves source genre IDs for verified mood and genre gating',()=>{
- const proxy=require('node:fs').readFileSync(require('node:path').join(__dirname,'../supabase/functions/tmdb-proxy/index.ts'),'utf8');
- assert.match(proxy,/genreIds: Array\.isArray\(r\.genre_ids\)/,
-  'a source-verified TV/movie genre must reach the strict mood safety policy');
- assert.match(proxy,/Number\.isSafeInteger\(n\)&&n>0/,
-  'filter invalid/non-numeric provider genre codes');
+  const {normalise}=proxyGenrePolicy();
+  for(const kind of ['movie','tv']){
+    const read=row=>Array.from(normalise(row,kind).genreIds);
+    const en={genres:[{id:16,name:'Animation'},{id:10751,name:'Family'}]};
+    const pt={genres:[{id:16,name:'Animação'},{id:10751,name:'Família'}]};
+    assert.deepEqual(read({genre_ids:[35,80]}),[35,80]);
+    assert.deepEqual(read(en),[16,10751]);
+    assert.deepEqual(read(pt),read(en));
+    assert.deepEqual(read({...pt,genre_ids:[]}),[16,10751]);
+    assert.deepEqual(read({...pt,genre_ids:[35]}),[35]);
+    assert.deepEqual(read({genre_ids:['16',true,0,{},null,-1,1.2,2**54,'id']}),[16]);
+    assert.deepEqual(read({genres:[null,{}, {id:'bad'}, {id:0}, {id:35}]}),[35]);
+    assert.deepEqual(read({}),[]);
+    assert.equal(normalise({...pt,adult:true},kind).adult,true);
+  }
+});
+
+test('comedy-only movie discovery prefers alternatives to horror and thriller while retaining source data',()=>{
+  const {comedyCandidates}=proxyGenrePolicy();
+  const rows=[[35,53,18],[35,80],[35,27],[35],[16,35]].map(genreIds=>({genreIds}));
+  const original=structuredClone(rows);
+  assert.deepEqual(comedyCandidates(rows,'movie','movie',[35]),[rows[1],rows[3],rows[4]]);
+  for(const args of [['movie','movie',[35,53]],['tv','series',[35]],['movie','movie',[]],['movie','stand-up comedy special',[35]]]){
+    assert.equal(comedyCandidates(rows,...args),rows);
+  }
+  const small=rows.slice(0,2);
+  assert.equal(comedyCandidates(small,'movie','movie',[35]),small);
+  assert.deepEqual(rows,original);
 });
 
 test('empty discover responses never poison the next exact Match',async()=>{
@@ -125,4 +155,34 @@ test('exact Funny + Series + Max accepts only source-verified direct streaming i
   assert.equal(await find(requested),null,'details contradict a claimed Max result');
   details=null;
   assert.ok(await find(requested),'verified provider-filtered discover may survive temporary details outage');
+});
+
+test('Reels reject long cuts, missing runtimes, wrong IDs and unverified results',async()=>{
+  const source=fs.readFileSync(path.join(__dirname,'../supabase/functions/tmdb-proxy/index.ts'),'utf8');
+  const helper=fs.readFileSync(path.join(__dirname,'../supabase/functions/_shared/watch-minutes.ts'),'utf8').replaceAll('export function','function');
+  const slice=source.slice(source.indexOf('const shortRuntimeCache'),source.indexOf('function providerNames('));
+  const code=require('node:module').stripTypeScriptTypes(helper+'\n'+slice);
+  const verify=require('node:vm').runInNewContext(code+'\n;verifiedShortFilms',{});
+  const movie=tmdbId=>({tmdbId,kind:'movie'});
+  const rows=[961651,1422,550988,2048,5,6,7,8,9,10,11,12,13].map(movie);
+  const seen=[];
+  const load=async id=>{
+    seen.push(id);
+    if(id===10)return null;
+    const runtime=({961651:30,1422:151,550988:114,2048:114,5:39,6:40,7:0,8:3,9:5,11:1})[id];
+    return {id:id===8?12:id,runtime,adult:id===9};
+  };
+  const checked=await verify([{tmdbId:18,kind:'tv'},movie(961651),...rows],39,load);
+  assert.deepEqual(Array.from(checked.results,r=>[r.tmdbId,r.runtimeMinutes]),[[961651,30],[5,39],[11,1]]);
+  assert.equal(checked.failed,1);
+  assert.equal(seen.length,12);
+  assert.equal(seen.includes(13),false);
+  const narrow=await verify([movie(5),movie(11)],20,async()=>assert.fail('expected a cached runtime'));
+  assert.deepEqual(Array.from(narrow.results,r=>r.tmdbId),[11]);
+  const localized=await verify([movie(5)],39,async id=>({id,runtime:40}),'pt-BR');
+  assert.equal(localized.results.length,0,'localized cuts must not reuse the default runtime');
+  const outage=await verify([20,21,22,23,24,25].map(movie),39,async()=>null);
+  assert.equal(outage.results.length,0);
+  assert.equal(outage.failed,4);
+  assert.match(source,/verifiedShortFilms\(out, cap,/);
 });

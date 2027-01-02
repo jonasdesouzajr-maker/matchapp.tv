@@ -66,6 +66,8 @@
     const h3=card.querySelector('h3');const title=String(h3?.dataset?.srcText||h3?.textContent||'').trim();if(!title)return;
     if(h3){h3.classList.add('ma-title-link');h3.tabIndex=0;h3.setAttribute('role','link');const go=()=>openTitle(title);h3.addEventListener('click',go);h3.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});}
     const poster=card.querySelector('.discover-poster');if(poster){poster.classList.add('ma-title-link');poster.tabIndex=0;poster.setAttribute('role','link');poster.addEventListener('click',e=>{if(e.target.closest('a,button'))return;openTitle(title);});poster.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openTitle(title);}});}
+    // Discover resolves its own cards with the pinned identity and year.
+    if(card.hasAttribute('data-discover-idx') && card.querySelector('[id^="discover-availability-"]'))return;
     const api=window.MatchAppCatalogMedia;if(!api?.lookup)return;
     let meta=await api.lookup(title).catch(()=>null);
     if(meta&&api.refreshExact)meta=await api.refreshExact(meta).catch(()=>meta);

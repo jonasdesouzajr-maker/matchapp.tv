@@ -25,7 +25,7 @@ test('adult-only routing has four independent provider tiers',()=>{
  const groq=proxy.indexOf('const answer = await callGroqBackup({');
  const openai=proxy.indexOf('const answer = await callOpenAIPrimary({');
  const gemini=proxy.indexOf('const routes = [');
- assert.ok(router>0&&openai>router&&gemini>openai&&groq>gemini);
+ assert.ok(openai>0&&router>openai&&gemini>router&&groq>gemini);
  assert.match(proxy,/if \(openAiEligible && openRouterApiKey && Date\.now\(\) < providerDeadline\)/);
  assert.match(proxy,/body\?\.kidsMode !== true/);
  assert.match(proxy,/if \(openAiEligible && groqApiKey && Date\.now\(\) < providerDeadline\)/);
